@@ -1,0 +1,689 @@
+{
+  "episode": "ep048",
+  "version": "v001",
+  "assets": {
+    "CHAR_PIPI_01": {
+      "kind": "character",
+      "fixed": "皮皮：官方暖灰兔、圆脸、粉鼻、自然下垂长耳；白天穿米色上衣、灰蓝短背带裤和蓝鞋，睡前换浅色睡衣与深蓝星星帽。",
+      "reference": "references/pipi_identity_v001.png"
+    },
+    "LOC_WINDOW_01": {
+      "kind": "location",
+      "fixed": "皮皮木屋卧室内同一扇朝阳木窗和木窗台，位置与木床相连；窗外冬日雪景，白天向阳，夜晚浅蓝雪色。",
+      "reference": "references/bedroom_scene_ref.png"
+    },
+    "LOC_PIPI_BEDROOM_01": {
+      "kind": "location",
+      "fixed": "皮皮的暖木屋卧室；窗、低木床、大枕头、鹅黄色毛毯位置固定，暖灯与窗外雪景形成内暖外冷。",
+      "reference": "references/bedroom_scene_ref.png"
+    },
+    "PROP_SACHET_01": {
+      "kind": "prop",
+      "fixed": "唯一一只浅米色小棉布袋，细短棉绒、闭合缝边、无图案；内部有干薰衣草和棉花但不露出；棉花起初轻微偏向一角，后被隔布轻轻揉匀，最终平整，始终是同一只布袋。",
+      "reference": "references/prop_sachet.png"
+    },
+    "PROP_PILLOW_01": {
+      "kind": "prop",
+      "fixed": "皮皮的大号柔软浅色枕头，始终放在床头位置；小布袋在其旁边，不在身体下面。",
+      "reference": "references/bedroom_scene_ref.png"
+    },
+    "PROP_YELLOW_BLANKET_01": {
+      "kind": "prop",
+      "fixed": "皮皮熟悉的鹅黄色/暖黄色床毯，只在睡前卧室使用，覆盖身体与脚丫；不与小布袋混淆。",
+      "reference": "references/bedroom_scene_ref.png"
+    },
+    "PROP_CARROT_PLUSH_01": {
+      "kind": "prop",
+      "fixed": "橙色胡萝卜形玩偶，绿叶顶，皮皮睡前先抱进怀里，位置稳定。",
+      "reference": "references/prop_carrot_plush.png"
+    }
+  },
+  "shot_states": [
+    {
+      "shot_id": 0,
+      "location": "皮皮卧室窗台",
+      "time_of_day": "冬日白天",
+      "characters_present": [],
+      "character_positions": "画面独立于剧情：木屋窗台上，一只浅米色小棉布袋被冬日阳光照亮，窗外有宁静雪景；不出现角色或文字。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01"
+      ],
+      "state_before": "独立片头，不接角色或剧情道具状态。",
+      "action": "画面独立于剧情：木屋窗台上，一只浅米色小棉布袋被冬日阳光照亮，窗外有宁静雪景；不出现角色或文字。",
+      "state_after": "小布袋作为主题意象出现在日间窗台；无角色。",
+      "transition_from": null
+    },
+    {
+      "shot_id": 1,
+      "location": "皮皮卧室窗台近景",
+      "time_of_day": "冬日白天",
+      "characters_present": [],
+      "character_positions": "独立片头特写：阳光落在浅米色小布袋细细棉绒表面，窗外雪色柔和，布袋完整呈现；不出现角色或文字。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01"
+      ],
+      "state_before": "独立片头第二画面，不复用封面或剧情图。",
+      "action": "独立片头特写：阳光落在浅米色小布袋细细棉绒表面，窗外雪色柔和，布袋完整呈现；不出现角色或文字。",
+      "state_after": "同一浅米色小布袋由阳光照亮；无角色。",
+      "transition_from": 0
+    },
+    {
+      "shot_id": 2,
+      "location": "皮皮家卧室窗边",
+      "time_of_day": "今天中午·晴天",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "冬日大晴天的金色阳光照进皮皮木屋卧室，照亮朝阳一侧的木窗台，窗外仍有雪；皮皮穿日常装站在窗边，神情明朗。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01"
+      ],
+      "state_before": "中午；布袋原在皮皮枕边，窗台受阳光照射。",
+      "action": "冬日大晴天的金色阳光照进皮皮木屋卧室，照亮朝阳一侧的木窗台，窗外仍有雪；皮皮穿日常装站在窗边，神情明朗。",
+      "state_after": "皮皮处于卧室窗边，布袋尚未搬到窗台。",
+      "transition_from": 1
+    },
+    {
+      "shot_id": 3,
+      "location": "皮皮卧室床边",
+      "time_of_day": "今天中午",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "皮皮在去下午班前，从自己枕头旁拿起那只浅米色小布袋；布袋表面有细短棉绒，保持闭合，皮皮动作珍惜。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01"
+      ],
+      "state_before": "布袋仍在枕边；皮皮准备去下午班。",
+      "action": "皮皮在去下午班前，从自己枕头旁拿起那只浅米色小布袋；布袋表面有细短棉绒，保持闭合，皮皮动作珍惜。",
+      "state_after": "皮皮拿起唯一小布袋，准备放到窗台。",
+      "transition_from": 2
+    },
+    {
+      "shot_id": 4,
+      "location": "向阳的木窗台",
+      "time_of_day": "今天中午·阳光充足",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "皮皮把同一只浅米色棉布袋稳稳放在向阳的木窗台上，金色日光照着它，窗外是冬日雪景；皮皮准备出门上学。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01"
+      ],
+      "state_before": "小布袋在皮皮手中，窗台空着。",
+      "action": "皮皮把同一只浅米色棉布袋稳稳放在向阳的木窗台上，金色日光照着它，窗外是冬日雪景；皮皮准备出门上学。",
+      "state_after": "同一布袋放在向阳窗台；皮皮离开去上学。",
+      "transition_from": 3
+    },
+    {
+      "shot_id": 5,
+      "location": "皮皮卧室窗边",
+      "time_of_day": "今天傍晚·日落后",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "放学回家的皮皮穿日常装走到卧室窗台边，目光落在白天晒过的同一只浅米色布袋上；夕阳已落，室内光线柔和。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01"
+      ],
+      "state_before": "傍晚；小布袋仍放在窗台。",
+      "action": "放学回家的皮皮穿日常装走到卧室窗台边，目光落在白天晒过的同一只浅米色布袋上；夕阳已落，室内光线柔和。",
+      "state_after": "皮皮放学回卧室，走近窗台。",
+      "transition_from": 4
+    },
+    {
+      "shot_id": 6,
+      "location": "窗台近景",
+      "time_of_day": "今天傍晚",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "皮皮用两只爪子把窗台上的同一只小布袋轻轻捧回掌心，眉眼露出惊喜，注意力落在袋子留下的温暖触感。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01"
+      ],
+      "state_before": "同一布袋留在窗台，皮皮刚回家。",
+      "action": "皮皮用两只爪子把窗台上的同一只小布袋轻轻捧回掌心，眉眼露出惊喜，注意力落在袋子留下的温暖触感。",
+      "state_after": "皮皮把布袋从窗台拿回手中；惊喜发现温度。",
+      "transition_from": 5
+    },
+    {
+      "shot_id": 7,
+      "location": "布袋与皮皮手心特写",
+      "time_of_day": "今天傍晚",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "浅米色小布袋安稳落在皮皮两只手心，袋子轻微鼓起一角，皮皮低头感受仍留着的温度；不画光效或文字。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01"
+      ],
+      "state_before": "布袋在皮皮手中，保持闭合。",
+      "action": "浅米色小布袋安稳落在皮皮两只手心，袋子轻微鼓起一角，皮皮低头感受仍留着的温度；不画光效或文字。",
+      "state_after": "袋内仍有日间余温；位置未变。",
+      "transition_from": 6
+    },
+    {
+      "shot_id": 8,
+      "location": "布袋表面微距",
+      "time_of_day": "今天傍晚",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "同一只浅米色布袋表面细短棉绒清晰柔软，皮皮的小爪轻轻掠过布面；画面突出干爽软糯的真实织物质感。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01"
+      ],
+      "state_before": "布袋仍在双爪间，外观干净完整。",
+      "action": "同一只浅米色布袋表面细短棉绒清晰柔软，皮皮的小爪轻轻掠过布面；画面突出干爽软糯的真实织物质感。",
+      "state_after": "细短棉绒表面被轻抚；袋子仍闭合。",
+      "transition_from": 7
+    },
+    {
+      "shot_id": 9,
+      "location": "皮皮卧室窗边",
+      "time_of_day": "今天傍晚",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "皮皮把布袋靠近鼻尖轻轻闻一闻，眼神放松，暖色日光余韵留在布袋和窗边；不添加可见香气线条或花朵。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01"
+      ],
+      "state_before": "布袋由皮皮拿着，内装干薰衣草与棉花。",
+      "action": "皮皮把布袋靠近鼻尖轻轻闻一闻，眼神放松，暖色日光余韵留在布袋和窗边；不添加可见香气线条或花朵。",
+      "state_after": "皮皮将布袋靠近鼻边闻气味；无可见花草逸出。",
+      "transition_from": 8
+    },
+    {
+      "shot_id": 10,
+      "location": "布袋与皮皮侧脸",
+      "time_of_day": "今天傍晚",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "皮皮抱着同一只小布袋，脸上浮现安稳的小小微笑；浅米色棉布袋仍有微微偏高的一角，气氛安静温暖。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01"
+      ],
+      "state_before": "布袋靠近皮皮脸侧。",
+      "action": "皮皮抱着同一只小布袋，脸上浮现安稳的小小微笑；浅米色棉布袋仍有微微偏高的一角，气氛安静温暖。",
+      "state_after": "皮皮感到暖阳气息，布袋仍在手边。",
+      "transition_from": 9
+    },
+    {
+      "shot_id": 11,
+      "location": "床边小布袋近景",
+      "time_of_day": "傍晚",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "放在床边的同一只小布袋有一角微微鼓高，里面的棉花填充略偏向那一边；不出现破口，不让内部材料露出。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01"
+      ],
+      "state_before": "布袋从手中被带回床边；日间填充物受移动影响偏向一侧。",
+      "action": "放在床边的同一只小布袋有一角微微鼓高，里面的棉花填充略偏向那一边；不出现破口，不让内部材料露出。",
+      "state_after": "棉花团轻微偏移，布袋一角鼓起；不破袋。",
+      "transition_from": 10
+    },
+    {
+      "shot_id": 12,
+      "location": "皮皮卧室床沿",
+      "time_of_day": "傍晚",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "皮皮穿日常装坐在低木床沿，观察手里的小布袋鼓起的一角，表情专注温和；窗台和床的相对位置保持稳定。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01"
+      ],
+      "state_before": "布袋一角鼓起；皮皮在床沿。",
+      "action": "皮皮穿日常装坐在低木床沿，观察手里的小布袋鼓起的一角，表情专注温和；窗台和床的相对位置保持稳定。",
+      "state_after": "皮皮坐在床沿观察袋角，位置不变。",
+      "transition_from": 11
+    },
+    {
+      "shot_id": 13,
+      "location": "床沿近景",
+      "time_of_day": "傍晚",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "皮皮没有拍打布袋，而是把小布袋轻放在膝上，用两只爪子隔着棉布摸到内部偏移的棉团，动作轻柔。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01"
+      ],
+      "state_before": "布袋完好，鼓角仍在；皮皮坐在床边。",
+      "action": "皮皮没有拍打布袋，而是把小布袋轻放在膝上，用两只爪子隔着棉布摸到内部偏移的棉团，动作轻柔。",
+      "state_after": "皮皮不拍打，只隔着棉布触摸棉团。",
+      "transition_from": 12
+    },
+    {
+      "shot_id": 14,
+      "location": "小布袋与双爪特写",
+      "time_of_day": "傍晚",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "皮皮的两只小爪隔着浅米色布面，把偏在一边的棉花团一点一点轻轻拨松揉匀；布袋保持完好闭合。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01",
+        "PROP_PILLOW_01",
+        "PROP_YELLOW_BLANKET_01"
+      ],
+      "state_before": "棉花仍偏在一角，布袋闭合。",
+      "action": "皮皮的两只小爪隔着浅米色布面，把偏在一边的棉花团一点一点轻轻拨松揉匀；布袋保持完好闭合。",
+      "state_after": "皮皮隔布轻轻拨松揉匀；袋角开始变平。",
+      "transition_from": 13
+    },
+    {
+      "shot_id": 15,
+      "location": "布袋角落特写",
+      "time_of_day": "傍晚",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "同一只小布袋原本鼓起的角已经被轻轻揉匀，外形重新平整柔软；皮皮在旁满意地看着，动作停稳。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01",
+        "PROP_PILLOW_01",
+        "PROP_YELLOW_BLANKET_01"
+      ],
+      "state_before": "布袋角落已有轻柔整理。",
+      "action": "同一只小布袋原本鼓起的角已经被轻轻揉匀，外形重新平整柔软；皮皮在旁满意地看着，动作停稳。",
+      "state_after": "鼓起的小角平整下来，袋子仍在皮皮手边。",
+      "transition_from": 14
+    },
+    {
+      "shot_id": 16,
+      "location": "皮皮床上",
+      "time_of_day": "睡前·夜晚",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "皮皮已换浅色睡衣和深蓝星星睡帽，把晒过太阳的浅米色小布袋轻轻放在自己大枕头旁边，靠近脸颊位置。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01",
+        "PROP_PILLOW_01",
+        "PROP_YELLOW_BLANKET_01"
+      ],
+      "state_before": "皮皮准备入睡；布袋已变平整。",
+      "action": "皮皮已换浅色睡衣和深蓝星星睡帽，把晒过太阳的浅米色小布袋轻轻放在自己大枕头旁边，靠近脸颊位置。",
+      "state_after": "转入睡前；皮皮将布袋带到床头枕边。",
+      "transition_from": 15
+    },
+    {
+      "shot_id": 17,
+      "location": "床侧近景",
+      "time_of_day": "睡前·夜晚",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "皮皮安稳侧躺在自己的床上，小布袋放在枕边而非身体下面；暖黄色毛毯盖住皮皮身体，布袋完整露在枕侧。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01",
+        "PROP_PILLOW_01",
+        "PROP_YELLOW_BLANKET_01"
+      ],
+      "state_before": "布袋在皮皮手中，床铺和大枕头位置固定。",
+      "action": "皮皮安稳侧躺在自己的床上，小布袋放在枕边而非身体下面；暖黄色毛毯盖住皮皮身体，布袋完整露在枕侧。",
+      "state_after": "布袋放在大枕头旁边，明确不压在身下。",
+      "transition_from": 16
+    },
+    {
+      "shot_id": 18,
+      "location": "枕边近景",
+      "time_of_day": "睡前·夜晚",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "皮皮侧过头靠近枕边的小布袋，脸颊没有压住它，眼神安心；布袋保持在枕头一侧。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01",
+        "PROP_PILLOW_01",
+        "PROP_YELLOW_BLANKET_01"
+      ],
+      "state_before": "布袋在枕头一侧，皮皮躺在床上。",
+      "action": "皮皮侧过头靠近枕边的小布袋，脸颊没有压住它，眼神安心；布袋保持在枕头一侧。",
+      "state_after": "布袋继续陪在脸颊旁，不被身体压住。",
+      "transition_from": 17
+    },
+    {
+      "shot_id": 19,
+      "location": "皮皮侧脸与枕边",
+      "time_of_day": "睡前·夜晚",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "皮皮轻轻一侧头便能闻到枕边布袋的熟悉味道，嘴角放松；表现安心神情，不出现香味文字或光效。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01",
+        "PROP_PILLOW_01",
+        "PROP_YELLOW_BLANKET_01"
+      ],
+      "state_before": "皮皮与布袋仍在枕边，位置固定。",
+      "action": "皮皮轻轻一侧头便能闻到枕边布袋的熟悉味道，嘴角放松；表现安心神情，不出现香味文字或光效。",
+      "state_after": "皮皮侧头闻味后望向窗外；袋子不移动。",
+      "transition_from": 18
+    },
+    {
+      "shot_id": 20,
+      "location": "卧室窗户与床",
+      "time_of_day": "睡前·夜晚",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "皮皮望向窗外，木窗外的冬夜雪景是清冷浅蓝色；画面同一视角中可见室内温暖床铺的一角。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01",
+        "PROP_PILLOW_01",
+        "PROP_YELLOW_BLANKET_01"
+      ],
+      "state_before": "窗外为冬夜浅蓝雪色，室内床毯鹅黄。",
+      "action": "皮皮望向窗外，木窗外的冬夜雪景是清冷浅蓝色；画面同一视角中可见室内温暖床铺的一角。",
+      "state_after": "同一卧室中冷暖两色并置；物件位置不变。",
+      "transition_from": 19
+    },
+    {
+      "shot_id": 21,
+      "location": "卧室床铺",
+      "time_of_day": "睡前·夜晚",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "皮皮把视线收回屋里，床上的暖鹅黄色毛毯与窗外浅蓝雪夜形成柔和色彩对照；枕边小布袋仍在原位。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01",
+        "PROP_PILLOW_01",
+        "PROP_YELLOW_BLANKET_01"
+      ],
+      "state_before": "皮皮在床上，布袋靠枕边，黄毯在身上。",
+      "action": "皮皮把视线收回屋里，床上的暖鹅黄色毛毯与窗外浅蓝雪夜形成柔和色彩对照；枕边小布袋仍在原位。",
+      "state_after": "房内所有物件安静留在原处。",
+      "transition_from": 20
+    },
+    {
+      "shot_id": 22,
+      "location": "皮皮床上",
+      "time_of_day": "夜晚·睡前",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "皮皮穿睡衣躺在床上，先把自己熟悉的橙色胡萝卜玩偶抱进怀里；鹅黄色毛毯位置稳定，小布袋仍在枕边。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01",
+        "PROP_PILLOW_01",
+        "PROP_YELLOW_BLANKET_01",
+        "PROP_CARROT_PLUSH_01"
+      ],
+      "state_before": "胡萝卜玩偶在床边或皮皮身侧，布袋在枕旁。",
+      "action": "皮皮穿睡衣躺在床上，先把自己熟悉的橙色胡萝卜玩偶抱进怀里；鹅黄色毛毯位置稳定，小布袋仍在枕边。",
+      "state_after": "皮皮先抱起玩偶放入怀里，布袋位置固定。",
+      "transition_from": 21
+    },
+    {
+      "shot_id": 23,
+      "location": "皮皮床上近景",
+      "time_of_day": "夜晚·睡前",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "皮皮抱着胡萝卜玩偶，同时伸出一只小爪轻轻摸枕边的浅米色小布袋；随后爪子回到暖黄被窝，布袋没有移动。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01",
+        "PROP_PILLOW_01",
+        "PROP_YELLOW_BLANKET_01",
+        "PROP_CARROT_PLUSH_01"
+      ],
+      "state_before": "皮皮抱着玩偶，布袋仍在枕边。",
+      "action": "皮皮抱着胡萝卜玩偶，同时伸出一只小爪轻轻摸枕边的浅米色小布袋；随后爪子回到暖黄被窝，布袋没有移动。",
+      "state_after": "皮皮轻摸布袋后把爪子收回被窝；布袋未移动。",
+      "transition_from": 22
+    },
+    {
+      "shot_id": 24,
+      "location": "床铺细节",
+      "time_of_day": "夜晚·睡前",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "皮皮的脸颊被软枕头托住，暖黄色毛毯盖好脚丫；胡萝卜玩偶在怀里，小布袋靠枕边。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01",
+        "PROP_PILLOW_01",
+        "PROP_YELLOW_BLANKET_01",
+        "PROP_CARROT_PLUSH_01"
+      ],
+      "state_before": "枕头、黄毯、玩偶和布袋各在固定位置。",
+      "action": "皮皮的脸颊被软枕头托住，暖黄色毛毯盖好脚丫；胡萝卜玩偶在怀里，小布袋靠枕边。",
+      "state_after": "软枕托脸、黄毯裹脚；布袋不压身下。",
+      "transition_from": 23
+    },
+    {
+      "shot_id": 25,
+      "location": "卧室安静全景",
+      "time_of_day": "夜晚·睡前",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "皮皮在熟悉卧室里安顿好，枕头、鹅黄色毛毯、胡萝卜玩偶和浅米色小布袋都各在既定位置；神情心满意足。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01",
+        "PROP_PILLOW_01",
+        "PROP_YELLOW_BLANKET_01",
+        "PROP_CARROT_PLUSH_01"
+      ],
+      "state_before": "皮皮在床上安顿好，熟悉物件齐备。",
+      "action": "皮皮在熟悉卧室里安顿好，枕头、鹅黄色毛毯、胡萝卜玩偶和浅米色小布袋都各在既定位置；神情心满意足。",
+      "state_after": "所有熟悉物件保持原位，皮皮安心。",
+      "transition_from": 24
+    },
+    {
+      "shot_id": 26,
+      "location": "皮皮床上",
+      "time_of_day": "深夜",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "皮皮穿睡衣闭上眼睛，平静躺在熟悉的床上；小布袋仍在枕边，胡萝卜玩偶在怀里，暖黄被子盖住身体。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01",
+        "PROP_PILLOW_01",
+        "PROP_YELLOW_BLANKET_01",
+        "PROP_CARROT_PLUSH_01"
+      ],
+      "state_before": "皮皮已经躺好，布袋在枕边，玩偶在怀里。",
+      "action": "皮皮穿睡衣闭上眼睛，平静躺在熟悉的床上；小布袋仍在枕边，胡萝卜玩偶在怀里，暖黄被子盖住身体。",
+      "state_after": "皮皮闭眼休息，没有去屋内寻找物件。",
+      "transition_from": 25
+    },
+    {
+      "shot_id": 27,
+      "location": "枕边与皮皮",
+      "time_of_day": "深夜",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "皮皮安静地躺在自己的被窝中，枕边布袋、软枕头和暖黄毛毯共同构成熟悉舒适的环境；不离开卧室寻找物品。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01",
+        "PROP_PILLOW_01",
+        "PROP_YELLOW_BLANKET_01",
+        "PROP_CARROT_PLUSH_01"
+      ],
+      "state_before": "皮皮闭眼，床铺与道具位置稳定。",
+      "action": "皮皮安静地躺在自己的被窝中，枕边布袋、软枕头和暖黄毛毯共同构成熟悉舒适的环境；不离开卧室寻找物品。",
+      "state_after": "舒适感来自眼前熟悉环境，未发生空间切换。",
+      "transition_from": 26
+    },
+    {
+      "shot_id": 28,
+      "location": "皮皮床边中景",
+      "time_of_day": "深夜",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "皮皮在床上稍微转向观众，神情温柔亲切，像在轻声问小朋友熟悉的被子和枕头是什么味道；画面只出现皮皮。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01",
+        "PROP_PILLOW_01",
+        "PROP_YELLOW_BLANKET_01",
+        "PROP_CARROT_PLUSH_01"
+      ],
+      "state_before": "皮皮在被窝中，枕边小布袋可见。",
+      "action": "皮皮在床上稍微转向观众，神情温柔亲切，像在轻声问小朋友熟悉的被子和枕头是什么味道；画面只出现皮皮。",
+      "state_after": "皮皮面对观众温柔发问，仍在床上。",
+      "transition_from": 27
+    },
+    {
+      "shot_id": 29,
+      "location": "皮皮与被窝",
+      "time_of_day": "深夜",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "皮皮把脸颊安稳靠好，身体在暖黄色小被子里放松下来，枕边布袋仍可见；表情安心，不新增其他人物。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01",
+        "PROP_PILLOW_01",
+        "PROP_YELLOW_BLANKET_01",
+        "PROP_CARROT_PLUSH_01"
+      ],
+      "state_before": "枕头、布袋、玩偶和毛毯保持原位。",
+      "action": "皮皮把脸颊安稳靠好，身体在暖黄色小被子里放松下来，枕边布袋仍可见；表情安心，不新增其他人物。",
+      "state_after": "皮皮把脸颊靠好、在熟悉被窝中放松。",
+      "transition_from": 28
+    },
+    {
+      "shot_id": 30,
+      "location": "最终睡眠画面",
+      "time_of_day": "深夜",
+      "characters_present": [
+        "pipi"
+      ],
+      "character_positions": "皮皮在自己的暖被窝里安然熟睡，胡萝卜玩偶抱在怀里，浅米色布袋在枕边，窗外浅蓝冬夜宁静；构图留出字幕区。",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_SACHET_01",
+        "CHAR_PIPI_01",
+        "LOC_PIPI_BEDROOM_01",
+        "PROP_PILLOW_01",
+        "PROP_YELLOW_BLANKET_01",
+        "PROP_CARROT_PLUSH_01"
+      ],
+      "state_before": "皮皮已安静休息，窗外浅蓝夜色。",
+      "action": "皮皮在自己的暖被窝里安然熟睡，胡萝卜玩偶抱在怀里，浅米色布袋在枕边，窗外浅蓝冬夜宁静；构图留出字幕区。",
+      "state_after": "最终熟睡画面；布袋留在枕边，其他物件不变。",
+      "transition_from": 29
+    }
+  ],
+  "preflight": {
+    "textual_passes": "passed_two_passes_before_image_generation",
+    "causal_review": "passed",
+    "prop_state_review": "passed",
+    "notes": [
+      "p000开场拆为两幅独立无角色图，不复用剧情图或封面。",
+      "唯一浅米色小布袋从枕边移到朝阳窗台，白天在窗台晒暖，傍晚由皮皮取回。",
+      "袋子内部棉花仅从外部呈现偏角鼓起，不出现破口或内部材料外露；皮皮通过布面轻轻揉匀，鼓角逐步躺平。",
+      "入睡时小布袋置于大枕头旁，不压在皮皮身下；此后位置固定，不再次移动。",
+      "日间皮皮保持日常装，睡前在p004起换睡衣和睡帽；睡眠道具仅出现在卧室。",
+      "窗外昼光转傍晚，再到浅蓝冬夜；卧室与床的布局始终一致。"
+    ]
+  },
+  "image_review": {
+    "status": "passed_full_31_shot_contact_sheet",
+    "visual_continuity": "passed",
+    "reviewed_shots": 31,
+    "notes": [
+      "单一暖木卧室和固定朝阳木窗，室内道具位置保持一致。",
+      "皮皮官方灰兔身份、白天日常装及p004起睡衣/星星帽切换连贯。",
+      "浅米色小布袋在木窗台、皮皮手中、床沿和枕边之间按故事移动；始终闭合、无图案、内部填充未外露；角落从轻微鼓起到揉匀变平。",
+      "胡萝卜玩偶只在睡前进入怀中；鹅黄色毛毯和大枕头留在皮皮床上，小布袋保持枕边位置。",
+      "p000两张独立无角色图，不含字；全片下方保留字幕留白。"
+    ]
+  }
+}
