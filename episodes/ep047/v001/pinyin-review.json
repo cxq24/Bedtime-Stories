@@ -1,0 +1,656 @@
+{
+  "hanzi": 708,
+  "cues": 124,
+  "pinyin_coverage": 1.0,
+  "context_review": "completed_against_episode_text",
+  "target_font_px": {
+    "hanzi": 76,
+    "pinyin": 48
+  },
+  "libass_fontsize_calibration": {
+    "hanzi": 114,
+    "pinyin": 66,
+    "reason": "match actual rasterized glyph scale to bundled-font 76px/48px reference; libass normalizes font metrics"
+  },
+  "audio_pronunciation_listen_review": "not_certified",
+  "overrides": [
+    {
+      "phrase": "朋友",
+      "pinyin": [
+        "péng",
+        "you"
+      ],
+      "context": "小朋友们，准备好听故事了吗？今天的故事叫《雪地脚印回到家》。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "雪地脚印",
+      "pinyin": [
+        "xuě",
+        "dì",
+        "jiǎo",
+        "yìn"
+      ],
+      "context": "小朋友们，准备好听故事了吗？今天的故事叫《雪地脚印回到家》。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "脚印",
+      "pinyin": [
+        "jiǎo",
+        "yìn"
+      ],
+      "context": "小朋友们，准备好听故事了吗？今天的故事叫《雪地脚印回到家》。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "雪地",
+      "pinyin": [
+        "xuě",
+        "dì"
+      ],
+      "context": "小朋友们，准备好听故事了吗？今天的故事叫《雪地脚印回到家》。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "皮皮",
+      "pinyin": [
+        "pí",
+        "pí"
+      ],
+      "context": "雪地上的脚印一行行向前，皮皮怎样沿着熟悉的路回到家呢？",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "脚印",
+      "pinyin": [
+        "jiǎo",
+        "yìn"
+      ],
+      "context": "雪地上的脚印一行行向前，皮皮怎样沿着熟悉的路回到家呢？",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "雪地",
+      "pinyin": [
+        "xuě",
+        "dì"
+      ],
+      "context": "雪地上的脚印一行行向前，皮皮怎样沿着熟悉的路回到家呢？",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "一行行",
+      "pinyin": [
+        "yì",
+        "háng",
+        "háng"
+      ],
+      "context": "雪地上的脚印一行行向前，皮皮怎样沿着熟悉的路回到家呢？",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "学堂",
+      "pinyin": [
+        "xué",
+        "táng"
+      ],
+      "context": "今天下午，森林学堂放学前下了一场薄薄的雪，给整座森林铺上了一层洁白的糖霜。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "森林学堂",
+      "pinyin": [
+        "sēn",
+        "lín",
+        "xué",
+        "táng"
+      ],
+      "context": "今天下午，森林学堂放学前下了一场薄薄的雪，给整座森林铺上了一层洁白的糖霜。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "糖霜",
+      "pinyin": [
+        "táng",
+        "shuāng"
+      ],
+      "context": "今天下午，森林学堂放学前下了一场薄薄的雪，给整座森林铺上了一层洁白的糖霜。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "背着",
+      "pinyin": [
+        "bēi",
+        "zhe"
+      ],
+      "context": "皮皮背着小书包，和顺路的小刺猬栗栗、小松鼠团团在岔路口道别后，",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "皮皮",
+      "pinyin": [
+        "pí",
+        "pí"
+      ],
+      "context": "皮皮背着小书包，和顺路的小刺猬栗栗、小松鼠团团在岔路口道别后，",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "栗栗",
+      "pinyin": [
+        "lì",
+        "lì"
+      ],
+      "context": "皮皮背着小书包，和顺路的小刺猬栗栗、小松鼠团团在岔路口道别后，",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "团团",
+      "pinyin": [
+        "tuán",
+        "tuán"
+      ],
+      "context": "皮皮背着小书包，和顺路的小刺猬栗栗、小松鼠团团在岔路口道别后，",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "刺猬",
+      "pinyin": [
+        "cì",
+        "wei"
+      ],
+      "context": "皮皮背着小书包，和顺路的小刺猬栗栗、小松鼠团团在岔路口道别后，",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "岔路口",
+      "pinyin": [
+        "chà",
+        "lù",
+        "kǒu"
+      ],
+      "context": "皮皮背着小书包，和顺路的小刺猬栗栗、小松鼠团团在岔路口道别后，",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "松鼠",
+      "pinyin": [
+        "sōng",
+        "shǔ"
+      ],
+      "context": "皮皮背着小书包，和顺路的小刺猬栗栗、小松鼠团团在岔路口道别后，",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "木屋",
+      "pinyin": [
+        "mù",
+        "wū"
+      ],
+      "context": "独自一人踩着软绵绵的薄雪，走上了通往自己家小木屋的院子小路。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "皮皮",
+      "pinyin": [
+        "pí",
+        "pí"
+      ],
+      "context": "走着走着，皮皮推开小木门走进门廊，回头往院子里看了一眼。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "脚印",
+      "pinyin": [
+        "jiǎo",
+        "yìn"
+      ],
+      "context": "只见门前那片洁白平整的薄雪地上，留着一串他刚刚踩出来的、圆圆深深的小脚印！",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "雪地",
+      "pinyin": [
+        "xuě",
+        "dì"
+      ],
+      "context": "只见门前那片洁白平整的薄雪地上，留着一串他刚刚踩出来的、圆圆深深的小脚印！",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "皮皮",
+      "pinyin": [
+        "pí",
+        "pí"
+      ],
+      "context": "皮皮觉得很有趣，趴在门框边仔细端详起自己的脚印来：",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "脚印",
+      "pinyin": [
+        "jiǎo",
+        "yìn"
+      ],
+      "context": "皮皮觉得很有趣，趴在门框边仔细端详起自己的脚印来：",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "个",
+      "pinyin": [
+        "ge"
+      ],
+      "context": "你看，刚进院门的那几个脚印，稍微靠左了一点，",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "脚印",
+      "pinyin": [
+        "jiǎo",
+        "yìn"
+      ],
+      "context": "你看，刚进院门的那几个脚印，稍微靠左了一点，",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "腊梅",
+      "pinyin": [
+        "là",
+        "méi"
+      ],
+      "context": "那是因为他刚才低头去闻了闻路边的腊梅花；",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "个",
+      "pinyin": [
+        "ge"
+      ],
+      "context": "中间的那几个脚印，又稍微靠右拐了个小弯，",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "个",
+      "pinyin": [
+        "ge"
+      ],
+      "context": "中间的那几个脚印，又稍微靠右拐了个小弯，",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "脚印",
+      "pinyin": [
+        "jiǎo",
+        "yìn"
+      ],
+      "context": "中间的那几个脚印，又稍微靠右拐了个小弯，",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "小花盆",
+      "pinyin": [
+        "xiǎo",
+        "huā",
+        "pén"
+      ],
+      "context": "那是因为他特意绕开了门前的小花盆；",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "弯弯曲曲",
+      "pinyin": [
+        "wān",
+        "wān",
+        "qū",
+        "qū"
+      ],
+      "context": "到了最后，这串弯弯曲曲的小脚印，不多不少，",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "脚印",
+      "pinyin": [
+        "jiǎo",
+        "yìn"
+      ],
+      "context": "到了最后，这串弯弯曲曲的小脚印，不多不少，",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "木屋",
+      "pinyin": [
+        "mù",
+        "wū"
+      ],
+      "context": "正好稳稳地停在了小木屋的门槛前面。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "门槛",
+      "pinyin": [
+        "mén",
+        "kǎn"
+      ],
+      "context": "正好稳稳地停在了小木屋的门槛前面。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "皮皮",
+      "pinyin": [
+        "pí",
+        "pí"
+      ],
+      "context": "皮皮坐在门内的换鞋凳上，轻轻拍掉雪地靴边缘沾着的白雪。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "雪地",
+      "pinyin": [
+        "xuě",
+        "dì"
+      ],
+      "context": "皮皮坐在门内的换鞋凳上，轻轻拍掉雪地靴边缘沾着的白雪。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "雪地靴",
+      "pinyin": [
+        "xuě",
+        "dì",
+        "xuē"
+      ],
+      "context": "皮皮坐在门内的换鞋凳上，轻轻拍掉雪地靴边缘沾着的白雪。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "脚印",
+      "pinyin": [
+        "jiǎo",
+        "yìn"
+      ],
+      "context": "他看着外面那串并不算笔直的脚印想：要不要现在再跑出去，",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "整整齐齐",
+      "pinyin": [
+        "zhěng",
+        "zhěng",
+        "qí",
+        "qí"
+      ],
+      "context": "在旁边重新走一排笔直笔直、整整齐齐的脚印呢？",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "脚印",
+      "pinyin": [
+        "jiǎo",
+        "yìn"
+      ],
+      "context": "在旁边重新走一排笔直笔直、整整齐齐的脚印呢？",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "笔直笔直",
+      "pinyin": [
+        "bǐ",
+        "zhí",
+        "bǐ",
+        "zhí"
+      ],
+      "context": "在旁边重新走一排笔直笔直、整整齐齐的脚印呢？",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "皮皮",
+      "pinyin": [
+        "pí",
+        "pí"
+      ],
+      "context": "皮皮摇了摇头，笑了。何必呢？脚印靠左一点、靠右一点、弯一点，",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "脚印",
+      "pinyin": [
+        "jiǎo",
+        "yìn"
+      ],
+      "context": "皮皮摇了摇头，笑了。何必呢？脚印靠左一点、靠右一点、弯一点，",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "点儿",
+      "pinyin": [
+        "diǎnr",
+        "r"
+      ],
+      "context": "都一点儿也没关系呀，因为它们已经带着自己，平平安安地回到温暖的家了。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "个",
+      "pinyin": [
+        "ge"
+      ],
+      "context": "屋里的窗灯透出去，把门槛前最后那两个小脚印的边缘照得亮晶晶的。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "脚印",
+      "pinyin": [
+        "jiǎo",
+        "yìn"
+      ],
+      "context": "屋里的窗灯透出去，把门槛前最后那两个小脚印的边缘照得亮晶晶的。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "门槛",
+      "pinyin": [
+        "mén",
+        "kǎn"
+      ],
+      "context": "屋里的窗灯透出去，把门槛前最后那两个小脚印的边缘照得亮晶晶的。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "零星",
+      "pinyin": [
+        "líng",
+        "xīng"
+      ],
+      "context": "天空中又飘下了几朵零星的夜雪，正一点一点地落进脚印里，",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "脚印",
+      "pinyin": [
+        "jiǎo",
+        "yìn"
+      ],
+      "context": "天空中又飘下了几朵零星的夜雪，正一点一点地落进脚印里，",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "皮皮",
+      "pinyin": [
+        "pí",
+        "pí"
+      ],
+      "context": "皮皮把雪地靴放好，光溜溜的小脚丫钻进了暖和的软袜子里。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "雪地",
+      "pinyin": [
+        "xuě",
+        "dì"
+      ],
+      "context": "皮皮把雪地靴放好，光溜溜的小脚丫钻进了暖和的软袜子里。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "雪地靴",
+      "pinyin": [
+        "xuě",
+        "dì",
+        "xuē"
+      ],
+      "context": "皮皮把雪地靴放好，光溜溜的小脚丫钻进了暖和的软袜子里。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "暖和",
+      "pinyin": [
+        "nuǎn",
+        "huo"
+      ],
+      "context": "皮皮把雪地靴放好，光溜溜的小脚丫钻进了暖和的软袜子里。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "软袜子",
+      "pinyin": [
+        "ruǎn",
+        "wà",
+        "zi"
+      ],
+      "context": "皮皮把雪地靴放好，光溜溜的小脚丫钻进了暖和的软袜子里。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "袜子",
+      "pinyin": [
+        "wà",
+        "zi"
+      ],
+      "context": "皮皮把雪地靴放好，光溜溜的小脚丫钻进了暖和的软袜子里。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "雪地",
+      "pinyin": [
+        "xuě",
+        "dì"
+      ],
+      "context": "门外那条雪地小路，就彻底留给安静的冬夜了。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "毛毯",
+      "pinyin": [
+        "máo",
+        "tǎn"
+      ],
+      "context": "他坐上小床，把暖黄色的毛毯盖过脚尖。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "暖黄色",
+      "pinyin": [
+        "nuǎn",
+        "huáng",
+        "sè"
+      ],
+      "context": "他坐上小床，把暖黄色的毛毯盖过脚尖。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "脚尖",
+      "pinyin": [
+        "jiǎo",
+        "jiān"
+      ],
+      "context": "他坐上小床，把暖黄色的毛毯盖过脚尖。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "胡萝卜",
+      "pinyin": [
+        "hú",
+        "luó",
+        "bo"
+      ],
+      "context": "胡萝卜玩偶已经在枕边躺好了。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "胡萝卜玩偶",
+      "pinyin": [
+        "hú",
+        "luó",
+        "bo",
+        "wán",
+        "ǒu"
+      ],
+      "context": "胡萝卜玩偶已经在枕边躺好了。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "皮皮",
+      "pinyin": [
+        "pí",
+        "pí"
+      ],
+      "context": "皮皮闭上眼睛，深深吸了一口气。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "兔子",
+      "pinyin": [
+        "tù",
+        "zi"
+      ],
+      "context": "小脚印留在了窗外的雪地上，而小兔子，已经稳稳地待在温暖如春的屋子里了。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "窗外",
+      "pinyin": [
+        "chuāng",
+        "wài"
+      ],
+      "context": "小脚印留在了窗外的雪地上，而小兔子，已经稳稳地待在温暖如春的屋子里了。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "脚印",
+      "pinyin": [
+        "jiǎo",
+        "yìn"
+      ],
+      "context": "小脚印留在了窗外的雪地上，而小兔子，已经稳稳地待在温暖如春的屋子里了。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "雪地",
+      "pinyin": [
+        "xuě",
+        "dì"
+      ],
+      "context": "小脚印留在了窗外的雪地上，而小兔子，已经稳稳地待在温暖如春的屋子里了。",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "朋友",
+      "pinyin": [
+        "péng",
+        "you"
+      ],
+      "context": "小朋友，不管白天走了多少弯路、做了多少事，",
+      "review": "context_checked_not_audio_listen_certification"
+    },
+    {
+      "phrase": "舒服",
+      "pinyin": [
+        "shū",
+        "fu"
+      ],
+      "context": "让走过的路留在身后，舒服地躺好，晚安。",
+      "review": "context_checked_not_audio_listen_certification"
+    }
+  ]
+}

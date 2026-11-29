@@ -1,0 +1,670 @@
+{
+  "episode": "ep047",
+  "version": "v001",
+  "assets": {
+    "CHAR_PIPI_01": {
+      "type": "character",
+      "appearance": "暖灰毛、圆脸、粉鼻、自然下垂长耳；白天灰蓝背带裤、米色上衣、蓝布鞋、小黄书包及雪地靴；夜间浅色睡衣、深蓝星星睡帽。",
+      "reference": "references/pipi_identity_v001.png"
+    },
+    "CHAR_LILI_01": {
+      "type": "character",
+      "appearance": "浅棕小刺猬，深棕短圆背刺，小黑鼻，灰绿色小背心。",
+      "reference": "references/lili_identity_v001.png"
+    },
+    "CHAR_TUANTUAN_01": {
+      "type": "character",
+      "appearance": "暖棕小松鼠、蓬松弯尾、奶油色胸口、暗赭色小围巾。",
+      "reference": "references/tuantuan_identity_v001.png"
+    },
+    "PROP_FOOTPRINT_TRAIL_01": {
+      "type": "prop",
+      "appearance": "皮皮穿同一双圆头短雪地靴在薄雪留下的一串小而圆、深浅一致的双靴印；先从院门进入，因绕腊梅稍偏左、避花盆向右弯，末两印停门槛外；雪夜后边缘逐渐被新雪柔化。",
+      "reference": "assets/footprint_shape_ref.png",
+      "source": "cropped from this episode generated opening shot_00; reused solely as shape continuity reference"
+    },
+    "PROP_PLUM_01": {
+      "type": "prop",
+      "appearance": "门前路边同一株低矮腊梅，冬日枝条上点缀几朵淡黄色小花，位于院门进来方向左侧。"
+    },
+    "PROP_FLOWERPOT_01": {
+      "type": "prop",
+      "appearance": "一只固定的小圆陶盆，放在木屋门前右侧，盆中一株矮小冬青，脚印绕开不触碰。",
+      "reference": "images/shot_11.png (same current-episode small clay pot reference)"
+    },
+    "PROP_DOOR_01": {
+      "type": "prop",
+      "appearance": "同一扇深棕色木门、同一宽门框、门槛外侧与室内换鞋处位置固定。"
+    },
+    "PROP_BENCH_01": {
+      "type": "prop",
+      "appearance": "门内靠墙的一张矮木换鞋凳。"
+    },
+    "PROP_BOOTS_01": {
+      "type": "prop",
+      "appearance": "皮皮穿的同一双短筒蓝灰雪地靴，圆头，鞋边会沾白雪，回家后并排放在门边。"
+    },
+    "PROP_BACKPACK_01": {
+      "type": "prop",
+      "appearance": "皮皮的小黄色书包，外形简单，返家后放于门边不带进卧室。"
+    },
+    "PROP_SOCKS_01": {
+      "type": "prop",
+      "appearance": "柔软的浅米色短袜。"
+    },
+    "PROP_BED_01": {
+      "type": "prop",
+      "appearance": "同一张小木床，卧室窗边固定布局。"
+    },
+    "PROP_BLANKET_01": {
+      "type": "prop",
+      "appearance": "同一条暖黄色柔软毛毯，盖过皮皮脚尖。"
+    },
+    "PROP_CARROT_DOLL_01": {
+      "type": "prop",
+      "appearance": "同一个橙色胡萝卜玩偶，绿叶顶，放在枕边。",
+      "reference": "references/prop_carrot_plush_ref.png"
+    },
+    "PROP_WINDOW_01": {
+      "type": "prop",
+      "appearance": "卧室同一扇窗，暖灯照室内，窗外可见院子和雪地足迹。"
+    },
+    "LOC_SCHOOL_01": {
+      "type": "location",
+      "appearance": "森林学堂外的覆雪小路和松树。"
+    },
+    "LOC_FOREST_PATH_01": {
+      "type": "location",
+      "appearance": "通往皮皮家木屋的同一条浅雪林间小路；从学堂岔路通到自家院门。"
+    },
+    "LOC_HOME_01": {
+      "type": "location",
+      "appearance": "一栋熟悉的木屋，深棕木门、清晰门槛、门内换鞋角与门前小院。"
+    },
+    "LOC_BEDROOM_01": {
+      "type": "location",
+      "appearance": "温暖的卧室，靠窗木床、暖灯、窗外冬夜。"
+    }
+  },
+  "shot_states": [
+    {
+      "shot_id": 0,
+      "location": "雪林小路",
+      "time_of_day": "冬日傍晚",
+      "characters_present": [],
+      "continuity_refs": [
+        "LOC_FOREST_PATH_01",
+        "PROP_FOOTPRINT_TRAIL_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "无人物的开场静物：近处圆润的小靴印穿过洁白新雪，远处一间暖灯木屋；黄昏蓝雪与暖窗光相映。",
+      "state_after": "无人物的开场静物：近处圆润的小靴印穿过洁白新雪，远处一间暖灯木屋；黄昏蓝雪与暖窗光相映。",
+      "transition_from": null,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 1,
+      "location": "雪林小路",
+      "time_of_day": "冬日傍晚",
+      "characters_present": [],
+      "continuity_refs": [
+        "LOC_FOREST_PATH_01",
+        "PROP_FOOTPRINT_TRAIL_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "从足迹高度看一串弯弯的脚印通向熟悉的小木屋，雪面安静，暖色窗灯在远处；不出现角色。",
+      "state_after": "从足迹高度看一串弯弯的脚印通向熟悉的小木屋，雪面安静，暖色窗灯在远处；不出现角色。",
+      "transition_from": 0,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 2,
+      "location": "森林学堂外",
+      "time_of_day": "冬日下午",
+      "characters_present": [],
+      "continuity_refs": [
+        "LOC_SCHOOL_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "放学前的森林学堂和树林覆上新雪，窗里透出温暖灯光，天空仍有傍晚余色；无人物。",
+      "state_after": "放学前的森林学堂和树林覆上新雪，窗里透出温暖灯光，天空仍有傍晚余色；无人物。",
+      "transition_from": 1,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 3,
+      "location": "雪林岔路口",
+      "time_of_day": "冬日下午",
+      "characters_present": [
+        "pipi",
+        "lili",
+        "tuantuan"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "CHAR_LILI_01",
+        "CHAR_TUANTUAN_01",
+        "LOC_FOREST_PATH_01",
+        "PROP_BACKPACK_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "皮皮背小黄书包，穿日常衣裤和雪地靴，和小刺猬栗栗、小松鼠团团在覆雪岔路口微笑挥手道别；Pipi神情友好而安定，朋友分别沿各自小路离开。",
+      "state_after": "皮皮背小黄书包，穿日常衣裤和雪地靴，和小刺猬栗栗、小松鼠团团在覆雪岔路口微笑挥手道别；Pipi神情友好而安定，朋友分别沿各自小路离开。",
+      "transition_from": 2,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 4,
+      "location": "回家小路",
+      "time_of_day": "冬日下午",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_FOREST_PATH_01",
+        "PROP_BACKPACK_01",
+        "PROP_FOOTPRINT_TRAIL_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "朋友已离开画面；皮皮背着小书包沿柔软薄雪小路走向自家木屋，脚步谨慎，眼神望向前方家屋。",
+      "state_after": "朋友已离开画面；皮皮背着小书包沿柔软薄雪小路走向自家木屋，脚步谨慎，眼神望向前方家屋。",
+      "transition_from": 3,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 5,
+      "location": "木屋门廊",
+      "time_of_day": "冬日下午",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_HOME_01",
+        "PROP_DOOR_01",
+        "PROP_FOOTPRINT_TRAIL_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "皮皮推开小木门迈进门廊，刚迈过门槛便回头望院子，脸上带好奇；外面薄雪保持完整的路径。",
+      "state_after": "皮皮推开小木门迈进门廊，刚迈过门槛便回头望院子，脸上带好奇；外面薄雪保持完整的路径。",
+      "transition_from": 4,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 6,
+      "location": "木屋门廊与院子",
+      "time_of_day": "冬日下午",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_HOME_01",
+        "PROP_DOOR_01",
+        "PROP_FOOTPRINT_TRAIL_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "从屋内门边的低机位向外看，画面大部分是刚踏过的雪地与一串清楚的圆靴印，足迹从院门延到门槛。皮皮只在左上边缘露出一小段灰兔侧脸和一只垂耳，眼睛惊奇地看见脚印；不要把皮皮全身摆在门口，不要复刻站姿参考图。",
+      "state_after": "皮皮从门框边看见刚刚留下的一串深圆小靴印，从院门一路来到门槛前；他眉眼惊喜、身体微微前倾。",
+      "transition_from": 5,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 7,
+      "location": "门框旁",
+      "time_of_day": "冬日下午",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_HOME_01",
+        "PROP_DOOR_01",
+        "PROP_FOOTPRINT_TRAIL_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "皮皮趴在门框边，仔细观察雪地上的小脚印，神情认真又觉得有趣；镜头呈现门框、脸和雪地。",
+      "state_after": "皮皮趴在门框边，仔细观察雪地上的小脚印，神情认真又觉得有趣；镜头呈现门框、脸和雪地。",
+      "transition_from": 6,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 8,
+      "location": "木屋前雪地",
+      "time_of_day": "冬日下午",
+      "characters_present": [],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "PROP_FOOTPRINT_TRAIL_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "只画雪地近景，不出现人物。俯视院门内侧左段，雪地靴印轻轻偏左，能看见同一形状、同一间距的小圆靴印；雪上保留一簇路边腊梅花的枝头作为方位提示，不画门廊主体。",
+      "state_after": "近景清楚显示从院门进来的脚印稍微偏左，连续地留在雪上；画面边缘可见皮皮注视的视线方向。",
+      "transition_from": 7,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 9,
+      "location": "木屋院边",
+      "time_of_day": "冬日下午",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_HOME_01",
+        "PROP_FOOTPRINT_TRAIL_01",
+        "PROP_PLUM_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "皮皮走过路边腊梅丛时微微俯身嗅花，眼睛温和好奇；小靴印沿花丛旁稍偏左，不踩坏枝叶。",
+      "state_after": "皮皮走过路边腊梅丛时微微俯身嗅花，眼睛温和好奇；小靴印沿花丛旁稍偏左，不踩坏枝叶。",
+      "transition_from": 8,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 10,
+      "location": "木屋门前",
+      "time_of_day": "冬日下午",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_HOME_01",
+        "PROP_FOOTPRINT_TRAIL_01",
+        "PROP_FLOWERPOT_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "雪地中间几枚小靴印向右弯出小弧线，绕过门前一只固定的小花盆；皮皮在门边认真对照路径。",
+      "state_after": "雪地中间几枚小靴印向右弯出小弧线，绕过门前一只固定的小花盆；皮皮在门边认真对照路径。",
+      "transition_from": 9,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 11,
+      "location": "木屋门前",
+      "time_of_day": "冬日下午",
+      "characters_present": [],
+      "continuity_refs": [
+        "LOC_HOME_01",
+        "PROP_FOOTPRINT_TRAIL_01",
+        "PROP_FLOWERPOT_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "较近俯视构图：小靴印清楚绕开花盆形成弯线，花盆始终在门前原位；Pipi不再入镜。",
+      "state_after": "较近俯视构图：小靴印清楚绕开花盆形成弯线，花盆始终在门前原位；Pipi不再入镜。",
+      "transition_from": 10,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 12,
+      "location": "门槛前雪地",
+      "time_of_day": "冬日下午",
+      "characters_present": [],
+      "continuity_refs": [
+        "LOC_HOME_01",
+        "PROP_FOOTPRINT_TRAIL_01",
+        "PROP_DOOR_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "只画雪面俯视近景，不出现人物。脚印从画面中部继续弯曲，路径在小型圆陶花盆前向右绕出小弧线；同一串短圆雪靴印尺寸与间距一致，盆器保持低矮小巧。不要出现大门或角色。",
+      "state_after": "从院门方向望向屋门，略弯的连续靴印自然接近门槛；画面保持足迹深浅、尺度一致。",
+      "transition_from": 11,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 13,
+      "location": "木屋门槛",
+      "time_of_day": "冬日下午",
+      "characters_present": [],
+      "continuity_refs": [
+        "LOC_HOME_01",
+        "PROP_FOOTPRINT_TRAIL_01",
+        "PROP_DOOR_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "只画门槛与雪地的低角度特写，不出现人物。最后两枚同样圆头雪靴印稳稳停在木门槛外，清楚留出室内地板与室外雪地的边界；暖光从门内照亮足迹边沿。参考门的木色与结构，不复制人物或全景构图。",
+      "state_after": "近景看到最后几枚圆深靴印稳稳停在门槛外，脚印没有进入室内；暖色门缝光轻轻映在雪边。",
+      "transition_from": 12,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 14,
+      "location": "室内换鞋处",
+      "time_of_day": "冬日下午",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_HOME_01",
+        "PROP_BENCH_01",
+        "PROP_BOOTS_01",
+        "PROP_FOOTPRINT_TRAIL_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "木屋室内的侧面中景：皮皮坐在门内靠墙的低矮换鞋凳上，双脚穿着雪地靴，一只爪子轻轻拍掉靴边的薄雪，另一只扶住凳面；门在后景，镜头明确处于温暖室内，不站在门口。灰兔表情安静、刚回家后的放松感。",
+      "state_after": "皮皮坐在门内固定换鞋凳上，轻拍雪地靴边缘的雪；身体放松，眼神仍望向门外脚印。",
+      "transition_from": 13,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 15,
+      "location": "换鞋凳旁",
+      "time_of_day": "冬日下午",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_HOME_01",
+        "PROP_BENCH_01",
+        "PROP_FOOTPRINT_TRAIL_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "室内侧面近景：皮皮已坐在换鞋凳上，膝盖和一只雪靴在画面下方，脸转向门外弯曲脚印的方向；门框只在画面侧边，暖色室内占主要区域。皮皮眉眼轻轻思考、耳朵自然垂下，不在门口站立，不做忧伤表情。",
+      "state_after": "皮皮暂时没有起身，目光从门外弯曲靴印移向旁边空白雪地，像是在想要不要另走一排。",
+      "transition_from": 14,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 16,
+      "location": "门前雪地的想象",
+      "time_of_day": "想象中的冬日下午",
+      "characters_present": [],
+      "continuity_refs": [
+        "LOC_HOME_01",
+        "PROP_FOOTPRINT_TRAIL_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "无人物的柔和想象画面：在白雪上明确并列两种线条，一串清晰真实的弯曲旧脚印，旁边一条淡金白色、半透明而虚化的笔直新脚印只作为脑海念头。强调虚化的直线不是已经踩出的真实脚印；雪面现实状态仍只有原来弯曲的一串。",
+      "state_after": "以淡淡绘本想象层表现一条新的笔直整齐脚印与原来弯曲脚印并列；边缘朦胧表示想象，不能真的出现第二串脚印。",
+      "transition_from": 15,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 17,
+      "location": "室内门边",
+      "time_of_day": "冬日下午",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_HOME_01",
+        "PROP_BENCH_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "木屋内暖色侧面近景：皮皮仍坐在低矮换鞋凳上，轻轻摇头，嘴角露出很小的释然微笑，肩膀放松；视线越过门边望向弯曲旧脚印。构图以皮皮的表情和室内木色为主，不再重复门外全景站姿。",
+      "state_after": "皮皮轻轻摇头并露出释然的小笑，肩膀放松，没有起身往外跑；表情由犹豫转为安心。",
+      "transition_from": 16,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 18,
+      "location": "门内与雪地",
+      "time_of_day": "冬日下午转入夜色",
+      "characters_present": [],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_HOME_01",
+        "PROP_FOOTPRINT_TRAIL_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "室内向外的广角安静构图：前景温暖的木地板和门槛内侧，门外唯一一串偏左又弯向花盆的脚印止于门槛，远处木屋窗光照着雪地。没有人物；画面表达脚印已经把皮皮带回家、他此刻在屋内。",
+      "state_after": "皮皮望着那些偏左偏右、弯曲却连续的脚印，神情温柔接纳；脚印维持原样，不出现重走的新痕迹。",
+      "transition_from": 17,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 19,
+      "location": "门槛前",
+      "time_of_day": "冬夜",
+      "characters_present": [],
+      "continuity_refs": [
+        "LOC_HOME_01",
+        "PROP_FOOTPRINT_TRAIL_01",
+        "PROP_WINDOW_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "夜幕降临，室内窗灯和门边暖光照亮门槛前最后两个脚印的边缘，足迹纹理柔和清晰。",
+      "state_after": "夜幕降临，室内窗灯和门边暖光照亮门槛前最后两个脚印的边缘，足迹纹理柔和清晰。",
+      "transition_from": 18,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 20,
+      "location": "门外院子",
+      "time_of_day": "冬夜",
+      "characters_present": [],
+      "continuity_refs": [
+        "LOC_HOME_01",
+        "PROP_FOOTPRINT_TRAIL_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "几片零星夜雪落向院中脚印；雪花轻柔、不闪光、不夸张；远处窗灯温暖。",
+      "state_after": "几片零星夜雪落向院中脚印；雪花轻柔、不闪光、不夸张；远处窗灯温暖。",
+      "transition_from": 19,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 21,
+      "location": "门槛外近景",
+      "time_of_day": "冬夜",
+      "characters_present": [],
+      "continuity_refs": [
+        "PROP_FOOTPRINT_TRAIL_01",
+        "LOC_HOME_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "雪地脚印的微距特写，无人物无门廊。薄薄的新雪正落进两三个旧靴印凹处，边缘被柔化但路径仍可辨认；保持短圆雪靴印形状和同一间距，不能消除足迹或生成新足迹。",
+      "state_after": "新雪一点点落进脚印的凹处，边缘开始柔软，但原有路径仍能看出；没有角色。",
+      "transition_from": 20,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 22,
+      "location": "室内换鞋处",
+      "time_of_day": "冬夜",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_HOME_01",
+        "PROP_BOOTS_01",
+        "PROP_BACKPACK_01",
+        "PROP_SOCKS_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "室内低机位，只拍皮皮的小腿与换鞋区域：蓝灰短雪地靴已并排放好，皮皮脚上穿柔软米色短袜，脚丫已经踩进温暖木地板；黄色小书包挂在门边钩上，不在皮皮背上。镜头处于室内，不要让皮皮穿回雪靴。",
+      "state_after": "皮皮把雪地靴整齐放在门边，已穿上柔软米色短袜，脚丫安稳踩在室内木地板；背包也搁在门边，动作轻松。",
+      "transition_from": 21,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 23,
+      "location": "屋外雪路",
+      "time_of_day": "冬夜",
+      "characters_present": [],
+      "continuity_refs": [
+        "LOC_HOME_01",
+        "LOC_FOREST_PATH_01",
+        "PROP_FOOTPRINT_TRAIL_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "木屋外远景，雪地小路静下来，足迹慢慢被夜雪盖软，窗灯仍暖；没有人或动物。",
+      "state_after": "木屋外远景，雪地小路静下来，足迹慢慢被夜雪盖软，窗灯仍暖；没有人或动物。",
+      "transition_from": 22,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 24,
+      "location": "卧室",
+      "time_of_day": "冬夜",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_BEDROOM_01",
+        "PROP_BED_01",
+        "PROP_BLANKET_01",
+        "PROP_CARROT_DOLL_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "皮皮穿浅色睡衣和星星帽坐上小床，将暖黄色毛毯盖到脚尖，身子放松；胡萝卜玩偶在枕边。",
+      "state_after": "皮皮穿浅色睡衣和星星帽坐上小床，将暖黄色毛毯盖到脚尖，身子放松；胡萝卜玩偶在枕边。",
+      "transition_from": 23,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 25,
+      "location": "卧室床边",
+      "time_of_day": "冬夜",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_BEDROOM_01",
+        "PROP_BED_01",
+        "PROP_BLANKET_01",
+        "PROP_FOOTPRINT_TRAIL_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "皮皮舒服地躺在床上，暖黄毛毯盖住脚尖；窗外可见淡淡弯曲足迹，表情安然。",
+      "state_after": "皮皮舒服地躺在床上，暖黄毛毯盖住脚尖；窗外可见淡淡弯曲足迹，表情安然。",
+      "transition_from": 24,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 26,
+      "location": "卧室床头",
+      "time_of_day": "冬夜",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_BEDROOM_01",
+        "PROP_CARROT_DOLL_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "胡萝卜玩偶独自躺在枕边，Pipi的一只手轻轻靠近它；暖灯与蓝夜窗构成安静层次。",
+      "state_after": "胡萝卜玩偶独自躺在枕边，Pipi的一只手轻轻靠近它；暖灯与蓝夜窗构成安静层次。",
+      "transition_from": 25,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 27,
+      "location": "卧室",
+      "time_of_day": "冬夜",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_BEDROOM_01",
+        "PROP_BED_01",
+        "PROP_BLANKET_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "卧室脸部与上半身近景：皮皮已躺下，双眼轻轻闭合，耳朵自然摊在枕边，一只爪子搭在胸前，表现深深吸气后缓慢放松的瞬间；胡萝卜玩偶只在边缘出现一点，构图不再是完整床铺全景。",
+      "state_after": "皮皮闭眼深深吸气，面部安稳、肩膀舒展开；星星睡帽与毛毯保持一致。",
+      "transition_from": 26,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 28,
+      "location": "卧室窗边",
+      "time_of_day": "冬夜",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_BEDROOM_01",
+        "PROP_WINDOW_01",
+        "PROP_FOOTPRINT_TRAIL_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "从窗边侧向床铺的中远景：窗外一串弯弯曲曲的小脚印在蓝色夜雪上仍清楚可辨，室内窗台与暖灯在前景；皮皮在后方床上安稳地躺着，穿星星睡帽和睡衣，窗框成为画面重点，勿重复床头正面近景。",
+      "state_after": "温暖卧室中的皮皮安稳待在床上，透过窗能看见窗外雪地留下的模糊足迹，窗内温暖如春。",
+      "transition_from": 27,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 29,
+      "location": "卧室",
+      "time_of_day": "冬夜",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_BEDROOM_01",
+        "PROP_BED_01",
+        "PROP_CARROT_DOLL_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "床边温暖中景：皮皮安静地躺好，双眼半闭，爪子轻轻放在胸前，像向听众传递“已经到家”的安心；只用神情和姿势表达，不画嘴边对话框、文字或额外人物。窗外是平静夜雪。",
+      "state_after": "皮皮已躺好，胡萝卜玩偶在枕边；构图从床边转向柔暖窗灯，邀请听众安稳休息而无额外人物。",
+      "transition_from": 28,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 30,
+      "location": "卧室",
+      "time_of_day": "冬夜",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_BEDROOM_01",
+        "PROP_BED_01",
+        "PROP_BLANKET_01",
+        "PROP_CARROT_DOLL_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "侧面床铺构图：皮皮已把身体舒服地放平，双眼此刻合上，双手松松搭在暖黄色毛毯上；星星帽、枕头和胡萝卜玩偶保持同一位置。和前一镜的半闭眼不同，此镜表现慢慢安顿下来。",
+      "state_after": "皮皮双眼轻闭，放松地靠在枕头上；保持星星睡帽、毛毯与玩偶位置连续。",
+      "transition_from": 29,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 31,
+      "location": "卧室",
+      "time_of_day": "冬夜",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_BEDROOM_01",
+        "PROP_BED_01",
+        "PROP_BLANKET_01",
+        "PROP_CARROT_DOLL_01"
+      ],
+      "state_before": "依前镜承接，按连续性表所列人物、地点与物件初始状态。",
+      "action": "宽阔卧室远景作为片尾：同一张小木床靠窗，皮皮在暖黄毛毯下安稳睡着，胡萝卜玩偶躺在枕边；窗外蓝灰夜雪缓缓落下，床头灯很柔和并留出深色空处供最后渐暗。镜头安静、画面不加字。",
+      "state_after": "皮皮安稳入睡，窗外蓝色冬夜静谧，暖灯渐暗；无文字，预留安静8秒尾声。",
+      "transition_from": 30,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    }
+  ],
+  "preflight": {
+    "status": "passed_two_textual_passes",
+    "notes": [
+      "按照故事顺序核对：学堂放学—朋友告别—皮皮沿小路回家—发现脚印—观察偏左、绕花盆转弯、停在门槛—接受弯路并留在家中—夜雪柔化足迹—室内换装入睡。",
+      "固定足迹同一靴印样式贯穿门口路径，初始为清晰凹痕，夜雪后逐渐柔化；不得生成第二条新走出的平直脚印。",
+      "栗栗、团团只在岔路口道别时入镜，告别后离场；皮皮由白天衣物过渡为睡衣与星星帽，夜间书包和雪地靴留在门边。",
+      "门前腊梅、花盆与门槛位置固定，脚印偏左是闻花、向右弯是避花盆，最终停在门槛外；不安排无依据的脚印瞬移或角色返出门。"
+    ]
+  },
+  "review_status": "passed_contact_sheet_and_continuity_review",
+  "review_notes": "Reviewed all 32 final frames in two contact sheets. Doorstep route, left plum detour, right flowerpot detour, final threshold prints, night snowfall and indoor action progression remain coherent; bedtime attire and carrot doll are consistent."
+}
