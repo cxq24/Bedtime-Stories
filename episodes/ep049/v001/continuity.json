@@ -1,0 +1,808 @@
+{
+  "episode": "ep049",
+  "version": "v001",
+  "assets": {
+    "CHAR_PIPI_01": {
+      "type": "character",
+      "appearance": "暖灰小兔，圆脸粉鼻，自然下垂长耳；白天穿米色上衣、灰蓝背带裤、背小黄书包；睡觉穿浅色睡衣和深蓝星星睡帽。",
+      "reference": "references/pipi_identity_v001.png"
+    },
+    "CHAR_YAYA_01": {
+      "type": "character",
+      "appearance": "芽芽是小鹿，四足、无鹿角、奶油斑点、柔暗绿色围巾；夜间仍保持围巾身份特征，临睡时围巾可挂在床边椅背。",
+      "reference": "references/yaya_identity_v001.png"
+    },
+    "PROP_LONG_PAINTING_01": {
+      "type": "prop",
+      "appearance": "森林学堂两位伙伴合作完成的同一幅长长冬日画卷，雪地与松树先完成；只留教室中，不带回家。"
+    },
+    "PROP_SMALL_DRAWING_01": {
+      "type": "prop",
+      "appearance": "各自带回的一张小画纸，画有小动物，无可读文字；皮皮的纸在家涂好并收进画夹，芽芽的纸也收进她的文件夹。"
+    },
+    "PROP_FOLDER_01": {
+      "type": "prop",
+      "appearance": "皮皮卧室小桌上的浅色画夹，放皮皮完成的小动物画纸。"
+    },
+    "PROP_FOLDER_02": {
+      "type": "prop",
+      "appearance": "芽芽窗前小桌上用于收起她的小画纸的文件夹。"
+    },
+    "PROP_DESK_PIPI_01": {
+      "type": "prop",
+      "appearance": "皮皮卧室里的小木桌，靠房间一侧，放画纸和彩笔。"
+    },
+    "PROP_LAMP_PIPI_01": {
+      "type": "prop",
+      "appearance": "皮皮床头同一盏小灯；开始较亮，睡前由皮皮亲手调暗，之后保持柔和。"
+    },
+    "PROP_CURTAIN_PIPI_01": {
+      "type": "prop",
+      "appearance": "皮皮卧室叶子花窗帘，后段被拉近，窗侧留窄缝透气。"
+    },
+    "PROP_WINDOW_01": {
+      "type": "prop",
+      "appearance": "皮皮卧室对着雪草地的窗，室内暖灯映出轮廓；窗始终关闭。"
+    },
+    "PROP_WINDOW_02": {
+      "type": "prop",
+      "appearance": "芽芽卧室面对同一雪草地的窗，橘黄灯在前半段亮起，之后逐渐熄灭。"
+    },
+    "LOC_SCHOOL_01": {
+      "type": "location",
+      "appearance": "森林学堂画室，木桌、长窗和画具，黄昏冬日。"
+    },
+    "LOC_MEADOW_01": {
+      "type": "location",
+      "appearance": "皮皮家和芽芽家之间一小片安静雪白草地，月夜下两家位置固定且相隔不远。"
+    },
+    "LOC_BEDROOM_PIPI_01": {
+      "type": "location",
+      "appearance": "皮皮温暖卧室，小木床、床头灯、小桌、叶子花窗帘与对外窗位置固定。"
+    },
+    "LOC_BEDROOM_YAYA_01": {
+      "type": "location",
+      "appearance": "芽芽卧室，窗前小桌、橘黄灯、床，和皮皮家隔草地相望。"
+    },
+    "PROP_BED_PIPI_01": {
+      "type": "prop",
+      "appearance": "皮皮卧室同一张小木床与大枕头。"
+    },
+    "PROP_BLANKET_01": {
+      "type": "prop",
+      "appearance": "同一条暖黄色毛毯，皮皮入睡后严实盖到肩膀。"
+    },
+    "PROP_CARROT_DOLL_01": {
+      "type": "prop",
+      "appearance": "同一只橙色胡萝卜玩偶，绿色叶顶，陪皮皮在臂弯入睡。"
+    }
+  },
+  "shot_states": [
+    {
+      "shot_id": 0,
+      "location": "雪夜小木屋外",
+      "time_of_day": "冬夜",
+      "characters_present": [],
+      "continuity_refs": [
+        "LOC_MEADOW_01",
+        "PROP_WINDOW_01",
+        "PROP_WINDOW_02"
+      ],
+      "state_before": "初始状态：开场静物建立两栋小屋隔雪地相望、两扇窗均发暖光；全程窗口固定、房屋左右关系不变。",
+      "action": "独立片头构图：雪夜草地两侧各有一栋小木屋，窗中透出两盏柔和橘黄灯光，月色安静；不出现文字与角色。",
+      "state_after": "独立片头构图：雪夜草地两侧各有一栋小木屋，窗中透出两盏柔和橘黄灯光，月色安静；不出现文字与角色。；开场静物建立两栋小屋隔雪地相望、两扇窗均发暖光；全程窗口固定、房屋左右关系不变。",
+      "transition_from": null,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 1,
+      "location": "雪夜草地",
+      "time_of_day": "冬夜",
+      "characters_present": [],
+      "continuity_refs": [
+        "LOC_MEADOW_01",
+        "PROP_WINDOW_01",
+        "PROP_WINDOW_02"
+      ],
+      "state_before": "承接镜0后的画面；开场静物建立两栋小屋隔雪地相望、两扇窗均发暖光；全程窗口固定、房屋左右关系不变。",
+      "action": "从草地高度望向相隔不远的两扇暖灯窗，窗内仅有朦胧小动物剪影，形成遥相照应的画面；无可读文字。",
+      "state_after": "从草地高度望向相隔不远的两扇暖灯窗，窗内仅有朦胧小动物剪影，形成遥相照应的画面；无可读文字。；开场静物建立两栋小屋隔雪地相望、两扇窗均发暖光；全程窗口固定、房屋左右关系不变。",
+      "transition_from": 0,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 2,
+      "location": "森林学堂画室",
+      "time_of_day": "冬日下午",
+      "characters_present": [
+        "pipi",
+        "yaya"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "CHAR_YAYA_01",
+        "LOC_SCHOOL_01",
+        "PROP_LONG_PAINTING_01"
+      ],
+      "state_before": "承接镜1后的画面；森林学堂里长画卷留在画室，皮皮与芽芽共画后各自只带回一张小动物画纸；无角色提前回家。",
+      "action": "皮皮和小鹿芽芽并排在长画纸前合作涂画冬日森林；长纸铺在桌面，颜料和画笔整齐，二人专注轻松。",
+      "state_after": "皮皮和小鹿芽芽并排在长画纸前合作涂画冬日森林；长纸铺在桌面，颜料和画笔整齐，二人专注轻松。；森林学堂里长画卷留在画室，皮皮与芽芽共画后各自只带回一张小动物画纸；无角色提前回家。",
+      "transition_from": 1,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 3,
+      "location": "森林学堂画室",
+      "time_of_day": "冬日下午",
+      "characters_present": [
+        "pipi",
+        "yaya"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "CHAR_YAYA_01",
+        "PROP_LONG_PAINTING_01"
+      ],
+      "state_before": "承接镜2后的画面；森林学堂里长画卷留在画室，皮皮与芽芽共画后各自只带回一张小动物画纸；无角色提前回家。",
+      "action": "桌面俯视：未完成的长卷已有雪地和松树，皮皮与芽芽的小爪/蹄各持画笔在画卷两端涂色，画纸明显很长。",
+      "state_after": "桌面俯视：未完成的长卷已有雪地和松树，皮皮与芽芽的小爪/蹄各持画笔在画卷两端涂色，画纸明显很长。；森林学堂里长画卷留在画室，皮皮与芽芽共画后各自只带回一张小动物画纸；无角色提前回家。",
+      "transition_from": 2,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 4,
+      "location": "森林学堂画室",
+      "time_of_day": "冬日下午",
+      "characters_present": [
+        "pipi",
+        "yaya"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "CHAR_YAYA_01",
+        "LOC_SCHOOL_01",
+        "PROP_LONG_PAINTING_01"
+      ],
+      "state_before": "承接镜3后的画面；森林学堂里长画卷留在画室，皮皮与芽芽共画后各自只带回一张小动物画纸；无角色提前回家。",
+      "action": "窗外暮色将临，完成的雪地与松树占据大幅画卷，两位伙伴刚停笔看向剩下的空白一角，神情平和不慌张。",
+      "state_after": "窗外暮色将临，完成的雪地与松树占据大幅画卷，两位伙伴刚停笔看向剩下的空白一角，神情平和不慌张。；森林学堂里长画卷留在画室，皮皮与芽芽共画后各自只带回一张小动物画纸；无角色提前回家。",
+      "transition_from": 3,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 5,
+      "location": "学堂门口",
+      "time_of_day": "黄昏前",
+      "characters_present": [
+        "pipi",
+        "yaya"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "CHAR_YAYA_01",
+        "LOC_SCHOOL_01",
+        "PROP_SMALL_DRAWING_01"
+      ],
+      "state_before": "承接镜4后的画面；森林学堂里长画卷留在画室，皮皮与芽芽共画后各自只带回一张小动物画纸；无角色提前回家。",
+      "action": "皮皮与芽芽分别拿着自己那张小动物画纸告别离开；不带走长画卷，只各带一张小纸。",
+      "state_after": "皮皮与芽芽分别拿着自己那张小动物画纸告别离开；不带走长画卷，只各带一张小纸。；森林学堂里长画卷留在画室，皮皮与芽芽共画后各自只带回一张小动物画纸；无角色提前回家。",
+      "transition_from": 4,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 6,
+      "location": "皮皮卧室",
+      "time_of_day": "夜晚室内",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_BEDROOM_PIPI_01",
+        "PROP_SMALL_DRAWING_01",
+        "PROP_DESK_PIPI_01"
+      ],
+      "state_before": "承接镜5后的画面；皮皮晚饭后在自己卧室小桌完成自己的小动物画，浅色画夹留在桌上；长画卷仍留学堂。",
+      "action": "晚饭后皮皮在卧室的小桌边坐好，面前放着一张小画纸、彩笔和画夹，神情专心。",
+      "state_after": "晚饭后皮皮在卧室的小桌边坐好，面前放着一张小画纸、彩笔和画夹，神情专心。；皮皮晚饭后在自己卧室小桌完成自己的小动物画，浅色画夹留在桌上；长画卷仍留学堂。",
+      "transition_from": 5,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 7,
+      "location": "皮皮卧室小桌",
+      "time_of_day": "夜晚室内",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_BEDROOM_PIPI_01",
+        "PROP_SMALL_DRAWING_01",
+        "PROP_DESK_PIPI_01"
+      ],
+      "state_before": "承接镜6后的画面；皮皮晚饭后在自己卧室小桌完成自己的小动物画，浅色画夹留在桌上；长画卷仍留学堂。",
+      "action": "近景：皮皮用彩笔给小画纸上的小动物涂上柔和颜色，爪子稳定，纸张不出现可读字。",
+      "state_after": "近景：皮皮用彩笔给小画纸上的小动物涂上柔和颜色，爪子稳定，纸张不出现可读字。；皮皮晚饭后在自己卧室小桌完成自己的小动物画，浅色画夹留在桌上；长画卷仍留学堂。",
+      "transition_from": 6,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 8,
+      "location": "皮皮卧室小桌",
+      "time_of_day": "夜晚室内",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_BEDROOM_PIPI_01",
+        "PROP_SMALL_DRAWING_01",
+        "PROP_FOLDER_01"
+      ],
+      "state_before": "承接镜7后的画面；皮皮晚饭后在自己卧室小桌完成自己的小动物画，浅色画夹留在桌上；长画卷仍留学堂。",
+      "action": "皮皮把涂完的小动物画纸平整放进浅色画夹，桌面颜料已收在一旁，动作仔细。",
+      "state_after": "皮皮把涂完的小动物画纸平整放进浅色画夹，桌面颜料已收在一旁，动作仔细。；皮皮晚饭后在自己卧室小桌完成自己的小动物画，浅色画夹留在桌上；长画卷仍留学堂。",
+      "transition_from": 7,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 9,
+      "location": "皮皮卧室",
+      "time_of_day": "夜晚室内",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_BEDROOM_PIPI_01",
+        "PROP_BED_PIPI_01",
+        "PROP_FOLDER_01"
+      ],
+      "state_before": "承接镜8后的画面；皮皮洗漱后换浅色睡衣与星星睡帽；房间内床、叶子花窗帘、床头灯位置固定，窗始终关闭，尚未拿出胡萝卜玩偶。",
+      "action": "皮皮已穿柔软浅色睡衣和深蓝星星睡帽，洗漱后走到床边，房间安静，画夹留在小桌上。",
+      "state_after": "皮皮已穿柔软浅色睡衣和深蓝星星睡帽，洗漱后走到床边，房间安静，画夹留在小桌上。；皮皮洗漱后换浅色睡衣与星星睡帽；房间内床、叶子花窗帘、床头灯位置固定，窗始终关闭，尚未拿出胡萝卜玩偶。",
+      "transition_from": 8,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 10,
+      "location": "皮皮床边",
+      "time_of_day": "夜晚室内",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_BEDROOM_PIPI_01",
+        "PROP_LAMP_PIPI_01",
+        "PROP_CURTAIN_PIPI_01"
+      ],
+      "state_before": "承接镜9后的画面；皮皮洗漱后换浅色睡衣与星星睡帽；房间内床、叶子花窗帘、床头灯位置固定，窗始终关闭，尚未拿出胡萝卜玩偶。",
+      "action": "皮皮伸爪把床头灯旋暗一档，暖光由亮转柔；表情放松，床铺与叶子花窗帘位置稳定。",
+      "state_after": "皮皮伸爪把床头灯旋暗一档，暖光由亮转柔；表情放松，床铺与叶子花窗帘位置稳定。；皮皮洗漱后换浅色睡衣与星星睡帽；房间内床、叶子花窗帘、床头灯位置固定，窗始终关闭，尚未拿出胡萝卜玩偶。",
+      "transition_from": 9,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 11,
+      "location": "皮皮卧室窗边",
+      "time_of_day": "冬夜",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_BEDROOM_PIPI_01",
+        "PROP_WINDOW_01",
+        "PROP_LAMP_PIPI_01"
+      ],
+      "state_before": "承接镜10后的画面；皮皮洗漱后换浅色睡衣与星星睡帽；房间内床、叶子花窗帘、床头灯位置固定，窗始终关闭，尚未拿出胡萝卜玩偶。",
+      "action": "室内床头灯已变柔和，皮皮从床边转向玻璃窗外，眼神刚被对面动静吸引。",
+      "state_after": "室内床头灯已变柔和，皮皮从床边转向玻璃窗外，眼神刚被对面动静吸引。；皮皮洗漱后换浅色睡衣与星星睡帽；房间内床、叶子花窗帘、床头灯位置固定，窗始终关闭，尚未拿出胡萝卜玩偶。",
+      "transition_from": 10,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 12,
+      "location": "皮皮卧室窗边",
+      "time_of_day": "冬夜",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "PROP_WINDOW_01",
+        "PROP_WINDOW_02",
+        "LOC_MEADOW_01"
+      ],
+      "state_before": "承接镜11后的画面；皮皮洗漱后换浅色睡衣与星星睡帽；房间内床、叶子花窗帘、床头灯位置固定，窗始终关闭，尚未拿出胡萝卜玩偶。",
+      "action": "皮皮从关闭的玻璃窗望出，视线越过一片雪白草地到对面小屋；远处已有一抹很淡的橘黄色窗光。",
+      "state_after": "皮皮从关闭的玻璃窗望出，视线越过一片雪白草地到对面小屋；远处已有一抹很淡的橘黄色窗光。；皮皮洗漱后换浅色睡衣与星星睡帽；房间内床、叶子花窗帘、床头灯位置固定，窗始终关闭，尚未拿出胡萝卜玩偶。",
+      "transition_from": 11,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 13,
+      "location": "皮皮窗边望向雪地",
+      "time_of_day": "冬夜",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "PROP_WINDOW_01",
+        "PROP_WINDOW_02",
+        "LOC_MEADOW_01"
+      ],
+      "state_before": "承接镜12后的画面；皮皮洗漱后换浅色睡衣与星星睡帽；房间内床、叶子花窗帘、床头灯位置固定，窗始终关闭，尚未拿出胡萝卜玩偶。",
+      "action": "从皮皮肩后看出窗外，小片雪白草地之外，芽芽家窗口亮着淡淡橘黄色灯；皮皮耳朵微扬、神情惊喜。",
+      "state_after": "从皮皮肩后看出窗外，小片雪白草地之外，芽芽家窗口亮着淡淡橘黄色灯；皮皮耳朵微扬、神情惊喜。；皮皮洗漱后换浅色睡衣与星星睡帽；房间内床、叶子花窗帘、床头灯位置固定，窗始终关闭，尚未拿出胡萝卜玩偶。",
+      "transition_from": 12,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 14,
+      "location": "芽芽卧室窗前",
+      "time_of_day": "冬夜室内",
+      "characters_present": [
+        "yaya"
+      ],
+      "continuity_refs": [
+        "CHAR_YAYA_01",
+        "LOC_BEDROOM_YAYA_01",
+        "PROP_SMALL_DRAWING_01",
+        "PROP_FOLDER_02",
+        "PROP_WINDOW_02"
+      ],
+      "state_before": "承接镜13后的画面；两家隔着同一片雪草地相望，皮皮家在左、芽芽家在右；各自留在自己的关闭窗内，芽芽的小画纸归她自己的文件夹。",
+      "action": "芽芽在橘黄窗灯下站在小桌边，桌上放着白天带回的小动物画纸与文件夹；先建立她的安静收尾动作。",
+      "state_after": "芽芽在橘黄窗灯下站在小桌边，桌上放着白天带回的小动物画纸与文件夹；先建立她的安静收尾动作。；两家隔着同一片雪草地相望，皮皮家在左、芽芽家在右；各自留在自己的关闭窗内，芽芽的小画纸归她自己的文件夹。",
+      "transition_from": 13,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 15,
+      "location": "芽芽卧室窗前",
+      "time_of_day": "冬夜室内",
+      "characters_present": [
+        "yaya"
+      ],
+      "continuity_refs": [
+        "CHAR_YAYA_01",
+        "LOC_BEDROOM_YAYA_01",
+        "PROP_SMALL_DRAWING_01",
+        "PROP_FOLDER_02",
+        "PROP_WINDOW_02"
+      ],
+      "state_before": "承接镜14后的画面；两家隔着同一片雪草地相望，皮皮家在左、芽芽家在右；各自留在自己的关闭窗内，芽芽的小画纸归她自己的文件夹。",
+      "action": "窗内芽芽站在小桌边，慢慢把白天带回的小动物画纸放进文件夹；橘黄灯柔和，姿态安静。",
+      "state_after": "窗内芽芽站在小桌边，慢慢把白天带回的小动物画纸放进文件夹；橘黄灯柔和，姿态安静。；两家隔着同一片雪草地相望，皮皮家在左、芽芽家在右；各自留在自己的关闭窗内，芽芽的小画纸归她自己的文件夹。",
+      "transition_from": 14,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 16,
+      "location": "皮皮卧室床边",
+      "time_of_day": "冬夜室内",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_BEDROOM_PIPI_01",
+        "PROP_BLANKET_01",
+        "PROP_BED_PIPI_01",
+        "PROP_WINDOW_01"
+      ],
+      "state_before": "承接镜15后的画面；两家隔着同一片雪草地相望，皮皮家在左、芽芽家在右；各自留在自己的关闭窗内，芽芽的小画纸归她自己的文件夹。",
+      "action": "皮皮站在床边，把暖黄色毛毯一角抚平，动作从容；对面窗口暖光仍在远处。",
+      "state_after": "皮皮站在床边，把暖黄色毛毯一角抚平，动作从容；对面窗口暖光仍在远处。；两家隔着同一片雪草地相望，皮皮家在左、芽芽家在右；各自留在自己的关闭窗内，芽芽的小画纸归她自己的文件夹。",
+      "transition_from": 15,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 17,
+      "location": "屋外雪地远景",
+      "time_of_day": "冬夜",
+      "characters_present": [],
+      "continuity_refs": [
+        "LOC_MEADOW_01",
+        "PROP_WINDOW_01",
+        "PROP_WINDOW_02"
+      ],
+      "state_before": "承接镜16后的画面；两家隔着同一片雪草地相望，皮皮家在左、芽芽家在右；各自留在自己的关闭窗内，芽芽的小画纸归她自己的文件夹。",
+      "action": "横向远景中两栋小屋隔着一小片安静白雪草地，两扇窗各自发出温柔橘黄灯光；夜空深蓝，空间关系清楚。",
+      "state_after": "横向远景中两栋小屋隔着一小片安静白雪草地，两扇窗各自发出温柔橘黄灯光；夜空深蓝，空间关系清楚。；两家隔着同一片雪草地相望，皮皮家在左、芽芽家在右；各自留在自己的关闭窗内，芽芽的小画纸归她自己的文件夹。",
+      "transition_from": 16,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 18,
+      "location": "屋顶与夜空",
+      "time_of_day": "冬夜",
+      "characters_present": [],
+      "continuity_refs": [
+        "LOC_MEADOW_01",
+        "PROP_WINDOW_01",
+        "PROP_WINDOW_02"
+      ],
+      "state_before": "承接镜17后的画面；两家隔着同一片雪草地相望，皮皮家在左、芽芽家在右；各自留在自己的关闭窗内，芽芽的小画纸归她自己的文件夹。",
+      "action": "两扇温暖窗灯被安静冬夜包围，窗光与稀疏星点呼应；不用画真实星星角色或夸张魔法光。",
+      "state_after": "两扇温暖窗灯被安静冬夜包围，窗光与稀疏星点呼应；不用画真实星星角色或夸张魔法光。；两家隔着同一片雪草地相望，皮皮家在左、芽芽家在右；各自留在自己的关闭窗内，芽芽的小画纸归她自己的文件夹。",
+      "transition_from": 17,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 19,
+      "location": "皮皮卧室窗边",
+      "time_of_day": "冬夜室内",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "PROP_WINDOW_01"
+      ],
+      "state_before": "承接镜18后的画面；窗户继续关闭，二人各在自己家；没有跑到室外说话，只有安静挥手与窗灯相应。",
+      "action": "皮皮欢喜地走近窗前，抬起一只毛茸茸小爪隔着玻璃轻轻摆手，笑意克制温柔；窗户保持关闭。",
+      "state_after": "皮皮欢喜地走近窗前，抬起一只毛茸茸小爪隔着玻璃轻轻摆手，笑意克制温柔；窗户保持关闭。；窗户继续关闭，二人各在自己家；没有跑到室外说话，只有安静挥手与窗灯相应。",
+      "transition_from": 18,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 20,
+      "location": "芽芽卧室小桌边",
+      "time_of_day": "冬夜室内",
+      "characters_present": [
+        "yaya"
+      ],
+      "continuity_refs": [
+        "CHAR_YAYA_01",
+        "LOC_BEDROOM_YAYA_01",
+        "PROP_WINDOW_02",
+        "PROP_FOLDER_02"
+      ],
+      "state_before": "承接镜19后的画面；窗户继续关闭，二人各在自己家；没有跑到室外说话，只有安静挥手与窗灯相应。",
+      "action": "芽芽停下收拾文件夹的动作，抬头看向窗外的皮皮家，神情像感应到招呼，暖灯仍亮。",
+      "state_after": "芽芽停下收拾文件夹的动作，抬头看向窗外的皮皮家，神情像感应到招呼，暖灯仍亮。；窗户继续关闭，二人各在自己家；没有跑到室外说话，只有安静挥手与窗灯相应。",
+      "transition_from": 19,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 21,
+      "location": "芽芽卧室窗边",
+      "time_of_day": "冬夜室内",
+      "characters_present": [
+        "yaya"
+      ],
+      "continuity_refs": [
+        "CHAR_YAYA_01",
+        "PROP_WINDOW_02"
+      ],
+      "state_before": "承接镜20后的画面；窗户继续关闭，二人各在自己家；没有跑到室外说话，只有安静挥手与窗灯相应。",
+      "action": "芽芽弯起眼睛微笑，轻轻抬起小蹄子朝皮皮家的方向回应；不夸张蹦跳，窗户不开。",
+      "state_after": "芽芽弯起眼睛微笑，轻轻抬起小蹄子朝皮皮家的方向回应；不夸张蹦跳，窗户不开。；窗户继续关闭，二人各在自己家；没有跑到室外说话，只有安静挥手与窗灯相应。",
+      "transition_from": 20,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 22,
+      "location": "芽芽卧室窗边",
+      "time_of_day": "冬夜室内",
+      "characters_present": [
+        "yaya"
+      ],
+      "continuity_refs": [
+        "CHAR_YAYA_01",
+        "PROP_WINDOW_02"
+      ],
+      "state_before": "承接镜21后的画面；窗户继续关闭，二人各在自己家；没有跑到室外说话，只有安静挥手与窗灯相应。",
+      "action": "芽芽弯起眼睛笑，抬起小蹄子朝皮皮家轻轻挥手，回应两窗间的问候；窗户保持关闭。",
+      "state_after": "芽芽弯起眼睛笑，抬起小蹄子朝皮皮家轻轻挥手，回应两窗间的问候；窗户保持关闭。；窗户继续关闭，二人各在自己家；没有跑到室外说话，只有安静挥手与窗灯相应。",
+      "transition_from": 21,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 23,
+      "location": "窗户近景",
+      "time_of_day": "冬夜",
+      "characters_present": [],
+      "continuity_refs": [
+        "PROP_WINDOW_01",
+        "PROP_WINDOW_02"
+      ],
+      "state_before": "承接镜22后的画面；芽芽家的灯由亮转暗，橘色雪地光斑随后消失；皮皮床头灯仍低亮，皮皮留在卧室。",
+      "action": "两扇关闭的玻璃窗分别映着室内暖光，窗闩清晰；没有张嘴呼喊，没有窗户打开或室外交谈。",
+      "state_after": "两扇关闭的玻璃窗分别映着室内暖光，窗闩清晰；没有张嘴呼喊，没有窗户打开或室外交谈。；芽芽家的灯由亮转暗，橘色雪地光斑随后消失；皮皮床头灯仍低亮，皮皮留在卧室。",
+      "transition_from": 22,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 24,
+      "location": "雪夜小院",
+      "time_of_day": "冬夜",
+      "characters_present": [],
+      "continuity_refs": [
+        "LOC_MEADOW_01"
+      ],
+      "state_before": "承接镜23后的画面；芽芽家的灯由亮转暗，橘色雪地光斑随后消失；皮皮床头灯仍低亮，皮皮留在卧室。",
+      "action": "两栋屋门都安静关闭，雪地无人，门边的冬衣留在室内；画面传达没有跑到外面聊天。",
+      "state_after": "两栋屋门都安静关闭，雪地无人，门边的冬衣留在室内；画面传达没有跑到外面聊天。；芽芽家的灯由亮转暗，橘色雪地光斑随后消失；皮皮床头灯仍低亮，皮皮留在卧室。",
+      "transition_from": 23,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 25,
+      "location": "两栋小屋与草地",
+      "time_of_day": "冬夜",
+      "characters_present": [
+        "pipi",
+        "yaya"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "CHAR_YAYA_01",
+        "LOC_MEADOW_01",
+        "PROP_WINDOW_01",
+        "PROP_WINDOW_02"
+      ],
+      "state_before": "承接镜24后的画面；芽芽家的灯由亮转暗，橘色雪地光斑随后消失；皮皮床头灯仍低亮，皮皮留在卧室。",
+      "action": "隔着雪地的两扇关闭窗户里，皮皮和芽芽安静地看着彼此，柔和窗光跨过草地；无文字气泡。",
+      "state_after": "隔着雪地的两扇关闭窗户里，皮皮和芽芽安静地看着彼此，柔和窗光跨过草地；无文字气泡。；芽芽家的灯由亮转暗，橘色雪地光斑随后消失；皮皮床头灯仍低亮，皮皮留在卧室。",
+      "transition_from": 24,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 26,
+      "location": "雪夜草地",
+      "time_of_day": "绘本意象冬夜",
+      "characters_present": [],
+      "continuity_refs": [
+        "LOC_MEADOW_01",
+        "PROP_WINDOW_01",
+        "PROP_WINDOW_02"
+      ],
+      "state_before": "承接镜25后的画面；芽芽家的灯由亮转暗，橘色雪地光斑随后消失；皮皮床头灯仍低亮，皮皮留在卧室。",
+      "action": "两窗间一条淡淡的暖光视觉联想越过雪白草地，像轻柔叶片般落在两扇窗前；现实不出现可触摸的魔法物。",
+      "state_after": "两窗间一条淡淡的暖光视觉联想越过雪白草地，像轻柔叶片般落在两扇窗前；现实不出现可触摸的魔法物。；芽芽家的灯由亮转暗，橘色雪地光斑随后消失；皮皮床头灯仍低亮，皮皮留在卧室。",
+      "transition_from": 25,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 27,
+      "location": "芽芽卧室窗口外",
+      "time_of_day": "冬夜",
+      "characters_present": [
+        "yaya"
+      ],
+      "continuity_refs": [
+        "CHAR_YAYA_01",
+        "PROP_WINDOW_01",
+        "PROP_WINDOW_02",
+        "LOC_MEADOW_01"
+      ],
+      "state_before": "承接镜26后的画面；芽芽家的灯由亮转暗，橘色雪地光斑随后消失；皮皮床头灯仍低亮，皮皮留在卧室。",
+      "action": "远景：芽芽家窗灯渐暗，窗内芽芽准备结束收拾并离开窗边；皮皮家的灯仍柔和亮着。",
+      "state_after": "远景：芽芽家窗灯渐暗，窗内芽芽准备结束收拾并离开窗边；皮皮家的灯仍柔和亮着。；芽芽家的灯由亮转暗，橘色雪地光斑随后消失；皮皮床头灯仍低亮，皮皮留在卧室。",
+      "transition_from": 26,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 28,
+      "location": "两屋之间雪地",
+      "time_of_day": "冬夜",
+      "characters_present": [],
+      "continuity_refs": [
+        "LOC_MEADOW_01",
+        "PROP_WINDOW_01",
+        "PROP_WINDOW_02"
+      ],
+      "state_before": "承接镜27后的画面；芽芽家的灯由亮转暗，橘色雪地光斑随后消失；皮皮床头灯仍低亮，皮皮留在卧室。",
+      "action": "芽芽窗灯已经熄灭，草地上橘色光斑消散，只留银蓝月光；皮皮家窗光仍温暖，位置不变。",
+      "state_after": "芽芽窗灯已经熄灭，草地上橘色光斑消散，只留银蓝月光；皮皮家窗光仍温暖，位置不变。；芽芽家的灯由亮转暗，橘色雪地光斑随后消失；皮皮床头灯仍低亮，皮皮留在卧室。",
+      "transition_from": 27,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 29,
+      "location": "皮皮卧室窗边",
+      "time_of_day": "冬夜室内",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "PROP_CURTAIN_PIPI_01",
+        "PROP_WINDOW_01"
+      ],
+      "state_before": "承接镜28后的画面；芽芽窗已暗、月光接管草地；皮皮拉近叶子花窗帘并留窄缝，保持同一睡衣。",
+      "action": "皮皮用一只爪子把叶子花窗帘拉近，在窗侧留一道窄窄透气缝；仍穿同一睡衣与睡帽。",
+      "state_after": "皮皮用一只爪子把叶子花窗帘拉近，在窗侧留一道窄窄透气缝；仍穿同一睡衣与睡帽。；芽芽窗已暗、月光接管草地；皮皮拉近叶子花窗帘并留窄缝，保持同一睡衣。",
+      "transition_from": 28,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 30,
+      "location": "皮皮床边",
+      "time_of_day": "冬夜室内",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "PROP_BED_PIPI_01",
+        "PROP_CURTAIN_PIPI_01",
+        "PROP_WINDOW_01"
+      ],
+      "state_before": "承接镜29后的画面；皮皮回到大枕头旁，仍未出现胡萝卜玩偶；芽芽已离窗并休息。",
+      "action": "皮皮转身离开窗边，回到自己宽大的枕头旁；窗帘小缝和暗下来的对面窗光在背景保持一致。",
+      "state_after": "皮皮转身离开窗边，回到自己宽大的枕头旁；窗帘小缝和暗下来的对面窗光在背景保持一致。；皮皮回到大枕头旁，仍未出现胡萝卜玩偶；芽芽已离窗并休息。",
+      "transition_from": 29,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 31,
+      "location": "皮皮卧室床边",
+      "time_of_day": "冬夜室内",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "LOC_BEDROOM_PIPI_01",
+        "PROP_BED_PIPI_01",
+        "PROP_LAMP_PIPI_01",
+        "PROP_WINDOW_01"
+      ],
+      "state_before": "承接镜30后的画面；皮皮回到大枕头旁，仍未出现胡萝卜玩偶；芽芽已离窗并休息。",
+      "action": "皮皮回到大枕头旁后，卧室只留柔和床头灯与窗边月色，整体安静；画面不带文字，留出稳定的睡前收尾状态。",
+      "state_after": "皮皮回到大枕头旁后，卧室只留柔和床头灯与窗边月色，整体安静；画面不带文字，留出稳定的睡前收尾状态。；皮皮回到大枕头旁，仍未出现胡萝卜玩偶；芽芽已离窗并休息。",
+      "transition_from": 30,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 32,
+      "location": "皮皮床上",
+      "time_of_day": "冬夜室内",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "PROP_CARROT_DOLL_01",
+        "PROP_BLANKET_01",
+        "PROP_BED_PIPI_01"
+      ],
+      "state_before": "承接镜31后的画面；胡萝卜玩偶首次在本段进入皮皮臂弯，暖黄色毛毯盖过肩膀；皮皮无需再等窗灯。",
+      "action": "皮皮侧躺在小木床，熟悉的橙色胡萝卜玩偶（绿叶顶）乖乖躺在臂弯里，暖黄色毛毯严实盖住肩膀，神情安稳。",
+      "state_after": "皮皮侧躺在小木床，熟悉的橙色胡萝卜玩偶（绿叶顶）乖乖躺在臂弯里，暖黄色毛毯严实盖住肩膀，神情安稳。；胡萝卜玩偶首次在本段进入皮皮臂弯，暖黄色毛毯盖过肩膀；皮皮无需再等窗灯。",
+      "transition_from": 31,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 33,
+      "location": "皮皮枕边近景",
+      "time_of_day": "冬夜室内",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "PROP_BLANKET_01",
+        "PROP_CARROT_DOLL_01",
+        "PROP_WINDOW_01"
+      ],
+      "state_before": "承接镜32后的画面；胡萝卜玩偶首次在本段进入皮皮臂弯，暖黄色毛毯盖过肩膀；皮皮无需再等窗灯。",
+      "action": "皮皮闭上眼睛，脸颊放松，爪子抱着胡萝卜玩偶，毛毯覆盖肩膀，窗边留一线微弱夜色。",
+      "state_after": "皮皮闭上眼睛，脸颊放松，爪子抱着胡萝卜玩偶，毛毯覆盖肩膀，窗边留一线微弱夜色。；胡萝卜玩偶首次在本段进入皮皮臂弯，暖黄色毛毯盖过肩膀；皮皮无需再等窗灯。",
+      "transition_from": 32,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 34,
+      "location": "芽芽卧室",
+      "time_of_day": "冬夜室内",
+      "characters_present": [
+        "yaya"
+      ],
+      "continuity_refs": [
+        "CHAR_YAYA_01",
+        "LOC_BEDROOM_YAYA_01",
+        "PROP_WINDOW_02"
+      ],
+      "state_before": "承接镜33后的画面；芽芽在自己的床上睡着，绿围巾放椅上；皮皮随后在自己的床上安睡，星星睡帽、毛毯、玩偶保持一致。",
+      "action": "芽芽已经在自己的床上安然睡着，绿色围巾挂在床边椅背，房间橘灯熄灭，月光柔和。",
+      "state_after": "芽芽已经在自己的床上安然睡着，绿色围巾挂在床边椅背，房间橘灯熄灭，月光柔和。；芽芽在自己的床上睡着，绿围巾放椅上；皮皮随后在自己的床上安睡，星星睡帽、毛毯、玩偶保持一致。",
+      "transition_from": 33,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 35,
+      "location": "皮皮卧室",
+      "time_of_day": "冬夜室内",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "PROP_BED_PIPI_01",
+        "PROP_BLANKET_01",
+        "PROP_CARROT_DOLL_01",
+        "PROP_WINDOW_01"
+      ],
+      "state_before": "承接镜34后的画面；芽芽在自己的床上睡着，绿围巾放椅上；皮皮随后在自己的床上安睡，星星睡帽、毛毯、玩偶保持一致。",
+      "action": "皮皮在小木床上安稳入睡，睡帽与暖黄毛毯、胡萝卜玩偶保持前镜一致；窗帘保留窄缝。",
+      "state_after": "皮皮在小木床上安稳入睡，睡帽与暖黄毛毯、胡萝卜玩偶保持前镜一致；窗帘保留窄缝。；芽芽在自己的床上睡着，绿围巾放椅上；皮皮随后在自己的床上安睡，星星睡帽、毛毯、玩偶保持一致。",
+      "transition_from": 34,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 36,
+      "location": "雪夜两栋小屋",
+      "time_of_day": "冬夜",
+      "characters_present": [],
+      "continuity_refs": [
+        "LOC_MEADOW_01",
+        "PROP_WINDOW_01",
+        "PROP_WINDOW_02"
+      ],
+      "state_before": "承接镜35后的画面；两位伙伴在各自的家中休息；芽芽窗暗、皮皮卧室留低暖光，皮皮不再回到窗边。",
+      "action": "屋外宁静远景：两家相邻但分开的屋舍各在自己的夜色里，一窗微光映着月雪，另一窗已暗，安定而亲近。",
+      "state_after": "屋外宁静远景：两家相邻但分开的屋舍各在自己的夜色里，一窗微光映着月雪，另一窗已暗，安定而亲近。；两位伙伴在各自的家中休息；芽芽窗暗、皮皮卧室留低暖光，皮皮不再回到窗边。",
+      "transition_from": 35,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 37,
+      "location": "星月下的窗边",
+      "time_of_day": "冬夜室内",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "PROP_BED_PIPI_01",
+        "PROP_WINDOW_01"
+      ],
+      "state_before": "承接镜36后的画面；两位伙伴在各自的家中休息；芽芽窗暗、皮皮卧室留低暖光，皮皮不再回到窗边。",
+      "action": "皮皮熟睡的侧脸与窗外淡淡月光同框，画面温柔留白，表达把伙伴放在心中；不加文字或额外人物。",
+      "state_after": "皮皮熟睡的侧脸与窗外淡淡月光同框，画面温柔留白，表达把伙伴放在心中；不加文字或额外人物。；两位伙伴在各自的家中休息；芽芽窗暗、皮皮卧室留低暖光，皮皮不再回到窗边。",
+      "transition_from": 36,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    },
+    {
+      "shot_id": 38,
+      "location": "安静的卧室",
+      "time_of_day": "冬夜",
+      "characters_present": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "PROP_BED_PIPI_01",
+        "PROP_WINDOW_01",
+        "PROP_WINDOW_02",
+        "LOC_MEADOW_01"
+      ],
+      "state_before": "承接镜37后的画面；两位伙伴在各自的家中休息；芽芽窗暗、皮皮卧室留低暖光，皮皮不再回到窗边。",
+      "action": "竖屏宽景：皮皮在小床上熟睡，窗外月光照过安静雪地，对面芽芽家的窗口已经熄灯；画面留有柔和暗部作8秒尾声。",
+      "state_after": "竖屏宽景：皮皮在小床上熟睡，窗外月光照过安静雪地，对面芽芽家的窗口已经熄灯；画面留有柔和暗部作8秒尾声。；两位伙伴在各自的家中休息；芽芽窗暗、皮皮卧室留低暖光，皮皮不再回到窗边。",
+      "transition_from": 37,
+      "image_review": "passed_contact_sheet_and_continuity_review"
+    }
+  ],
+  "preflight": {
+    "status": "passed_two_textual_passes_and_39_shot_contact_sheet",
+    "notes": [
+      "共画、各自带回小画纸、皮皮和芽芽分别整理后隔窗挥手、芽芽先睡、皮皮按自己的节奏收尾的因果顺序保持原稿。",
+      "学校里的长卷留在学堂；角色各自带回的小动物画纸分属各自文件夹，不交换。",
+      "两扇窗相对位置与中间雪草地固定；窗户全程关闭，不安排夜间跑到室外交谈。",
+      "芽芽的灯先熄灭，草地光斑随之消失；皮皮窗帘留小缝。皮皮始终在自己床上安睡，胡萝卜玩偶和暖黄毛毯贯穿后段。",
+      "角色外观与片中参考核对：皮皮暖灰兔形、米色/灰蓝日装与浅色睡衣、深蓝星星帽保持一致；芽芽是无鹿角小鹿、奶油斑点和柔暗绿围巾。",
+      "逐镜检查三段角色道具时序：两张小画纸各自归属；窗帘先拉近；胡萝卜玩偶仅在画夹/窗帘之后正式出现并进入臂弯；芽芽先在独立房间入睡。"
+    ]
+  },
+  "review_status": "passed_contact_sheet_and_continuity_review",
+  "review_notes": "All 39 final shot frames were reviewed in three contact sheets. Corrected Yaya sleep identity, removed early carrot-plush appearances before narration introduces the prop, fixed two night exteriors to contain no bedroom foreground, and verified the fading neighbor lamp and stable window layout."
+}
