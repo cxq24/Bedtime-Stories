@@ -1,0 +1,1312 @@
+{
+  "episode": "ep050",
+  "title": "小雪人的晚安帽",
+  "cover_title": "皮皮给雪人理帽",
+  "cover_title_lines": [
+    "皮皮给雪",
+    "人理帽"
+  ],
+  "theme": "关心不等于把一切带回身边",
+  "version": "v001",
+  "script_version": "v5",
+  "status": "draft_preflight_pending",
+  "shots": [
+    {
+      "id": 0,
+      "title": "片头：小雪人留在院中",
+      "paragraph_id": "p000",
+      "source_ranges": [
+        {
+          "unit_id": "p000_u01",
+          "start_char": 0,
+          "end_char": 14
+        },
+        {
+          "unit_id": "p000_u02",
+          "start_char": 0,
+          "end_char": 16
+        }
+      ],
+      "text": "小朋友们，准备好听故事了吗？今天的故事叫《小雪人的晚安帽》。",
+      "location": "白天雪后的院子",
+      "time_of_day": "冬日下午",
+      "layer": "reality",
+      "characters": [],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {},
+      "visual_direction": "雪地与暖窗构成独立主题开场；雪人戴着旧红莓色法兰绒帽；不出现角色。",
+      "action": "雪地与暖窗构成独立主题开场；雪人戴着旧红莓色法兰绒帽；不出现角色。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "LOC_HOUSE_01",
+        "PROP_SNOWMAN_01",
+        "PROP_CAP_01"
+      ],
+      "state_before": "独立片头，不接正文角色状态。",
+      "state_after": "主题先落在院中雪人，帽子与暖窗朝向建立。",
+      "transition_from": null,
+      "image_status": "planned",
+      "image_path": "images/shot_00.png",
+      "image": "images/shot_00.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_00.json",
+      "transition_to": 1
+    },
+    {
+      "id": 1,
+      "title": "片头：晚安帽的提问",
+      "paragraph_id": "p000",
+      "source_ranges": [
+        {
+          "unit_id": "p000_u03",
+          "start_char": 0,
+          "end_char": 27
+        }
+      ],
+      "text": "小雪人留在院子里，皮皮要不要把自己的晚安帽也送给它呢？",
+      "location": "雪地院子近景",
+      "time_of_day": "冬日下午",
+      "layer": "reality",
+      "characters": [],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {},
+      "visual_direction": "独立片头第二画面，圆木纽扣与旧布帽清楚可见；雪人留在户外，暖屋窗户在远处；无文字、无角色。",
+      "action": "独立片头第二画面，圆木纽扣与旧布帽清楚可见；雪人留在户外，暖屋窗户在远处；无文字、无角色。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "PROP_SNOWMAN_01",
+        "PROP_CAP_01"
+      ],
+      "state_before": "独立片头承接上一片头意象，不连接实际正文动作。",
+      "state_after": "以雪人和帽子提出故事问题。",
+      "transition_from": 0,
+      "image_status": "planned",
+      "image_path": "images/shot_01.png",
+      "image": "images/shot_01.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_01.json",
+      "transition_to": 2
+    },
+    {
+      "id": 2,
+      "title": "昨夜大雪后的院子",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u01",
+          "start_char": 0,
+          "end_char": 20
+        }
+      ],
+      "text": "昨天森林里下了一场大雪，今天下午放学后，",
+      "location": "皮皮家院门外雪地",
+      "time_of_day": "昨天大雪后·下午",
+      "layer": "reality",
+      "characters": [],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {},
+      "visual_direction": "雪地铺满新雪，天色明亮；远处木屋和院门保持固定方位；不出现超出台词范围的角色。",
+      "action": "雪地铺满新雪，天色明亮；远处木屋和院门保持固定方位；不出现超出台词范围的角色。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "LOC_HOUSE_01"
+      ],
+      "state_before": "院中昨日大雪、今日下午放学后；人物尚未进入。",
+      "state_after": "为放学后堆雪人建立雪地环境。",
+      "transition_from": 1,
+      "image_status": "planned",
+      "image_path": "images/shot_02.png",
+      "image": "images/shot_02.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_02.json",
+      "transition_to": 3
+    },
+    {
+      "id": 3,
+      "title": "朋友来到院中",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u01",
+          "start_char": 20,
+          "end_char": 43
+        }
+      ],
+      "text": "皮皮、小松鼠团团和小熊绒绒聚在皮皮家的院子里，",
+      "location": "皮皮家院子",
+      "time_of_day": "放学后·傍晚前",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "tuantuan",
+        "rongrong"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "winter_day_v001",
+        "tuantuan": "default_v001",
+        "rongrong": "default_v001"
+      },
+      "visual_direction": "皮皮、松鼠团团和小熊绒绒到院中，三人愉快但自然地看向空雪地；皮皮穿黄色冬外套和蓝靴，伙伴保持各自图库造型；尚未有雪人。",
+      "action": "皮皮、松鼠团团和小熊绒绒到院中，三人愉快但自然地看向空雪地；皮皮穿黄色冬外套和蓝靴，伙伴保持各自图库造型；尚未有雪人。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "LOC_HOUSE_01",
+        "CHAR_PIPI",
+        "CHAR_TUANTUAN",
+        "CHAR_RONGRONG"
+      ],
+      "state_before": "三位朋友从院门进入院子，未带额外物件。",
+      "state_after": "朋友们已聚到可堆雪人的空地。",
+      "transition_from": 2,
+      "image_status": "planned",
+      "image_path": "images/shot_03.png",
+      "image": "images/shot_03.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_03.json",
+      "transition_to": 4
+    },
+    {
+      "id": 4,
+      "title": "滚出两个大雪球",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u02",
+          "start_char": 0,
+          "end_char": 10
+        }
+      ],
+      "text": "一起滚了两个大雪球，",
+      "location": "院中空地",
+      "time_of_day": "放学后·下午",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "tuantuan",
+        "rongrong"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "winter_day_v001",
+        "tuantuan": "default_v001",
+        "rongrong": "default_v001"
+      },
+      "visual_direction": "皮皮、团团和绒绒合力滚动两只大小不同的雪球，脸上专注又开心；雪球尚未堆在一起。",
+      "action": "皮皮、团团和绒绒合力滚动两只大小不同的雪球，脸上专注又开心；雪球尚未堆在一起。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI",
+        "CHAR_TUANTUAN",
+        "CHAR_RONGRONG"
+      ],
+      "state_before": "三人站在院中，地上尚无雪人。",
+      "state_after": "两个雪球准备叠起。",
+      "transition_from": 3,
+      "image_status": "planned",
+      "image_path": "images/shot_04.png",
+      "image": "images/shot_04.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_04.json",
+      "transition_to": 5
+    },
+    {
+      "id": 5,
+      "title": "堆起胖乎乎的雪人",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u02",
+          "start_char": 10,
+          "end_char": 27
+        }
+      ],
+      "text": "堆起了一个胖乎乎、圆滚滚的小雪人。",
+      "location": "院中空地",
+      "time_of_day": "放学后·下午",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "tuantuan",
+        "rongrong"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "winter_day_v001",
+        "tuantuan": "default_v001",
+        "rongrong": "default_v001"
+      },
+      "visual_direction": "两只雪球叠成圆滚滚雪人，皮皮和伙伴在旁欣喜观察；雪人还没有五官与帽子。",
+      "action": "两只雪球叠成圆滚滚雪人，皮皮和伙伴在旁欣喜观察；雪人还没有五官与帽子。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "PROP_SNOWMAN_01",
+        "CHAR_PIPI",
+        "CHAR_TUANTUAN",
+        "CHAR_RONGRONG"
+      ],
+      "state_before": "两个大雪球刚滚好，尚未叠放。",
+      "state_after": "两个雪球叠成圆滚滚雪人，尚无五官与帽子。",
+      "transition_from": 4,
+      "image_status": "planned",
+      "image_path": "images/shot_05.png",
+      "image": "images/shot_05.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_05.json",
+      "transition_to": 6
+    },
+    {
+      "id": 6,
+      "title": "给雪人装上鼻子和眼睛",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u03",
+          "start_char": 0,
+          "end_char": 33
+        }
+      ],
+      "text": "大家用红彤彤的胡萝卜头给雪人做了鼻子，用两颗黑亮亮的松子做了眼睛；",
+      "location": "雪人旁",
+      "time_of_day": "放学后·下午",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "tuantuan",
+        "rongrong"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "winter_day_v001",
+        "tuantuan": "default_v001",
+        "rongrong": "default_v001"
+      },
+      "visual_direction": "雪人有鲜红胡萝卜鼻子和两颗黑色松子眼睛；皮皮和朋友欣赏刚完成的脸部，表情明亮；帽子尚未出现。",
+      "action": "雪人有鲜红胡萝卜鼻子和两颗黑色松子眼睛；皮皮和朋友欣赏刚完成的脸部，表情明亮；帽子尚未出现。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "PROP_SNOWMAN_01",
+        "CHAR_PIPI",
+        "CHAR_TUANTUAN",
+        "CHAR_RONGRONG"
+      ],
+      "state_before": "雪人主体已完成，脸部暂未装饰。",
+      "state_after": "胡萝卜鼻、松子眼固定在雪人头部。",
+      "transition_from": 5,
+      "image_status": "planned",
+      "image_path": "images/shot_06.png",
+      "image": "images/shot_06.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_06.json",
+      "transition_to": 7
+    },
+    {
+      "id": 7,
+      "title": "戴上旧法兰绒帽",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u04",
+          "start_char": 0,
+          "end_char": 42
+        }
+      ],
+      "text": "最后，皮皮还从屋里找来了一顶自己小时候戴过的旧法兰绒布帽，戴在了小雪人圆圆的脑袋上。",
+      "location": "雪人旁",
+      "time_of_day": "放学后·下午",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "tuantuan",
+        "rongrong"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "winter_day_v001",
+        "tuantuan": "default_v001",
+        "rongrong": "default_v001"
+      },
+      "visual_direction": "皮皮踮起脚把旧深莓红法兰绒帽戴在雪人头顶，帽子正面圆木纽扣清楚；团团和绒绒在旁微笑；雪人五官和枝条保持一致。",
+      "action": "皮皮踮起脚把旧深莓红法兰绒帽戴在雪人头顶，帽子正面圆木纽扣清楚；团团和绒绒在旁微笑；雪人五官和枝条保持一致。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "PROP_SNOWMAN_01",
+        "PROP_CAP_01",
+        "CHAR_PIPI",
+        "CHAR_TUANTUAN",
+        "CHAR_RONGRONG"
+      ],
+      "state_before": "雪人已完成五官，无帽；帽子由皮皮从屋内带出。",
+      "state_after": "同一帽子戴到雪人头上，纽扣在正面。",
+      "transition_from": 6,
+      "image_status": "planned",
+      "image_path": "images/shot_07.png",
+      "image": "images/shot_07.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_07.json",
+      "transition_to": 8
+    },
+    {
+      "id": 8,
+      "title": "夜风吹过雪停的院子",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u01",
+          "start_char": 0,
+          "end_char": 28
+        }
+      ],
+      "text": "吃过晚饭，天黑透了，外面的雪停了，吹起了一阵轻轻的夜风。",
+      "location": "皮皮家院门与院子",
+      "time_of_day": "晚饭后·夜晚",
+      "layer": "reality",
+      "characters": [],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {},
+      "visual_direction": "夜色安静，雪已停，轻风掠过院中；同一雪人站在院子中间，旧帽仍在头上；屋窗透出柔暖灯光。",
+      "action": "夜色安静，雪已停，轻风掠过院中；同一雪人站在院子中间，旧帽仍在头上；屋窗透出柔暖灯光。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "LOC_HOUSE_01",
+        "PROP_SNOWMAN_01",
+        "PROP_CAP_01"
+      ],
+      "state_before": "傍晚朋友们已离开；皮皮在门廊附近准备回屋。",
+      "state_after": "夜间场景建立，雪人仍在户外。",
+      "transition_from": 7,
+      "image_status": "planned",
+      "image_path": "images/shot_08.png",
+      "image": "images/shot_08.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_08.json",
+      "transition_to": 9
+    },
+    {
+      "id": 9,
+      "title": "皮皮关院门准备回屋",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u02",
+          "start_char": 0,
+          "end_char": 15
+        }
+      ],
+      "text": "皮皮在关紧院门准备回屋睡觉时，",
+      "location": "院门内侧",
+      "time_of_day": "晚饭后·夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "winter_day_v001"
+      },
+      "visual_direction": "皮皮穿黄色冬外套和蓝色小棉鞋，轻轻把木院门关好；回头望向屋中暖灯，神情留意院子。",
+      "action": "皮皮穿黄色冬外套和蓝色小棉鞋，轻轻把木院门关好；回头望向屋中暖灯，神情留意院子。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI",
+        "LOC_HOUSE_01"
+      ],
+      "state_before": "皮皮在院门边，雪人在院子中间。",
+      "state_after": "院门合上，皮皮从门边望向雪人。",
+      "transition_from": 8,
+      "image_status": "planned",
+      "image_path": "images/shot_09.png",
+      "image": "images/shot_09.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_09.json",
+      "transition_to": 10
+    },
+    {
+      "id": 10,
+      "title": "发现雪人帽子歪了",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u02",
+          "start_char": 15,
+          "end_char": 47
+        },
+        {
+          "unit_id": "p002_u03",
+          "start_char": 0,
+          "end_char": 13
+        }
+      ],
+      "text": "透过门廊的灯光看了一眼院子中间的小雪人，发现它头顶上那顶旧布帽，被晚风吹得稍微歪向了一边。",
+      "location": "门廊望向院中雪人",
+      "time_of_day": "晚饭后·夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "winter_day_v001"
+      },
+      "visual_direction": "从门廊灯光望过去，帽檐被风吹得略微歪向一边；皮皮在画面边缘担心地注视；帽子的木纽扣还在正面。",
+      "action": "从门廊灯光望过去，帽檐被风吹得略微歪向一边；皮皮在画面边缘担心地注视；帽子的木纽扣还在正面。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "LOC_HOUSE_01",
+        "PROP_SNOWMAN_01",
+        "PROP_CAP_01",
+        "CHAR_PIPI"
+      ],
+      "state_before": "皮皮站在门廊边，注意到雪人帽子倾斜。",
+      "state_after": "形成皮皮决定走近扶正的动作动机。",
+      "transition_from": 9,
+      "image_status": "planned",
+      "image_path": "images/shot_10.png",
+      "image": "images/shot_10.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_10.json",
+      "transition_to": 11
+    },
+    {
+      "id": 11,
+      "title": "穿上棉鞋走近雪人",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u01",
+          "start_char": 0,
+          "end_char": 18
+        }
+      ],
+      "text": "皮皮穿上小棉鞋，迈步走到小雪人身边，",
+      "location": "门廊到雪人之间",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "winter_day_v001"
+      },
+      "visual_direction": "皮皮已经穿好蓝色小棉鞋，从门廊小心踏过雪地走向雪人；视线落在歪帽上，神情认真温和。",
+      "action": "皮皮已经穿好蓝色小棉鞋，从门廊小心踏过雪地走向雪人；视线落在歪帽上，神情认真温和。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI",
+        "PROP_SNOWMAN_01",
+        "PROP_CAP_01"
+      ],
+      "state_before": "皮皮在门廊边穿好棉鞋，帽子仍略歪。",
+      "state_after": "皮皮到达雪人身边。",
+      "transition_from": 10,
+      "image_status": "planned",
+      "image_path": "images/shot_11.png",
+      "image": "images/shot_11.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_11.json",
+      "transition_to": 12
+    },
+    {
+      "id": 12,
+      "title": "轻轻理平帽边",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u01",
+          "start_char": 18,
+          "end_char": 39
+        }
+      ],
+      "text": "伸出小爪子把歪掉的帽边轻轻理平、往下按稳，",
+      "location": "雪人身旁",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "winter_day_v001"
+      },
+      "visual_direction": "皮皮伸出小爪子轻轻抚平帽边并向下按稳，动作细致；帽子由歪斜变得平整，雪人原有五官与枝条不变。",
+      "action": "皮皮伸出小爪子轻轻抚平帽边并向下按稳，动作细致；帽子由歪斜变得平整，雪人原有五官与枝条不变。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI",
+        "PROP_SNOWMAN_01",
+        "PROP_CAP_01"
+      ],
+      "state_before": "皮皮站在雪人身边，旧帽略歪。",
+      "state_after": "同一旧帽被扶正并按稳。",
+      "transition_from": 11,
+      "image_status": "planned",
+      "image_path": "images/shot_12.png",
+      "image": "images/shot_12.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_12.json",
+      "transition_to": 13
+    },
+    {
+      "id": 13,
+      "title": "木纽扣朝向暖灯窗户",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u02",
+          "start_char": 0,
+          "end_char": 34
+        }
+      ],
+      "text": "特意让帽子正面那枚圆圆的木头纽扣，正对着自己卧室那扇亮着暖灯的窗户。",
+      "location": "雪人正面与卧室窗户",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "winter_day_v001"
+      },
+      "visual_direction": "皮皮转动帽子至正面圆木纽扣朝向自家亮着暖灯的卧室窗户；雪人面向木屋，皮皮专注确认方向。",
+      "action": "皮皮转动帽子至正面圆木纽扣朝向自家亮着暖灯的卧室窗户；雪人面向木屋，皮皮专注确认方向。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "LOC_HOUSE_01",
+        "PROP_SNOWMAN_01",
+        "PROP_CAP_01",
+        "CHAR_PIPI"
+      ],
+      "state_before": "帽边已理平，但帽子纽扣朝向尚未校准。",
+      "state_after": "纽扣正对暖灯卧室窗户。",
+      "transition_from": 12,
+      "image_status": "planned",
+      "image_path": "images/shot_13.png",
+      "image": "images/shot_13.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_13.json",
+      "transition_to": 14
+    },
+    {
+      "id": 14,
+      "title": "雪人张开枝条手臂",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u03",
+          "start_char": 0,
+          "end_char": 31
+        }
+      ],
+      "text": "小雪人插在身体两侧的两根小树枝手臂，还是笑眯眯地向两边伸展着，",
+      "location": "院中雪人中景",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "winter_day_v001"
+      },
+      "visual_direction": "雪人两根小树枝手臂分别伸向两侧，胡萝卜鼻和松子眼保持稳定，旧帽端正；皮皮安静欣慰地站在一旁。",
+      "action": "雪人两根小树枝手臂分别伸向两侧，胡萝卜鼻和松子眼保持稳定，旧帽端正；皮皮安静欣慰地站在一旁。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "PROP_SNOWMAN_01",
+        "PROP_CAP_01",
+        "CHAR_PIPI"
+      ],
+      "state_before": "帽子与纽扣已经调正，枝条手臂固定。",
+      "state_after": "展现雪人向两侧伸展的姿态。",
+      "transition_from": 13,
+      "image_status": "planned",
+      "image_path": "images/shot_14.png",
+      "image": "images/shot_14.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_14.json",
+      "transition_to": 15
+    },
+    {
+      "id": 15,
+      "title": "雪人安静拥抱雪地",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u03",
+          "start_char": 31,
+          "end_char": 52
+        }
+      ],
+      "text": "就像在安安静静地拥抱着这一整片洁白的雪地。",
+      "location": "院中雪地广角",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "winter_day_v001"
+      },
+      "visual_direction": "广角呈现雪人置身洁白雪地、枝条手臂向两侧展开；夜风轻柔，皮皮在近旁放松微笑。",
+      "action": "广角呈现雪人置身洁白雪地、枝条手臂向两侧展开；夜风轻柔，皮皮在近旁放松微笑。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "PROP_SNOWMAN_01",
+        "PROP_CAP_01",
+        "CHAR_PIPI"
+      ],
+      "state_before": "雪人仍站在原位，帽子端正。",
+      "state_after": "从雪人近景扩展到安静雪院。",
+      "transition_from": 14,
+      "image_status": "planned",
+      "image_path": "images/shot_15.png",
+      "image": "images/shot_15.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_15.json",
+      "transition_to": 16
+    },
+    {
+      "id": 16,
+      "title": "摸摸雪人冰凉的脸",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u01",
+          "start_char": 0,
+          "end_char": 42
+        }
+      ],
+      "text": "皮皮摸了摸小雪人冰凉的脸蛋，心里冒出一个念头：屋里那么暖和，小雪人一个人站在院子里，",
+      "location": "雪人身旁",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "winter_day_v001"
+      },
+      "visual_direction": "皮皮用一只小爪子轻触雪人冰凉的脸颊，眼神温柔又有些担忧；雪人保持完整，身边没有毯子。",
+      "action": "皮皮用一只小爪子轻触雪人冰凉的脸颊，眼神温柔又有些担忧；雪人保持完整，身边没有毯子。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "PROP_SNOWMAN_01",
+        "PROP_CAP_01",
+        "CHAR_PIPI"
+      ],
+      "state_before": "皮皮在雪人身旁，刚理好帽子。",
+      "state_after": "触摸让皮皮想到屋内温暖。",
+      "transition_from": 15,
+      "image_status": "planned",
+      "image_path": "images/shot_16.png",
+      "image": "images/shot_16.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_16.json",
+      "transition_to": 17
+    },
+    {
+      "id": 17,
+      "title": "皮皮开始思考怎么照顾",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u02",
+          "start_char": 0,
+          "end_char": 40
+        }
+      ],
+      "text": "要不要我回屋拿一条厚毛毯出来，把整个小雪人都包起来，或者干脆把它抱进屋里睡觉呢？",
+      "location": "雪人旁看向暖屋",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "winter_day_v001"
+      },
+      "visual_direction": "皮皮暂时收回爪子，轻轻皱眉思考，目光在雪人与温暖的木屋窗户之间移动；不实际拿毛毯或搬动雪人。",
+      "action": "皮皮暂时收回爪子，轻轻皱眉思考，目光在雪人与温暖的木屋窗户之间移动；不实际拿毛毯或搬动雪人。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "LOC_HOUSE_01",
+        "PROP_SNOWMAN_01",
+        "CHAR_PIPI"
+      ],
+      "state_before": "皮皮触过雪人冰凉脸颊，雪人仍在院子。",
+      "state_after": "进入“是否把雪人带回屋”的设想。",
+      "transition_from": 16,
+      "image_status": "planned",
+      "image_path": "images/shot_17.png",
+      "image": "images/shot_17.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_17.json",
+      "transition_to": 18
+    },
+    {
+      "id": 18,
+      "title": "想到毛毯和搬进屋的念头",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u03",
+          "start_char": 0,
+          "end_char": 35
+        }
+      ],
+      "text": "可是皮皮转念一想，立马忍俊不禁地摇了摇头：要是给雪人盖上热乎乎的毛毯，",
+      "location": "院子与暖窗同框",
+      "time_of_day": "夜晚·想象念头",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "winter_day_v001"
+      },
+      "visual_direction": "皮皮看着雪人，眉毛略抬、爪子抵下巴，正在想象要给雪人盖毯或带进温暖屋里；画面仍是现实院子，雪人没有被移动、覆盖或融化。",
+      "action": "皮皮看着雪人，眉毛略抬、爪子抵下巴，正在想象要给雪人盖毯或带进温暖屋里；画面仍是现实院子，雪人没有被移动、覆盖或融化。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "LOC_HOUSE_01",
+        "PROP_SNOWMAN_01",
+        "CHAR_PIPI"
+      ],
+      "state_before": "雪人完整留在院中；只是皮皮的短暂念头。",
+      "state_after": "从担心转向审慎思考，不改变真实物件状态。",
+      "transition_from": 17,
+      "image_status": "planned",
+      "image_path": "images/shot_18.png",
+      "image": "images/shot_18.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_18.json",
+      "transition_to": 19
+    },
+    {
+      "id": 19,
+      "title": "摇头决定不让雪人融化",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u03",
+          "start_char": 35,
+          "end_char": 48
+        },
+        {
+          "unit_id": "p004_u04",
+          "start_char": 0,
+          "end_char": 16
+        }
+      ],
+      "text": "或者抱进烧着暖炉的木屋里，小雪人马上就会热得化成一滩水啦！",
+      "location": "雪人旁",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "winter_day_v001"
+      },
+      "visual_direction": "皮皮忍俊不禁地轻轻摇头，露出明白后的释然笑容；雪人完整地留在清凉院中，暖炉只在远处屋窗暖光中暗示，不将雪人带进室内。",
+      "action": "皮皮忍俊不禁地轻轻摇头，露出明白后的释然笑容；雪人完整地留在清凉院中，暖炉只在远处屋窗暖光中暗示，不将雪人带进室内。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "LOC_HOUSE_01",
+        "PROP_SNOWMAN_01",
+        "CHAR_PIPI"
+      ],
+      "state_before": "真实雪人一直在户外，未盖毯、未搬进屋。",
+      "state_after": "皮皮明白热毯或暖屋会让雪人融化。",
+      "transition_from": 18,
+      "image_status": "planned",
+      "image_path": "images/shot_19.png",
+      "image": "images/shot_19.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_19.json",
+      "transition_to": 20
+    },
+    {
+      "id": 20,
+      "title": "雪人的家是冰凉院子",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u01",
+          "start_char": 0,
+          "end_char": 19
+        },
+        {
+          "unit_id": "p005_u02",
+          "start_char": 0,
+          "end_char": 21
+        }
+      ],
+      "text": "冰凉清爽的院子，才是小雪人最舒服的家；而温暖干燥的小木屋，则是小兔子最舒服的家。",
+      "location": "院中望向木屋",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "winter_day_v001"
+      },
+      "visual_direction": "皮皮站在屋院交界，温暖木屋窗户在后方，雪人安稳处于冰凉雪地；构图清楚体现两个各自舒适的地方。",
+      "action": "皮皮站在屋院交界，温暖木屋窗户在后方，雪人安稳处于冰凉雪地；构图清楚体现两个各自舒适的地方。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "LOC_HOUSE_01",
+        "PROP_SNOWMAN_01",
+        "CHAR_PIPI"
+      ],
+      "state_before": "雪人在户外，皮皮可以回到暖屋。",
+      "state_after": "确认雪人和小兔子各有舒适的家。",
+      "transition_from": 19,
+      "image_status": "planned",
+      "image_path": "images/shot_20.png",
+      "image": "images/shot_20.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_20.json",
+      "transition_to": 21
+    },
+    {
+      "id": 21,
+      "title": "把脚边松果摆得更端正",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u03",
+          "start_char": 0,
+          "end_char": 36
+        }
+      ],
+      "text": "于是，皮皮只是蹲下来，把小雪人脚边作为装饰的两枚小松果摆得更端正了一些，",
+      "location": "雪人脚边",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "winter_day_v001"
+      },
+      "visual_direction": "皮皮蹲下，轻轻把雪人脚边原有的两枚小松果摆整齐；动作温和克制，雪人仍直立，帽子和五官不变。",
+      "action": "皮皮蹲下，轻轻把雪人脚边原有的两枚小松果摆整齐；动作温和克制，雪人仍直立，帽子和五官不变。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "PROP_SNOWMAN_01",
+        "PROP_CAP_01",
+        "PROP_PINECONES_01",
+        "CHAR_PIPI"
+      ],
+      "state_before": "两枚松果在雪人脚边略微不齐。",
+      "state_after": "同样两枚松果摆得更端正。",
+      "transition_from": 20,
+      "image_status": "planned",
+      "image_path": "images/shot_21.png",
+      "image": "images/shot_21.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_21.json",
+      "transition_to": 22
+    },
+    {
+      "id": 22,
+      "title": "让大家留在最适合的地方",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u03",
+          "start_char": 36,
+          "end_char": 49
+        },
+        {
+          "unit_id": "p005_u04",
+          "start_char": 0,
+          "end_char": 24
+        }
+      ],
+      "text": "没有再去拿毛毯把它包起来。大家都待在最适合自己的地方，这就是最好的照顾了。",
+      "location": "门廊与院子中景",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "winter_day_v001"
+      },
+      "visual_direction": "皮皮没有拿毛毯，轻轻退回门廊；雪人仍独自留在院子里，松果在脚边摆好，窗户发出暖光。皮皮神情安定。",
+      "action": "皮皮没有拿毛毯，轻轻退回门廊；雪人仍独自留在院子里，松果在脚边摆好，窗户发出暖光。皮皮神情安定。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "LOC_HOUSE_01",
+        "PROP_SNOWMAN_01",
+        "PROP_CAP_01",
+        "CHAR_PIPI"
+      ],
+      "state_before": "皮皮未取毯子，雪人留在院中。",
+      "state_after": "雪人留院、皮皮回屋，关心以合适方式送达。",
+      "transition_from": 21,
+      "image_status": "planned",
+      "image_path": "images/shot_22.png",
+      "image": "images/shot_22.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_22.json",
+      "transition_to": 23
+    },
+    {
+      "id": 23,
+      "title": "退到门廊轻声道晚安",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u01",
+          "start_char": 0,
+          "end_char": 27
+        }
+      ],
+      "text": "皮皮退回门廊下，对着戴好帽子的雪人轻声说了句“晚安”。",
+      "location": "门廊台阶",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "winter_day_v001"
+      },
+      "visual_direction": "皮皮站在门廊台阶上，微笑着轻声向雪人挥一下爪子说晚安；雪人戴着已扶正的帽子。",
+      "action": "皮皮站在门廊台阶上，微笑着轻声向雪人挥一下爪子说晚安；雪人戴着已扶正的帽子。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "LOC_HOUSE_01",
+        "PROP_SNOWMAN_01",
+        "PROP_CAP_01",
+        "CHAR_PIPI"
+      ],
+      "state_before": "皮皮退回门廊，雪人留在院中。",
+      "state_after": "两者隔着雪地互道晚安。",
+      "transition_from": 22,
+      "image_status": "planned",
+      "image_path": "images/shot_23.png",
+      "image": "images/shot_23.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_23.json",
+      "transition_to": 24
+    },
+    {
+      "id": 24,
+      "title": "夜风吹过帽檐稳稳不动",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u02",
+          "start_char": 0,
+          "end_char": 33
+        }
+      ],
+      "text": "旧布帽稳稳地扣在雪人头上，夜风再吹过时，帽檐连一角也没有被翻起来。",
+      "location": "帽子与雪人面部近景",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {},
+      "visual_direction": "轻风吹过雪院，旧布帽稳稳扣在雪人头上，帽檐一角未被掀起；正面木纽扣仍朝向卧室暖灯，雪人五官固定。",
+      "action": "轻风吹过雪院，旧布帽稳稳扣在雪人头上，帽檐一角未被掀起；正面木纽扣仍朝向卧室暖灯，雪人五官固定。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "LOC_HOUSE_01",
+        "PROP_SNOWMAN_01",
+        "PROP_CAP_01"
+      ],
+      "state_before": "帽子已经扶正，风从院中掠过。",
+      "state_after": "帽子保持稳固，纽扣方向不变。",
+      "transition_from": 23,
+      "image_status": "planned",
+      "image_path": "images/shot_24.png",
+      "image": "images/shot_24.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_24.json",
+      "transition_to": 25
+    },
+    {
+      "id": 25,
+      "title": "回到卧室脱下棉鞋",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u03",
+          "start_char": 0,
+          "end_char": 22
+        }
+      ],
+      "text": "回到卧室，脱下棉鞋，皮皮钻进暖烘烘的被窝里。",
+      "location": "皮皮卧室门边",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "皮皮已经回到温暖卧室，在床边脱下蓝色棉鞋，准备钻进暖被窝；不再出现在院中。",
+      "action": "皮皮已经回到温暖卧室，在床边脱下蓝色棉鞋，准备钻进暖被窝；不再出现在院中。",
+      "continuity_refs": [
+        "LOC_HOUSE_01",
+        "CHAR_PIPI"
+      ],
+      "state_before": "皮皮从院中回到卧室，棉鞋穿在脚上。",
+      "state_after": "棉鞋脱下放在床边。",
+      "transition_from": 24,
+      "image_status": "planned",
+      "image_path": "images/shot_25.png",
+      "image": "images/shot_25.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_25.json",
+      "transition_to": 26
+    },
+    {
+      "id": 26,
+      "title": "在枕边摆好睡帽尖",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u04",
+          "start_char": 0,
+          "end_char": 33
+        }
+      ],
+      "text": "他也学着刚才给雪人理帽子的样子，把自己软软的睡帽尖轻轻摆到枕头边，",
+      "location": "卧室床边",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "皮皮已钻进被窝，轻轻把深蓝星星睡帽的帽尖摆在枕边；动作仿照刚才理雪人帽子的动作，眼神逐渐放松。",
+      "action": "皮皮已钻进被窝，轻轻把深蓝星星睡帽的帽尖摆在枕边；动作仿照刚才理雪人帽子的动作，眼神逐渐放松。",
+      "continuity_refs": [
+        "LOC_HOUSE_01",
+        "CHAR_PIPI"
+      ],
+      "state_before": "皮皮在被窝中，睡帽仍戴在头上。",
+      "state_after": "睡帽尖轻轻放到枕边。",
+      "transition_from": 25,
+      "image_status": "planned",
+      "image_path": "images/shot_26.png",
+      "image": "images/shot_26.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_26.json",
+      "transition_to": 27
+    },
+    {
+      "id": 27,
+      "title": "让长耳朵彻底放松",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u04",
+          "start_char": 33,
+          "end_char": 46
+        }
+      ],
+      "text": "让两只长耳朵彻底放松下来。",
+      "location": "枕头近景",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "皮皮将两只自然下垂的长耳朵松松放在枕头两侧，闭眼前表情安心；睡帽和星星、黄色帽球保持原样。",
+      "action": "皮皮将两只自然下垂的长耳朵松松放在枕头两侧，闭眼前表情安心；睡帽和星星、黄色帽球保持原样。",
+      "continuity_refs": [
+        "LOC_HOUSE_01",
+        "CHAR_PIPI"
+      ],
+      "state_before": "睡帽尖靠在枕头边。",
+      "state_after": "长耳朵自然放松，皮皮准备睡着。",
+      "transition_from": 26,
+      "image_status": "planned",
+      "image_path": "images/shot_27.png",
+      "image": "images/shot_27.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_27.json",
+      "transition_to": 28
+    },
+    {
+      "id": 28,
+      "title": "窗外雪人与屋内皮皮都安静下来",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u01",
+          "start_char": 0,
+          "end_char": 41
+        }
+      ],
+      "text": "窗外院子里的小雪人安安静静地站着没再忙活，屋里被窝中的小兔子，也慢慢地闭上了眼睛。",
+      "location": "屋外看向暖窗",
+      "time_of_day": "深夜",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "winter_day_v001"
+      },
+      "visual_direction": "同一雪人安静站在窗外雪院，旧帽稳固；透过暖窗可见屋内皮皮在被窝里慢慢闭上眼睛。单一连贯视角，无拼贴或分屏。",
+      "action": "同一雪人安静站在窗外雪院，旧帽稳固；透过暖窗可见屋内皮皮在被窝里慢慢闭上眼睛。单一连贯视角，无拼贴或分屏。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "LOC_HOUSE_01",
+        "PROP_SNOWMAN_01",
+        "PROP_CAP_01",
+        "CHAR_PIPI"
+      ],
+      "state_before": "窗外雪人仍站在院中；皮皮在屋内床上。",
+      "state_after": "室内外两处都安静下来，彼此处于各自位置。",
+      "transition_from": 27,
+      "image_status": "planned",
+      "image_path": "images/shot_28.png",
+      "image": "images/shot_28.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_28.json",
+      "transition_to": 29
+    },
+    {
+      "id": 29,
+      "title": "关心也可以轻轻送到",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u02",
+          "start_char": 0,
+          "end_char": 35
+        }
+      ],
+      "text": "小朋友，当我们关心一样东西或者一个人的时候，只要把温暖的心意轻轻送到，",
+      "location": "卧室床边",
+      "time_of_day": "深夜",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "皮皮已在被窝中，神情安稳而温柔，暖灯渐暗；画面表达关心后可以安心休息，不出现文字或教学符号。",
+      "action": "皮皮已在被窝中，神情安稳而温柔，暖灯渐暗；画面表达关心后可以安心休息，不出现文字或教学符号。",
+      "continuity_refs": [
+        "LOC_HOUSE_01",
+        "CHAR_PIPI"
+      ],
+      "state_before": "皮皮在自己的床上，雪人留在窗外。",
+      "state_after": "情绪由思考转为安心休息。",
+      "transition_from": 28,
+      "image_status": "planned",
+      "image_path": "images/shot_29.png",
+      "image": "images/shot_29.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_29.json",
+      "transition_to": 30
+    },
+    {
+      "id": 30,
+      "title": "让小被子陪你晚安",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u02",
+          "start_char": 35,
+          "end_char": 44
+        },
+        {
+          "unit_id": "p007_u03",
+          "start_char": 0,
+          "end_char": 14
+        }
+      ],
+      "text": "就可以安心休息了。让小被子暖暖地陪着你，晚安。",
+      "location": "卧室睡眠近景",
+      "time_of_day": "深夜",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {},
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "皮皮把被子轻轻拉到胸前，闭眼微笑，枕边睡帽尖和放松耳朵可见；画面留白宁静，柔和尾声。",
+      "action": "皮皮把被子轻轻拉到胸前，闭眼微笑，枕边睡帽尖和放松耳朵可见；画面留白宁静，柔和尾声。",
+      "continuity_refs": [
+        "LOC_HOUSE_01",
+        "CHAR_PIPI"
+      ],
+      "state_before": "皮皮在被窝中准备入睡。",
+      "state_after": "皮皮安睡，结束故事。",
+      "transition_from": 29,
+      "image_status": "planned",
+      "image_path": "images/shot_30.png",
+      "image": "images/shot_30.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_30.json"
+    }
+  ]
+}
