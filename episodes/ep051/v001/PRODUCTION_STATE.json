@@ -1,0 +1,49 @@
+{
+  "episode": "ep051",
+  "version": "v001",
+  "title": "种子睡在泥土里",
+  "script_version": "v5",
+  "status": "technical_passed_human_watch_pending",
+  "duration_s": 313.16,
+  "script_hanzi": 861,
+  "shots": 35,
+  "unique_images": 35,
+  "subtitle_cues": 150,
+  "subtitle_hanzi_coverage": 1.0,
+  "voice": {
+    "name": "zh-CN-XiaoxiaoNeural",
+    "rate": "-35%",
+    "pitch": "-2Hz",
+    "volume": "+0%",
+    "sample_rate": 48000,
+    "end_s": 304.470125,
+    "tail_s": 8.689875
+  },
+  "continuity_preflight": "passed_two_textual_passes",
+  "continuity_image_review": "passed_final_35_shot_contact_sheet_after_21_frame_corrections",
+  "technical_checks": "passed_full_decode_both_files",
+  "phone_subtitle_review": "passed_sample_20s_and_10_final_frames_at_360px",
+  "cover_phone_review": "passed",
+  "human_full_watch": "not_certified",
+  "user_acceptance": "pending",
+  "publication": "not_published",
+  "github_sync": "authorized_pending_push",
+  "source_json": "02_100集剧本/用户长稿v5/结构化JSON/ep051.json",
+  "script_snapshot_sha256": "911cee8bfa0f4bba7440448295355231cb17b4b1e13001aa87f8f2e797707120",
+  "delivery_directory": "Outputs/2026-12-01/ep051-v001",
+  "technical_report": "checks/technical-report.json",
+  "media": {
+    "ep051.mp4": {
+      "bytes": 69570058,
+      "full_decode": "passed",
+      "frames": 7829,
+      "duration_s": 313.16
+    },
+    "ep051_clean.mp4": {
+      "bytes": 66261565,
+      "full_decode": "passed",
+      "frames": 7829,
+      "duration_s": 313.16
+    }
+  }
+}

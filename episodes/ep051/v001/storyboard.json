@@ -1,0 +1,1924 @@
+{
+  "episode": "ep051",
+  "title": "种子睡在泥土里",
+  "cover_title": "皮皮耐心等发芽",
+  "cover_title_lines": [
+    "皮皮耐心",
+    "等发芽"
+  ],
+  "theme": "把照顾做好后安心等待",
+  "version": "v001",
+  "script_version": "v5",
+  "status": "audio_locked_ready_for_images",
+  "shots": [
+    {
+      "id": 0,
+      "title": "片头：种子已种好",
+      "paragraph_id": "p000",
+      "source_ranges": [
+        {
+          "unit_id": "p000_u01",
+          "start_char": 0,
+          "end_char": 37
+        }
+      ],
+      "text": "小朋友们，准备好听故事了吗？今天的故事叫《种子睡在泥土里》。种子已经种好，",
+      "location": "皮皮家门廊（片头预示种植主题）",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮在花盆旁安静看着刚种好的种子，眼神好奇又期待，耳朵自然放松。窗外柔和春色。片头独立插画，不复用后续镜头。",
+      "action": "皮皮在花盆旁安静看着刚种好的种子，眼神好奇又期待，耳朵自然放松。窗外柔和春色。片头独立插画，不复用后续镜头。",
+      "continuity_refs": [],
+      "state_before": "独立片头；以盆土与种子预示本集主题，不延续正文动作。",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_00）。",
+      "transition_from": null,
+      "image_status": "pending",
+      "image_path": "images/shot_00.png",
+      "image": "images/shot_00.png",
+      "motion": "fixed",
+      "speech_start_s": 1.0,
+      "speech_end_s": 12.3634365,
+      "actual_start_s": 0.0,
+      "actual_end_s": 12.6,
+      "visible_start_s": 0.0,
+      "visible_end_s": 13.08,
+      "visible_duration_s": 13.08,
+      "reference_manifest": "references/shot_00.json"
+    },
+    {
+      "id": 1,
+      "title": "片头：种子已种好（续2）",
+      "paragraph_id": "p000",
+      "source_ranges": [
+        {
+          "unit_id": "p000_u02",
+          "start_char": 0,
+          "end_char": 19
+        }
+      ],
+      "text": "接下来皮皮要怎样安心等待它慢慢长大呢？",
+      "location": "皮皮家门廊（片头预示种植主题）",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮在花盆旁安静看着刚种好的种子，眼神好奇又期待，耳朵自然放松。窗外柔和春色。片头独立插画，不复用后续镜头。",
+      "action": "皮皮在花盆旁安静看着刚种好的种子，眼神好奇又期待，耳朵自然放松。窗外柔和春色。片头独立插画，不复用后续镜头。",
+      "continuity_refs": [],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_00）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_01）。",
+      "transition_from": 0,
+      "image_status": "pending",
+      "image_path": "images/shot_01.png",
+      "image": "images/shot_01.png",
+      "motion": "fixed",
+      "speech_start_s": 12.818083333333334,
+      "speech_end_s": 18.719625,
+      "actual_start_s": 12.6,
+      "actual_end_s": 19.16,
+      "visible_start_s": 12.12,
+      "visible_end_s": 19.64,
+      "visible_duration_s": 7.52,
+      "reference_manifest": "references/shot_01.json"
+    },
+    {
+      "id": 2,
+      "title": "春天与自然课",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u01",
+          "start_char": 0,
+          "end_char": 31
+        }
+      ],
+      "text": "漫长的冬天终于过去，森林里的冰雪融化了，迎来了生机勃勃的春天。",
+      "location": "森林学堂自然课教室",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "goat_teacher",
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "goat_teacher": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/goat_teacher_identity_v001.png"
+          ]
+        },
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "山羊老师在自然课上给小朋友们分发圆滚滚的褐色向日葵种子；皮皮专注看手中的一粒，表情明亮好奇，暖色春日教室。",
+      "action": "山羊老师在自然课上给小朋友们分发圆滚滚的褐色向日葵种子；皮皮专注看手中的一粒，表情明亮好奇，暖色春日教室。",
+      "continuity_refs": [
+        "LOC_SCHOOL_01",
+        "SEED_SUNFLOWER_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_01）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_02）。",
+      "transition_from": 1,
+      "image_status": "pending",
+      "image_path": "images/shot_02.png",
+      "image": "images/shot_02.png",
+      "motion": "fixed",
+      "speech_start_s": 19.583791666666666,
+      "speech_end_s": 28.6085625,
+      "actual_start_s": 19.16,
+      "actual_end_s": 29.04,
+      "visible_start_s": 18.68,
+      "visible_end_s": 29.52,
+      "visible_duration_s": 10.84,
+      "reference_manifest": "references/shot_02.json"
+    },
+    {
+      "id": 3,
+      "title": "春天与自然课（续2）",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u02",
+          "start_char": 0,
+          "end_char": 13
+        }
+      ],
+      "text": "今天在森林学堂的自然课上，",
+      "location": "森林学堂自然课教室",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "goat_teacher",
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "goat_teacher": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/goat_teacher_identity_v001.png"
+          ]
+        },
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "山羊老师在自然课上给小朋友们分发圆滚滚的褐色向日葵种子；皮皮专注看手中的一粒，表情明亮好奇，暖色春日教室。",
+      "action": "山羊老师在自然课上给小朋友们分发圆滚滚的褐色向日葵种子；皮皮专注看手中的一粒，表情明亮好奇，暖色春日教室。",
+      "continuity_refs": [
+        "LOC_SCHOOL_01",
+        "SEED_SUNFLOWER_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_02）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_03）。",
+      "transition_from": 2,
+      "image_status": "pending",
+      "image_path": "images/shot_03.png",
+      "image": "images/shot_03.png",
+      "motion": "fixed",
+      "speech_start_s": 29.449291666666667,
+      "speech_end_s": 33.036083,
+      "actual_start_s": 29.04,
+      "actual_end_s": 33.28,
+      "visible_start_s": 28.56,
+      "visible_end_s": 33.76,
+      "visible_duration_s": 5.2,
+      "reference_manifest": "references/shot_03.json"
+    },
+    {
+      "id": 4,
+      "title": "春天与自然课（续2）（续3）",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u03",
+          "start_char": 0,
+          "end_char": 27
+        }
+      ],
+      "text": "山羊老师给每个小朋友发了一粒圆滚滚、褐色的向日葵种子，",
+      "location": "森林学堂自然课教室",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "goat_teacher",
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "goat_teacher": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/goat_teacher_identity_v001.png"
+          ]
+        },
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "山羊老师在自然课上给小朋友们分发圆滚滚的褐色向日葵种子；皮皮专注看手中的一粒，表情明亮好奇，暖色春日教室。",
+      "action": "山羊老师在自然课上给小朋友们分发圆滚滚的褐色向日葵种子；皮皮专注看手中的一粒，表情明亮好奇，暖色春日教室。",
+      "continuity_refs": [
+        "LOC_SCHOOL_01",
+        "SEED_SUNFLOWER_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_03）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_04）。",
+      "transition_from": 3,
+      "image_status": "pending",
+      "image_path": "images/shot_04.png",
+      "image": "images/shot_04.png",
+      "motion": "fixed",
+      "speech_start_s": 33.52760416666667,
+      "speech_end_s": 41.78627016666667,
+      "actual_start_s": 33.28,
+      "actual_end_s": 42.04,
+      "visible_start_s": 32.800000000000004,
+      "visible_end_s": 42.519999999999996,
+      "visible_duration_s": 9.72,
+      "reference_manifest": "references/shot_04.json"
+    },
+    {
+      "id": 5,
+      "title": "春天与自然课（续2）（续3）（续4）",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u04",
+          "start_char": 0,
+          "end_char": 20
+        }
+      ],
+      "text": "让大家带回家种在花盆里，观察春天的生长。",
+      "location": "森林学堂自然课教室",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "goat_teacher",
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "goat_teacher": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/goat_teacher_identity_v001.png"
+          ]
+        },
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "山羊老师在自然课上给小朋友们分发圆滚滚的褐色向日葵种子；皮皮专注看手中的一粒，表情明亮好奇，暖色春日教室。",
+      "action": "山羊老师在自然课上给小朋友们分发圆滚滚的褐色向日葵种子；皮皮专注看手中的一粒，表情明亮好奇，暖色春日教室。",
+      "continuity_refs": [
+        "LOC_SCHOOL_01",
+        "SEED_SUNFLOWER_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_04）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_05）。",
+      "transition_from": 4,
+      "image_status": "pending",
+      "image_path": "images/shot_05.png",
+      "image": "images/shot_05.png",
+      "motion": "fixed",
+      "speech_start_s": 42.27647916666667,
+      "speech_end_s": 48.19377083333333,
+      "actual_start_s": 42.04,
+      "actual_end_s": 48.6,
+      "visible_start_s": 41.56,
+      "visible_end_s": 49.08,
+      "visible_duration_s": 7.52,
+      "reference_manifest": "references/shot_05.json"
+    },
+    {
+      "id": 6,
+      "title": "带种子回家",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u01",
+          "start_char": 0,
+          "end_char": 22
+        }
+      ],
+      "text": "皮皮一路小心翼翼地把种子护在手心里带回了家。",
+      "location": "回家路上的春日森林小径",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮小心把一粒种子护在掌心，随后与小鼹鼠点点在森林边缘装取松软黑土、准备红陶小花盆。两只小动物亲切合作，动作自然。",
+      "action": "皮皮小心把一粒种子护在掌心，随后与小鼹鼠点点在森林边缘装取松软黑土、准备红陶小花盆。两只小动物亲切合作，动作自然。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "LOC_FOREST_EDGE_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_05）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_06）。",
+      "transition_from": 5,
+      "image_status": "pending",
+      "image_path": "images/shot_06.png",
+      "image": "images/shot_06.png",
+      "motion": "fixed",
+      "speech_start_s": 49.026875000000004,
+      "speech_end_s": 55.37466666666667,
+      "actual_start_s": 48.6,
+      "actual_end_s": 55.8,
+      "visible_start_s": 48.120000000000005,
+      "visible_end_s": 56.279999999999994,
+      "visible_duration_s": 8.16,
+      "reference_manifest": "references/shot_06.json"
+    },
+    {
+      "id": 7,
+      "title": "带种子回家（续2）",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u02",
+          "start_char": 0,
+          "end_char": 21
+        }
+      ],
+      "text": "他在门廊下找来一只透气性最好的红陶小花盆，",
+      "location": "皮皮家门廊",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "diandian"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        },
+        "diandian": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/diandian_identity_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮小心把一粒种子护在掌心，随后与小鼹鼠点点在森林边缘装取松软黑土、准备红陶小花盆。两只小动物亲切合作，动作自然。",
+      "action": "皮皮小心把一粒种子护在掌心，随后与小鼹鼠点点在森林边缘装取松软黑土、准备红陶小花盆。两只小动物亲切合作，动作自然。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "LOC_PORCH_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_06）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_07）。",
+      "transition_from": 6,
+      "image_status": "pending",
+      "image_path": "images/shot_07.png",
+      "image": "images/shot_07.png",
+      "motion": "fixed",
+      "speech_start_s": 56.1985625,
+      "speech_end_s": 61.998790666666665,
+      "actual_start_s": 55.8,
+      "actual_end_s": 62.24,
+      "visible_start_s": 55.32,
+      "visible_end_s": 62.72,
+      "visible_duration_s": 7.4,
+      "reference_manifest": "references/shot_07.json"
+    },
+    {
+      "id": 8,
+      "title": "带种子回家（续2）（续3）",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u03",
+          "start_char": 0,
+          "end_char": 30
+        }
+      ],
+      "text": "装进他和小鼹鼠点点一起去森林边缘挖来的、最松软肥沃的黑泥土。",
+      "location": "森林边缘取土处",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "diandian"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        },
+        "diandian": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/diandian_identity_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮小心把一粒种子护在掌心，随后与小鼹鼠点点在森林边缘装取松软黑土、准备红陶小花盆。两只小动物亲切合作，动作自然。",
+      "action": "皮皮小心把一粒种子护在掌心，随后与小鼹鼠点点在森林边缘装取松软黑土、准备红陶小花盆。两只小动物亲切合作，动作自然。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "LOC_FOREST_EDGE_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_07）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_08）。",
+      "transition_from": 7,
+      "image_status": "pending",
+      "image_path": "images/shot_08.png",
+      "image": "images/shot_08.png",
+      "motion": "fixed",
+      "speech_start_s": 62.49825,
+      "speech_end_s": 71.6328115,
+      "actual_start_s": 62.24,
+      "actual_end_s": 72.04,
+      "visible_start_s": 61.760000000000005,
+      "visible_end_s": 72.52000000000001,
+      "visible_duration_s": 10.76,
+      "reference_manifest": "references/shot_08.json"
+    },
+    {
+      "id": 9,
+      "title": "为种子准备小床",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u01",
+          "start_char": 0,
+          "end_char": 36
+        }
+      ],
+      "text": "皮皮用小木铲在花盆正中间，轻轻挖了一个浅浅的小土坑。那个小土坑不大不小，",
+      "location": "皮皮家门廊",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮在红陶盆中央用小木铲挖浅土坑，把同一粒褐色向日葵种子轻轻平放，再轻柔覆土；神情专注、手势小心。",
+      "action": "皮皮在红陶盆中央用小木铲挖浅土坑，把同一粒褐色向日葵种子轻轻平放，再轻柔覆土；神情专注、手势小心。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "TROWEL_WOOD_01",
+        "LOC_PORCH_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_08）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_09）。",
+      "transition_from": 8,
+      "image_status": "pending",
+      "image_path": "images/shot_09.png",
+      "image": "images/shot_09.png",
+      "motion": "fixed",
+      "speech_start_s": 72.41202083333333,
+      "speech_end_s": 83.95241633333333,
+      "actual_start_s": 72.04,
+      "actual_end_s": 84.2,
+      "visible_start_s": 71.56,
+      "visible_end_s": 84.68,
+      "visible_duration_s": 13.12,
+      "reference_manifest": "references/shot_09.json"
+    },
+    {
+      "id": 10,
+      "title": "为种子准备小床（续2）",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u02",
+          "start_char": 0,
+          "end_char": 32
+        }
+      ],
+      "text": "周围的泥土被拨得松松软软的，就像一个专门为种子宝宝定制的小被窝。",
+      "location": "皮皮家门廊",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮在红陶盆中央用小木铲挖浅土坑，把同一粒褐色向日葵种子轻轻平放，再轻柔覆土；神情专注、手势小心。",
+      "action": "皮皮在红陶盆中央用小木铲挖浅土坑，把同一粒褐色向日葵种子轻轻平放，再轻柔覆土；神情专注、手势小心。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "TROWEL_WOOD_01",
+        "LOC_PORCH_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_09）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_10）。",
+      "transition_from": 9,
+      "image_status": "pending",
+      "image_path": "images/shot_10.png",
+      "image": "images/shot_10.png",
+      "motion": "fixed",
+      "speech_start_s": 84.40975,
+      "speech_end_s": 93.53172916666666,
+      "actual_start_s": 84.2,
+      "actual_end_s": 93.96,
+      "visible_start_s": 83.72,
+      "visible_end_s": 94.44,
+      "visible_duration_s": 10.72,
+      "reference_manifest": "references/shot_10.json"
+    },
+    {
+      "id": 11,
+      "title": "为种子准备小床（续2）（续3）",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u03",
+          "start_char": 0,
+          "end_char": 22
+        }
+      ],
+      "text": "皮皮屏住呼吸，把向日葵种子平平地放进小坑里，",
+      "location": "皮皮家门廊",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮在红陶盆中央用小木铲挖浅土坑，把同一粒褐色向日葵种子轻轻平放，再轻柔覆土；神情专注、手势小心。",
+      "action": "皮皮在红陶盆中央用小木铲挖浅土坑，把同一粒褐色向日葵种子轻轻平放，再轻柔覆土；神情专注、手势小心。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "TROWEL_WOOD_01",
+        "LOC_PORCH_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_10）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_11）。",
+      "transition_from": 10,
+      "image_status": "pending",
+      "image_path": "images/shot_11.png",
+      "image": "images/shot_11.png",
+      "motion": "fixed",
+      "speech_start_s": 94.36216666666667,
+      "speech_end_s": 101.2406875,
+      "actual_start_s": 93.96,
+      "actual_end_s": 101.44,
+      "visible_start_s": 93.47999999999999,
+      "visible_end_s": 101.92,
+      "visible_duration_s": 8.44,
+      "reference_manifest": "references/shot_11.json"
+    },
+    {
+      "id": 12,
+      "title": "为种子准备小床（续2）（续3）（续4）",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u04",
+          "start_char": 0,
+          "end_char": 31
+        }
+      ],
+      "text": "然后再用小爪子把旁边的细土轻轻拢过来，像盖被子一样盖好；最后，",
+      "location": "皮皮家门廊",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮在红陶盆中央用小木铲挖浅土坑，把同一粒褐色向日葵种子轻轻平放，再轻柔覆土；神情专注、手势小心。",
+      "action": "皮皮在红陶盆中央用小木铲挖浅土坑，把同一粒褐色向日葵种子轻轻平放，再轻柔覆土；神情专注、手势小心。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "TROWEL_WOOD_01",
+        "LOC_PORCH_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_11）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_12）。",
+      "transition_from": 11,
+      "image_status": "pending",
+      "image_path": "images/shot_12.png",
+      "image": "images/shot_12.png",
+      "motion": "fixed",
+      "speech_start_s": 101.66647916666666,
+      "speech_end_s": 110.96872916666666,
+      "actual_start_s": 101.44,
+      "actual_end_s": 111.2,
+      "visible_start_s": 100.96,
+      "visible_end_s": 111.68,
+      "visible_duration_s": 10.72,
+      "reference_manifest": "references/shot_12.json"
+    },
+    {
+      "id": 13,
+      "title": "为种子准备小床（续2）（续3）（续4）（续5）",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u05",
+          "start_char": 0,
+          "end_char": 29
+        }
+      ],
+      "text": "他拿起细嘴小水壶，沿着花盆转了一圈，添了一点点清澈的溪水。",
+      "location": "皮皮家门廊",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮在红陶盆中央用小木铲挖浅土坑，把同一粒褐色向日葵种子轻轻平放，再轻柔覆土；神情专注、手势小心。",
+      "action": "皮皮在红陶盆中央用小木铲挖浅土坑，把同一粒褐色向日葵种子轻轻平放，再轻柔覆土；神情专注、手势小心。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "TROWEL_WOOD_01",
+        "WATERING_CAN_01",
+        "LOC_PORCH_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_12）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_13）。",
+      "transition_from": 12,
+      "image_status": "pending",
+      "image_path": "images/shot_13.png",
+      "image": "images/shot_13.png",
+      "motion": "fixed",
+      "speech_start_s": 111.4296875,
+      "speech_end_s": 119.9763955,
+      "actual_start_s": 111.2,
+      "actual_end_s": 120.36,
+      "visible_start_s": 110.72,
+      "visible_end_s": 120.84,
+      "visible_duration_s": 10.12,
+      "reference_manifest": "references/shot_13.json"
+    },
+    {
+      "id": 14,
+      "title": "慢慢浇水与等待",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u01",
+          "start_char": 0,
+          "end_char": 24
+        }
+      ],
+      "text": "晶莹的水珠慢慢地渗进黑泥土里，把土壤润得深深的，",
+      "location": "皮皮家门廊",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮用细嘴小水壶给红陶花盆少量浇水，黑土吸水后湿润而无积水。接着他托腮蹲在盆前耐心等待，表面仍平静没有绿芽。",
+      "action": "皮皮用细嘴小水壶给红陶花盆少量浇水，黑土吸水后湿润而无积水。接着他托腮蹲在盆前耐心等待，表面仍平静没有绿芽。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "WATERING_CAN_01",
+        "LOC_PORCH_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_13）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_14）。",
+      "transition_from": 13,
+      "image_status": "pending",
+      "image_path": "images/shot_14.png",
+      "image": "images/shot_14.png",
+      "motion": "fixed",
+      "speech_start_s": 120.76152083333334,
+      "speech_end_s": 127.979291,
+      "actual_start_s": 120.36,
+      "actual_end_s": 128.2,
+      "visible_start_s": 119.88,
+      "visible_end_s": 128.67999999999998,
+      "visible_duration_s": 8.8,
+      "reference_manifest": "references/shot_14.json"
+    },
+    {
+      "id": 15,
+      "title": "慢慢浇水与等待（续2）",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u02",
+          "start_char": 0,
+          "end_char": 31
+        }
+      ],
+      "text": "表面没有留下一点儿积水的小水坑。种好之后，皮皮双手托着腮帮子，",
+      "location": "皮皮家门廊",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮用细嘴小水壶给红陶花盆少量浇水，黑土吸水后湿润而无积水。接着他托腮蹲在盆前耐心等待，表面仍平静没有绿芽。",
+      "action": "皮皮用细嘴小水壶给红陶花盆少量浇水，黑土吸水后湿润而无积水。接着他托腮蹲在盆前耐心等待，表面仍平静没有绿芽。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "WATERING_CAN_01",
+        "LOC_PORCH_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_14）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_15）。",
+      "transition_from": 14,
+      "image_status": "pending",
+      "image_path": "images/shot_15.png",
+      "image": "images/shot_15.png",
+      "motion": "fixed",
+      "speech_start_s": 128.43729166666668,
+      "speech_end_s": 137.843083,
+      "actual_start_s": 128.2,
+      "actual_end_s": 138.08,
+      "visible_start_s": 127.71999999999998,
+      "visible_end_s": 138.56,
+      "visible_duration_s": 10.84,
+      "reference_manifest": "references/shot_15.json"
+    },
+    {
+      "id": 16,
+      "title": "慢慢浇水与等待（续2）（续3）",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u03",
+          "start_char": 0,
+          "end_char": 26
+        }
+      ],
+      "text": "蹲在花盆前等了一会儿。一分钟过去了，五分钟过去了……",
+      "location": "皮皮家门廊",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮用细嘴小水壶给红陶花盆少量浇水，黑土吸水后湿润而无积水。接着他托腮蹲在盆前耐心等待，表面仍平静没有绿芽。",
+      "action": "皮皮用细嘴小水壶给红陶花盆少量浇水，黑土吸水后湿润而无积水。接着他托腮蹲在盆前耐心等待，表面仍平静没有绿芽。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "WATERING_CAN_01",
+        "LOC_PORCH_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_15）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_16）。",
+      "transition_from": 15,
+      "image_status": "pending",
+      "image_path": "images/shot_16.png",
+      "image": "images/shot_16.png",
+      "motion": "fixed",
+      "speech_start_s": 138.318125,
+      "speech_end_s": 145.339958,
+      "actual_start_s": 138.08,
+      "actual_end_s": 145.8,
+      "visible_start_s": 137.60000000000002,
+      "visible_end_s": 146.28,
+      "visible_duration_s": 8.68,
+      "reference_manifest": "references/shot_16.json"
+    },
+    {
+      "id": 17,
+      "title": "慢慢浇水与等待（续2）（续3）（续4）",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u04",
+          "start_char": 0,
+          "end_char": 21
+        }
+      ],
+      "text": "红陶花盆的表面还是刚才那副平平静静的样子，",
+      "location": "皮皮家门廊",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮用细嘴小水壶给红陶花盆少量浇水，黑土吸水后湿润而无积水。接着他托腮蹲在盆前耐心等待，表面仍平静没有绿芽。",
+      "action": "皮皮用细嘴小水壶给红陶花盆少量浇水，黑土吸水后湿润而无积水。接着他托腮蹲在盆前耐心等待，表面仍平静没有绿芽。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "WATERING_CAN_01",
+        "LOC_PORCH_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_16）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_17）。",
+      "transition_from": 16,
+      "image_status": "pending",
+      "image_path": "images/shot_17.png",
+      "image": "images/shot_17.png",
+      "motion": "fixed",
+      "speech_start_s": 146.2838125,
+      "speech_end_s": 152.15433333333334,
+      "actual_start_s": 145.8,
+      "actual_end_s": 152.4,
+      "visible_start_s": 145.32000000000002,
+      "visible_end_s": 152.88,
+      "visible_duration_s": 7.56,
+      "reference_manifest": "references/shot_17.json"
+    },
+    {
+      "id": 18,
+      "title": "慢慢浇水与等待（续2）（续3）（续4）（续5）",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u05",
+          "start_char": 0,
+          "end_char": 17
+        }
+      ],
+      "text": "连一丁点儿绿色的影子都没有冒出来。",
+      "location": "皮皮家门廊",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮用细嘴小水壶给红陶花盆少量浇水，黑土吸水后湿润而无积水。接着他托腮蹲在盆前耐心等待，表面仍平静没有绿芽。",
+      "action": "皮皮用细嘴小水壶给红陶花盆少量浇水，黑土吸水后湿润而无积水。接着他托腮蹲在盆前耐心等待，表面仍平静没有绿芽。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "WATERING_CAN_01",
+        "LOC_PORCH_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_17）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_18）。",
+      "transition_from": 17,
+      "image_status": "pending",
+      "image_path": "images/shot_18.png",
+      "image": "images/shot_18.png",
+      "motion": "fixed",
+      "speech_start_s": 152.6346875,
+      "speech_end_s": 156.82410383333334,
+      "actual_start_s": 152.4,
+      "actual_end_s": 157.24,
+      "visible_start_s": 151.92000000000002,
+      "visible_end_s": 157.72,
+      "visible_duration_s": 5.8,
+      "reference_manifest": "references/shot_18.json"
+    },
+    {
+      "id": 19,
+      "title": "收回小爪子",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u01",
+          "start_char": 0,
+          "end_char": 37
+        }
+      ],
+      "text": "皮皮心里有点儿痒痒的，他伸出一根小手指，差点儿想把刚盖好的泥土拨开一条缝，",
+      "location": "皮皮家门廊",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮的指尖停在湿润黑土上方，差点掀土又克制地把爪子收回；他想起山羊老师的话，表情从急切转为理解与安心。种子仍被完整覆盖。",
+      "action": "皮皮的指尖停在湿润黑土上方，差点掀土又克制地把爪子收回；他想起山羊老师的话，表情从急切转为理解与安心。种子仍被完整覆盖。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "LOC_PORCH_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_18）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_19）。",
+      "transition_from": 18,
+      "image_status": "pending",
+      "image_path": "images/shot_19.png",
+      "image": "images/shot_19.png",
+      "motion": "fixed",
+      "speech_start_s": 157.6400416666667,
+      "speech_end_s": 167.8911656666667,
+      "actual_start_s": 157.24,
+      "actual_end_s": 168.12,
+      "visible_start_s": 156.76000000000002,
+      "visible_end_s": 168.6,
+      "visible_duration_s": 11.84,
+      "reference_manifest": "references/shot_19.json"
+    },
+    {
+      "id": 20,
+      "title": "收回小爪子（续2）",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u02",
+          "start_char": 0,
+          "end_char": 30
+        }
+      ],
+      "text": "看看里面的种子到底有没有开始发芽。可就在指尖快要碰到泥土时，",
+      "location": "皮皮家门廊",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮的指尖停在湿润黑土上方，差点掀土又克制地把爪子收回；他想起山羊老师的话，表情从急切转为理解与安心。种子仍被完整覆盖。",
+      "action": "皮皮的指尖停在湿润黑土上方，差点掀土又克制地把爪子收回；他想起山羊老师的话，表情从急切转为理解与安心。种子仍被完整覆盖。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "LOC_PORCH_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_19）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_20）。",
+      "transition_from": 19,
+      "image_status": "pending",
+      "image_path": "images/shot_20.png",
+      "image": "images/shot_20.png",
+      "motion": "fixed",
+      "speech_start_s": 168.3836666666667,
+      "speech_end_s": 177.76431216666668,
+      "actual_start_s": 168.12,
+      "actual_end_s": 178.0,
+      "visible_start_s": 167.64000000000001,
+      "visible_end_s": 178.48,
+      "visible_duration_s": 10.84,
+      "reference_manifest": "references/shot_20.json"
+    },
+    {
+      "id": 21,
+      "title": "收回小爪子（续2）（续3）",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u03",
+          "start_char": 0,
+          "end_char": 32
+        }
+      ],
+      "text": "皮皮把小爪子收了回来。他想起山羊老师说过的话：“种子在发芽之前，",
+      "location": "皮皮家门廊",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮的指尖停在湿润黑土上方，差点掀土又克制地把爪子收回；他想起山羊老师的话，表情从急切转为理解与安心。种子仍被完整覆盖。",
+      "action": "皮皮的指尖停在湿润黑土上方，差点掀土又克制地把爪子收回；他想起山羊老师的话，表情从急切转为理解与安心。种子仍被完整覆盖。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "LOC_PORCH_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_20）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_21）。",
+      "transition_from": 20,
+      "image_status": "pending",
+      "image_path": "images/shot_21.png",
+      "image": "images/shot_21.png",
+      "motion": "fixed",
+      "speech_start_s": 178.2154166666667,
+      "speech_end_s": 187.75781183333336,
+      "actual_start_s": 178.0,
+      "actual_end_s": 188.0,
+      "visible_start_s": 177.52,
+      "visible_end_s": 188.48,
+      "visible_duration_s": 10.96,
+      "reference_manifest": "references/shot_21.json"
+    },
+    {
+      "id": 22,
+      "title": "收回小爪子（续2）（续3）（续4）",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u04",
+          "start_char": 0,
+          "end_char": 37
+        }
+      ],
+      "text": "需要先在黑暗温暖的泥土里，安安静静地睡上好几个饱觉呢。如果总去掀它的被子，",
+      "location": "皮皮家门廊",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮的指尖停在湿润黑土上方，差点掀土又克制地把爪子收回；他想起山羊老师的话，表情从急切转为理解与安心。种子仍被完整覆盖。",
+      "action": "皮皮的指尖停在湿润黑土上方，差点掀土又克制地把爪子收回；他想起山羊老师的话，表情从急切转为理解与安心。种子仍被完整覆盖。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "LOC_PORCH_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_21）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_22）。",
+      "transition_from": 21,
+      "image_status": "pending",
+      "image_path": "images/shot_22.png",
+      "image": "images/shot_22.png",
+      "motion": "fixed",
+      "speech_start_s": 188.23575000000002,
+      "speech_end_s": 199.47283233333337,
+      "actual_start_s": 188.0,
+      "actual_end_s": 199.72,
+      "visible_start_s": 187.52,
+      "visible_end_s": 200.2,
+      "visible_duration_s": 12.68,
+      "reference_manifest": "references/shot_22.json"
+    },
+    {
+      "id": 23,
+      "title": "收回小爪子（续2）（续3）（续4）（续5）",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u05",
+          "start_char": 0,
+          "end_char": 12
+        }
+      ],
+      "text": "它就睡不好、长不高啦。”",
+      "location": "皮皮家门廊",
+      "time_of_day": "春日白天",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮的指尖停在湿润黑土上方，差点掀土又克制地把爪子收回；他想起山羊老师的话，表情从急切转为理解与安心。种子仍被完整覆盖。",
+      "action": "皮皮的指尖停在湿润黑土上方，差点掀土又克制地把爪子收回；他想起山羊老师的话，表情从急切转为理解与安心。种子仍被完整覆盖。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "LOC_PORCH_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_22）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_23）。",
+      "transition_from": 22,
+      "image_status": "pending",
+      "image_path": "images/shot_23.png",
+      "image": "images/shot_23.png",
+      "motion": "fixed",
+      "speech_start_s": 199.93881250000004,
+      "speech_end_s": 202.91424933333337,
+      "actual_start_s": 199.72,
+      "actual_end_s": 203.24,
+      "visible_start_s": 199.24,
+      "visible_end_s": 203.72,
+      "visible_duration_s": 4.48,
+      "reference_manifest": "references/shot_23.json"
+    },
+    {
+      "id": 24,
+      "title": "做好照顾的事",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u01",
+          "start_char": 0,
+          "end_char": 32
+        }
+      ],
+      "text": "是呀，泥土已经松好了，水也已经浇透了，种子已经被照顾得妥妥当当，",
+      "location": "皮皮卧室与向阳窗台",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮确认盆土松软湿润，把种子照顾好；他在硬卡纸上画种子和绿叶，贴在红陶盆侧面，再双手稳稳把花盆搬到卧室向阳窗台。",
+      "action": "皮皮确认盆土松软湿润，把种子照顾好；他在硬卡纸上画种子和绿叶，贴在红陶盆侧面，再双手稳稳把花盆搬到卧室向阳窗台。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "CARD_SEED_LEAF_01",
+        "LOC_BEDROOM_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_23）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_24）。",
+      "transition_from": 23,
+      "image_status": "pending",
+      "image_path": "images/shot_24.png",
+      "image": "images/shot_24.png",
+      "motion": "fixed",
+      "speech_start_s": 203.5844791666667,
+      "speech_end_s": 212.78939550000004,
+      "actual_start_s": 203.24,
+      "actual_end_s": 213.04,
+      "visible_start_s": 202.76000000000002,
+      "visible_end_s": 213.51999999999998,
+      "visible_duration_s": 10.76,
+      "reference_manifest": "references/shot_24.json"
+    },
+    {
+      "id": 25,
+      "title": "做好照顾的事（续2）",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u02",
+          "start_char": 0,
+          "end_char": 22
+        }
+      ],
+      "text": "根本不用再挖出来确认了。皮皮找来一张硬卡纸，",
+      "location": "皮皮卧室与向阳窗台",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮确认盆土松软湿润，把种子照顾好；他在硬卡纸上画种子和绿叶，贴在红陶盆侧面，再双手稳稳把花盆搬到卧室向阳窗台。",
+      "action": "皮皮确认盆土松软湿润，把种子照顾好；他在硬卡纸上画种子和绿叶，贴在红陶盆侧面，再双手稳稳把花盆搬到卧室向阳窗台。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "CARD_SEED_LEAF_01",
+        "LOC_BEDROOM_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_24）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_25）。",
+      "transition_from": 24,
+      "image_status": "pending",
+      "image_path": "images/shot_25.png",
+      "image": "images/shot_25.png",
+      "motion": "fixed",
+      "speech_start_s": 213.27006250000005,
+      "speech_end_s": 219.84941600000005,
+      "actual_start_s": 213.04,
+      "actual_end_s": 220.04,
+      "visible_start_s": 212.56,
+      "visible_end_s": 220.51999999999998,
+      "visible_duration_s": 7.96,
+      "reference_manifest": "references/shot_25.json"
+    },
+    {
+      "id": 26,
+      "title": "做好照顾的事（续2）（续3）",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u03",
+          "start_char": 0,
+          "end_char": 25
+        }
+      ],
+      "text": "在上面画了一颗小小的种子和一片绿叶，贴在花盆侧面，",
+      "location": "皮皮卧室与向阳窗台",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮确认盆土松软湿润，把种子照顾好；他在硬卡纸上画种子和绿叶，贴在红陶盆侧面，再双手稳稳把花盆搬到卧室向阳窗台。",
+      "action": "皮皮确认盆土松软湿润，把种子照顾好；他在硬卡纸上画种子和绿叶，贴在红陶盆侧面，再双手稳稳把花盆搬到卧室向阳窗台。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "CARD_SEED_LEAF_01",
+        "LOC_BEDROOM_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_25）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_26）。",
+      "transition_from": 25,
+      "image_status": "pending",
+      "image_path": "images/shot_26.png",
+      "image": "images/shot_26.png",
+      "motion": "fixed",
+      "speech_start_s": 220.26177083333337,
+      "speech_end_s": 227.9771871666667,
+      "actual_start_s": 220.04,
+      "actual_end_s": 228.24,
+      "visible_start_s": 219.56,
+      "visible_end_s": 228.72,
+      "visible_duration_s": 9.16,
+      "reference_manifest": "references/shot_26.json"
+    },
+    {
+      "id": 27,
+      "title": "做好照顾的事（续2）（续3）（续4）",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u04",
+          "start_char": 0,
+          "end_char": 34
+        }
+      ],
+      "text": "用来记住今天这个美好的开始；然后把花盆稳稳地搬到了卧室向阳的窗台上。",
+      "location": "皮皮卧室与向阳窗台",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮确认盆土松软湿润，把种子照顾好；他在硬卡纸上画种子和绿叶，贴在红陶盆侧面，再双手稳稳把花盆搬到卧室向阳窗台。",
+      "action": "皮皮确认盆土松软湿润，把种子照顾好；他在硬卡纸上画种子和绿叶，贴在红陶盆侧面，再双手稳稳把花盆搬到卧室向阳窗台。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "CARD_SEED_LEAF_01",
+        "LOC_BEDROOM_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_26）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_27）。",
+      "transition_from": 26,
+      "image_status": "pending",
+      "image_path": "images/shot_27.png",
+      "image": "images/shot_27.png",
+      "motion": "fixed",
+      "speech_start_s": 228.46737500000003,
+      "speech_end_s": 237.9700201666667,
+      "actual_start_s": 228.24,
+      "actual_end_s": 238.36,
+      "visible_start_s": 227.76000000000002,
+      "visible_end_s": 238.84,
+      "visible_duration_s": 11.08,
+      "reference_manifest": "references/shot_27.json"
+    },
+    {
+      "id": 28,
+      "title": "小兔和种子各自休息",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u01",
+          "start_char": 0,
+          "end_char": 34
+        }
+      ],
+      "text": "窗外的天色慢慢变暗，花盆里的种子没有急着在今晚就长高，屋里的小兔子，",
+      "location": "皮皮卧室与向阳窗台",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "窗外渐暗，红陶盆安静放在向阳窗台。皮皮回到床上拉好暖黄色毛毯，种子有黑土作被窝、皮皮有黄毯作被窝，安宁温暖。",
+      "action": "窗外渐暗，红陶盆安静放在向阳窗台。皮皮回到床上拉好暖黄色毛毯，种子有黑土作被窝、皮皮有黄毯作被窝，安宁温暖。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "CARD_SEED_LEAF_01",
+        "BLANKET_YELLOW_01",
+        "LOC_BEDROOM_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_27）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_28）。",
+      "transition_from": 27,
+      "image_status": "pending",
+      "image_path": "images/shot_28.png",
+      "image": "images/shot_28.png",
+      "motion": "fixed",
+      "speech_start_s": 238.78445833333336,
+      "speech_end_s": 248.9450611666667,
+      "actual_start_s": 238.36,
+      "actual_end_s": 249.2,
+      "visible_start_s": 237.88000000000002,
+      "visible_end_s": 249.67999999999998,
+      "visible_duration_s": 11.8,
+      "reference_manifest": "references/shot_28.json"
+    },
+    {
+      "id": 29,
+      "title": "小兔和种子各自休息（续2）",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u02",
+          "start_char": 0,
+          "end_char": 33
+        }
+      ],
+      "text": "也不用焦急地守在窗边干等了。皮皮回到床上，拉好暖黄色的毛毯。你看，",
+      "location": "皮皮卧室与向阳窗台",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "窗外渐暗，红陶盆安静放在向阳窗台。皮皮回到床上拉好暖黄色毛毯，种子有黑土作被窝、皮皮有黄毯作被窝，安宁温暖。",
+      "action": "窗外渐暗，红陶盆安静放在向阳窗台。皮皮回到床上拉好暖黄色毛毯，种子有黑土作被窝、皮皮有黄毯作被窝，安宁温暖。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "CARD_SEED_LEAF_01",
+        "BLANKET_YELLOW_01",
+        "LOC_BEDROOM_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_28）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_29）。",
+      "transition_from": 28,
+      "image_status": "pending",
+      "image_path": "images/shot_29.png",
+      "image": "images/shot_29.png",
+      "motion": "fixed",
+      "speech_start_s": 249.42387500000004,
+      "speech_end_s": 260.59116600000004,
+      "actual_start_s": 249.2,
+      "actual_end_s": 260.8,
+      "visible_start_s": 248.72,
+      "visible_end_s": 261.28000000000003,
+      "visible_duration_s": 12.56,
+      "reference_manifest": "references/shot_29.json"
+    },
+    {
+      "id": 30,
+      "title": "小兔和种子各自休息（续2）（续3）",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u03",
+          "start_char": 0,
+          "end_char": 34
+        }
+      ],
+      "text": "向日葵种子有松软湿润的黑泥土当被窝，而皮皮有蓬松温暖的黄毛毯当被窝。",
+      "location": "皮皮卧室与向阳窗台",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "窗外渐暗，红陶盆安静放在向阳窗台。皮皮回到床上拉好暖黄色毛毯，种子有黑土作被窝、皮皮有黄毯作被窝，安宁温暖。",
+      "action": "窗外渐暗，红陶盆安静放在向阳窗台。皮皮回到床上拉好暖黄色毛毯，种子有黑土作被窝、皮皮有黄毯作被窝，安宁温暖。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "CARD_SEED_LEAF_01",
+        "BLANKET_YELLOW_01",
+        "LOC_BEDROOM_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_29）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_30）。",
+      "transition_from": 29,
+      "image_status": "pending",
+      "image_path": "images/shot_30.png",
+      "image": "images/shot_30.png",
+      "motion": "fixed",
+      "speech_start_s": 261.0302916666667,
+      "speech_end_s": 271.3108955,
+      "actual_start_s": 260.8,
+      "actual_end_s": 271.72,
+      "visible_start_s": 260.32,
+      "visible_end_s": 272.20000000000005,
+      "visible_duration_s": 11.88,
+      "reference_manifest": "references/shot_30.json"
+    },
+    {
+      "id": 31,
+      "title": "晚安，放心生长",
+      "paragraph_id": "p008",
+      "source_ranges": [
+        {
+          "unit_id": "p008_u01",
+          "start_char": 0,
+          "end_char": 37
+        }
+      ],
+      "text": "长耳朵放松下来，眼睛轻轻闭好。今晚，种子和小兔子都可以在各自最安全的地方，",
+      "location": "皮皮卧室与向阳窗台",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮在黄毛毯下放松长耳、轻轻闭眼；窗台红陶花盆安稳在黑暗温暖中。月色与室内暖光平和，表达放心等待、好好睡觉。",
+      "action": "皮皮在黄毛毯下放松长耳、轻轻闭眼；窗台红陶花盆安稳在黑暗温暖中。月色与室内暖光平和，表达放心等待、好好睡觉。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "CARD_SEED_LEAF_01",
+        "BLANKET_YELLOW_01",
+        "LOC_BEDROOM_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_30）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_31）。",
+      "transition_from": 30,
+      "image_status": "pending",
+      "image_path": "images/shot_31.png",
+      "image": "images/shot_31.png",
+      "motion": "fixed",
+      "speech_start_s": 272.1349166666667,
+      "speech_end_s": 283.99495700000006,
+      "actual_start_s": 271.72,
+      "actual_end_s": 284.2,
+      "visible_start_s": 271.24,
+      "visible_end_s": 284.68,
+      "visible_duration_s": 13.44,
+      "reference_manifest": "references/shot_31.json"
+    },
+    {
+      "id": 32,
+      "title": "晚安，放心生长（续2）",
+      "paragraph_id": "p008",
+      "source_ranges": [
+        {
+          "unit_id": "p008_u02",
+          "start_char": 0,
+          "end_char": 37
+        }
+      ],
+      "text": "美美地睡上一觉。小朋友，今天你已经认真做好的事情，就放心地让它慢慢生长吧。",
+      "location": "皮皮卧室与向阳窗台",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮在黄毛毯下放松长耳、轻轻闭眼；窗台红陶花盆安稳在黑暗温暖中。月色与室内暖光平和，表达放心等待、好好睡觉。",
+      "action": "皮皮在黄毛毯下放松长耳、轻轻闭眼；窗台红陶花盆安稳在黑暗温暖中。月色与室内暖光平和，表达放心等待、好好睡觉。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "CARD_SEED_LEAF_01",
+        "BLANKET_YELLOW_01",
+        "LOC_BEDROOM_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_31）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_32）。",
+      "transition_from": 31,
+      "image_status": "pending",
+      "image_path": "images/shot_32.png",
+      "image": "images/shot_32.png",
+      "motion": "fixed",
+      "speech_start_s": 284.4422916666667,
+      "speech_end_s": 295.8119375,
+      "actual_start_s": 284.2,
+      "actual_end_s": 296.2,
+      "visible_start_s": 283.71999999999997,
+      "visible_end_s": 296.68,
+      "visible_duration_s": 12.96,
+      "reference_manifest": "references/shot_32.json"
+    },
+    {
+      "id": 33,
+      "title": "晚安，安心照顾自己",
+      "paragraph_id": "p008",
+      "source_ranges": [
+        {
+          "unit_id": "p008_u03",
+          "start_char": 0,
+          "end_char": 11
+        }
+      ],
+      "text": "现在，不需要再操心啦，",
+      "location": "皮皮卧室与向阳窗台",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "皮皮在黄毛毯下放松长耳、轻轻闭眼；窗台红陶花盆安稳在黑暗温暖中。月色与室内暖光平和，表达放心等待、好好睡觉。",
+      "action": "皮皮在黄毛毯下放松长耳、轻轻闭眼；窗台红陶花盆安稳在黑暗温暖中。月色与室内暖光平和，表达放心等待、好好睡觉。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "CARD_SEED_LEAF_01",
+        "BLANKET_YELLOW_01",
+        "LOC_BEDROOM_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_32）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_33）。",
+      "transition_from": 32,
+      "image_status": "pending",
+      "image_path": "images/shot_33.png",
+      "image": "images/shot_33.png",
+      "motion": "fixed",
+      "speech_start_s": 296.626375,
+      "speech_end_s": 299.74045766666666,
+      "actual_start_s": 296.2,
+      "actual_end_s": 299.96,
+      "visible_start_s": 295.71999999999997,
+      "visible_end_s": 300.44,
+      "visible_duration_s": 4.72,
+      "reference_manifest": "references/shot_33.json"
+    },
+    {
+      "id": 34,
+      "title": "最后：皮皮安心入睡",
+      "paragraph_id": "p008",
+      "source_ranges": [
+        {
+          "unit_id": "p008_u04",
+          "start_char": 0,
+          "end_char": 14
+        }
+      ],
+      "text": "先照顾好你自己的睡眠，晚安。",
+      "location": "皮皮卧室与向阳窗台",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": {
+          "identity_version": "v001",
+          "paths": [
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+            "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+          ]
+        }
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "安静的最后画面：闭眼的皮皮安稳躺在黄毛毯下，窗台同一个红陶盆和手绘种子卡留在夜色中；温暖安全。",
+      "action": "安静的最后画面：闭眼的皮皮安稳躺在黄毛毯下，窗台同一个红陶盆和手绘种子卡留在夜色中；温暖安全。",
+      "continuity_refs": [
+        "SEED_SUNFLOWER_01",
+        "POT_TERRACOTTA_01",
+        "SOIL_BLACK_01",
+        "CARD_SEED_LEAF_01",
+        "BLANKET_YELLOW_01",
+        "LOC_BEDROOM_01"
+      ],
+      "state_before": "承接前镜状态；地点及固定物件状态见 continuity.json（shot_33）",
+      "state_after": "按本镜旁白更新状态；固定物件ID、位置及后镜承接详见 continuity.json（shot_34）。",
+      "transition_from": 33,
+      "image_status": "pending",
+      "image_path": "images/shot_34.png",
+      "image": "images/shot_34.png",
+      "motion": "fixed",
+      "speech_start_s": 300.2142083333333,
+      "speech_end_s": 304.28458266666667,
+      "actual_start_s": 299.96,
+      "actual_end_s": 313.16,
+      "visible_start_s": 299.47999999999996,
+      "visible_end_s": 313.16,
+      "visible_duration_s": 13.68,
+      "reference_manifest": "references/shot_34.json"
+    }
+  ],
+  "total_duration_s": 313.16,
+  "actual_audio_measured": true,
+  "max_visible_duration_s": 13.68,
+  "shot_count": 35
+}
