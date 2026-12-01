@@ -1,0 +1,32 @@
+{
+  "episode": "ep054",
+  "title": "小芽换了个位置",
+  "review_status": "textual_continuity_passed_before_illustration",
+  "location": {
+    "asset_id": "LOC_BEDROOM_01",
+    "anchor": "同一间暖色木质卧室；宽木窗在画面右侧，长窗台横向延伸，床和小桌在左侧，木架在左上。室外为春季绿树。",
+    "time_changes": "傍晚暖日光逐渐转为同一房间的安静夜景；家具和窗台布局不变。"
+  },
+  "assets": {
+    "CHAR_PIPI_01": {"appearance": "官方身份参考中的圆脸灰兔、粉鼻、自然下垂长耳；本集日常装为米色上衣、灰蓝短背带裤、蓝鞋；夜间换浅色睡衣并戴深蓝星星睡帽。", "reference": "references/pipi_identity_v001.png; references/pipi_wardrobe_v001.png; references/pipi_sleep_wardrobe.png"},
+    "PROP_POT_01": {"appearance": "同一只小型红陶花盆，单一圆唇边、无托盘；不变形、不更换颜色。", "initial_state": "窗台最左角，靠近花窗帘帘角。", "final_state": "经皮皮双爪托底平移后，稳放在窗台偏右的中间空位，四个底角着实。", "reference": "references/bedroom_wind_curtain_ref.png; references/bedroom_moved_pot_ref.png"},
+    "PLANT_SUNFLOWER_01": {"appearance": "同一株矮小向日葵苗，一根短而细的绿茎，四片嫩绿真叶；没有花朵，不突然长高或增叶。", "stage": "故事开始时已长出四片真叶，接触窗帘后叶尖和嫩茎轻晃；搬到新位置后茎稳定，最上方叶片朝夕阳舒展。", "reference": "references/bedroom_wind_curtain_ref.png; references/bedroom_moved_pot_ref.png"},
+    "PROP_CURTAIN_01": {"appearance": "只在窗户左侧悬挂一幅浅绿色棉布花窗帘，图案为细小黄色叶片与花点；帘角柔软下垂，春风时向室内鼓起。", "state_change": "开始时帘角可扫到最左角花盆上方那片嫩叶；盆移到中右后保持窗帘原位，但帘角不再碰到任何叶片。", "reference": "references/bedroom_wind_curtain_ref.png"},
+    "PROP_WATERING_CAN_01": {"appearance": "小号浅黄色陶制浇水壶，短圆壶嘴和小把手。", "state_change": "开始在窗台右侧较拥挤的位置；皮皮先向右侧稍挪开，花盆安放后再放在花盆旁边、叶片之外。", "reference": "references/bedroom_wind_curtain_ref.png"},
+    "PROP_ALBUM_01": {"appearance": "一本合上的绿色封面画册，不出现可读文字。", "state_change": "前后都留在窗台左侧，不拿起或挪到床上。", "reference": "references/bedroom_wind_curtain_ref.png"},
+    "PROP_PUZZLE_01": {"appearance": "几块浅色儿童拼图块和一块小木拼图底板，不含可读字。", "state_change": "傍晚最初在卧室小书桌；听到声音后皮皮放下拼图并离桌走到窗台，拼图留在桌上。", "reference": "references/bedroom_day_ref.png"},
+    "PROP_CLOTH_01": {"appearance": "一小块干净的浅米色棉布抹布。", "state_change": "只在擦去花盆底部窗台上的小水渍时由皮皮持有；擦完放回桌边，不碰叶片。"},
+    "PROP_PILLOW_01": {"appearance": "床上同一只大而柔软的米白枕头。", "state_change": "夜间皮皮躺下后向肩侧轻轻挪松一寸，枕头仍在床头；不可改变床的位置。", "reference": "references/bedroom_night_moved_ref.png"},
+    "PROP_BLANKET_01": {"appearance": "暖黄色柔软毛毯，盖在皮皮身上。", "state_change": "夜间盖好后保持。", "reference": "references/pipi_sleep_wardrobe.png"},
+    "PROP_CARROT_PLUSH_01": {"appearance": "同一只橙色胡萝卜形玩偶，绿叶顶部，无文字。", "state_change": "夜间由皮皮抱在怀中。", "reference": "episodes/ep052/v001/references/bedroom_night_ref.png"}
+  },
+  "spatial_and_causal_review": [
+    "开场为三张独立邀请插画，不重复正文具体动作构图。",
+    "正文开头先确立春季、四片真叶和室内风；皮皮从小桌听到声音、放下拼图后才走至窗台。",
+    "前段盆固定在窗台最左端，帘角随风扫到最上方叶片，导致叶尖/嫩茎不稳；不出现断叶或受伤。",
+    "皮皮先观察全窗台，发现中右空位，再稍挪水壶，双爪托住盆底，整盆平移到新位置；不拔苗、不旋转、不把盆搬出房间。",
+    "擦拭的是盆底水渍，不擦叶子；四个盆底角稳定后再放水壶。",
+    "风和窗帘仍继续活动，只有花盆位置改变，安全距离使帘角够不到叶片。",
+    "夜间只移动枕头一寸；床、房间和植物都留在原位；皮皮换睡衣戴睡帽、盖暖黄毛毯并抱胡萝卜玩偶。"
+  ]
+}
