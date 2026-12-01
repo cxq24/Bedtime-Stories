@@ -1,0 +1,571 @@
+{
+  "episode": "ep052",
+  "version": "v001",
+  "status": "text_review_passed_image_review_pending",
+  "source_script": "02_100集剧本/用户长稿v5/结构化JSON/ep052.json",
+  "locations": {
+    "LOC_WINDOW_01": {
+      "definition": "皮皮木质卧室；窗台和大窗在右侧，床在左侧，窗外常绿树；日光到夜色变化，但家具与窗台布局固定。",
+      "day_reference": "references/bedroom_day_ref.png",
+      "night_reference": "references/bedroom_night_ref.png"
+    }
+  },
+  "assets": {
+    "PROP_POT_01": {
+      "appearance": "同一只略收口的红陶花盆，单圈宽口沿，内装深色土；全片固定在窗台右侧。",
+      "reference": "references/pot_empty_ref.png",
+      "states": [
+        "p001平整土面，无芽",
+        "p002中央出现细裂隙",
+        "p002中心长出一根嫩芽与一对浅绿子叶",
+        "p003-p007保留同一株两片子叶，未出现成熟叶或开花"
+      ]
+    },
+    "PROP_SPROUT_01": {
+      "appearance": "唯一一株向日葵幼苗，浅绿细茎、恰好两片小椭圆子叶；边缘微卷，不长出第三片叶。",
+      "reference": "references/pot_seedling_ref.png",
+      "first_shot": 8,
+      "states": [
+        "从土中裂隙探出",
+        "受鼻息轻颤后恢复",
+        "工具轻拨土块时不受损",
+        "夜晚保持相同两片子叶"
+      ]
+    },
+    "PROP_CLOD_01": {
+      "appearance": "一粒干燥、硬实的小土块，大小略小于叶片，颜色棕黑。",
+      "first_shot": 14,
+      "states": [
+        "靠在嫩茎旁",
+        "由圆头木片拨到邻近土面"
+      ]
+    },
+    "PROP_SPATULA_01": {
+      "appearance": "薄而窄的浅木色小木片，前端圆钝无金属、无尖刃。",
+      "reference": "references/tool_basket_ref.png",
+      "first_shot": 15,
+      "states": [
+        "从工具篮取出",
+        "只轻推土块，不碰茎叶",
+        "收回工具篮"
+      ]
+    },
+    "PROP_BASKET_01": {
+      "appearance": "小号浅褐色编织工具篮，固定在窗台靠左位置。",
+      "reference": "references/tool_basket_ref.png",
+      "first_shot": 15,
+      "states": [
+        "工具在篮中",
+        "取出木片",
+        "木片放回"
+      ]
+    },
+    "PROP_JOURNAL_01": {
+      "appearance": "小本自然观察日记，浅色纸页，无可读文字；画有两片小叶的图。",
+      "first_shot": 22,
+      "states": [
+        "饭后翻开新页",
+        "画上两片小叶",
+        "合上放在床边"
+      ]
+    },
+    "PROP_PENCIL_01": {
+      "appearance": "一支浅绿色彩铅，长度约小爪宽的两倍。",
+      "first_shot": 23,
+      "states": [
+        "用于画下两片叶",
+        "之后收在日记本旁"
+      ]
+    },
+    "PROP_CARROT_PLUSH_01": {
+      "appearance": "橙色胡萝卜形软玩偶，短绿叶冠，面部简单。",
+      "first_shot": 27,
+      "states": [
+        "皮皮睡前抱在怀里",
+        "安睡时保持抱住"
+      ]
+    },
+    "CHAR_PIPI": {
+      "identity": "暖灰色圆脸兔子、粉色鼻尖、自然下垂长耳朵。",
+      "reference": "references/pipi_identity_v001.png",
+      "daywardrobe": "米色上衣、灰蓝短背带裤、蓝鞋，入屋时背黄色小书包。",
+      "sleepwardrobe": "浅色睡衣、深蓝星星睡帽与黄色帽球。"
+    }
+  },
+  "shot_states": [
+    {
+      "shot_id": 0,
+      "characters": [],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "独立片头柔和日光",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01"
+      ],
+      "before": "独立片头；正文状态不连接。",
+      "after": "安静明亮的卧室窗台与红陶花盆构成独立片头；不出现角色。"
+    },
+    {
+      "shot_id": 1,
+      "characters": [],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "独立片头柔和日光",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01"
+      ],
+      "before": "独立片头，首次以红陶盆呈现主题。",
+      "after": "独立的近景水彩画，红陶盆中一株刚萌出的向日葵子叶；不出现角色。"
+    },
+    {
+      "shot_id": 2,
+      "characters": [],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "独立片头柔和日光",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01"
+      ],
+      "before": "独立片头，特写叶片；不接正文动作。",
+      "after": "独立的微距构图，两片嫩叶朝着窗边柔光；不出现角色，与正文镜头构图不同。"
+    },
+    {
+      "shot_id": 3,
+      "characters": [],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "晴朗白天",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01"
+      ],
+      "before": "p001开头：红陶盆装着已播种的黑土，无芽。",
+      "after": "卧室窗台上的同一只红陶盆，黑色土面平整，没有任何绿芽；光影显示几天晴朗日子经过，不出现角色。"
+    },
+    {
+      "shot_id": 4,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "晴朗白天",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01"
+      ],
+      "before": "经过几天晴天，土面仍平整，皮皮每天适量浇水。",
+      "after": "皮皮穿米色上衣、灰蓝背带裤和蓝鞋，在同一窗台给尚未发芽的红陶盆添一点点水；神情耐心专注，土面仍完整平坦。"
+    },
+    {
+      "shot_id": 5,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "晴朗白天",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01"
+      ],
+      "before": "皮皮持续耐心观察，未扒开泥土，土面无芽。",
+      "after": "皮皮把小爪子收在身前，安静等待，没有拨开泥土；红陶盆内无芽，阳光从同一扇窗照进来。"
+    },
+    {
+      "shot_id": 6,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "傍晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01"
+      ],
+      "before": "今日傍晚，皮皮背书包回家；盆土尚未明显露芽。",
+      "after": "傍晚皮皮背着黄色小书包回到卧室窗台，刚走近花盆，眼睛一下亮起来；镜头取他的惊喜表情和仍未明显露芽的土面。"
+    },
+    {
+      "shot_id": 7,
+      "characters": [],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "傍晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01"
+      ],
+      "before": "皮皮看到新变化后，土中央出现第一道细裂隙。",
+      "after": "切到红陶盆土面的细节，原先平整的黑土中央裂开一道细小自然裂隙；不出现手、工具或大叶片。"
+    },
+    {
+      "shot_id": 8,
+      "characters": [],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "傍晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01"
+      ],
+      "before": "裂隙中刚出现一根小嫩芽和两片子叶。",
+      "after": "一根极细小的新芽刚从裂隙中探出，只有一对极小的浅嫩绿子叶；保持幼嫩，不长大。"
+    },
+    {
+      "shot_id": 9,
+      "characters": [],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "傍晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01"
+      ],
+      "before": "两片嫩叶小而合拢，位置在盆中央。",
+      "after": "近景呈现两片仍微微合拢的柔嫩子叶，像刚张开的手掌，朝明亮窗外好奇舒展；不画成手或多片叶子。"
+    },
+    {
+      "shot_id": 10,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "傍晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01"
+      ],
+      "before": "小叶保持两片；皮皮观察但不触碰。",
+      "after": "皮皮好奇地轻轻俯身凑近红陶盆，认真看两片小叶上的细纹；鼻尖靠近但不接触叶片。"
+    },
+    {
+      "shot_id": 11,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "傍晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01"
+      ],
+      "before": "皮皮鼻息吹到叶旁，叶片微颤。",
+      "after": "皮皮的温热鼻息轻轻吹到小叶旁，刚出生的两片叶子微微颤动；没有风、没有其他植物。"
+    },
+    {
+      "shot_id": 12,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "傍晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01"
+      ],
+      "before": "皮皮立即后退并屏住呼吸，幼苗未受损。",
+      "after": "皮皮立即后退半步并屏住呼吸，神情从惊喜转为小心；盆和幼芽安好，叶片仍是两片。"
+    },
+    {
+      "shot_id": 13,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "傍晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01"
+      ],
+      "before": "皮皮留出空间，叶片恢复安稳。",
+      "after": "较宽的窗台构图，皮皮安静站在旁边留出空间，目光温柔，手脚不靠近花盆；小苗可以自在舒展。"
+    },
+    {
+      "shot_id": 14,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "傍晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01",
+        "PROP_CLOD_01",
+        "PROP_SPATULA_01",
+        "PROP_BASKET_01"
+      ],
+      "before": "土块靠在嫩茎旁，皮皮观察其位置。",
+      "after": "近景看见一粒干硬的小土块斜靠在幼苗细茎旁；皮皮低头仔细观察，没有用手抠。"
+    },
+    {
+      "shot_id": 15,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "傍晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01",
+        "PROP_CLOD_01",
+        "PROP_SPATULA_01",
+        "PROP_BASKET_01"
+      ],
+      "before": "皮皮从工具篮取出圆头木片，尚未触碰幼苗。",
+      "after": "皮皮从窗台旁的小编织工具篮拿起一片薄薄、浅木色、圆头、钝边的小木片，像检查一样谨慎；手指远离嫩叶。"
+    },
+    {
+      "shot_id": 16,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "傍晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01",
+        "PROP_CLOD_01",
+        "PROP_SPATULA_01",
+        "PROP_BASKET_01"
+      ],
+      "before": "木片轻推土块，土块移到旁侧，幼苗完整。",
+      "after": "圆头木片只碰土块，把它轻轻推到一旁的土面；细茎和两片叶子保持完整，未受伤、未被压到。"
+    },
+    {
+      "shot_id": 17,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "傍晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01",
+        "PROP_CLOD_01",
+        "PROP_SPATULA_01",
+        "PROP_BASKET_01"
+      ],
+      "before": "木片归回篮子，手离开叶片。",
+      "after": "皮皮把小木片放回编织篮，手离开叶片；小土块留在盆内旁边，幼苗没有被触碰。"
+    },
+    {
+      "shot_id": 18,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "傍晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01",
+        "PROP_CLOD_01",
+        "PROP_SPATULA_01",
+        "PROP_BASKET_01"
+      ],
+      "before": "皮皮在窗边欣赏，植物仍未被触碰。",
+      "after": "皮皮站在窗边安静欣赏，嘴角轻轻上扬，眼神满是欢喜；红陶盆位置不变。"
+    },
+    {
+      "shot_id": 19,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "傍晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01"
+      ],
+      "before": "两片小叶未变成高大植株。",
+      "after": "小苗仍然十分矮小，和窗外高大的树影形成尺度对照；窗台红陶盆中的两片新叶不变大、不增加。"
+    },
+    {
+      "shot_id": 20,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "傍晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01"
+      ],
+      "before": "皮皮的小爪指甲与叶片比较，但不接触。",
+      "after": "皮皮把一根小爪的指甲轻轻停在叶片旁边作比例参照，保持不触碰；嫩叶小于指甲盖。"
+    },
+    {
+      "shot_id": 21,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "傍晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01"
+      ],
+      "before": "窗台同一盆苗为原本熟悉空间带来新绿。",
+      "after": "皮皮欣喜看着原本熟悉的木窗台，因为这点真实的新绿显得和昨天不同；小苗仍是两片子叶。"
+    },
+    {
+      "shot_id": 22,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "傍晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01",
+        "PROP_JOURNAL_01",
+        "PROP_PENCIL_01"
+      ],
+      "before": "饭后皮皮取出日记本并翻开空白页。",
+      "after": "晚饭后皮皮坐在窗边，取出一本干净的自然观察日记本，翻开空白新页；红陶盆仍放在窗台。"
+    },
+    {
+      "shot_id": 23,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "傍晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01",
+        "PROP_JOURNAL_01",
+        "PROP_PENCIL_01"
+      ],
+      "before": "日记页画下两片小嫩叶。",
+      "after": "皮皮用一支浅绿色彩铅，认真在日记本画出刚看到的两片小叶；纸上只有简单叶子图画，不出现可读文字。"
+    },
+    {
+      "shot_id": 24,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台",
+      "time_of_day": "傍晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01",
+        "PROP_JOURNAL_01",
+        "PROP_PENCIL_01"
+      ],
+      "before": "皮皮合上画好的日记本。",
+      "after": "皮皮轻轻合上日记本，神情满足；画了两片叶的那页收好，铅笔与本子位置清楚。"
+    },
+    {
+      "shot_id": 25,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台与木床",
+      "time_of_day": "夜晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01",
+        "PROP_JOURNAL_01",
+        "PROP_PENCIL_01"
+      ],
+      "before": "夜间皮皮离开窗台走向木床，花盆留在窗边。",
+      "after": "夜深时皮皮换上浅色睡衣和深蓝星星睡帽，从窗台转身走向同一卧室的小木床；书本合上，花盆留在窗边。"
+    },
+    {
+      "shot_id": 26,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台与木床",
+      "time_of_day": "夜晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01",
+        "PROP_JOURNAL_01",
+        "PROP_PENCIL_01"
+      ],
+      "before": "皮皮入被窝休息；窗台上的幼苗夜间保持原样。",
+      "after": "皮皮已经躺进被窝，不再盯着窗台；窗边小苗安静留在原处，夜色柔和，不画出一夜长成大树。"
+    },
+    {
+      "shot_id": 27,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台与木床",
+      "time_of_day": "夜晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01",
+        "PROP_CARROT_PLUSH_01"
+      ],
+      "before": "皮皮抱着胡萝卜玩偶，眼睛合拢。",
+      "after": "皮皮钻进被窝抱好橙色胡萝卜玩偶，眼睛慢慢闭上；睡帽、被窝、木床与窗台方位稳定。"
+    },
+    {
+      "shot_id": 28,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台与木床",
+      "time_of_day": "夜晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01",
+        "PROP_CARROT_PLUSH_01"
+      ],
+      "before": "绿色星形只作温柔回忆意象，无实体漂浮物。",
+      "after": "安睡的皮皮与窗台小叶在同一幅温柔构图中；用被褥上极淡的绿色星形光影表现美好记忆，不加气泡或悬浮文字。"
+    },
+    {
+      "shot_id": 29,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台与木床",
+      "time_of_day": "夜晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01",
+        "PROP_CARROT_PLUSH_01"
+      ],
+      "before": "夜里皮皮安睡，日记本合好在床边。",
+      "after": "夜灯下皮皮安然入睡，床边合好的日记本带着两片小叶的图画；画面表达温柔记住细小成长，不加入其他人物。"
+    },
+    {
+      "shot_id": 30,
+      "characters": [
+        "pipi"
+      ],
+      "location": "皮皮卧室窗台与木床",
+      "time_of_day": "夜晚",
+      "continuity_refs": [
+        "LOC_WINDOW_01",
+        "PROP_POT_01",
+        "PROP_SPROUT_01",
+        "PROP_CARROT_PLUSH_01"
+      ],
+      "before": "最终夜景；皮皮安睡，红陶盆和叶片仍在窗台。",
+      "after": "最终安静夜景：皮皮抱着胡萝卜玩偶熟睡，窗台上的红陶盆与两片小叶仍在远处；温暖而平和地收尾。"
+    }
+  ],
+  "text_review": "通过：顺序为空土等候→裂隙→一对子叶→皮皮克制靠近→轻拨土块→记录变化→入睡。花盆、幼苗、土块、木片、日记和玩偶均有固定资产ID及状态变化。"
+}
