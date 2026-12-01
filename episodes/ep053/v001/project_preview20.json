@@ -1,0 +1,139 @@
+{
+  "episode": "ep053",
+  "duration_s": 20.0,
+  "fps": 25,
+  "frames": 500,
+  "preview": true,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "shot_count": 37,
+  "crossfade_s": 0.96,
+  "curve": "linear",
+  "within_shot_motion": "none",
+  "subtitles_after_picture_transitions": true,
+  "clean": "/tmp/ep053-full/episodes/ep053/v001/ep053_preview20_clean.mp4",
+  "publish": "/tmp/ep053-full/episodes/ep053/v001/ep053_preview20.mp4",
+  "delivery_directory": "/tmp/ep053-full/episodes/ep053/v001",
+  "shots": [
+    {
+      "id": 0,
+      "title": "p000 · 小朋友们，准备好听故事了吗？今天的故",
+      "text": "小朋友们，准备好听故事了吗？今天的故事叫《花苞不着急》。别的花都开了，",
+      "source_ranges": [
+        {
+          "unit_id": "p000_u01",
+          "start_char": 0,
+          "end_char": 35
+        }
+      ],
+      "location": "story_garden_opening",
+      "on_screen_characters": [
+        "pipi"
+      ],
+      "asset_ids": [
+        "pipi_v001"
+      ],
+      "image": "images/shot_00.png",
+      "visual_direction": "Opening storybook illustration: Pipi the small gray rabbit with star nightcap and yellow pompom sits beside a friendly garden book, looking curious and welcoming; spring flower garden softly hinted behind, bright gentle morning. Specific beat: 小朋友们，准备好听故事了吗？今天的故事叫《花苞不着急》。别的花都开了，",
+      "before_state": "Maintain one continuous story; daisy bud remains tightly closed unless source explicitly changes it.",
+      "after_state": "Daisy bud stays closed; preserve stable pot, stem, serrated leaves, curtain, bedroom layout; update only actions stated in this phrase.",
+      "transition": "linear_crossfade_0.96s",
+      "speech_start_s": 1.0,
+      "speech_end_s": 11.7480615,
+      "actual_start_s": 0.0,
+      "actual_end_s": 11.92,
+      "visible_start_s": 0.0,
+      "visible_end_s": 12.4,
+      "visible_duration_s": 12.4,
+      "motion": "fixed",
+      "reference_manifest": "references/shot_00.json"
+    },
+    {
+      "id": 1,
+      "title": "p000 · 小雏菊的花苞还没打开，它可以按自己的",
+      "text": "小雏菊的花苞还没打开，它可以按自己的节奏来吗？",
+      "source_ranges": [
+        {
+          "unit_id": "p000_u02",
+          "start_char": 0,
+          "end_char": 23
+        }
+      ],
+      "location": "bedroom_window",
+      "on_screen_characters": [],
+      "asset_ids": [],
+      "image": "images/shot_01.png",
+      "visual_direction": "Opening storybook illustration: Pipi the small gray rabbit with star nightcap and yellow pompom sits beside a friendly garden book, looking curious and welcoming; spring flower garden softly hinted behind, bright gentle morning. Specific beat: 小雏菊的花苞还没打开，它可以按自己的节奏来吗？",
+      "before_state": "Maintain one continuous story; daisy bud remains tightly closed unless source explicitly changes it.",
+      "after_state": "Daisy bud stays closed; preserve stable pot, stem, serrated leaves, curtain, bedroom layout; update only actions stated in this phrase.",
+      "transition": "linear_crossfade_0.96s",
+      "speech_start_s": 12.0689375,
+      "speech_end_s": 18.262187166666667,
+      "actual_start_s": 11.92,
+      "actual_end_s": 18.52,
+      "visible_start_s": 11.44,
+      "visible_end_s": 19.0,
+      "visible_duration_s": 7.56,
+      "motion": "fixed",
+      "reference_manifest": "references/shot_01.json"
+    },
+    {
+      "id": 2,
+      "title": "p001 · 春天越来越暖和，森林学堂的植物园里百",
+      "text": "春天越来越暖和，森林学堂的植物园里百花齐放。",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u03",
+          "start_char": 0,
+          "end_char": 22
+        }
+      ],
+      "location": "forest_school_garden",
+      "on_screen_characters": [],
+      "asset_ids": [
+        "forest_school_garden_v001"
+      ],
+      "image": "images/shot_02.png",
+      "visual_direction": "Springtime forest school garden, golden yellow forsythia trumpet blossoms and purple hyacinth clusters blooming; cut to Pipi’s cozy bedroom windowsill with a small pot of green daisy leaves and a tightly closed round green bud. Specific beat: 春天越来越暖和，森林学堂的植物园里百花齐放。",
+      "before_state": "Maintain one continuous story; daisy bud remains tightly closed unless source explicitly changes it.",
+      "after_state": "Daisy bud stays closed; preserve stable pot, stem, serrated leaves, curtain, bedroom layout; update only actions stated in this phrase.",
+      "transition": "linear_crossfade_0.96s",
+      "speech_start_s": 18.790333333333333,
+      "speech_end_s": 25.41414483333333,
+      "actual_start_s": 18.52,
+      "actual_end_s": 25.68,
+      "visible_start_s": 18.04,
+      "visible_end_s": 26.16,
+      "visible_duration_s": 8.12,
+      "motion": "fixed",
+      "reference_manifest": "references/shot_02.json"
+    }
+  ],
+  "audio": "mix.wav",
+  "subtitles": "episode.ass",
+  "character_registry": "references/",
+  "fonts": [
+    {
+      "path": "fonts/NotoSansCJKsc-Bold.otf",
+      "sha256": "85c969dbb2f927c8dbbe440d5755b7c9a714f13a7a58339459df43cfff3583b3"
+    },
+    {
+      "path": "fonts/Noto-Sans-copyright.txt",
+      "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125"
+    },
+    {
+      "path": "fonts/NotoSans-Regular.ttf",
+      "sha256": "89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d"
+    },
+    {
+      "path": "fonts/Noto-CJK-copyright.txt",
+      "sha256": "849f4ea9c214fa4ac3593b770c699f387534b11ce671264c1b10d85bdcb5997b"
+    },
+    {
+      "path": "fonts/NotoSansCJKsc-Regular.otf",
+      "sha256": "82e9bdfd176ce68c51f6ff89ca7e2abae7fdb82b4591aa7338638598ae3c91c8"
+    }
+  ]
+}
