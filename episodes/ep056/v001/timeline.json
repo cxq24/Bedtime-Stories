@@ -1,0 +1,5058 @@
+{
+  "episode": "ep056",
+  "title": "小雨靴的泥点",
+  "version": "v001",
+  "script_version": "v5",
+  "cover_title": "皮皮洗雨靴",
+  "cover_title_lines": [
+    "皮皮",
+    "洗雨靴"
+  ],
+  "fps": 25,
+  "transition_s": 0.96,
+  "status": "art_reviewed_ready_for_render",
+  "shots": [
+    {
+      "id": 0,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p000",
+      "source_ranges": [
+        {
+          "unit_id": "p000_u01",
+          "paragraph_id": "p000",
+          "start_char": 0,
+          "end_char": 14,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 14,
+          "text": "小朋友们，准备好听故事了吗？"
+        }
+      ],
+      "text": "小朋友们，准备好听故事了吗？",
+      "title": "邀你听故事",
+      "scene_id": "opening",
+      "location": "独立片头／绘本式门廊意象",
+      "time_of_day": "温柔春日光",
+      "story_layer": "standalone_opening",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "BOOTS_YELLOW_01"
+      ],
+      "visual_direction": "春雨过后的柔光里，皮皮在门廊外的小木凳边向观众平静招手，耳尖稍扬，眉眼亲切，画面留有空处。一双明黄雨靴并排放在高处平台。",
+      "camera_motion": "none",
+      "transition_from": null,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 0.0,
+      "actual_end_s": 5.12,
+      "visible_duration_s": 5.6,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_00.png",
+      "speech_start_s": 1.0,
+      "speech_end_s": 4.6634364999999995,
+      "visible_start_s": 0.0,
+      "visible_end_s": 5.6,
+      "state_before": {
+        "location": null,
+        "previous_visible_characters": [],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "按本镜动作从既定位置引入或由画外带入"
+        }
+      },
+      "state_after": {
+        "location": "独立片头／绘本式门廊意象",
+        "period": "温柔春日光",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "皮皮向观众招手或看泥点；片头中靴作为主题道具，泥点信息不进入正文进度。",
+        "character_locations": {
+          "pipi": "独立片头／绘本式门廊意象"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "片头主题道具，独立于故事"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_00.json",
+      "image": "images/shot_00.png",
+      "image_source": "shot_00.source.json"
+    },
+    {
+      "id": 1,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p000",
+      "source_ranges": [
+        {
+          "unit_id": "p000_u02",
+          "paragraph_id": "p000",
+          "start_char": 0,
+          "end_char": 15,
+          "paragraph_start_char": 14,
+          "paragraph_end_char": 29,
+          "text": "今天的故事叫《小雨靴的泥点》。"
+        }
+      ],
+      "text": "今天的故事叫《小雨靴的泥点》。",
+      "title": "小雨靴的泥点",
+      "scene_id": "opening",
+      "location": "独立片头／绘本式门廊意象",
+      "time_of_day": "温柔春日光",
+      "story_layer": "standalone_opening",
+      "characters": [],
+      "wardrobe_ids": {},
+      "character_references": [],
+      "identity_and_wardrobe_paths": [],
+      "continuity_refs": [
+        "BOOTS_YELLOW_01"
+      ],
+      "visual_direction": "片头静物，微湿藤架旁斜看一双黄靴，靴头与靴筒边的褐泥圆点清楚，光线像绘本翻开。",
+      "camera_motion": "none",
+      "transition_from": 0,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 5.12,
+      "actual_end_s": 9.8,
+      "visible_duration_s": 5.64,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_01.png",
+      "speech_start_s": 5.565125,
+      "speech_end_s": 9.360082333333333,
+      "visible_start_s": 4.640000000000001,
+      "visible_end_s": 10.280000000000001,
+      "state_before": {
+        "location": "独立片头／绘本式门廊意象",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "片头主题道具，独立于故事"
+        }
+      },
+      "state_after": {
+        "location": "独立片头／绘本式门廊意象",
+        "period": "温柔春日光",
+        "visible_characters": [],
+        "action_result": "皮皮向观众招手或看泥点；片头中靴作为主题道具，泥点信息不进入正文进度。",
+        "character_locations": {},
+        "asset_states": {
+          "BOOTS_YELLOW_01": "片头主题道具，独立于故事"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_01.json",
+      "image": "images/shot_01.png",
+      "image_source": "shot_01.source.json"
+    },
+    {
+      "id": 2,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p000",
+      "source_ranges": [
+        {
+          "unit_id": "p000_u03",
+          "paragraph_id": "p000",
+          "start_char": 0,
+          "end_char": 25,
+          "paragraph_start_char": 29,
+          "paragraph_end_char": 54,
+          "text": "雨靴上沾了几个泥点，留下小痕迹就代表事情没做好吗？"
+        }
+      ],
+      "text": "雨靴上沾了几个泥点，留下小痕迹就代表事情没做好吗？",
+      "title": "一点痕迹，做得好吗",
+      "scene_id": "opening",
+      "location": "独立片头／绘本式门廊意象",
+      "time_of_day": "温柔春日光",
+      "story_layer": "standalone_opening",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "BOOTS_YELLOW_01"
+      ],
+      "visual_direction": "前景是带圆泥点的黄靴，皮皮托着一侧脸颊俯身好奇看，眉毛轻挑，视线停在泥点上。与正文脱靴视角完全不同。",
+      "camera_motion": "none",
+      "transition_from": 1,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 9.8,
+      "actual_end_s": 17.92,
+      "visible_duration_s": 9.08,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_02.png",
+      "speech_start_s": 10.2361875,
+      "speech_end_s": 17.351832666666667,
+      "visible_start_s": 9.32,
+      "visible_end_s": 18.400000000000002,
+      "state_before": {
+        "location": "独立片头／绘本式门廊意象",
+        "previous_visible_characters": [],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "片头主题道具，独立于故事"
+        }
+      },
+      "state_after": {
+        "location": "独立片头／绘本式门廊意象",
+        "period": "温柔春日光",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "皮皮向观众招手或看泥点；片头中靴作为主题道具，泥点信息不进入正文进度。",
+        "character_locations": {
+          "pipi": "独立片头／绘本式门廊意象"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "片头主题道具，独立于故事"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_02.json",
+      "image": "images/shot_02.png",
+      "image_source": "shot_02.source.json"
+    },
+    {
+      "id": 3,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u04",
+          "paragraph_id": "p001",
+          "start_char": 0,
+          "end_char": 11,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 11,
+          "text": "昨天夜里下了一场春雨，"
+        }
+      ],
+      "text": "昨天夜里下了一场春雨，",
+      "title": "昨夜一场春雨",
+      "scene_id": "garden",
+      "location": "森林学堂后的小菜园",
+      "time_of_day": "昨夜春雨",
+      "story_layer": "reality",
+      "characters": [],
+      "wardrobe_ids": {},
+      "character_references": [],
+      "identity_and_wardrobe_paths": [],
+      "continuity_refs": [
+        "LOC_SCHOOL_GARDEN_01"
+      ],
+      "visual_direction": "不开课堂镜头。雨滴挂在叶缘，土垄和木屋屋檐浸在蓝灰夜色中，画面中无角色和雨靴。",
+      "camera_motion": "none",
+      "transition_from": 2,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 17.92,
+      "actual_end_s": 21.56,
+      "visible_duration_s": 4.6,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_03.png",
+      "speech_start_s": 18.486395833333333,
+      "speech_end_s": 21.319686166666667,
+      "visible_start_s": 17.44,
+      "visible_end_s": 22.04,
+      "state_before": {
+        "location": "独立片头／绘本式门廊意象",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {}
+      },
+      "state_after": {
+        "location": "森林学堂后的小菜园",
+        "period": "昨夜春雨",
+        "visible_characters": [],
+        "action_result": "无人、靴不入镜；菜园布局固定，降雨使后续湿土成立。",
+        "character_locations": {},
+        "asset_states": {}
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_03.json",
+      "image": "images/shot_03.png",
+      "image_source": "shot_03.source.json"
+    },
+    {
+      "id": 4,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u04",
+          "paragraph_id": "p001",
+          "start_char": 11,
+          "end_char": 32,
+          "paragraph_start_char": 11,
+          "paragraph_end_char": 32,
+          "text": "今天上午森林学堂的劳作课，山羊老师带着大家"
+        }
+      ],
+      "text": "今天上午森林学堂的劳作课，山羊老师带着大家",
+      "title": "劳作课出发",
+      "scene_id": "garden",
+      "location": "森林学堂后的小菜园",
+      "time_of_day": "春雨刚过的上午",
+      "story_layer": "reality",
+      "characters": [
+        "pipi",
+        "goat_teacher",
+        "rongrong",
+        "diandian"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "goat_teacher",
+          "name": "山羊老师",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/goat_teacher_identity_v001.png"
+          ],
+          "identity_anchors": "奶油与浅灰毛、较长山羊口鼻、短圆弯角、侧垂耳、小胡须；成人体型与伙伴分开。",
+          "outfit": null
+        },
+        {
+          "id": "rongrong",
+          "name": "绒绒",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/rongrong_identity_v001.png"
+          ],
+          "identity_anchors": "浅棕绒毛、圆耳、米色口鼻。",
+          "outfit": null
+        },
+        {
+          "id": "diandian",
+          "name": "点点",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/diandian_identity_v001.png"
+          ],
+          "identity_anchors": "灰褐圆身体、淡粉小鼻、很小的眼睛、短圆爪。",
+          "outfit": null
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/goat_teacher_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/rongrong_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/diandian_identity_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_SCHOOL_GARDEN_01",
+        "BOOTS_YELLOW_01"
+      ],
+      "visual_direction": "次日清晨，山羊老师昂首舒眉、摊爪指向学堂后方的菜园，三位孩子目光顺着指向。皮皮揉着一侧衣角 attentive，半垂长耳，已有黄雨靴；绒绒笑意浅，点点抬头专注。",
+      "camera_motion": "none",
+      "transition_from": 3,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 21.56,
+      "actual_end_s": 28.52,
+      "visible_duration_s": 7.92,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_04.png",
+      "speech_start_s": 21.838895166666667,
+      "speech_end_s": 28.461979166666666,
+      "visible_start_s": 21.08,
+      "visible_end_s": 29.0,
+      "state_before": {
+        "location": "森林学堂后的小菜园",
+        "previous_visible_characters": [],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "按本镜动作从既定位置引入或由画外带入"
+        }
+      },
+      "state_after": {
+        "location": "森林学堂后的小菜园",
+        "period": "春雨刚过的上午",
+        "visible_characters": [
+          "pipi",
+          "goat_teacher",
+          "rongrong",
+          "diandian"
+        ],
+        "action_result": "老师、皮皮、绒绒、点点由学堂朝后方菜园入口；皮皮已穿干净黄靴。",
+        "character_locations": {
+          "pipi": "森林学堂后的小菜园",
+          "goat_teacher": "森林学堂后的小菜园",
+          "rongrong": "森林学堂后的小菜园",
+          "diandian": "森林学堂后的小菜园"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "干净，皮皮在学堂入口穿好"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_04.json",
+      "image": "images/shot_04.png",
+      "image_source": "shot_04.source.json"
+    },
+    {
+      "id": 5,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u04",
+          "paragraph_id": "p001",
+          "start_char": 32,
+          "end_char": 50,
+          "paragraph_start_char": 32,
+          "paragraph_end_char": 50,
+          "text": "去学堂后面的小菜园里松土、搭豆角架。"
+        }
+      ],
+      "text": "去学堂后面的小菜园里松土、搭豆角架。",
+      "title": "去后面的小菜园",
+      "scene_id": "garden",
+      "location": "森林学堂后的小菜园",
+      "time_of_day": "春雨刚过的上午",
+      "story_layer": "reality",
+      "characters": [
+        "goat_teacher"
+      ],
+      "wardrobe_ids": {},
+      "character_references": [
+        {
+          "id": "goat_teacher",
+          "name": "山羊老师",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/goat_teacher_identity_v001.png"
+          ],
+          "identity_anchors": "奶油与浅灰毛、较长山羊口鼻、短圆弯角、侧垂耳、小胡须；成人体型与伙伴分开。",
+          "outfit": null
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/goat_teacher_identity_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_SCHOOL_GARDEN_01",
+        "BEAN_FRAME_01"
+      ],
+      "visual_direction": "学堂后方菜园建立镜头，老师立在有空位的小径边，用爪指着湿土垄和旁边已有少量竹竿的豆角架位置，神情温和专注；孩子已经随老师抵达，处于画外。",
+      "camera_motion": "none",
+      "transition_from": 4,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 28.52,
+      "actual_end_s": 34.24,
+      "visible_duration_s": 6.68,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_05.png",
+      "speech_start_s": 28.615854166666665,
+      "speech_end_s": 33.827354166666666,
+      "visible_start_s": 28.04,
+      "visible_end_s": 34.72,
+      "state_before": {
+        "location": "森林学堂后的小菜园",
+        "previous_visible_characters": [
+          "diandian",
+          "goat_teacher",
+          "pipi",
+          "rongrong"
+        ],
+        "asset_states": {
+          "BEAN_FRAME_01": "按本镜动作从既定位置引入或由画外带入"
+        }
+      },
+      "state_after": {
+        "location": "森林学堂后的小菜园",
+        "period": "春雨刚过的上午",
+        "visible_characters": [
+          "goat_teacher"
+        ],
+        "action_result": "老师在菜园入口指示湿泥垄和备架区；小伙伴随老师到达，画外。竹竿待搭。",
+        "character_locations": {
+          "goat_teacher": "森林学堂后的小菜园"
+        },
+        "asset_states": {
+          "BEAN_FRAME_01": "竹材在固定备架区准备"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_05.json",
+      "image": "images/shot_05.png",
+      "image_source": "shot_05.source.json"
+    },
+    {
+      "id": 6,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u05",
+          "paragraph_id": "p001",
+          "start_char": 0,
+          "end_char": 28,
+          "paragraph_start_char": 51,
+          "paragraph_end_char": 79,
+          "text": "为了不弄脏鞋子，皮皮特意穿上了他那双明黄色的橡胶小雨靴。"
+        }
+      ],
+      "text": "为了不弄脏鞋子，皮皮特意穿上了他那双明黄色的橡胶小雨靴。",
+      "title": "特意穿上明黄雨靴",
+      "scene_id": "garden",
+      "location": "森林学堂后的小菜园",
+      "time_of_day": "春雨刚过的上午",
+      "story_layer": "reality_insert_prior_to_garden_work",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_SCHOOL_GARDEN_01",
+        "BOOTS_YELLOW_01"
+      ],
+      "visual_direction": "课堂补叙，入口凳边同一双洁净亮黄橡胶雨靴，皮皮刚套妥一只，扶靴筒低头看鞋口，专心又有点期待。背景看不见干活后的泥点。",
+      "camera_motion": "none",
+      "transition_from": 5,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 34.24,
+      "actual_end_s": 43.64,
+      "visible_duration_s": 10.36,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_06.png",
+      "speech_start_s": 34.6884375,
+      "speech_end_s": 43.073375,
+      "visible_start_s": 33.760000000000005,
+      "visible_end_s": 44.12,
+      "state_before": {
+        "location": "森林学堂后的小菜园",
+        "previous_visible_characters": [
+          "goat_teacher"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "按本镜动作从既定位置引入或由画外带入"
+        }
+      },
+      "state_after": {
+        "location": "森林学堂后的小菜园",
+        "period": "春雨刚过的上午",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "同一菜园入口右边矮凳，皮皮套好干净黄靴。插入补叙结束返回正在劳作的上午。",
+        "character_locations": {
+          "pipi": "森林学堂后的小菜园"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "干净，皮皮在学堂入口穿好"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_06.json",
+      "image": "images/shot_06.png",
+      "image_source": "shot_06.source.json"
+    },
+    {
+      "id": 7,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u06",
+          "paragraph_id": "p002",
+          "start_char": 0,
+          "end_char": 24,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 24,
+          "text": "雨后的小菜园泥土松软湿润，皮皮干起活来可卖力了。"
+        }
+      ],
+      "text": "雨后的小菜园泥土松软湿润，皮皮干起活来可卖力了。",
+      "title": "雨后松软的小菜园",
+      "scene_id": "garden",
+      "location": "森林学堂后的小菜园",
+      "time_of_day": "春雨刚过的上午",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_SCHOOL_GARDEN_01",
+        "BOOTS_YELLOW_01",
+        "BEAN_FRAME_01"
+      ],
+      "visual_direction": "低机位朝土垄，皮皮已穿好黄靴，微微前倾看两爪整理湿润松土，眉眼专心，兔耳自然垂在肩侧；靴头有很薄的初始泥沾。",
+      "camera_motion": "none",
+      "transition_from": 6,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 43.64,
+      "actual_end_s": 52.12,
+      "visible_duration_s": 9.44,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_07.png",
+      "speech_start_s": 44.229875,
+      "speech_end_s": 51.70339516666667,
+      "visible_start_s": 43.160000000000004,
+      "visible_end_s": 52.599999999999994,
+      "state_before": {
+        "location": "森林学堂后的小菜园",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "干净，皮皮在学堂入口穿好",
+          "BEAN_FRAME_01": "按本镜动作从既定位置引入或由画外带入"
+        }
+      },
+      "state_after": {
+        "location": "森林学堂后的小菜园",
+        "period": "春雨刚过的上午",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "皮皮进左土垄，穿着黄靴；开始沾泥，竹竿仍在备架区。",
+        "character_locations": {
+          "pipi": "森林学堂后的小菜园"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "穿在皮皮脚上，初沾薄泥",
+          "BEAN_FRAME_01": "竹材在固定备架区准备"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_07.json",
+      "image": "images/shot_07.png",
+      "image_source": "shot_07.source.json"
+    },
+    {
+      "id": 8,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u07",
+          "paragraph_id": "p002",
+          "start_char": 0,
+          "end_char": 11,
+          "paragraph_start_char": 24,
+          "paragraph_end_char": 35,
+          "text": "他帮小熊绒绒扶稳竹竿，"
+        }
+      ],
+      "text": "他帮小熊绒绒扶稳竹竿，",
+      "title": "给绒绒扶竹竿",
+      "scene_id": "garden",
+      "location": "森林学堂后的小菜园",
+      "time_of_day": "春雨刚过的上午",
+      "story_layer": "reality",
+      "characters": [
+        "pipi",
+        "rongrong"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "rongrong",
+          "name": "绒绒",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/rongrong_identity_v001.png"
+          ],
+          "identity_anchors": "浅棕绒毛、圆耳、米色口鼻。",
+          "outfit": null
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/rongrong_identity_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_SCHOOL_GARDEN_01",
+        "BOOTS_YELLOW_01",
+        "BEAN_FRAME_01"
+      ],
+      "visual_direction": "皮皮用双爪扶住竖直竹竿，专心看上端横杆；浅棕熊绒绒圆耳舒展、米色口鼻微笑，双爪调整另一根竹竿的角度，目光在交叉处。",
+      "camera_motion": "none",
+      "transition_from": 7,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 52.12,
+      "actual_end_s": 55.72,
+      "visible_duration_s": 4.56,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_08.png",
+      "speech_start_s": 52.56677083333334,
+      "speech_end_s": 55.478124,
+      "visible_start_s": 51.64,
+      "visible_end_s": 56.199999999999996,
+      "state_before": {
+        "location": "森林学堂后的小菜园",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "穿在皮皮脚上，初沾薄泥",
+          "BEAN_FRAME_01": "竹材在固定备架区准备"
+        }
+      },
+      "state_after": {
+        "location": "森林学堂后的小菜园",
+        "period": "春雨刚过的上午",
+        "visible_characters": [
+          "pipi",
+          "rongrong"
+        ],
+        "action_result": "绒绒与皮皮在土垄边扶稳原架竹竿，两人之间的协作在同一地点。",
+        "character_locations": {
+          "pipi": "森林学堂后的小菜园",
+          "rongrong": "森林学堂后的小菜园"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "穿在皮皮脚上，靴面外侧泥点累积",
+          "BEAN_FRAME_01": "绒绒和皮皮扶住交叉竹竿，架子搭建中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_08.json",
+      "image": "images/shot_08.png",
+      "image_source": "shot_08.source.json"
+    },
+    {
+      "id": 9,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u07",
+          "paragraph_id": "p002",
+          "start_char": 11,
+          "end_char": 22,
+          "paragraph_start_char": 35,
+          "paragraph_end_char": 46,
+          "text": "又帮小鼹鼠点点提水桶，"
+        }
+      ],
+      "text": "又帮小鼹鼠点点提水桶，",
+      "title": "帮点点提水桶",
+      "scene_id": "garden",
+      "location": "森林学堂后的小菜园",
+      "time_of_day": "春雨刚过的上午",
+      "story_layer": "reality",
+      "characters": [
+        "pipi",
+        "diandian"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "diandian",
+          "name": "点点",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/diandian_identity_v001.png"
+          ],
+          "identity_anchors": "灰褐圆身体、淡粉小鼻、很小的眼睛、短圆爪。",
+          "outfit": null
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/diandian_identity_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_SCHOOL_GARDEN_01",
+        "BOOTS_YELLOW_01",
+        "BEAN_FRAME_01",
+        "WATER_BUCKET_01"
+      ],
+      "visual_direction": "灰褐小鼹鼠点点微抬眉眼看水桶，前爪刚送开提环；皮皮微抬双肩稳稳接住小桶，视线朝提环。背景豆角架已经立稳，黄靴外侧泥点增加。",
+      "camera_motion": "none",
+      "transition_from": 8,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 55.72,
+      "actual_end_s": 59.44,
+      "visible_duration_s": 4.68,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_09.png",
+      "speech_start_s": 55.958875000000006,
+      "speech_end_s": 59.170416,
+      "visible_start_s": 55.24,
+      "visible_end_s": 59.919999999999995,
+      "state_before": {
+        "location": "森林学堂后的小菜园",
+        "previous_visible_characters": [
+          "pipi",
+          "rongrong"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "穿在皮皮脚上，靴面外侧泥点累积",
+          "BEAN_FRAME_01": "绒绒和皮皮扶住交叉竹竿，架子搭建中",
+          "WATER_BUCKET_01": "按本镜动作从既定位置引入或由画外带入"
+        }
+      },
+      "state_after": {
+        "location": "森林学堂后的小菜园",
+        "period": "春雨刚过的上午",
+        "visible_characters": [
+          "pipi",
+          "diandian"
+        ],
+        "action_result": "豆角架立稳。绒绒留在架旁画外；点点交出灰蓝桶，皮皮双爪接稳。",
+        "character_locations": {
+          "pipi": "森林学堂后的小菜园",
+          "diandian": "森林学堂后的小菜园"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "穿在皮皮脚上，靴面外侧泥点累积",
+          "BEAN_FRAME_01": "绑绳固定，站稳于右后方",
+          "WATER_BUCKET_01": "点点交给皮皮；皮皮接稳提环"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_09.json",
+      "image": "images/shot_09.png",
+      "image_source": "shot_09.source.json"
+    },
+    {
+      "id": 10,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u07",
+          "paragraph_id": "p002",
+          "start_char": 22,
+          "end_char": 50,
+          "paragraph_start_char": 46,
+          "paragraph_end_char": 74,
+          "text": "一双明黄色的小雨靴踩在泥地里，“吧唧、吧唧”，帮了大忙。"
+        }
+      ],
+      "text": "一双明黄色的小雨靴踩在泥地里，“吧唧、吧唧”，帮了大忙。",
+      "title": "吧唧吧唧踩泥地",
+      "scene_id": "garden",
+      "location": "森林学堂后的小菜园",
+      "time_of_day": "春雨刚过的上午",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_SCHOOL_GARDEN_01",
+        "BOOTS_YELLOW_01",
+        "WATER_BUCKET_01"
+      ],
+      "visual_direction": "贴地特写，只见皮皮双腿和一只握提环的爪，黄靴在松软湿泥上留下鞋纹，靴头与外侧筒缘形成几个圆形褐泥点。",
+      "camera_motion": "none",
+      "transition_from": 9,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 59.44,
+      "actual_end_s": 68.36,
+      "visible_duration_s": 9.88,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_10.png",
+      "speech_start_s": 59.68962500000001,
+      "speech_end_s": 67.889666,
+      "visible_start_s": 58.96,
+      "visible_end_s": 68.84,
+      "state_before": {
+        "location": "森林学堂后的小菜园",
+        "previous_visible_characters": [
+          "diandian",
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "穿在皮皮脚上，靴面外侧泥点累积",
+          "WATER_BUCKET_01": "点点交给皮皮；皮皮接稳提环"
+        }
+      },
+      "state_after": {
+        "location": "森林学堂后的小菜园",
+        "period": "春雨刚过的上午",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "皮皮穿靴踩进湿泥，留下鞋纹、加圆褐点。点点留在菜园画外；水桶归学校。",
+        "character_locations": {
+          "pipi": "森林学堂后的小菜园"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "穿在皮皮脚上，靴尖和靴筒边有褐色圆泥点",
+          "WATER_BUCKET_01": "皮皮仍提桶，放学前留在菜园"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_10.json",
+      "image": "images/shot_10.png",
+      "image_source": "shot_10.source.json"
+    },
+    {
+      "id": 11,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u08",
+          "paragraph_id": "p002",
+          "start_char": 0,
+          "end_char": 28,
+          "paragraph_start_char": 75,
+          "paragraph_end_char": 103,
+          "text": "等到傍晚放学回到家，皮皮在门廊下脱下小雨靴时，低头一看："
+        }
+      ],
+      "text": "等到傍晚放学回到家，皮皮在门廊下脱下小雨靴时，低头一看：",
+      "title": "傍晚回家脱下靴子",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "傍晚渐至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01"
+      ],
+      "visual_direction": "时间跳至放学回家，皮皮在自家带屋檐门廊的短凳边坐着脱下雨靴，身子前倾、目光低垂、神情平静，另一只已经放在身旁。其他同学不在家门廊。",
+      "camera_motion": "none",
+      "transition_from": 10,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 68.36,
+      "actual_end_s": 77.76,
+      "visible_duration_s": 10.36,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_11.png",
+      "speech_start_s": 68.79356250000001,
+      "speech_end_s": 77.55418616666668,
+      "visible_start_s": 67.88,
+      "visible_end_s": 78.24000000000001,
+      "state_before": {
+        "location": "森林学堂后的小菜园",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "穿在皮皮脚上，靴尖和靴筒边有褐色圆泥点"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "傍晚渐至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "省略从学堂回家的路，老师与两位同学留在学校场景，水桶也不带回。傍晚门廊皮皮脱下同一双泥靴。",
+        "character_locations": {
+          "pipi": "皮皮家的木门廊"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "已脱在短凳旁，靴尖和靴筒边仍有圆泥点"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_11.json",
+      "image": "images/shot_11.png",
+      "image_source": "shot_11.source.json"
+    },
+    {
+      "id": 12,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u08",
+          "paragraph_id": "p002",
+          "start_char": 28,
+          "end_char": 59,
+          "paragraph_start_char": 103,
+          "paragraph_end_char": 134,
+          "text": "哇，原本亮黄色的靴子头上和靴筒边，沾了好几颗圆圆的褐色小泥点！"
+        }
+      ],
+      "text": "哇，原本亮黄色的靴子头上和靴筒边，沾了好几颗圆圆的褐色小泥点！",
+      "title": "看到靴头和靴筒的泥点",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "傍晚渐至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01"
+      ],
+      "visual_direction": "门廊中近景，前景两只脱下的黄靴并列，靴头及外侧筒缘见圆褐泥点。皮皮轻轻睁大眼睛、眉梢上扬，低头看泥点，耳朵略抬。",
+      "camera_motion": "none",
+      "transition_from": 11,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 77.76,
+      "actual_end_s": 87.72,
+      "visible_duration_s": 10.92,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_12.png",
+      "speech_start_s": 77.97731216666668,
+      "speech_end_s": 87.29268616666667,
+      "visible_start_s": 77.28,
+      "visible_end_s": 88.2,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "已脱在短凳旁，靴尖和靴筒边仍有圆泥点"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "傍晚渐至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "两只靴均已脱下并列，皮皮惊讶探看靴尖和外侧筒边圆泥点。",
+        "character_locations": {
+          "pipi": "皮皮家的木门廊"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "已脱在短凳旁，靴尖和靴筒边仍有圆泥点"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_12.json",
+      "image": "images/shot_12.png",
+      "image_source": "shot_12.source.json"
+    },
+    {
+      "id": 13,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u09",
+          "paragraph_id": "p002",
+          "start_char": 0,
+          "end_char": 34,
+          "paragraph_start_char": 134,
+          "paragraph_end_char": 168,
+          "text": "那些小泥点就像一枚枚小勋章，记录着他今天在菜园里辛勤走过的每一段路。"
+        }
+      ],
+      "text": "那些小泥点就像一枚枚小勋章，记录着他今天在菜园里辛勤走过的每一段路。",
+      "title": "像小勋章一样的泥点",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "傍晚渐至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01"
+      ],
+      "visual_direction": "皮皮蹲低从侧面托看同一只黄靴，嘴角出现小小的满足，画面只用侧光照亮真实的圆泥点；不画实体勋章，也不切回菜园。",
+      "camera_motion": "none",
+      "transition_from": 12,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 87.72,
+      "actual_end_s": 98.92,
+      "visible_duration_s": 12.16,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_13.png",
+      "speech_start_s": 88.13733333333334,
+      "speech_end_s": 98.36287433333335,
+      "visible_start_s": 87.24,
+      "visible_end_s": 99.4,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "已脱在短凳旁，靴尖和靴筒边仍有圆泥点"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "傍晚渐至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "皮皮将同靴稍托起，随即放回短凳旁，圆泥点和位置未变。",
+        "character_locations": {
+          "pipi": "皮皮家的木门廊"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "已脱在短凳旁，靴尖和靴筒边仍有圆泥点"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_13.json",
+      "image": "images/shot_13.png",
+      "image_source": "shot_13.source.json"
+    },
+    {
+      "id": 14,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u10",
+          "paragraph_id": "p003",
+          "start_char": 0,
+          "end_char": 27,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 27,
+          "text": "吃过晚饭，皮皮端来一盆清水，拿了一块专门擦鞋的湿布巾，"
+        }
+      ],
+      "text": "吃过晚饭，皮皮端来一盆清水，拿了一块专门擦鞋的湿布巾，",
+      "title": "晚饭后端来清水与擦鞋布",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "晚饭后",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01",
+        "WASH_BASIN_01",
+        "SHOE_CLOTH_01"
+      ],
+      "visual_direction": "晚饭后同一门廊，皮皮两爪端着小盆清水向短凳走近，专用湿布已搭在盆沿，靠门的黄靴仍带厚泥点。皮皮看着盆，脚步稳，神情耐心。",
+      "camera_motion": "none",
+      "transition_from": 13,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 98.92,
+      "actual_end_s": 107.52,
+      "visible_duration_s": 9.56,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_14.png",
+      "speech_start_s": 99.50414583333334,
+      "speech_end_s": 107.34343716666667,
+      "visible_start_s": 98.44,
+      "visible_end_s": 108.0,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "已脱在短凳旁，靴尖和靴筒边仍有圆泥点",
+          "WASH_BASIN_01": "按本镜动作从既定位置引入或由画外带入",
+          "SHOE_CLOTH_01": "按本镜动作从既定位置引入或由画外带入"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "晚饭后",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "带浅蓝清水盆来，湿方布在盆沿，黄靴仍在短凳旁有泥。",
+        "character_locations": {
+          "pipi": "皮皮家的木门廊"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "在短凳旁，保留厚泥",
+          "WASH_BASIN_01": "有清水，皮皮端着进门廊",
+          "SHOE_CLOTH_01": "湿布搭盆沿"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_14.json",
+      "image": "images/shot_14.png",
+      "image_source": "shot_14.source.json"
+    },
+    {
+      "id": 15,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u10",
+          "paragraph_id": "p003",
+          "start_char": 27,
+          "end_char": 57,
+          "paragraph_start_char": 27,
+          "paragraph_end_char": 57,
+          "text": "把小雨靴放在门廊的防水垫子上，准备给辛苦了一天的雨靴洗个澡。"
+        }
+      ],
+      "text": "把小雨靴放在门廊的防水垫子上，准备给辛苦了一天的雨靴洗个澡。",
+      "title": "把两只靴放在防水垫",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "晚饭后",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01",
+        "WASH_BASIN_01",
+        "SHOE_CLOTH_01",
+        "WATERPROOF_MAT_01"
+      ],
+      "visual_direction": "皮皮把带泥的同款黄靴并放在已经铺开的墨绿色防水垫上，盆靠垫在左、鞋在中、布搭盆沿。耳朵下垂，视线对准靴尖，微笑像给靴子准备洗澡。",
+      "camera_motion": "none",
+      "transition_from": 14,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 107.52,
+      "actual_end_s": 116.48,
+      "visible_duration_s": 9.92,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_15.png",
+      "speech_start_s": 107.73572916666667,
+      "speech_end_s": 116.04343716666668,
+      "visible_start_s": 107.03999999999999,
+      "visible_end_s": 116.96000000000001,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "在短凳旁，保留厚泥",
+          "WASH_BASIN_01": "有清水，皮皮端着进门廊",
+          "SHOE_CLOTH_01": "湿布搭盆沿",
+          "WATERPROOF_MAT_01": "按本镜动作从既定位置引入或由画外带入"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "晚饭后",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "防水垫先铺开，皮皮把双靴挪到垫中央，清水盆在左，布搭盆沿。",
+        "character_locations": {
+          "pipi": "皮皮家的木门廊"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "并列于防水垫，湿布开始擦靴尖",
+          "WASH_BASIN_01": "防水垫左侧，装原来盆水",
+          "SHOE_CLOTH_01": "湿布搭盆沿",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_15.json",
+      "image": "images/shot_15.png",
+      "image_source": "shot_15.source.json"
+    },
+    {
+      "id": 16,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u11",
+          "paragraph_id": "p003",
+          "start_char": 0,
+          "end_char": 21,
+          "paragraph_start_char": 58,
+          "paragraph_end_char": 79,
+          "text": "皮皮蹲在垫子旁，用湿布巾耐心地、一点一点地"
+        }
+      ],
+      "text": "皮皮蹲在垫子旁，用湿布巾耐心地、一点一点地",
+      "title": "蹲在边上慢慢擦",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "晚饭后",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01",
+        "WASH_BASIN_01",
+        "SHOE_CLOTH_01",
+        "WATERPROOF_MAT_01"
+      ],
+      "visual_direction": "皮皮蹲在垫旁，一爪按稳靴筒，一爪以湿布巾轻擦靴尖。身体低而稳、目光落在擦拭接触处，持布爪动作克制。",
+      "camera_motion": "none",
+      "transition_from": 15,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 116.48,
+      "actual_end_s": 123.44,
+      "visible_duration_s": 7.92,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_16.png",
+      "speech_start_s": 116.8838125,
+      "speech_end_s": 123.37595833333334,
+      "visible_start_s": 116.0,
+      "visible_end_s": 123.92,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "并列于防水垫，湿布开始擦靴尖",
+          "WASH_BASIN_01": "防水垫左侧，装原来盆水",
+          "SHOE_CLOTH_01": "湿布搭盆沿",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "晚饭后",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "皮皮稳住一只靴，另一爪持湿布动手；泥点仍有，清水盆就地。",
+        "character_locations": {
+          "pipi": "皮皮家的木门廊"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "并列于防水垫，湿布开始擦靴尖",
+          "WASH_BASIN_01": "防水垫左侧，装原来盆水",
+          "SHOE_CLOTH_01": "皮皮拿布擦靴，布上有泥",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_16.json",
+      "image": "images/shot_16.png",
+      "image_source": "shot_16.source.json"
+    },
+    {
+      "id": 17,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u11",
+          "paragraph_id": "p003",
+          "start_char": 21,
+          "end_char": 42,
+          "paragraph_start_char": 79,
+          "paragraph_end_char": 100,
+          "text": "擦掉了靴子尖上那几块比较厚、比较干的泥巴。"
+        }
+      ],
+      "text": "擦掉了靴子尖上那几块比较厚、比较干的泥巴。",
+      "title": "擦去厚而干的泥巴",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "晚饭后",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01",
+        "SHOE_CLOTH_01",
+        "WATERPROOF_MAT_01"
+      ],
+      "visual_direction": "爪与靴尖近景，布巾刚掠过一处泥块，刚擦过的黄面已经光洁，布上留有浅泥；保持靴的其余结构及垫子不变。",
+      "camera_motion": "none",
+      "transition_from": 16,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 123.44,
+      "actual_end_s": 129.56,
+      "visible_duration_s": 7.08,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_17.png",
+      "speech_start_s": 123.52983333333334,
+      "speech_end_s": 129.11445733333335,
+      "visible_start_s": 122.96,
+      "visible_end_s": 130.04,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "并列于防水垫，湿布开始擦靴尖",
+          "SHOE_CLOTH_01": "皮皮拿布擦靴，布上有泥",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "晚饭后",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "泥转到湿布上，黄面恢复洁净，两只靴的外表完成擦净。",
+        "character_locations": {
+          "pipi": "皮皮家的木门廊"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "并列于防水垫，靴面完成擦净；浅印仍在鞋底沟纹",
+          "SHOE_CLOTH_01": "皮皮拿布擦靴，布上有泥",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_17.json",
+      "image": "images/shot_17.png",
+      "image_source": "shot_17.source.json"
+    },
+    {
+      "id": 18,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u12",
+          "paragraph_id": "p003",
+          "start_char": 0,
+          "end_char": 25,
+          "paragraph_start_char": 100,
+          "paragraph_end_char": 125,
+          "text": "擦完之后，明黄色的小雨靴重新露出了光洁亮堂的模样。"
+        }
+      ],
+      "text": "擦完之后，明黄色的小雨靴重新露出了光洁亮堂的模样。",
+      "title": "靴面重新亮起来",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "晚饭后",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01",
+        "WASH_BASIN_01",
+        "SHOE_CLOTH_01",
+        "WATERPROOF_MAT_01"
+      ],
+      "visual_direction": "两只黄靴直立在垫上，靴尖和靴筒外缘光洁如原样。皮皮肩头放松、眉眼满意，持布的爪还未放下，目光掠过干净外表。",
+      "camera_motion": "none",
+      "transition_from": 17,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 129.56,
+      "actual_end_s": 138.12,
+      "visible_duration_s": 9.52,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_18.png",
+      "speech_start_s": 130.01239583333333,
+      "speech_end_s": 137.58097783333332,
+      "visible_start_s": 129.08,
+      "visible_end_s": 138.6,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "并列于防水垫，靴面完成擦净；浅印仍在鞋底沟纹",
+          "SHOE_CLOTH_01": "皮皮拿布擦靴，布上有泥",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置",
+          "WASH_BASIN_01": "按本镜动作从既定位置引入或由画外带入"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "晚饭后",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "一对黄靴干净直立，皮皮持布；嵌在鞋底外缘沟纹的浅印尚未察觉。",
+        "character_locations": {
+          "pipi": "皮皮家的木门廊"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "并列于防水垫，靴面完成擦净；浅印仍在鞋底沟纹",
+          "WASH_BASIN_01": "防水垫左侧，装原来盆水",
+          "SHOE_CLOTH_01": "皮皮拿布擦靴，布上有泥",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_18.json",
+      "image": "images/shot_18.png",
+      "image_source": "shot_18.source.json"
+    },
+    {
+      "id": 19,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u13",
+          "paragraph_id": "p004",
+          "start_char": 0,
+          "end_char": 20,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 20,
+          "text": "不过，当皮皮把雨靴翻过来检查鞋底边缘时，"
+        }
+      ],
+      "text": "不过，当皮皮把雨靴翻过来检查鞋底边缘时，",
+      "title": "翻过来检查鞋底",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "晚饭后",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01",
+        "SHOE_CLOTH_01",
+        "WATERPROOF_MAT_01"
+      ],
+      "visual_direction": "皮皮一爪稳扶鞋筒，把其中一只翻为鞋底斜朝观众，另一只干净黄靴仍立在绿垫上。眼睛跟着刚转过来的鞋底，嘴角平静。",
+      "camera_motion": "none",
+      "transition_from": 18,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 138.12,
+      "actual_end_s": 145.28,
+      "visible_duration_s": 8.12,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_19.png",
+      "speech_start_s": 138.68125,
+      "speech_end_s": 145.06725,
+      "visible_start_s": 137.64000000000001,
+      "visible_end_s": 145.76,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "并列于防水垫，靴面完成擦净；浅印仍在鞋底沟纹",
+          "SHOE_CLOTH_01": "皮皮拿布擦靴，布上有泥",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "晚饭后",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "皮皮翻起同一只查鞋底，另一只直立，绿垫和蓝盆位置不动。",
+        "character_locations": {
+          "pipi": "皮皮家的木门廊"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "一只翻起，鞋跟外缘固定纹缝的小浅褐印仍在，另一只干净直立",
+          "SHOE_CLOTH_01": "皮皮拿布擦靴，布上有泥",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_19.json",
+      "image": "images/shot_19.png",
+      "image_source": "shot_19.source.json"
+    },
+    {
+      "id": 20,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u13",
+          "paragraph_id": "p004",
+          "start_char": 20,
+          "end_char": 57,
+          "paragraph_start_char": 20,
+          "paragraph_end_char": 57,
+          "text": "他发现在橡胶鞋底的凹凸花纹缝隙里，还留着一点点浅浅的、洗不掉的褐色泥印子。"
+        }
+      ],
+      "text": "他发现在橡胶鞋底的凹凸花纹缝隙里，还留着一点点浅浅的、洗不掉的褐色泥印子。",
+      "title": "花纹缝里有浅褐印",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "晚饭后",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01",
+        "WATERPROOF_MAT_01"
+      ],
+      "visual_direction": "看向橡胶底的极近景，仅见皮皮灰爪稳住翻过来的靴，同一只鞋底外缘一条纹缝里有一小道浅褐旧印。其他沟纹整洁，亮黄靴面干净。",
+      "camera_motion": "none",
+      "transition_from": 19,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 145.28,
+      "actual_end_s": 156.68,
+      "visible_duration_s": 12.36,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_20.png",
+      "speech_start_s": 145.509541,
+      "speech_end_s": 156.209583,
+      "visible_start_s": 144.8,
+      "visible_end_s": 157.16,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "一只翻起，鞋跟外缘固定纹缝的小浅褐印仍在，另一只干净直立",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "晚饭后",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "翻起鞋底让鞋跟外缘同一纹缝浅褐印可见，靴面仍干净。",
+        "character_locations": {
+          "pipi": "皮皮家的木门廊"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "一只翻起，鞋跟外缘固定纹缝的小浅褐印仍在，另一只干净直立",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_20.json",
+      "image": "images/shot_20.png",
+      "image_source": "shot_20.source.json"
+    },
+    {
+      "id": 21,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u14",
+          "paragraph_id": "p004",
+          "start_char": 0,
+          "end_char": 13,
+          "paragraph_start_char": 58,
+          "paragraph_end_char": 71,
+          "text": "皮皮拿着布巾使劲擦了两下，"
+        }
+      ],
+      "text": "皮皮拿着布巾使劲擦了两下，",
+      "title": "拿布巾使劲擦两下",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "晚饭后",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01",
+        "SHOE_CLOTH_01",
+        "WATERPROOF_MAT_01"
+      ],
+      "visual_direction": "皮皮按紧布巾擦同一只靴底外缘，肩背微微绷紧，身子前倾、目光专注，另一只靴仍直立于绿垫。布巾只接触鞋底。",
+      "camera_motion": "none",
+      "transition_from": 20,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 156.68,
+      "actual_end_s": 161.04,
+      "visible_duration_s": 5.32,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_21.png",
+      "speech_start_s": 157.11804166666667,
+      "speech_end_s": 160.74718683333333,
+      "visible_start_s": 156.20000000000002,
+      "visible_end_s": 161.51999999999998,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "一只翻起，鞋跟外缘固定纹缝的小浅褐印仍在，另一只干净直立",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置",
+          "SHOE_CLOTH_01": "按本镜动作从既定位置引入或由画外带入"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "晚饭后",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "皮皮用原湿布擦鞋底外缘。另一只靴原位不动，擦后浅印未消失。",
+        "character_locations": {
+          "pipi": "皮皮家的木门廊"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "一只翻起，鞋跟外缘固定纹缝的小浅褐印仍在，另一只干净直立",
+          "SHOE_CLOTH_01": "皮皮拿布擦靴，布上有泥",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_21.json",
+      "image": "images/shot_21.png",
+      "image_source": "shot_21.source.json"
+    },
+    {
+      "id": 22,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u14",
+          "paragraph_id": "p004",
+          "start_char": 13,
+          "end_char": 25,
+          "paragraph_start_char": 71,
+          "paragraph_end_char": 83,
+          "text": "那道浅印子还是留在那儿。"
+        }
+      ],
+      "text": "那道浅印子还是留在那儿。",
+      "title": "浅印依然在",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "晚饭后",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01",
+        "SHOE_CLOTH_01",
+        "WATERPROOF_MAT_01"
+      ],
+      "visual_direction": "布刚稍稍移开，观众能在同一条沟纹看见仍留的浅褐印；皮皮皱起小鼻、头稍歪，视线聚在印子上。",
+      "camera_motion": "none",
+      "transition_from": 21,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 161.04,
+      "actual_end_s": 165.04,
+      "visible_duration_s": 4.96,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_22.png",
+      "speech_start_s": 161.30485383333334,
+      "speech_end_s": 164.61251983333332,
+      "visible_start_s": 160.56,
+      "visible_end_s": 165.51999999999998,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "一只翻起，鞋跟外缘固定纹缝的小浅褐印仍在，另一只干净直立",
+          "SHOE_CLOTH_01": "皮皮拿布擦靴，布上有泥",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "晚饭后",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "皮皮略挪开布让小印再露出，靴底仍翻起，另一只仍直立。",
+        "character_locations": {
+          "pipi": "皮皮家的木门廊"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "一只翻起，鞋跟外缘固定纹缝的小浅褐印仍在，另一只干净直立",
+          "SHOE_CLOTH_01": "皮皮拿布擦靴，布上有泥",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_22.json",
+      "image": "images/shot_22.png",
+      "image_source": "shot_22.source.json"
+    },
+    {
+      "id": 23,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u15",
+          "paragraph_id": "p004",
+          "start_char": 0,
+          "end_char": 26,
+          "paragraph_start_char": 83,
+          "paragraph_end_char": 109,
+          "text": "皮皮皱了皱小鼻子，心想：要不要再去拿小刷子和肥皂水，"
+        }
+      ],
+      "text": "皮皮皱了皱小鼻子，心想：要不要再去拿小刷子和肥皂水，",
+      "title": "皱鼻子想再拿刷子吗",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "晚饭后",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01",
+        "SHOE_CLOTH_01",
+        "WATERPROOF_MAT_01"
+      ],
+      "visual_direction": "皮皮一爪持布停住，一爪稳住鞋底向上那只，鼻尖皱起、眉心微收、头轻轻偏。刷子和肥皂水只是念头，实景中没有拿来任何新工具。",
+      "camera_motion": "none",
+      "transition_from": 22,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 165.04,
+      "actual_end_s": 173.56,
+      "visible_duration_s": 9.48,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_23.png",
+      "speech_start_s": 165.48460416666666,
+      "speech_end_s": 173.34422849999999,
+      "visible_start_s": 164.56,
+      "visible_end_s": 174.04,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "一只翻起，鞋跟外缘固定纹缝的小浅褐印仍在，另一只干净直立",
+          "SHOE_CLOTH_01": "皮皮拿布擦靴，布上有泥",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "晚饭后",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "皮皮仍有湿布、看同一纹缝。刷子与肥皂水只出现于内心提问，两者均未拿取。",
+        "character_locations": {
+          "pipi": "皮皮家的木门廊"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "一只翻起，鞋跟外缘固定纹缝的小浅褐印仍在，另一只干净直立",
+          "SHOE_CLOTH_01": "皮皮拿布擦靴，布上有泥",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_23.json",
+      "image": "images/shot_23.png",
+      "image_source": "shot_23.source.json"
+    },
+    {
+      "id": 24,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u15",
+          "paragraph_id": "p004",
+          "start_char": 26,
+          "end_char": 59,
+          "paragraph_start_char": 109,
+          "paragraph_end_char": 142,
+          "text": "花上半个小时，把鞋底每一道缝隙里的浅印子都刷得像刚买来时一样新呢？"
+        }
+      ],
+      "text": "花上半个小时，把鞋底每一道缝隙里的浅印子都刷得像刚买来时一样新呢？",
+      "title": "一定要像新的一样吗",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "晚饭后",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01",
+        "SHOE_CLOTH_01",
+        "WATERPROOF_MAT_01"
+      ],
+      "visual_direction": "低角度越过露着褐印的鞋底看皮皮犹豫的眼神，双耳微垂，干净的另一只靴直立作对照；思索停留，没有进一步清洗。",
+      "camera_motion": "none",
+      "transition_from": 23,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 173.56,
+      "actual_end_s": 184.04,
+      "visible_duration_s": 11.44,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_24.png",
+      "speech_start_s": 173.7865205,
+      "speech_end_s": 183.50576949999999,
+      "visible_start_s": 173.08,
+      "visible_end_s": 184.51999999999998,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "一只翻起，鞋跟外缘固定纹缝的小浅褐印仍在，另一只干净直立",
+          "SHOE_CLOTH_01": "皮皮拿布擦靴，布上有泥",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "晚饭后",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "皮皮仍有湿布、看同一纹缝。刷子与肥皂水只出现于内心提问，两者均未拿取。",
+        "character_locations": {
+          "pipi": "皮皮家的木门廊"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "一只翻起，鞋跟外缘固定纹缝的小浅褐印仍在，另一只干净直立",
+          "SHOE_CLOTH_01": "皮皮拿布擦靴，布上有泥",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_24.json",
+      "image": "images/shot_24.png",
+      "image_source": "shot_24.source.json"
+    },
+    {
+      "id": 25,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u16",
+          "paragraph_id": "p005",
+          "start_char": 0,
+          "end_char": 14,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 14,
+          "text": "皮皮看了看已经暗下来的天色，"
+        }
+      ],
+      "text": "皮皮看了看已经暗下来的天色，",
+      "title": "望向晚下来的天色",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "晚饭后",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01",
+        "SHOE_CLOTH_01",
+        "WATERPROOF_MAT_01"
+      ],
+      "visual_direction": "同一门廊向外看初夜蓝天，皮皮在垫边持布抬眼，肩膀开始放松，耳尖轻抬；同一盆水、两只靴仍在原位。",
+      "camera_motion": "none",
+      "transition_from": 24,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 184.04,
+      "actual_end_s": 188.44,
+      "visible_duration_s": 5.36,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_25.png",
+      "speech_start_s": 184.61214583333333,
+      "speech_end_s": 188.20127016666666,
+      "visible_start_s": 183.56,
+      "visible_end_s": 188.92,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "一只翻起，鞋跟外缘固定纹缝的小浅褐印仍在，另一只干净直立",
+          "SHOE_CLOTH_01": "皮皮拿布擦靴，布上有泥",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "晚饭后",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "一只翻起、一只直立；皮皮拿布抬眼。天色更暗，原物布局不变。",
+        "character_locations": {
+          "pipi": "皮皮家的木门廊"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "一只翻起，鞋跟外缘固定纹缝的小浅褐印仍在，另一只干净直立",
+          "SHOE_CLOTH_01": "皮皮拿布擦靴，布上有泥",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_25.json",
+      "image": "images/shot_25.png",
+      "image_source": "shot_25.source.json"
+    },
+    {
+      "id": 26,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u16",
+          "paragraph_id": "p005",
+          "start_char": 14,
+          "end_char": 39,
+          "paragraph_start_char": 14,
+          "paragraph_end_char": 39,
+          "text": "又看了看已经干干净净的靴面，轻轻放下了手里的布巾。"
+        }
+      ],
+      "text": "又看了看已经干干净净的靴面，轻轻放下了手里的布巾。",
+      "title": "看见干净靴面，放下布",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "晚饭后",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01",
+        "SHOE_CLOTH_01",
+        "WATERPROOF_MAT_01"
+      ],
+      "visual_direction": "皮皮转回看明亮干净的靴面，一爪轻轻把布巾放到垫边，另爪把原先翻开的靴扶正。轻舒眉头，身势从紧到松。",
+      "camera_motion": "none",
+      "transition_from": 25,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 188.44,
+      "actual_end_s": 196.08,
+      "visible_duration_s": 8.6,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_26.png",
+      "speech_start_s": 188.68206216666667,
+      "speech_end_s": 195.62435316666665,
+      "visible_start_s": 187.96,
+      "visible_end_s": 196.56,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "一只翻起，鞋跟外缘固定纹缝的小浅褐印仍在，另一只干净直立",
+          "SHOE_CLOTH_01": "皮皮拿布擦靴，布上有泥",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "晚饭后",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "皮皮看见干净靴面，将湿布放在垫边并把翻起的鞋扶正。浅印仍在外缘沟纹。",
+        "character_locations": {
+          "pipi": "皮皮家的木门廊"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "扶正并排于防水垫，晴黄外面干净，沟纹印保留",
+          "SHOE_CLOTH_01": "已经放于垫边",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_26.json",
+      "image": "images/shot_26.png",
+      "image_source": "shot_26.source.json"
+    },
+    {
+      "id": 27,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u17",
+          "paragraph_id": "p005",
+          "start_char": 0,
+          "end_char": 24,
+          "paragraph_start_char": 40,
+          "paragraph_end_char": 64,
+          "text": "小雨靴本来就是用来去泥地和雨水里保护小脚丫的呀，"
+        }
+      ],
+      "text": "小雨靴本来就是用来去泥地和雨水里保护小脚丫的呀，",
+      "title": "它本来就是保护小脚的",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "晚饭后",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01",
+        "WATERPROOF_MAT_01"
+      ],
+      "visual_direction": "两只外表清爽的黄靴在门廊垫上，皮皮松开爪、注视靴子，表情恍然柔和。只呈现当下，不另画穿上雨靴或明天的场景。",
+      "camera_motion": "none",
+      "transition_from": 26,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 196.08,
+      "actual_end_s": 203.6,
+      "visible_duration_s": 8.48,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_27.png",
+      "speech_start_s": 196.5406875,
+      "speech_end_s": 203.3668955,
+      "visible_start_s": 195.60000000000002,
+      "visible_end_s": 204.07999999999998,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "扶正并排于防水垫，晴黄外面干净，沟纹印保留",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "晚饭后",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "双靴整洁直立原地，不重返白天，也没穿靴出门。",
+        "character_locations": {
+          "pipi": "皮皮家的木门廊"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "扶正并排于防水垫，晴黄外面干净，沟纹印保留",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_27.json",
+      "image": "images/shot_27.png",
+      "image_source": "shot_27.source.json"
+    },
+    {
+      "id": 28,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u17",
+          "paragraph_id": "p005",
+          "start_char": 24,
+          "end_char": 48,
+          "paragraph_start_char": 64,
+          "paragraph_end_char": 88,
+          "text": "现在的它，已经干净到可以稳稳当当地收进鞋架里了；"
+        }
+      ],
+      "text": "现在的它，已经干净到可以稳稳当当地收进鞋架里了；",
+      "title": "靴已适合收进鞋架",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "晚饭后",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01",
+        "WATERPROOF_MAT_01",
+        "VENTED_SHOE_RACK_01"
+      ],
+      "visual_direction": "带出门廊靠内侧的通风小木架，下面一格放鞋、上面横杆晾布。皮皮俯身端详整洁的双靴，再转眼看木架，神情笃定。",
+      "camera_motion": "none",
+      "transition_from": 27,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 203.6,
+      "actual_end_s": 210.8,
+      "visible_duration_s": 8.16,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_28.png",
+      "speech_start_s": 203.82843749999998,
+      "speech_end_s": 210.5476455,
+      "visible_start_s": 203.12,
+      "visible_end_s": 211.28,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "扶正并排于防水垫，晴黄外面干净，沟纹印保留",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置",
+          "VENTED_SHOE_RACK_01": "按本镜动作从既定位置引入或由画外带入"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "晚饭后",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "双靴仍在垫上，皮皮注意到门左通风木架，待清洗完布巾再安置。",
+        "character_locations": {
+          "pipi": "皮皮家的木门廊"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "扶正并排于防水垫，晴黄外面干净，沟纹印保留",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置",
+          "VENTED_SHOE_RACK_01": "固定于门左，上杆与下格空置"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_28.json",
+      "image": "images/shot_28.png",
+      "image_source": "shot_28.source.json"
+    },
+    {
+      "id": 29,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u18",
+          "paragraph_id": "p005",
+          "start_char": 0,
+          "end_char": 25,
+          "paragraph_start_char": 88,
+          "paragraph_end_char": 113,
+          "text": "鞋底那一点点浅浅的旧痕迹，说明它今天认真工作过了，"
+        }
+      ],
+      "text": "鞋底那一点点浅浅的旧痕迹，说明它今天认真工作过了，",
+      "title": "小痕迹是工作过的凭证",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "晚饭后",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01",
+        "WATERPROOF_MAT_01"
+      ],
+      "visual_direction": "皮皮轻抬一只靴的跟部，露出同一条浅浅旧印并接受它，目光温柔，嘴角微扬。黄面在暖灯下干净，另一只靴仍在垫上。",
+      "camera_motion": "none",
+      "transition_from": 28,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 210.8,
+      "actual_end_s": 218.64,
+      "visible_duration_s": 8.8,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_29.png",
+      "speech_start_s": 211.08754166666665,
+      "speech_end_s": 218.48147849999998,
+      "visible_start_s": 210.32000000000002,
+      "visible_end_s": 219.11999999999998,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "扶正并排于防水垫，晴黄外面干净，沟纹印保留",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "晚饭后",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "轻抬原先那只靴的鞋跟，浅印在同一外缘沟纹；不再动布。",
+        "character_locations": {
+          "pipi": "皮皮家的木门廊"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "轻抬原来那只的靴跟，露出同一沟纹浅印",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_29.json",
+      "image": "images/shot_29.png",
+      "image_source": "shot_29.source.json"
+    },
+    {
+      "id": 30,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u18",
+          "paragraph_id": "p005",
+          "start_char": 25,
+          "end_char": 44,
+          "paragraph_start_char": 113,
+          "paragraph_end_char": 132,
+          "text": "而且一丁点儿也不妨碍明天穿着它再出门。"
+        }
+      ],
+      "text": "而且一丁点儿也不妨碍明天穿着它再出门。",
+      "title": "明天仍能再穿",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "晚饭后",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01",
+        "WATERPROOF_MAT_01",
+        "VENTED_SHOE_RACK_01"
+      ],
+      "visual_direction": "皮皮放正轻抬的雨靴，整双并排，安静看它们，肩背舒展开；相同木架在后面。画面仍是今晚、没有离家。",
+      "camera_motion": "none",
+      "transition_from": 29,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 218.64,
+      "actual_end_s": 224.4,
+      "visible_duration_s": 6.72,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_30.png",
+      "speech_start_s": 218.8353125,
+      "speech_end_s": 223.8160625,
+      "visible_start_s": 218.16,
+      "visible_end_s": 224.88,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "轻抬原来那只的靴跟，露出同一沟纹浅印",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置",
+          "VENTED_SHOE_RACK_01": "按本镜动作从既定位置引入或由画外带入"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "晚饭后",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "双靴恢复直立并排在垫上，仍属今晚；明天出门只是预期。",
+        "character_locations": {
+          "pipi": "皮皮家的木门廊"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "双靴重新并列垫上，沟纹印保留",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置",
+          "VENTED_SHOE_RACK_01": "固定于门左，上杆与下格空置"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_30.json",
+      "image": "images/shot_30.png",
+      "image_source": "shot_30.source.json"
+    },
+    {
+      "id": 31,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u19",
+          "paragraph_id": "p006",
+          "start_char": 0,
+          "end_char": 21,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 21,
+          "text": "想通了这一点，皮皮开心地把湿布巾搓洗干净，"
+        }
+      ],
+      "text": "想通了这一点，皮皮开心地把湿布巾搓洗干净，",
+      "title": "搓洗布巾",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "晚饭后",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01",
+        "WASH_BASIN_01",
+        "SHOE_CLOTH_01",
+        "WATERPROOF_MAT_01"
+      ],
+      "visual_direction": "皮皮双爪在原来的浅蓝搪瓷盆里轻揉布巾，面颊放松带一点笑意，目光落在水面；黄靴依然整洁，褐印只在鞋底纹缝。",
+      "camera_motion": "none",
+      "transition_from": 30,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 224.4,
+      "actual_end_s": 231.32,
+      "visible_duration_s": 7.88,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_31.png",
+      "speech_start_s": 224.95304166666665,
+      "speech_end_s": 231.06299933333332,
+      "visible_start_s": 223.92000000000002,
+      "visible_end_s": 231.79999999999998,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "双靴重新并列垫上，沟纹印保留",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置",
+          "WASH_BASIN_01": "按本镜动作从既定位置引入或由画外带入",
+          "SHOE_CLOTH_01": "按本镜动作从既定位置引入或由画外带入"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "晚饭后",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "皮皮拿垫边的鞋布，在原盆水中搓净；雨靴未移动。",
+        "character_locations": {
+          "pipi": "皮皮家的木门廊"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "双靴重新并列垫上，沟纹印保留",
+          "WASH_BASIN_01": "防水垫左侧，用原盆水搓洗鞋布",
+          "SHOE_CLOTH_01": "用原盆水搓洗",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_31.json",
+      "image": "images/shot_31.png",
+      "image_source": "shot_31.source.json"
+    },
+    {
+      "id": 32,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u19",
+          "paragraph_id": "p006",
+          "start_char": 21,
+          "end_char": 37,
+          "paragraph_start_char": 21,
+          "paragraph_end_char": 37,
+          "text": "平平地晾在门廊通风的小木架子上，"
+        }
+      ],
+      "text": "平平地晾在门廊通风的小木架子上，",
+      "title": "把湿布巾晾平",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "晚饭后",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01",
+        "SHOE_CLOTH_01",
+        "VENTED_SHOE_RACK_01",
+        "WATERPROOF_MAT_01"
+      ],
+      "visual_direction": "皮皮双爪把同一块浅米色布平铺于小木架的上方通风横杆，耳朵自然下垂，眼睛看布角，表情踏实。两只靴在垫上等着安置。",
+      "camera_motion": "none",
+      "transition_from": 31,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 231.32,
+      "actual_end_s": 235.92,
+      "visible_duration_s": 5.56,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_32.png",
+      "speech_start_s": 231.54374933333332,
+      "speech_end_s": 235.73608233333331,
+      "visible_start_s": 230.84,
+      "visible_end_s": 236.39999999999998,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "双靴重新并列垫上，沟纹印保留",
+          "SHOE_CLOTH_01": "用原盆水搓洗",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置",
+          "VENTED_SHOE_RACK_01": "按本镜动作从既定位置引入或由画外带入"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "晚饭后",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "干净湿布摊平于同一通风鞋架横杆；双靴暂在垫上。",
+        "character_locations": {
+          "pipi": "皮皮家的木门廊"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "双靴重新并列垫上，沟纹印保留",
+          "SHOE_CLOTH_01": "搓净后平铺在木架上杆",
+          "VENTED_SHOE_RACK_01": "靠门原位，上杆平晾布；下格待放靴",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_32.json",
+      "image": "images/shot_32.png",
+      "image_source": "shot_32.source.json"
+    },
+    {
+      "id": 33,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u19",
+          "paragraph_id": "p006",
+          "start_char": 37,
+          "end_char": 58,
+          "paragraph_start_char": 37,
+          "paragraph_end_char": 58,
+          "text": "让小雨靴和布巾都在屋檐下拥有了清爽的位置。"
+        }
+      ],
+      "text": "让小雨靴和布巾都在屋檐下拥有了清爽的位置。",
+      "title": "屋檐下各自有清爽位置",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "晚饭后",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01",
+        "SHOE_CLOTH_01",
+        "VENTED_SHOE_RACK_01",
+        "WATERPROOF_MAT_01"
+      ],
+      "visual_direction": "同一木架上布巾铺平，下面一格两只黄靴并排朝外。皮皮在旁收回爪，目光舒缓满足。无泥块和无第二套靴。",
+      "camera_motion": "none",
+      "transition_from": 32,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 235.92,
+      "actual_end_s": 242.76,
+      "visible_duration_s": 7.8,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_33.png",
+      "speech_start_s": 236.1283743333333,
+      "speech_end_s": 242.3014583333333,
+      "visible_start_s": 235.44,
+      "visible_end_s": 243.23999999999998,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "双靴重新并列垫上，沟纹印保留",
+          "SHOE_CLOTH_01": "搓净后平铺在木架上杆",
+          "VENTED_SHOE_RACK_01": "靠门原位，上杆平晾布；下格待放靴",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "晚饭后",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "同一双雨靴从垫挪到木架下层并排向外；湿布平挂在上横杆。盆与垫在原处。",
+        "character_locations": {
+          "pipi": "皮皮家的木门廊"
+        },
+        "asset_states": {
+          "BOOTS_YELLOW_01": "双靴并排在门廊木鞋架下层；靴面干净，浅印仅在鞋底沟纹",
+          "SHOE_CLOTH_01": "搓净后平铺在木架上杆",
+          "VENTED_SHOE_RACK_01": "靠门原位，上杆平晾布，下格收双靴",
+          "WATERPROOF_MAT_01": "在门廊矮凳边，墨绿软垫铺平，同一位置"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_33.json",
+      "image": "images/shot_33.png",
+      "image_source": "shot_33.source.json"
+    },
+    {
+      "id": 34,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u20",
+          "paragraph_id": "p006",
+          "start_char": 0,
+          "end_char": 19,
+          "paragraph_start_char": 59,
+          "paragraph_end_char": 78,
+          "text": "推门回到屋里，皮皮换上毛茸茸的软拖鞋。"
+        }
+      ],
+      "text": "推门回到屋里，皮皮换上毛茸茸的软拖鞋。",
+      "title": "进屋换上毛绒拖鞋",
+      "scene_id": "entry",
+      "location": "皮皮家门槛内及通向卧室的内走道",
+      "time_of_day": "晚饭后、暖室内灯",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "SOFT_SLIPPERS_01"
+      ],
+      "visual_direction": "门从门廊朝室内打开，门槛内的短凳旁皮皮弯脚套浅奶油毛茸软拖鞋，眉眼柔和，抬眼望向温暖室内。黄靴和布留在门外鞋架。",
+      "camera_motion": "none",
+      "transition_from": 33,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 242.76,
+      "actual_end_s": 249.24,
+      "visible_duration_s": 7.44,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_34.png",
+      "speech_start_s": 243.18741666666665,
+      "speech_end_s": 248.79589516666664,
+      "visible_start_s": 242.28,
+      "visible_end_s": 249.72,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "SOFT_SLIPPERS_01": "按本镜动作从既定位置引入或由画外带入"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家门槛内及通向卧室的内走道",
+        "period": "晚饭后、暖室内灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "皮皮离开门廊，从门槛进内廊，穿上室内毛茸软拖；黄靴和鞋布留在门外木架。",
+        "character_locations": {
+          "pipi": "皮皮家门槛内及通向卧室的内走道"
+        },
+        "asset_states": {
+          "SOFT_SLIPPERS_01": "奶油色软拖留在屋内，皮皮穿在脚上"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_34.json",
+      "image": "images/shot_34.png",
+      "image_source": "shot_34.source.json"
+    },
+    {
+      "id": 35,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u21",
+          "paragraph_id": "p006",
+          "start_char": 0,
+          "end_char": 25,
+          "paragraph_start_char": 78,
+          "paragraph_end_char": 103,
+          "text": "没有了橡胶雨靴的分量，他的脚步一下子变得轻盈极了，"
+        }
+      ],
+      "text": "没有了橡胶雨靴的分量，他的脚步一下子变得轻盈极了，",
+      "title": "脚步轻盈了",
+      "scene_id": "entry",
+      "location": "皮皮家门槛内及通向卧室的内走道",
+      "time_of_day": "晚饭后、暖室内灯",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "SOFT_SLIPPERS_01"
+      ],
+      "visual_direction": "室内走道低机位，皮皮正迈着穿浅奶油软拖鞋的轻步，爪自然摆垂，肩头不再耸。门廊门落在背后，雨靴不进屋。",
+      "camera_motion": "none",
+      "transition_from": 34,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 249.24,
+      "actual_end_s": 256.76,
+      "visible_duration_s": 8.48,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_35.png",
+      "speech_start_s": 249.71416666666664,
+      "speech_end_s": 256.5925618333333,
+      "visible_start_s": 248.76000000000002,
+      "visible_end_s": 257.24,
+      "state_before": {
+        "location": "皮皮家门槛内及通向卧室的内走道",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "SOFT_SLIPPERS_01": "奶油色软拖留在屋内，皮皮穿在脚上"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家门槛内及通向卧室的内走道",
+        "period": "晚饭后、暖室内灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "皮皮穿原对奶油软拖，肩背由紧渐松。雨靴、鞋布仍在门外画外。",
+        "character_locations": {
+          "pipi": "皮皮家门槛内及通向卧室的内走道"
+        },
+        "asset_states": {
+          "SOFT_SLIPPERS_01": "奶油色软拖留在屋内，皮皮穿在脚上"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_35.json",
+      "image": "images/shot_35.png",
+      "image_source": "shot_35.source.json"
+    },
+    {
+      "id": 36,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u21",
+          "paragraph_id": "p006",
+          "start_char": 25,
+          "end_char": 50,
+          "paragraph_start_char": 103,
+          "paragraph_end_char": 128,
+          "text": "刚才蹲着擦鞋时微微绷紧的小肩膀，也跟着松快了下来。"
+        }
+      ],
+      "text": "刚才蹲着擦鞋时微微绷紧的小肩膀，也跟着松快了下来。",
+      "title": "小肩膀也松快",
+      "scene_id": "entry",
+      "location": "皮皮家门槛内及通向卧室的内走道",
+      "time_of_day": "晚饭后、暖室内灯",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "SOFT_SLIPPERS_01"
+      ],
+      "visual_direction": "温暖内走道中景，皮皮呼气，抬头放松眉眼，双肩自然沉下，垂耳顺肩，双足穿同一双软拖。小床方向能从画外灯光辨认。",
+      "camera_motion": "none",
+      "transition_from": 35,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 256.76,
+      "actual_end_s": 264.76,
+      "visible_duration_s": 8.96,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_36.png",
+      "speech_start_s": 256.9463958333333,
+      "speech_end_s": 264.2156028333333,
+      "visible_start_s": 256.28,
+      "visible_end_s": 265.24,
+      "state_before": {
+        "location": "皮皮家门槛内及通向卧室的内走道",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "SOFT_SLIPPERS_01": "奶油色软拖留在屋内，皮皮穿在脚上"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家门槛内及通向卧室的内走道",
+        "period": "晚饭后、暖室内灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "皮皮穿原对奶油软拖，肩背由紧渐松。雨靴、鞋布仍在门外画外。",
+        "character_locations": {
+          "pipi": "皮皮家门槛内及通向卧室的内走道"
+        },
+        "asset_states": {
+          "SOFT_SLIPPERS_01": "奶油色软拖留在屋内，皮皮穿在脚上"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_36.json",
+      "image": "images/shot_36.png",
+      "image_source": "shot_36.source.json"
+    },
+    {
+      "id": 37,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u22",
+          "paragraph_id": "p007",
+          "start_char": 0,
+          "end_char": 5,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 5,
+          "text": "爬上小床，"
+        }
+      ],
+      "text": "爬上小床，",
+      "title": "爬上暖木小床",
+      "scene_id": "bedroom",
+      "location": "皮皮家的卧室",
+      "time_of_day": "夜晚、暖灯和灰蓝夜窗",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "sleep_v001",
+            "description": "换装表右：原深蓝星星睡帽和黄色帽球，保留原兔体型；玩偶和毛毯是另行配置的场景道具。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "SOFT_SLIPPERS_01",
+        "BLANKET_WARM_YELLOW_01",
+        "CARROT_PLUSH_01"
+      ],
+      "visual_direction": "皮皮爬上小木床边，已经把软拖并放在木床脚边。入卧室段已换浅色睡衣并戴深蓝星星帽，暖黄色毛毯与胡萝卜玩偶在床上；抬眉找舒服位置。",
+      "camera_motion": "none",
+      "transition_from": 36,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 264.76,
+      "actual_end_s": 266.96,
+      "visible_duration_s": 3.16,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_37.png",
+      "speech_start_s": 265.3198333333333,
+      "speech_end_s": 266.7487913333333,
+      "visible_start_s": 264.28,
+      "visible_end_s": 267.44,
+      "state_before": {
+        "location": "皮皮家门槛内及通向卧室的内走道",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "SOFT_SLIPPERS_01": "奶油色软拖留在屋内，皮皮穿在脚上",
+          "BLANKET_WARM_YELLOW_01": "按本镜动作从既定位置引入或由画外带入",
+          "CARROT_PLUSH_01": "按本镜动作从既定位置引入或由画外带入"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的卧室",
+        "period": "夜晚、暖灯和灰蓝夜窗",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "皮皮到卧室，把软拖留床脚。夜间换装通过进卧室的时间省略交代；开始爬上小木床。",
+        "character_locations": {
+          "pipi": "皮皮家的卧室"
+        },
+        "asset_states": {
+          "SOFT_SLIPPERS_01": "脱下并排在卧室床脚",
+          "BLANKET_WARM_YELLOW_01": "同床暖黄毯，未盖上",
+          "CARROT_PLUSH_01": "橙色胡萝卜玩偶留在床上"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_37.json",
+      "image": "images/shot_37.png",
+      "image_source": "shot_37.source.json"
+    },
+    {
+      "id": 38,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u22",
+          "paragraph_id": "p007",
+          "start_char": 5,
+          "end_char": 26,
+          "paragraph_start_char": 5,
+          "paragraph_end_char": 26,
+          "text": "暖黄色的毛毯盖住小脚，胡萝卜玩偶靠着臂弯。"
+        }
+      ],
+      "text": "暖黄色的毛毯盖住小脚，胡萝卜玩偶靠着臂弯。",
+      "title": "盖住小脚，玩偶靠臂弯",
+      "scene_id": "bedroom",
+      "location": "皮皮家的卧室",
+      "time_of_day": "夜晚、暖灯和灰蓝夜窗",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "sleep_v001",
+            "description": "换装表右：原深蓝星星睡帽和黄色帽球，保留原兔体型；玩偶和毛毯是另行配置的场景道具。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "BLANKET_WARM_YELLOW_01",
+        "CARROT_PLUSH_01"
+      ],
+      "visual_direction": "皮皮在靠枕边躺稳，暖黄薄毯盖到脚趾，橙色胡萝卜玩偶靠前臂，目光落向玩偶，眉眼软和、长耳贴枕。",
+      "camera_motion": "none",
+      "transition_from": 37,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 266.96,
+      "actual_end_s": 273.8,
+      "visible_duration_s": 7.8,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_38.png",
+      "speech_start_s": 267.1334163333333,
+      "speech_end_s": 273.3641653333333,
+      "visible_start_s": 266.47999999999996,
+      "visible_end_s": 274.28000000000003,
+      "state_before": {
+        "location": "皮皮家的卧室",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BLANKET_WARM_YELLOW_01": "同床暖黄毯，未盖上",
+          "CARROT_PLUSH_01": "橙色胡萝卜玩偶留在床上"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的卧室",
+        "period": "夜晚、暖灯和灰蓝夜窗",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "同一床、暖黄毛毯盖到脚，胡萝卜玩偶移到皮皮近侧臂弯，皮皮尚睁眼。",
+        "character_locations": {
+          "pipi": "皮皮家的卧室"
+        },
+        "asset_states": {
+          "BLANKET_WARM_YELLOW_01": "暖黄毯盖住脚，留在床上",
+          "CARROT_PLUSH_01": "同一玩偶靠在皮皮近画面一侧臂弯"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_38.json",
+      "image": "images/shot_38.png",
+      "image_source": "shot_38.source.json"
+    },
+    {
+      "id": 39,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u23",
+          "paragraph_id": "p007",
+          "start_char": 0,
+          "end_char": 26,
+          "paragraph_start_char": 26,
+          "paragraph_end_char": 52,
+          "text": "白天那个泥泞又热闹的春天小菜园，就稳稳地留在了门外。"
+        }
+      ],
+      "text": "白天那个泥泞又热闹的春天小菜园，就稳稳地留在了门外。",
+      "title": "白天的小菜园留在门外",
+      "scene_id": "bedroom",
+      "location": "皮皮家的卧室",
+      "time_of_day": "夜晚、暖灯和灰蓝夜窗",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "sleep_v001",
+            "description": "换装表右：原深蓝星星睡帽和黄色帽球，保留原兔体型；玩偶和毛毯是另行配置的场景道具。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "BLANKET_WARM_YELLOW_01",
+        "CARROT_PLUSH_01"
+      ],
+      "visual_direction": "温柔床边广角，皮皮在毯下抱着玩偶安躺，卧室木窗只有安静夜色和遥远树影。白天菜园由口播提及，画面保持当晚卧室。",
+      "camera_motion": "none",
+      "transition_from": 38,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 273.8,
+      "actual_end_s": 281.84,
+      "visible_duration_s": 9.0,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_39.png",
+      "speech_start_s": 274.27268749999996,
+      "speech_end_s": 281.37964516666665,
+      "visible_start_s": 273.32,
+      "visible_end_s": 282.32,
+      "state_before": {
+        "location": "皮皮家的卧室",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BLANKET_WARM_YELLOW_01": "暖黄毯盖住脚，留在床上",
+          "CARROT_PLUSH_01": "同一玩偶靠在皮皮近画面一侧臂弯"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的卧室",
+        "period": "夜晚、暖灯和灰蓝夜窗",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "皮皮留在床上，白天菜园由旁白回顾，无实景回跳；同一暖毯和玩偶留在原位。",
+        "character_locations": {
+          "pipi": "皮皮家的卧室"
+        },
+        "asset_states": {
+          "BLANKET_WARM_YELLOW_01": "暖黄毯盖住脚，留在床上",
+          "CARROT_PLUSH_01": "同一玩偶靠在皮皮近画面一侧臂弯"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_39.json",
+      "image": "images/shot_39.png",
+      "image_source": "shot_39.source.json"
+    },
+    {
+      "id": 40,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u24",
+          "paragraph_id": "p007",
+          "start_char": 0,
+          "end_char": 7,
+          "paragraph_start_char": 53,
+          "paragraph_end_char": 60,
+          "text": "皮皮闭上眼睛。"
+        },
+        {
+          "unit_id": "p007_u25",
+          "paragraph_id": "p007",
+          "start_char": 0,
+          "end_char": 20,
+          "paragraph_start_char": 60,
+          "paragraph_end_char": 80,
+          "text": "今晚，不需要把每一件东西都擦得毫无痕迹，"
+        }
+      ],
+      "text": "皮皮闭上眼睛。今晚，不需要把每一件东西都擦得毫无痕迹，",
+      "title": "闭上眼睛，放下今天",
+      "scene_id": "bedroom",
+      "location": "皮皮家的卧室",
+      "time_of_day": "夜晚、暖灯和灰蓝夜窗",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "sleep_v001",
+            "description": "换装表右：原深蓝星星睡帽和黄色帽球，保留原兔体型；玩偶和毛毯是另行配置的场景道具。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "BLANKET_WARM_YELLOW_01",
+        "CARROT_PLUSH_01"
+      ],
+      "visual_direction": "皮皮眼睛合上，耳朵松垂在枕边，嘴角平整带一点安心，双爪轻拢住臂弯的胡萝卜玩偶，暖黄毯保持原位。",
+      "camera_motion": "none",
+      "transition_from": 39,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 281.84,
+      "actual_end_s": 291.24,
+      "visible_duration_s": 10.36,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_40.png",
+      "speech_start_s": 282.31372916666663,
+      "speech_end_s": 291.0712496666667,
+      "visible_start_s": 281.35999999999996,
+      "visible_end_s": 291.72,
+      "state_before": {
+        "location": "皮皮家的卧室",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BLANKET_WARM_YELLOW_01": "暖黄毯盖住脚，留在床上",
+          "CARROT_PLUSH_01": "同一玩偶靠在皮皮近画面一侧臂弯"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的卧室",
+        "period": "夜晚、暖灯和灰蓝夜窗",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "皮皮闭眼，毯盖小脚，玩偶仍在臂弯，这一状态延续。",
+        "character_locations": {
+          "pipi": "皮皮家的卧室"
+        },
+        "asset_states": {
+          "BLANKET_WARM_YELLOW_01": "暖黄毯盖住脚，留在床上",
+          "CARROT_PLUSH_01": "同一玩偶靠在皮皮近画面一侧臂弯"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_40.json",
+      "image": "images/shot_40.png",
+      "image_source": "shot_40.source.json"
+    },
+    {
+      "id": 41,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u25",
+          "paragraph_id": "p007",
+          "start_char": 20,
+          "end_char": 43,
+          "paragraph_start_char": 80,
+          "paragraph_end_char": 103,
+          "text": "也不需要把每一件事都做到一百分才允许自己睡觉。"
+        }
+      ],
+      "text": "也不需要把每一件事都做到一百分才允许自己睡觉。",
+      "title": "做不到一百分也可以休息",
+      "scene_id": "bedroom",
+      "location": "皮皮家的卧室",
+      "time_of_day": "夜晚、暖灯和灰蓝夜窗",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "sleep_v001",
+            "description": "换装表右：原深蓝星星睡帽和黄色帽球，保留原兔体型；玩偶和毛毯是另行配置的场景道具。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "BLANKET_WARM_YELLOW_01",
+        "CARROT_PLUSH_01"
+      ],
+      "visual_direction": "从床尾斜上方看小床，枕处的皮皮已闭眼，胡萝卜玩偶仍在同侧臂弯，窗透灰蓝夜色，台灯暖光隐约，安静铺开床面。",
+      "camera_motion": "none",
+      "transition_from": 40,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 291.24,
+      "actual_end_s": 298.4,
+      "visible_duration_s": 8.12,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_41.png",
+      "speech_start_s": 291.42508266666664,
+      "speech_end_s": 297.79045766666667,
+      "visible_start_s": 290.76,
+      "visible_end_s": 298.88,
+      "state_before": {
+        "location": "皮皮家的卧室",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BLANKET_WARM_YELLOW_01": "暖黄毯盖住脚，留在床上",
+          "CARROT_PLUSH_01": "同一玩偶靠在皮皮近画面一侧臂弯"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的卧室",
+        "period": "夜晚、暖灯和灰蓝夜窗",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "皮皮持续闭眼休息，卧室、玩偶、暖毯和夜色锚点一致。",
+        "character_locations": {
+          "pipi": "皮皮家的卧室"
+        },
+        "asset_states": {
+          "BLANKET_WARM_YELLOW_01": "暖黄毯盖住脚，留在床上",
+          "CARROT_PLUSH_01": "同一玩偶靠在皮皮近画面一侧臂弯"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_41.json",
+      "image": "images/shot_41.png",
+      "image_source": "shot_41.source.json"
+    },
+    {
+      "id": 42,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p008",
+      "source_ranges": [
+        {
+          "unit_id": "p008_u26",
+          "paragraph_id": "p008",
+          "start_char": 0,
+          "end_char": 21,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 21,
+          "text": "小朋友，今天你也已经做得足够好、足够棒啦。"
+        }
+      ],
+      "text": "小朋友，今天你也已经做得足够好、足够棒啦。",
+      "title": "今天已经做得足够好",
+      "scene_id": "bedroom",
+      "location": "皮皮家的卧室",
+      "time_of_day": "夜晚、暖灯和灰蓝夜窗",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "sleep_v001",
+            "description": "换装表右：原深蓝星星睡帽和黄色帽球，保留原兔体型；玩偶和毛毯是另行配置的场景道具。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "BLANKET_WARM_YELLOW_01",
+        "CARROT_PLUSH_01"
+      ],
+      "visual_direction": "床边半近景，已闭眼的皮皮自然睡着，松开的肩头和暖黄毯褶安静，玩偶不过脸部。旁白对听众说话，角色没有醒来或开口。",
+      "camera_motion": "none",
+      "transition_from": 41,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 298.4,
+      "actual_end_s": 305.36,
+      "visible_duration_s": 7.92,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_42.png",
+      "speech_start_s": 299.04147916666665,
+      "speech_end_s": 304.92689483333334,
+      "visible_start_s": 297.91999999999996,
+      "visible_end_s": 305.84000000000003,
+      "state_before": {
+        "location": "皮皮家的卧室",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BLANKET_WARM_YELLOW_01": "暖黄毯盖住脚，留在床上",
+          "CARROT_PLUSH_01": "同一玩偶靠在皮皮近画面一侧臂弯"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的卧室",
+        "period": "夜晚、暖灯和灰蓝夜窗",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "皮皮持续闭眼休息，卧室、玩偶、暖毯和夜色锚点一致。",
+        "character_locations": {
+          "pipi": "皮皮家的卧室"
+        },
+        "asset_states": {
+          "BLANKET_WARM_YELLOW_01": "暖黄毯盖住脚，留在床上",
+          "CARROT_PLUSH_01": "同一玩偶靠在皮皮近画面一侧臂弯"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_42.json",
+      "image": "images/shot_42.png",
+      "image_source": "shot_42.source.json"
+    },
+    {
+      "id": 43,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p008",
+      "source_ranges": [
+        {
+          "unit_id": "p008_u27",
+          "paragraph_id": "p008",
+          "start_char": 0,
+          "end_char": 19,
+          "paragraph_start_char": 21,
+          "paragraph_end_char": 40,
+          "text": "让那些小小的不完美和旧印子也歇一会儿，"
+        }
+      ],
+      "text": "让那些小小的不完美和旧印子也歇一会儿，",
+      "title": "让小痕迹歇一歇",
+      "scene_id": "porch",
+      "location": "皮皮家的木门廊",
+      "time_of_day": "晚饭后",
+      "story_layer": "reality",
+      "characters": [],
+      "wardrobe_ids": {},
+      "character_references": [],
+      "identity_and_wardrobe_paths": [],
+      "continuity_refs": [
+        "LOC_HOME_PORCH_01",
+        "BOOTS_YELLOW_01",
+        "SHOE_CLOTH_01",
+        "VENTED_SHOE_RACK_01"
+      ],
+      "visual_direction": "短暂门廊夜景收束：同一通风木架下面两只干净黄靴并排，上方平晾同一个布巾。由卧室切到无人门廊，鞋底印子收好在纹缝里，无人再擦。",
+      "camera_motion": "none",
+      "transition_from": 42,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 305.36,
+      "actual_end_s": 310.84,
+      "visible_duration_s": 6.44,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_43.png",
+      "speech_start_s": 305.8171458333333,
+      "speech_end_s": 310.5874785,
+      "visible_start_s": 304.88,
+      "visible_end_s": 311.32,
+      "state_before": {
+        "location": "皮皮家的卧室",
+        "previous_visible_characters": [
+          "pipi"
+        ],
+        "asset_states": {
+          "BOOTS_YELLOW_01": "按本镜动作从既定位置引入或由画外带入",
+          "SHOE_CLOTH_01": "按本镜动作从既定位置引入或由画外带入",
+          "VENTED_SHOE_RACK_01": "按本镜动作从既定位置引入或由画外带入"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的木门廊",
+        "period": "晚饭后",
+        "visible_characters": [],
+        "action_result": "镜头短暂离开卧室看无人门廊；黄靴在架下、原布平晾上杆，皮皮仍在卧室画外。",
+        "character_locations": {},
+        "asset_states": {
+          "BOOTS_YELLOW_01": "双靴并排在门廊木鞋架下层；靴面干净，浅印仅在鞋底沟纹",
+          "SHOE_CLOTH_01": "搓净后平铺在木架上杆",
+          "VENTED_SHOE_RACK_01": "靠门原位，上杆平晾布，下格收双靴"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_43.json",
+      "image": "images/shot_43.png",
+      "image_source": "shot_43.source.json"
+    },
+    {
+      "id": 44,
+      "episode": "ep056",
+      "script_version": "v5",
+      "paragraph_id": "p008",
+      "source_ranges": [
+        {
+          "unit_id": "p008_u27",
+          "paragraph_id": "p008",
+          "start_char": 19,
+          "end_char": 29,
+          "paragraph_start_char": 40,
+          "paragraph_end_char": 50,
+          "text": "安心钻进被窝，晚安。"
+        }
+      ],
+      "text": "安心钻进被窝，晚安。",
+      "title": "晚安",
+      "scene_id": "bedroom",
+      "location": "皮皮家的卧室",
+      "time_of_day": "夜晚、暖灯和灰蓝夜窗",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "sleep_v001",
+            "description": "换装表右：原深蓝星星睡帽和黄色帽球，保留原兔体型；玩偶和毛毯是另行配置的场景道具。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "identity_and_wardrobe_paths": [
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+      ],
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "BLANKET_WARM_YELLOW_01",
+        "CARROT_PLUSH_01"
+      ],
+      "visual_direction": "回到同一卧室，侧前方低机位见皮皮眼睛闭合静睡，暖黄毯与胡萝卜玩偶仍在同位置，夜窗灰蓝，灯光温柔，画面供最后晚安和约八秒尾声。",
+      "camera_motion": "none",
+      "transition_from": 43,
+      "timing_status": "awaiting_measured_audio",
+      "actual_start_s": 310.84,
+      "actual_end_s": 322.32,
+      "visible_duration_s": 11.96,
+      "image_status": "approved_for_render",
+      "planned_image": "images/shot_44.png",
+      "speech_start_s": 311.12589549999996,
+      "speech_end_s": 314.12589449999996,
+      "visible_start_s": 310.35999999999996,
+      "visible_end_s": 322.32,
+      "state_before": {
+        "location": "皮皮家的木门廊",
+        "previous_visible_characters": [],
+        "asset_states": {
+          "BLANKET_WARM_YELLOW_01": "按本镜动作从既定位置引入或由画外带入",
+          "CARROT_PLUSH_01": "按本镜动作从既定位置引入或由画外带入"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家的卧室",
+        "period": "夜晚、暖灯和灰蓝夜窗",
+        "visible_characters": [
+          "pipi"
+        ],
+        "action_result": "皮皮仍闭眼于同一小床，毯和胡萝卜玩偶位置不变，留作安静尾声。",
+        "character_locations": {
+          "pipi": "皮皮家的卧室"
+        },
+        "asset_states": {
+          "BLANKET_WARM_YELLOW_01": "暖黄毯盖住脚，留在床上",
+          "CARROT_PLUSH_01": "同一玩偶靠在皮皮近画面一侧臂弯"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_44.json",
+      "image": "images/shot_44.png",
+      "image_source": "shot_44.source.json"
+    }
+  ],
+  "total_duration_s": 322.32,
+  "actual_audio_measured": true,
+  "max_visible_duration_s": 12.36,
+  "shot_count": 45,
+  "illustrations_generated": 45
+}
