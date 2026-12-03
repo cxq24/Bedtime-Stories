@@ -1,0 +1,2203 @@
+{
+  "episode": "ep055",
+  "duration_s": 327.24,
+  "fps": 25,
+  "frames": 8181,
+  "preview": false,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "shot_count": 35,
+  "crossfade_s": 0.96,
+  "curve": "linear",
+  "within_shot_motion": "none",
+  "subtitles_after_picture_transitions": true,
+  "clean": "/workspace/Bedtime-Stories/Outputs/2026-12-03/ep055-v001/ep055_clean.mp4",
+  "publish": "/workspace/Bedtime-Stories/Outputs/2026-12-03/ep055-v001/ep055.mp4",
+  "delivery_directory": "/workspace/Bedtime-Stories/Outputs/2026-12-03/ep055-v001",
+  "shots": [
+    {
+      "id": 0,
+      "title": "片头：邀请听故事",
+      "paragraph_id": "p000",
+      "source_ranges": [
+        {
+          "unit_id": "p000_u01",
+          "start_char": 0,
+          "end_char": 29
+        }
+      ],
+      "text": "小朋友们，准备好听故事了吗？今天的故事叫《蝴蝶停在叶背》。",
+      "location": "春日卧室的小书桌",
+      "time_of_day": "明亮春日",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "皮皮停下画画，朝观众轻轻招手，眼神明亮亲切、嘴角自然上扬；灰兔圆脸粉鼻和下垂长耳保持身份特征，穿米色上衣与灰蓝短背带裤。窗边春光柔软；独立邀请画面，不呈现正文动作。",
+      "action": "皮皮停下画画，朝观众轻轻招手，眼神明亮亲切、嘴角自然上扬；灰兔圆脸粉鼻和下垂长耳保持身份特征，穿米色上衣与灰蓝短背带裤。窗边春光柔软；独立邀请画面，不呈现正文动作。",
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "CHAR_PIPI_01"
+      ],
+      "state_before": "独立片头，不承接正文动作。",
+      "state_after": "皮皮邀请小朋友听故事。",
+      "transition_from": null,
+      "transition_to": 1,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_00.png",
+      "image": "images/shot_00.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_00.json",
+      "speech_start_s": 1.0,
+      "speech_end_s": 9.5365205,
+      "actual_start_s": 0.0,
+      "actual_end_s": 10.08,
+      "visible_start_s": 0.0,
+      "visible_end_s": 10.56,
+      "visible_duration_s": 10.56,
+      "image_sha256": "2f33a4bc31ded5be9cd64592eb12d5fb4805ebd042d4ba3f074c05913f5641cc",
+      "image_dimensions": [
+        941,
+        1671
+      ]
+    },
+    {
+      "id": 1,
+      "title": "片头：蝴蝶飞向哪里",
+      "paragraph_id": "p000",
+      "source_ranges": [
+        {
+          "unit_id": "p000_u02",
+          "start_char": 0,
+          "end_char": 22
+        }
+      ],
+      "text": "蝴蝶在花间飞了一会儿，最后会停在哪里休息呢？",
+      "location": "春日花园",
+      "time_of_day": "春日暖光",
+      "layer": "reality",
+      "characters": [
+        "butterfly_ep055"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "butterfly_ep055": [
+          "references/butterfly_ep055_identity.png"
+        ]
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "三只小型柠檬黄蝴蝶在高低不同的花朵间轻盈飞舞，代表其中一只的翅膀半展；下方花丛留有安静叶片的想象空间，但不画丁香或停歇中的蝴蝶，作为本集独立提问画面。",
+      "action": "三只小型柠檬黄蝴蝶在高低不同的花朵间轻盈飞舞，代表其中一只的翅膀半展；下方花丛留有安静叶片的想象空间，但不画丁香或停歇中的蝴蝶，作为本集独立提问画面。",
+      "continuity_refs": [
+        "LOC_GARDEN_01",
+        "CHAR_BUTTERFLY_055",
+        "PROP_FLOWERS_01"
+      ],
+      "state_before": "独立片头，蝴蝶仍在飞。",
+      "state_after": "提出蝴蝶会在哪里休息的问题。",
+      "transition_from": 0,
+      "transition_to": 2,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_01.png",
+      "image": "images/shot_01.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_01.json",
+      "speech_start_s": 10.639999999999999,
+      "speech_end_s": 16.516207333333334,
+      "actual_start_s": 10.08,
+      "actual_end_s": 17.08,
+      "visible_start_s": 9.6,
+      "visible_end_s": 17.56,
+      "visible_duration_s": 7.96,
+      "image_sha256": "4aa39b9a6ef0dcfb3674ca211b5aded40669ab58b5ba787d3dd18724d1c82272",
+      "image_dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "id": 2,
+      "title": "春日花园开满鲜花",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u01",
+          "start_char": 0,
+          "end_char": 29
+        }
+      ],
+      "text": "春天的花园里热闹极了，五颜六色的花朵全都开了。\n今天下午，",
+      "location": "屋后花草地",
+      "time_of_day": "春日下午",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "lili",
+        "yaya"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "lili": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/lili_identity_v001.png"
+        ],
+        "yaya": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/yaya_identity_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "lili": "default_v001",
+        "yaya": "default_v001"
+      },
+      "visual_direction": "宽阔花草地上五颜六色的花朵盛开，远处树林；皮皮、栗栗、芽芽在花地里玩耍的活动姿态，画面先建立春天与花园空间。皮皮穿米色上衣、灰蓝短背带裤；栗栗为小刺猬，芽芽为小鹿，造型用身份参考锁定；表情轻松开心、彼此目光自然交流。",
+      "action": "宽阔花草地上五颜六色的花朵盛开，远处树林；皮皮、栗栗、芽芽在花地里玩耍的活动姿态，画面先建立春天与花园空间。皮皮穿米色上衣、灰蓝短背带裤；栗栗为小刺猬，芽芽为小鹿，造型用身份参考锁定；表情轻松开心、彼此目光自然交流。",
+      "continuity_refs": [
+        "LOC_GARDEN_01",
+        "CHAR_PIPI_01",
+        "CHAR_LILI_01",
+        "CHAR_YAYA_01",
+        "PROP_FLOWERS_01"
+      ],
+      "state_before": "春日花园，伙伴刚开始玩。",
+      "state_after": "建立地点、季节和在场伙伴。",
+      "transition_from": 1,
+      "transition_to": 3,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_02.png",
+      "image": "images/shot_02.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_02.json",
+      "speech_start_s": 17.65327083333333,
+      "speech_end_s": 26.732354166666664,
+      "actual_start_s": 17.08,
+      "actual_end_s": 27.0,
+      "visible_start_s": 16.599999999999998,
+      "visible_end_s": 27.48,
+      "visible_duration_s": 10.88,
+      "image_sha256": "ff5913ed3008e953dfb2b7704add14ef3890d5b911938256cab117650cfa06dc",
+      "image_dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "id": 3,
+      "title": "伙伴在花草地玩耍",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u02",
+          "start_char": 0,
+          "end_char": 26
+        }
+      ],
+      "text": "皮皮和小刺猬栗栗、小鹿芽芽在屋后的花草地上玩了好久。",
+      "location": "屋后花草地",
+      "time_of_day": "春日下午",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "lili",
+        "yaya"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "lili": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/lili_identity_v001.png"
+        ],
+        "yaya": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/yaya_identity_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "lili": "default_v001",
+        "yaya": "default_v001"
+      },
+      "visual_direction": "皮皮和栗栗、芽芽沿花草地小跑，动作轻快但不过度夸张，三人各自看着附近花朵与同伴；柠檬黄蝴蝶远处可见。",
+      "action": "皮皮和栗栗、芽芽沿花草地小跑，动作轻快但不过度夸张，三人各自看着附近花朵与同伴；柠檬黄蝴蝶远处可见。",
+      "continuity_refs": [
+        "LOC_GARDEN_01",
+        "CHAR_PIPI_01",
+        "CHAR_LILI_01",
+        "CHAR_YAYA_01",
+        "CHAR_BUTTERFLY_055"
+      ],
+      "state_before": "伙伴已在花地。",
+      "state_after": "三位伙伴持续在花园玩耍。",
+      "transition_from": 2,
+      "transition_to": 4,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_03.png",
+      "image": "images/shot_03.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_03.json",
+      "speech_start_s": 27.268416666666667,
+      "speech_end_s": 35.07031216666667,
+      "actual_start_s": 27.0,
+      "actual_end_s": 35.6,
+      "visible_start_s": 26.52,
+      "visible_end_s": 36.08,
+      "visible_duration_s": 9.56,
+      "image_sha256": "228ed98e6cee5b264f4ad1d5e48ef1fd06e3c9cb1d04bd7ff354f1bbd385ccad",
+      "image_dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "id": 4,
+      "title": "蝴蝶落在蒲公英上",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u03",
+          "start_char": 0,
+          "end_char": 32
+        }
+      ],
+      "text": "草地上飞舞着许多漂亮的柠檬黄小蝴蝶，它们一会儿落在这朵蒲公英上，",
+      "location": "屋后花草地",
+      "time_of_day": "春日下午",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "lili",
+        "yaya",
+        "butterfly_ep055"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "lili": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/lili_identity_v001.png"
+        ],
+        "yaya": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/yaya_identity_v001.png"
+        ],
+        "butterfly_ep055": [
+          "references/butterfly_ep055_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "lili": "default_v001",
+        "yaya": "default_v001"
+      },
+      "visual_direction": "近景一只柠檬黄小蝴蝶短暂停在白色蒲公英花盘边，薄翅自然半张；伙伴们在虚化背景中看着它，姿态好奇、眼神追随蝴蝶，不出现文字。",
+      "action": "近景一只柠檬黄小蝴蝶短暂停在白色蒲公英花盘边，薄翅自然半张；伙伴们在虚化背景中看着它，姿态好奇、眼神追随蝴蝶，不出现文字。",
+      "continuity_refs": [
+        "LOC_GARDEN_01",
+        "CHAR_PIPI_01",
+        "CHAR_LILI_01",
+        "CHAR_YAYA_01",
+        "CHAR_BUTTERFLY_055",
+        "PROP_FLOWERS_01"
+      ],
+      "state_before": "蝴蝶飞在花间，伙伴追看。",
+      "state_after": "展示蝴蝶白天停花、翅膀张开的状态。",
+      "transition_from": 3,
+      "transition_to": 5,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_04.png",
+      "image": "images/shot_04.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_04.json",
+      "speech_start_s": 36.1515625,
+      "speech_end_s": 45.277665999999996,
+      "actual_start_s": 35.6,
+      "actual_end_s": 45.52,
+      "visible_start_s": 35.120000000000005,
+      "visible_end_s": 46.0,
+      "visible_duration_s": 10.88,
+      "image_sha256": "cf91f0f9af409582c302eca0bd1e18d408d8b8e7f7a3561341df3e3509445f3c",
+      "image_dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "id": 5,
+      "title": "蝴蝶飞过紫云英",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u04",
+          "start_char": 0,
+          "end_char": 28
+        },
+        {
+          "unit_id": "p001_u05",
+          "start_char": 0,
+          "end_char": 11
+        }
+      ],
+      "text": "一会儿又飞到那丛紫云英上，薄薄的翅膀在阳光下一扇一扇的，好像永远也不知道疲倦。",
+      "location": "屋后花草地",
+      "time_of_day": "春日下午",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "lili",
+        "yaya",
+        "butterfly_ep055"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "lili": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/lili_identity_v001.png"
+        ],
+        "yaya": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/yaya_identity_v001.png"
+        ],
+        "butterfly_ep055": [
+          "references/butterfly_ep055_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "lili": "default_v001",
+        "yaya": "default_v001"
+      },
+      "visual_direction": "同一只带两枚小赭色后翅斑点的柠檬黄蝴蝶从蒲公英飞向紫云英，翅膀轻柔扇动；伙伴们在安全距离外仰头观看，阳光透过薄翅。",
+      "action": "同一只带两枚小赭色后翅斑点的柠檬黄蝴蝶从蒲公英飞向紫云英，翅膀轻柔扇动；伙伴们在安全距离外仰头观看，阳光透过薄翅。",
+      "continuity_refs": [
+        "LOC_GARDEN_01",
+        "CHAR_PIPI_01",
+        "CHAR_LILI_01",
+        "CHAR_YAYA_01",
+        "CHAR_BUTTERFLY_055",
+        "PROP_FLOWERS_01"
+      ],
+      "state_before": "蝴蝶刚离开蒲公英。",
+      "state_after": "蝴蝶继续飞向紫云英，保持独特翅斑与黄色。",
+      "transition_from": 4,
+      "transition_to": 6,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_05.png",
+      "image": "images/shot_05.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_05.json",
+      "speech_start_s": 45.787875,
+      "speech_end_s": 57.07841633333333,
+      "actual_start_s": 45.52,
+      "actual_end_s": 57.64,
+      "visible_start_s": 45.040000000000006,
+      "visible_end_s": 58.12,
+      "visible_duration_s": 13.08,
+      "image_sha256": "46ca4b1e781800bc1e027f39309b3c65c395ec1927571c502e994ebb57fbb1e2",
+      "image_dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "id": 6,
+      "title": "追着蝴蝶跑呀看呀",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u01",
+          "start_char": 0,
+          "end_char": 23
+        }
+      ],
+      "text": "大家追着蝴蝶跑呀、看呀，笑声洒满了整片草地。\n",
+      "location": "屋后花草地",
+      "time_of_day": "春日下午",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "lili",
+        "yaya",
+        "butterfly_ep055"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "lili": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/lili_identity_v001.png"
+        ],
+        "yaya": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/yaya_identity_v001.png"
+        ],
+        "butterfly_ep055": [
+          "references/butterfly_ep055_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "lili": "default_v001",
+        "yaya": "default_v001"
+      },
+      "visual_direction": "伙伴们在花地里追看飞舞的蝴蝶，皮皮笑意明朗、栗栗和芽芽也神情欢快；身体动作轻盈，不围堵或触碰蝴蝶，蝴蝶飞在前方。",
+      "action": "伙伴们在花地里追看飞舞的蝴蝶，皮皮笑意明朗、栗栗和芽芽也神情欢快；身体动作轻盈，不围堵或触碰蝴蝶，蝴蝶飞在前方。",
+      "continuity_refs": [
+        "LOC_GARDEN_01",
+        "CHAR_PIPI_01",
+        "CHAR_LILI_01",
+        "CHAR_YAYA_01",
+        "CHAR_BUTTERFLY_055"
+      ],
+      "state_before": "蝴蝶在花丛间飞，伙伴围着花地玩。",
+      "state_after": "展现欢乐的追逐与观看。",
+      "transition_from": 5,
+      "transition_to": 7,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_06.png",
+      "image": "images/shot_06.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_06.json",
+      "speech_start_s": 58.231312499999994,
+      "speech_end_s": 64.89856216666666,
+      "actual_start_s": 57.64,
+      "actual_end_s": 65.2,
+      "visible_start_s": 57.160000000000004,
+      "visible_end_s": 65.68,
+      "visible_duration_s": 8.52,
+      "image_sha256": "41304e5289e0c3c59edbf68756b16c948d51e1f227716f13b7a946d8d5f8c84b",
+      "image_dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "id": 7,
+      "title": "太阳落到树林后",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u02",
+          "start_char": 0,
+          "end_char": 31
+        }
+      ],
+      "text": "直到太阳慢慢沉到西边的树林后面，天空中亮起了第一颗朦胧的暮星，",
+      "location": "屋后花草地与西边树林",
+      "time_of_day": "日落至暮色",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "lili",
+        "yaya"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "lili": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/lili_identity_v001.png"
+        ],
+        "yaya": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/yaya_identity_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "lili": "default_v001",
+        "yaya": "default_v001"
+      },
+      "visual_direction": "太阳贴近西边树林，天空出现第一颗朦胧星；花草地由金色渐转蓝紫，伙伴们放慢脚步，蝴蝶在花丛上方渐渐低飞。",
+      "action": "太阳贴近西边树林，天空出现第一颗朦胧星；花草地由金色渐转蓝紫，伙伴们放慢脚步，蝴蝶在花丛上方渐渐低飞。",
+      "continuity_refs": [
+        "LOC_GARDEN_01",
+        "CHAR_PIPI_01",
+        "CHAR_LILI_01",
+        "CHAR_YAYA_01",
+        "CHAR_BUTTERFLY_055"
+      ],
+      "state_before": "下午玩耍仍在继续。",
+      "state_after": "时间由下午过渡到傍晚，活动开始安静。",
+      "transition_from": 6,
+      "transition_to": 8,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_07.png",
+      "image": "images/shot_07.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_07.json",
+      "speech_start_s": 65.47454166666667,
+      "speech_end_s": 74.25041666666667,
+      "actual_start_s": 65.2,
+      "actual_end_s": 74.56,
+      "visible_start_s": 64.72,
+      "visible_end_s": 75.04,
+      "visible_duration_s": 10.32,
+      "image_sha256": "7d0fb8010e36eee24ba76330bcee24a87039b9f38d55381f184a10520e575c26",
+      "image_dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "id": 8,
+      "title": "伙伴回家皮皮回卧室",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u03",
+          "start_char": 0,
+          "end_char": 32
+        },
+        {
+          "unit_id": "p002_u04",
+          "start_char": 0,
+          "end_char": 10
+        }
+      ],
+      "text": "热闹的花草地才渐渐安静下来。伙伴们各自回了家，皮皮也洗干净手脸，回到了自己的卧室里。",
+      "location": "屋后花园到皮皮卧室",
+      "time_of_day": "暮色转夜",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "花地安静，栗栗和芽芽各自向远处小路离开；画面以皮皮洗净手脸后回到自己的卧室收束，卧室木窗与窗外花坛位置清楚，避免伙伴仍出现在卧室。",
+      "action": "花地安静，栗栗和芽芽各自向远处小路离开；画面以皮皮洗净手脸后回到自己的卧室收束，卧室木窗与窗外花坛位置清楚，避免伙伴仍出现在卧室。",
+      "continuity_refs": [
+        "LOC_GARDEN_01",
+        "LOC_BEDROOM_01",
+        "CHAR_PIPI_01",
+        "CHAR_LILI_01",
+        "CHAR_YAYA_01"
+      ],
+      "state_before": "太阳落下，伙伴们仍在花地。",
+      "state_after": "栗栗、芽芽离场回家；皮皮回到卧室。",
+      "transition_from": 7,
+      "transition_to": 9,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_08.png",
+      "image": "images/shot_08.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_08.json",
+      "speech_start_s": 74.853375,
+      "speech_end_s": 88.06431183333333,
+      "actual_start_s": 74.56,
+      "actual_end_s": 88.6,
+      "visible_start_s": 74.08,
+      "visible_end_s": 89.08,
+      "visible_duration_s": 15.0,
+      "image_sha256": "c9293680c70c7bdcdad50de90cabe6929ce8fb6bb33e3a3f08347098a6b77954",
+      "image_dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "id": 9,
+      "title": "拉窗帘前望向花坛",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u01",
+          "start_char": 0,
+          "end_char": 28
+        }
+      ],
+      "text": "在拉窗帘之前，皮皮往窗外花坛里那株宽叶紫丁香上看了一眼，",
+      "location": "皮皮卧室木窗前",
+      "time_of_day": "傍晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "皮皮站在窗帘旁，爪子还未拉动窗帘，视线越过玻璃落向窗外花坛的一株宽叶紫丁香；神情由平静转为专注，耳朵轻轻向前。",
+      "action": "皮皮站在窗帘旁，爪子还未拉动窗帘，视线越过玻璃落向窗外花坛的一株宽叶紫丁香；神情由平静转为专注，耳朵轻轻向前。",
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "LOC_LILAC_BED_01",
+        "CHAR_PIPI_01",
+        "PROP_CURTAIN_01"
+      ],
+      "state_before": "皮皮刚回卧室，窗帘未拉。",
+      "state_after": "皮皮看见窗外丁香，尚未碰窗栓。",
+      "transition_from": 8,
+      "transition_to": 10,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_09.png",
+      "image": "images/shot_09.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_09.json",
+      "speech_start_s": 89.13585416666668,
+      "speech_end_s": 97.472666,
+      "actual_start_s": 88.6,
+      "actual_end_s": 97.76,
+      "visible_start_s": 88.11999999999999,
+      "visible_end_s": 98.24000000000001,
+      "visible_duration_s": 10.12,
+      "image_sha256": "9980c2fd81f2b1c797279533bcd35f837f05eccec7e5b6b040752689c2219f39",
+      "image_dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "id": 10,
+      "title": "丁香叶背传来惊喜发现",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u02",
+          "start_char": 0,
+          "end_char": 30
+        },
+        {
+          "unit_id": "p003_u03",
+          "start_char": 0,
+          "end_char": 14
+        }
+      ],
+      "text": "忽然轻轻地“呀”了一声。\n只见在一片宽宽大大的丁香树叶背面，正停着一只柠檬黄色的小蝴蝶！",
+      "location": "窗外丁香近景",
+      "time_of_day": "傍晚蓝金色",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "butterfly_ep055"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "butterfly_ep055": [
+          "references/butterfly_ep055_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "先让皮皮在室内隔窗睁眼轻轻惊讶，继而清楚展示宽大的丁香叶背上停着一只柠檬黄小蝴蝶；蝴蝶翅膀合拢竖在背上，后翅两枚小赭斑仍可辨。皮皮表情只是轻微惊喜，不大张嘴。",
+      "action": "先让皮皮在室内隔窗睁眼轻轻惊讶，继而清楚展示宽大的丁香叶背上停着一只柠檬黄小蝴蝶；蝴蝶翅膀合拢竖在背上，后翅两枚小赭斑仍可辨。皮皮表情只是轻微惊喜，不大张嘴。",
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "LOC_LILAC_BED_01",
+        "CHAR_PIPI_01",
+        "CHAR_BUTTERFLY_055",
+        "PROP_GLASS_WINDOW_01"
+      ],
+      "state_before": "皮皮隔窗看向花坛；蝴蝶白天曾在花间飞。",
+      "state_after": "发现蝴蝶停在叶背，保持玻璃阻隔。",
+      "transition_from": 9,
+      "transition_to": 11,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_10.png",
+      "image": "images/shot_10.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_10.json",
+      "speech_start_s": 98.02358333333335,
+      "speech_end_s": 110.79887466666668,
+      "actual_start_s": 97.76,
+      "actual_end_s": 111.36,
+      "visible_start_s": 97.28,
+      "visible_end_s": 111.84,
+      "visible_duration_s": 14.56,
+      "image_sha256": "2a01baf7ce3e13c13396634afc96e6fe8172f78d51c8b4d027996d6a94fba619",
+      "image_dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "id": 11,
+      "title": "也许是白天那一只",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u04",
+          "start_char": 0,
+          "end_char": 23
+        }
+      ],
+      "text": "也许它就是白天在草地上和皮皮一起玩耍的那只吧。",
+      "location": "卧室窗前与丁香叶背",
+      "time_of_day": "傍晚",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "butterfly_ep055"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "butterfly_ep055": [
+          "references/butterfly_ep055_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "室内皮皮隔着玻璃温柔注视叶背小蝴蝶，目光聚焦在两枚后翅斑点；窗外叶片与蝴蝶位置稳定，伙伴已不在场。",
+      "action": "室内皮皮隔着玻璃温柔注视叶背小蝴蝶，目光聚焦在两枚后翅斑点；窗外叶片与蝴蝶位置稳定，伙伴已不在场。",
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "LOC_LILAC_BED_01",
+        "CHAR_PIPI_01",
+        "CHAR_BUTTERFLY_055",
+        "PROP_GLASS_WINDOW_01"
+      ],
+      "state_before": "蝴蝶安静停在丁香叶背。",
+      "state_after": "皮皮猜想这是白天一起玩的蝴蝶。",
+      "transition_from": 10,
+      "transition_to": 12,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_11.png",
+      "image": "images/shot_11.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_11.json",
+      "speech_start_s": 111.91433333333335,
+      "speech_end_s": 118.48981116666668,
+      "actual_start_s": 111.36,
+      "actual_end_s": 119.08,
+      "visible_start_s": 110.88,
+      "visible_end_s": 119.56,
+      "visible_duration_s": 8.68,
+      "image_sha256": "23cd3c2205291dfaeb3270343220db65fae3f8a743aa0cc13aea85ed4ee73291",
+      "image_dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "id": 12,
+      "title": "白天翅膀曾经张开",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u01",
+          "start_char": 0,
+          "end_char": 32
+        },
+        {
+          "unit_id": "p004_u02",
+          "start_char": 0,
+          "end_char": 9
+        }
+      ],
+      "text": "白天的时候，它的翅膀总是张得大大的，在花丛间飞了那么久、那么远；可是现在到了傍晚，",
+      "location": "花园与丁香叶背的叙事衔接",
+      "time_of_day": "白天与傍晚对照",
+      "layer": "reality",
+      "characters": [
+        "butterfly_ep055"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "butterfly_ep055": [
+          "references/butterfly_ep055_identity.png"
+        ]
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "一张自然的双层叙事构图：前景小蝴蝶白天张开柠檬黄薄翅飞过花朵；远处同一蝴蝶现时停在丁香叶背，傍晚光线柔和。保持身体与翅斑一致，不做格状拼贴。",
+      "action": "一张自然的双层叙事构图：前景小蝴蝶白天张开柠檬黄薄翅飞过花朵；远处同一蝴蝶现时停在丁香叶背，傍晚光线柔和。保持身体与翅斑一致，不做格状拼贴。",
+      "continuity_refs": [
+        "LOC_GARDEN_01",
+        "LOC_LILAC_BED_01",
+        "CHAR_BUTTERFLY_055",
+        "PROP_FLOWERS_01"
+      ],
+      "state_before": "白天蝴蝶翅膀张开，傍晚落在丁香叶上。",
+      "state_after": "对照白天飞行和傍晚停歇。",
+      "transition_from": 11,
+      "transition_to": 13,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_12.png",
+      "image": "images/shot_12.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_12.json",
+      "speech_start_s": 119.64931250000001,
+      "speech_end_s": 132.29747883333334,
+      "actual_start_s": 119.08,
+      "actual_end_s": 132.6,
+      "visible_start_s": 118.6,
+      "visible_end_s": 133.07999999999998,
+      "visible_duration_s": 14.48,
+      "image_sha256": "d3f586b504404b968fecd99c2f2260143e39344b051f07f06004bf8b7b1b2992",
+      "image_dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "id": 13,
+      "title": "蝴蝶慢慢合拢双翅",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u03",
+          "start_char": 0,
+          "end_char": 27
+        }
+      ],
+      "text": "它把两片柠檬黄的翅膀慢吞吞地、整整齐齐地合拢在了一起，",
+      "location": "丁香叶背近景",
+      "time_of_day": "傍晚",
+      "layer": "reality",
+      "characters": [
+        "butterfly_ep055"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "butterfly_ep055": [
+          "references/butterfly_ep055_identity.png"
+        ]
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "近距离侧后视角，柠檬黄蝴蝶正慢慢把两片宽翅合拢，翅面整齐竖在背上；叶脉清楚，背景为柔和夜色。",
+      "action": "近距离侧后视角，柠檬黄蝴蝶正慢慢把两片宽翅合拢，翅面整齐竖在背上；叶脉清楚，背景为柔和夜色。",
+      "continuity_refs": [
+        "LOC_LILAC_BED_01",
+        "CHAR_BUTTERFLY_055",
+        "PROP_LILAC_LEAF_01"
+      ],
+      "state_before": "蝴蝶翅膀由张开转为收拢。",
+      "state_after": "翅膀缓慢合拢，身体未移动。",
+      "transition_from": 12,
+      "transition_to": 14,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_13.png",
+      "image": "images/shot_13.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_13.json",
+      "speech_start_s": 132.86937500000002,
+      "speech_end_s": 140.7900416666667,
+      "actual_start_s": 132.6,
+      "actual_end_s": 141.04,
+      "visible_start_s": 132.12,
+      "visible_end_s": 141.51999999999998,
+      "visible_duration_s": 9.4,
+      "image_sha256": "800835266a9392c489dd685242e8eb71d7d83c4bdd62e0a1a0b34cf8c3aa9c5a",
+      "image_dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "id": 14,
+      "title": "合拢翅膀像黄叶芽",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u04",
+          "start_char": 0,
+          "end_char": 20
+        }
+      ],
+      "text": "竖在背上，看起来就像一片安静的黄叶芽。\n",
+      "location": "丁香叶背近景",
+      "time_of_day": "暮色",
+      "layer": "reality",
+      "characters": [
+        "butterfly_ep055"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "butterfly_ep055": [
+          "references/butterfly_ep055_identity.png"
+        ]
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "侧面小比例构图，蝴蝶双翅已竖直合拢，轮廓像一片安静的黄色叶芽；六只细脚自然落在叶背，不画拟人脸。",
+      "action": "侧面小比例构图，蝴蝶双翅已竖直合拢，轮廓像一片安静的黄色叶芽；六只细脚自然落在叶背，不画拟人脸。",
+      "continuity_refs": [
+        "LOC_LILAC_BED_01",
+        "CHAR_BUTTERFLY_055",
+        "PROP_LILAC_LEAF_01"
+      ],
+      "state_before": "双翅刚合拢。",
+      "state_after": "确认蝴蝶在叶背稳定停留。",
+      "transition_from": 13,
+      "transition_to": 15,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_14.png",
+      "image": "images/shot_14.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_14.json",
+      "speech_start_s": 141.32927083333334,
+      "speech_end_s": 146.9598125,
+      "actual_start_s": 141.04,
+      "actual_end_s": 147.24,
+      "visible_start_s": 140.56,
+      "visible_end_s": 147.72,
+      "visible_duration_s": 7.16,
+      "image_sha256": "c6532e87315250016fb7d72a8417dce30cbc092b26ca19e373df109a1afbba6e",
+      "image_dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "id": 15,
+      "title": "细叶脉托住六只小脚",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u05",
+          "start_char": 0,
+          "end_char": 29
+        }
+      ],
+      "text": "丁香叶背面那些凸起来的、细细的叶脉，就像一条防滑的小木梁，",
+      "location": "丁香叶背微距",
+      "time_of_day": "暮色",
+      "layer": "reality",
+      "characters": [
+        "butterfly_ep055"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "butterfly_ep055": [
+          "references/butterfly_ep055_identity.png"
+        ]
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "微距显示丁香叶背微凸的细叶脉横向形成稳固落脚线，蝴蝶六只细脚分布自然、均落在叶脉附近；翅膀合拢竖起，构图清楚但不夸大昆虫。",
+      "action": "微距显示丁香叶背微凸的细叶脉横向形成稳固落脚线，蝴蝶六只细脚分布自然、均落在叶脉附近；翅膀合拢竖起，构图清楚但不夸大昆虫。",
+      "continuity_refs": [
+        "LOC_LILAC_BED_01",
+        "CHAR_BUTTERFLY_055",
+        "PROP_LILAC_LEAF_01"
+      ],
+      "state_before": "蝴蝶停稳在叶片背面。",
+      "state_after": "叶脉托住六只脚，位置稳定。",
+      "transition_from": 14,
+      "transition_to": 16,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_15.png",
+      "image": "images/shot_15.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_15.json",
+      "speech_start_s": 147.53285416666668,
+      "speech_end_s": 156.0073955,
+      "actual_start_s": 147.24,
+      "actual_end_s": 156.28,
+      "visible_start_s": 146.76000000000002,
+      "visible_end_s": 156.76,
+      "visible_duration_s": 10.0,
+      "image_sha256": "2f7da536019e17eaf32dd976ca0849ee264a4007f80ed85e281ed038cd607932",
+      "image_dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "id": 16,
+      "title": "宽叶像屋檐挡露水",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u06",
+          "start_char": 0,
+          "end_char": 32
+        }
+      ],
+      "text": "刚好稳稳地托住了小蝴蝶纤细的六只小脚，而宽大的叶片则像屋檐一样，",
+      "location": "丁香叶背与夜空",
+      "time_of_day": "入夜前",
+      "layer": "reality",
+      "characters": [
+        "butterfly_ep055"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "butterfly_ep055": [
+          "references/butterfly_ep055_identity.png"
+        ]
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "从叶片下方斜视，宽大丁香叶像柔和屋檐盖在小蝴蝶上方，叶脉、叶片和蝴蝶位置与前镜一致。",
+      "action": "从叶片下方斜视，宽大丁香叶像柔和屋檐盖在小蝴蝶上方，叶脉、叶片和蝴蝶位置与前镜一致。",
+      "continuity_refs": [
+        "LOC_LILAC_BED_01",
+        "CHAR_BUTTERFLY_055",
+        "PROP_LILAC_LEAF_01"
+      ],
+      "state_before": "蝴蝶伏在叶背，宽叶自然展开。",
+      "state_after": "叶片遮挡露水，蝴蝶未被雨露碰到。",
+      "transition_from": 15,
+      "transition_to": 17,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_16.png",
+      "image": "images/shot_16.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_16.json",
+      "speech_start_s": 156.58472916666668,
+      "speech_end_s": 166.28704100000002,
+      "actual_start_s": 156.28,
+      "actual_end_s": 166.56,
+      "visible_start_s": 155.8,
+      "visible_end_s": 167.04,
+      "visible_duration_s": 11.24,
+      "image_sha256": "47e9eb340f24a0c1c8f8f58211b15244df5ead3fb2dfcf7d94f5dc2cb7a4bd37",
+      "image_dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "id": 17,
+      "title": "夜露停在叶缘之外",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u07",
+          "start_char": 0,
+          "end_char": 13
+        }
+      ],
+      "text": "在它头顶挡住了夜里的露水。",
+      "location": "丁香叶背与夜空",
+      "time_of_day": "入夜前",
+      "layer": "reality",
+      "characters": [
+        "butterfly_ep055"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "butterfly_ep055": [
+          "references/butterfly_ep055_identity.png"
+        ]
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "露珠只停在叶片外缘，宽叶在蝴蝶头顶形成遮蔽；蝴蝶仍在同一处叶背、双翅合拢，露水没有落到翅膀或身体上。",
+      "action": "露珠只停在叶片外缘，宽叶在蝴蝶头顶形成遮蔽；蝴蝶仍在同一处叶背、双翅合拢，露水没有落到翅膀或身体上。",
+      "continuity_refs": [
+        "LOC_LILAC_BED_01",
+        "CHAR_BUTTERFLY_055",
+        "PROP_LILAC_LEAF_01",
+        "PROP_DEW_01"
+      ],
+      "state_before": "宽叶盖住蝴蝶，露珠留在叶缘。",
+      "state_after": "夜露未碰到蝴蝶。",
+      "transition_from": 16,
+      "transition_to": 18,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_17.png",
+      "image": "images/shot_17.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_17.json",
+      "speech_start_s": 166.81325,
+      "speech_end_s": 170.55362433333335,
+      "actual_start_s": 166.56,
+      "actual_end_s": 171.12,
+      "visible_start_s": 166.08,
+      "visible_end_s": 171.6,
+      "visible_duration_s": 5.52,
+      "image_sha256": "33be7f61f52cae168e93c7fa125560b6fe968fd2df9668394831dd672147954b",
+      "image_dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "id": 18,
+      "title": "皮皮想推开玻璃窗",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u01",
+          "start_char": 0,
+          "end_char": 21
+        }
+      ],
+      "text": "皮皮看得入神极了，他下意识地想推开玻璃窗，",
+      "location": "卧室窗边",
+      "time_of_day": "傍晚",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "butterfly_ep055"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "butterfly_ep055": [
+          "references/butterfly_ep055_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "室内皮皮靠近玻璃窗，身体略向前倾，目光专注而欣赏；一只爪子朝窗扇伸出但尚未碰到窗栓，窗外蝴蝶仍稳停叶背。米色上衣、灰蓝短背带裤保持白天服装。",
+      "action": "室内皮皮靠近玻璃窗，身体略向前倾，目光专注而欣赏；一只爪子朝窗扇伸出但尚未碰到窗栓，窗外蝴蝶仍稳停叶背。米色上衣、灰蓝短背带裤保持白天服装。",
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "LOC_LILAC_BED_01",
+        "CHAR_PIPI_01",
+        "CHAR_BUTTERFLY_055",
+        "PROP_GLASS_WINDOW_01"
+      ],
+      "state_before": "窗户关闭，蝴蝶在叶背停歇。",
+      "state_after": "皮皮生出靠近打招呼的念头，未开窗。",
+      "transition_from": 17,
+      "transition_to": 19,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_18.png",
+      "image": "images/shot_18.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_18.json",
+      "speech_start_s": 171.69072916666667,
+      "speech_end_s": 177.59020733333332,
+      "actual_start_s": 171.12,
+      "actual_end_s": 177.88,
+      "visible_start_s": 170.64000000000001,
+      "visible_end_s": 178.35999999999999,
+      "visible_duration_s": 7.72,
+      "image_sha256": "13f513c4e4a002df3da3d8e98591d991d31ef8904f124824601bb28794b5568b",
+      "image_dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "id": 19,
+      "title": "爪尖碰到窗栓后停住",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u02",
+          "start_char": 0,
+          "end_char": 26
+        }
+      ],
+      "text": "凑近一点跟小蝴蝶打个招呼。\n可他的小爪子刚碰到窗栓，",
+      "location": "卧室窗边",
+      "time_of_day": "傍晚",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "butterfly_ep055"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "butterfly_ep055": [
+          "references/butterfly_ep055_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "皮皮爪尖刚触到窗栓，立刻停住；手腕放松、爪子不再推进，眉眼温柔克制，视线仍看向蝴蝶。窗扇保持关闭、玻璃完整。",
+      "action": "皮皮爪尖刚触到窗栓，立刻停住；手腕放松、爪子不再推进，眉眼温柔克制，视线仍看向蝴蝶。窗扇保持关闭、玻璃完整。",
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "LOC_LILAC_BED_01",
+        "CHAR_PIPI_01",
+        "CHAR_BUTTERFLY_055",
+        "PROP_GLASS_WINDOW_01"
+      ],
+      "state_before": "皮皮伸爪靠近窗栓，窗仍关闭。",
+      "state_after": "爪尖碰栓即停，保护蝴蝶安静。",
+      "transition_from": 18,
+      "transition_to": 20,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_19.png",
+      "image": "images/shot_19.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_19.json",
+      "speech_start_s": 178.1665625,
+      "speech_end_s": 186.49877083333334,
+      "actual_start_s": 177.88,
+      "actual_end_s": 186.76,
+      "visible_start_s": 177.4,
+      "visible_end_s": 187.23999999999998,
+      "visible_duration_s": 9.84,
+      "image_sha256": "f86854068a858e64111cc5799e202cfe33553310918d871cb787a9b9ec67e7c9",
+      "image_dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "id": 20,
+      "title": "想到开窗会惊扰蝴蝶",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u03",
+          "start_char": 0,
+          "end_char": 21
+        },
+        {
+          "unit_id": "p005_u04",
+          "start_char": 0,
+          "end_char": 18
+        }
+      ],
+      "text": "就温柔地停住了。他知道，如果现在打开窗户，屋里的灯光和流动的气流就会惊扰到它，",
+      "location": "卧室窗边",
+      "time_of_day": "傍晚",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "butterfly_ep055"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "butterfly_ep055": [
+          "references/butterfly_ep055_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "皮皮收回爪子并隔窗观察；玻璃反映室内暖灯，窗外轻风吹动丁香枝叶，蝴蝶依然闭翅停在叶背。表情认真、柔和，不出现想象气泡或惊飞动作。",
+      "action": "皮皮收回爪子并隔窗观察；玻璃反映室内暖灯，窗外轻风吹动丁香枝叶，蝴蝶依然闭翅停在叶背。表情认真、柔和，不出现想象气泡或惊飞动作。",
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "LOC_LILAC_BED_01",
+        "CHAR_PIPI_01",
+        "CHAR_BUTTERFLY_055",
+        "PROP_GLASS_WINDOW_01",
+        "PROP_LAMP_01"
+      ],
+      "state_before": "窗栓未打开，室灯亮着。",
+      "state_after": "理解灯光和气流可能惊扰蝴蝶，决定不开窗。",
+      "transition_from": 19,
+      "transition_to": 21,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_20.png",
+      "image": "images/shot_20.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_20.json",
+      "speech_start_s": 187.03739583333333,
+      "speech_end_s": 199.53237466666667,
+      "actual_start_s": 186.76,
+      "actual_end_s": 199.84,
+      "visible_start_s": 186.28,
+      "visible_end_s": 200.32,
+      "visible_duration_s": 14.04,
+      "image_sha256": "e84a78d22660704c2a5ef9a34b2b4cfe8e97b8c29c664dead05310a9d85a3f22",
+      "image_dimensions": [
+        940,
+        1672
+      ]
+    },
+    {
+      "id": 21,
+      "title": "蝴蝶不必夜里再飞",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u05",
+          "start_char": 0,
+          "end_char": 31
+        }
+      ],
+      "text": "说不定会让这只已经累了一天的小蝴蝶，不得不在黑夜里重新飞起来。",
+      "location": "窗外丁香与夜色",
+      "time_of_day": "傍晚",
+      "layer": "reality",
+      "characters": [
+        "butterfly_ep055"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "butterfly_ep055": [
+          "references/butterfly_ep055_identity.png"
+        ]
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "小蝴蝶疲倦而安静地伏在叶背，双翅合拢；背景夜色渐深，室内暖光被玻璃隔开，没有飞动、没有恐惧表情。",
+      "action": "小蝴蝶疲倦而安静地伏在叶背，双翅合拢；背景夜色渐深，室内暖光被玻璃隔开，没有飞动、没有恐惧表情。",
+      "continuity_refs": [
+        "LOC_LILAC_BED_01",
+        "CHAR_BUTTERFLY_055",
+        "PROP_LILAC_LEAF_01"
+      ],
+      "state_before": "蝴蝶累了一天，仍在叶背。",
+      "state_after": "表现开窗可能使它夜间重新飞起的担忧。",
+      "transition_from": 20,
+      "transition_to": 22,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_21.png",
+      "image": "images/shot_21.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_21.json",
+      "speech_start_s": 200.10954166666667,
+      "speech_end_s": 208.75158266666668,
+      "actual_start_s": 199.84,
+      "actual_end_s": 209.32,
+      "visible_start_s": 199.36,
+      "visible_end_s": 209.79999999999998,
+      "visible_duration_s": 10.44,
+      "image_sha256": "1c8066aaf8d4a39753fd69deac2f49dd73d84380b1142a219df3fa95e69abec4",
+      "image_dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "id": 22,
+      "title": "皮皮轻轻把小木椅挪开",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u01",
+          "start_char": 0,
+          "end_char": 31
+        }
+      ],
+      "text": "于是，皮皮不仅没有开窗，还把窗边那把小木椅往后轻轻挪开了一点。",
+      "location": "卧室窗边",
+      "time_of_day": "傍晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "皮皮不碰窗把手，双手扶住窗边小木椅靠背，轻轻向后挪出一点空间；椅脚在地面缓移，窗户仍关闭，皮皮动作轻柔。",
+      "action": "皮皮不碰窗把手，双手扶住窗边小木椅靠背，轻轻向后挪出一点空间；椅脚在地面缓移，窗户仍关闭，皮皮动作轻柔。",
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "CHAR_PIPI_01",
+        "PROP_WOODEN_CHAIR_01",
+        "PROP_GLASS_WINDOW_01"
+      ],
+      "state_before": "皮皮已决定不开窗，椅子靠窗。",
+      "state_after": "椅子向后移动少许，蝴蝶仍未受惊。",
+      "transition_from": 21,
+      "transition_to": 23,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_22.png",
+      "image": "images/shot_22.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_22.json",
+      "speech_start_s": 209.8826875,
+      "speech_end_s": 219.0531875,
+      "actual_start_s": 209.32,
+      "actual_end_s": 219.6,
+      "visible_start_s": 208.84,
+      "visible_end_s": 220.07999999999998,
+      "visible_duration_s": 11.24,
+      "image_sha256": "4b0cc35718059902c988fa1ae66d2268824498d4beadffd3cbed44b8fc30bd26",
+      "image_dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "id": 23,
+      "title": "隔着玻璃安静观看",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u02",
+          "start_char": 0,
+          "end_char": 17
+        },
+        {
+          "unit_id": "p006_u03",
+          "start_char": 0,
+          "end_char": 22
+        }
+      ],
+      "text": "隔着透明的玻璃窗，远远地看上一眼，就已经能清清楚楚地感受到这份美好的停留了。\n",
+      "location": "卧室窗内向丁香花坛看",
+      "time_of_day": "暮色",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "butterfly_ep055"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "butterfly_ep055": [
+          "references/butterfly_ep055_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "皮皮坐在已后移的小木椅上，隔着透明玻璃远远观看；脸部安宁专注，双爪自然放在膝头，窗外蝴蝶在叶背不动。",
+      "action": "皮皮坐在已后移的小木椅上，隔着透明玻璃远远观看；脸部安宁专注，双爪自然放在膝头，窗外蝴蝶在叶背不动。",
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "LOC_LILAC_BED_01",
+        "CHAR_PIPI_01",
+        "CHAR_BUTTERFLY_055",
+        "PROP_GLASS_WINDOW_01",
+        "PROP_WOODEN_CHAIR_01"
+      ],
+      "state_before": "窗关闭，椅子已离开窗边少许。",
+      "state_after": "皮皮安静观看，接受不打扰的距离。",
+      "transition_from": 22,
+      "transition_to": 24,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_23.png",
+      "image": "images/shot_23.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_23.json",
+      "speech_start_s": 220.16197916666667,
+      "speech_end_s": 231.3068955,
+      "actual_start_s": 219.6,
+      "actual_end_s": 231.6,
+      "visible_start_s": 219.12,
+      "visible_end_s": 232.07999999999998,
+      "visible_duration_s": 12.96,
+      "image_sha256": "c81343f2a20687db436b3d201a8b6d3c6c80517c730c6be55339805134e0c0aa",
+      "image_dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "id": 24,
+      "title": "晚风摇动丁香叶子",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u04",
+          "start_char": 0,
+          "end_char": 29
+        }
+      ],
+      "text": "窗外的丁香叶子随着晚风轻轻晃动，叶背上的小蝴蝶没有再起飞，",
+      "location": "窗外丁香枝叶",
+      "time_of_day": "入夜",
+      "layer": "reality",
+      "characters": [
+        "butterfly_ep055"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "butterfly_ep055": [
+          "references/butterfly_ep055_identity.png"
+        ]
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "丁香枝叶被微风轻轻带动，叶片缓慢摆弧；蝴蝶身体、脚和合拢翅膀牢牢保持在同一叶背位置，不起飞。",
+      "action": "丁香枝叶被微风轻轻带动，叶片缓慢摆弧；蝴蝶身体、脚和合拢翅膀牢牢保持在同一叶背位置，不起飞。",
+      "continuity_refs": [
+        "LOC_LILAC_BED_01",
+        "CHAR_BUTTERFLY_055",
+        "PROP_LILAC_LEAF_01"
+      ],
+      "state_before": "晚风吹来，蝴蝶仍停稳。",
+      "state_after": "叶子轻晃，蝴蝶仍不飞。",
+      "transition_from": 23,
+      "transition_to": 25,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_24.png",
+      "image": "images/shot_24.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_24.json",
+      "speech_start_s": 231.85508333333334,
+      "speech_end_s": 240.65254133333335,
+      "actual_start_s": 231.6,
+      "actual_end_s": 240.92,
+      "visible_start_s": 231.12,
+      "visible_end_s": 241.39999999999998,
+      "visible_duration_s": 10.28,
+      "image_sha256": "cf4b92f02d9520f04364ef7ac796ef1aec73b3cf1552462ced96ed5b2aa21d42",
+      "image_dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "id": 25,
+      "title": "蝴蝶安心进入梦乡",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u05",
+          "start_char": 0,
+          "end_char": 19
+        }
+      ],
+      "text": "它把翅膀收得稳稳的，安心地进入了梦乡。",
+      "location": "丁香叶背近景",
+      "time_of_day": "夜色",
+      "layer": "reality",
+      "characters": [
+        "butterfly_ep055"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "butterfly_ep055": [
+          "references/butterfly_ep055_identity.png"
+        ]
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "月蓝夜色与柔和叶片，柠檬黄小蝴蝶双翅贴合、触角放松，六只脚仍在叶脉上；用安静姿态表达休息，不加人类表情。",
+      "action": "月蓝夜色与柔和叶片，柠檬黄小蝴蝶双翅贴合、触角放松，六只脚仍在叶脉上；用安静姿态表达休息，不加人类表情。",
+      "continuity_refs": [
+        "LOC_LILAC_BED_01",
+        "CHAR_BUTTERFLY_055",
+        "PROP_LILAC_LEAF_01"
+      ],
+      "state_before": "蝴蝶一直停在叶背。",
+      "state_after": "蝴蝶保持停歇，进入安睡状态。",
+      "transition_from": 24,
+      "transition_to": 26,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_25.png",
+      "image": "images/shot_25.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_25.json",
+      "speech_start_s": 241.21877083333334,
+      "speech_end_s": 246.50035316666668,
+      "actual_start_s": 240.92,
+      "actual_end_s": 247.08,
+      "visible_start_s": 240.44,
+      "visible_end_s": 247.56,
+      "visible_duration_s": 7.12,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "a9a84003c71be0dbb511f45a6e9cb71ed95ef9a09ef398f3086d6aef1e820277"
+    },
+    {
+      "id": 26,
+      "title": "皮皮转身走向书桌",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u01",
+          "start_char": 0,
+          "end_char": 10
+        }
+      ],
+      "text": "皮皮转身走到书桌前，",
+      "location": "皮皮卧室书桌与床",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "皮皮离开窗边，缓缓转身走向同一卧室的木书桌；窗边小椅保持后移，窗户仍关闭，胡萝卜玩偶在床上。",
+      "action": "皮皮离开窗边，缓缓转身走向同一卧室的木书桌；窗边小椅保持后移，窗户仍关闭，胡萝卜玩偶在床上。",
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "CHAR_PIPI_01",
+        "PROP_WOODEN_CHAIR_01",
+        "PROP_DESK_01",
+        "PROP_CARROT_PLUSH_01"
+      ],
+      "state_before": "皮皮在窗边静看，椅子已后移。",
+      "state_after": "皮皮离开窗边走向书桌。",
+      "transition_from": 25,
+      "transition_to": 27,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_26.png",
+      "image": "images/shot_26.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_26.json",
+      "speech_start_s": 247.65143750000001,
+      "speech_end_s": 250.914624,
+      "actual_start_s": 247.08,
+      "actual_end_s": 251.2,
+      "visible_start_s": 246.60000000000002,
+      "visible_end_s": 251.67999999999998,
+      "visible_duration_s": 5.08,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "909c612092c0239bb278a1b605dc42267daf20609f8add47aaf477ce036b765f"
+    },
+    {
+      "id": 27,
+      "title": "把白天画纸收进抽屉",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u02",
+          "start_char": 0,
+          "end_char": 25
+        }
+      ],
+      "text": "也把自己白天画画用过的小画纸整整齐齐地收进抽屉里。",
+      "location": "卧室书桌近景",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "皮皮将几张白天画画用的小画纸整齐叠好，滑入书桌抽屉；纸上只有无可读字的简单蜡笔花朵图形，抽屉缓缓合上。",
+      "action": "皮皮将几张白天画画用的小画纸整齐叠好，滑入书桌抽屉；纸上只有无可读字的简单蜡笔花朵图形，抽屉缓缓合上。",
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "CHAR_PIPI_01",
+        "PROP_DESK_01",
+        "PROP_DRAWING_PAPERS_01"
+      ],
+      "state_before": "画纸在桌面，抽屉打开。",
+      "state_after": "画纸被收好，抽屉合上。",
+      "transition_from": 26,
+      "transition_to": 28,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_27.png",
+      "image": "images/shot_27.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_27.json",
+      "speech_start_s": 251.4575,
+      "speech_end_s": 258.796416,
+      "actual_start_s": 251.2,
+      "actual_end_s": 259.36,
+      "visible_start_s": 250.72,
+      "visible_end_s": 259.84000000000003,
+      "visible_duration_s": 9.12,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "c3e3b31227858aec8968df8d44c63fc29637cc5c4232ae5b1d4b9767d86f2196"
+    },
+    {
+      "id": 28,
+      "title": "白天忙碌像翅膀合拢",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u03",
+          "start_char": 0,
+          "end_char": 33
+        }
+      ],
+      "text": "白天的飞舞、奔跑和忙碌，到了这一刻，全都可以像合拢的蝴蝶翅膀一样，",
+      "location": "卧室窗与书桌的安静夜景",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "butterfly_ep055"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "butterfly_ep055": [
+          "references/butterfly_ep055_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "皮皮收好画纸后在书桌边稍停，透过窗看见外面合拢双翅的蝴蝶；桌面整洁，神情由忙碌转为安静思索，采用同一现实空间，不做梦境拼贴。",
+      "action": "皮皮收好画纸后在书桌边稍停，透过窗看见外面合拢双翅的蝴蝶；桌面整洁，神情由忙碌转为安静思索，采用同一现实空间，不做梦境拼贴。",
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "LOC_LILAC_BED_01",
+        "CHAR_PIPI_01",
+        "CHAR_BUTTERFLY_055",
+        "PROP_DRAWING_PAPERS_01"
+      ],
+      "state_before": "画纸已收进抽屉，蝴蝶仍在窗外。",
+      "state_after": "把白天的忙碌与蝴蝶停下联系起来。",
+      "transition_from": 27,
+      "transition_to": 29,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_28.png",
+      "image": "images/shot_28.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_28.json",
+      "speech_start_s": 259.9000625,
+      "speech_end_s": 269.35049933333335,
+      "actual_start_s": 259.36,
+      "actual_end_s": 269.64,
+      "visible_start_s": 258.88,
+      "visible_end_s": 270.12,
+      "visible_duration_s": 11.24,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "36c99f3717ffc839a5f859d0bc8417dcc94e01ab8b235ef39eab57bd2630874f"
+    },
+    {
+      "id": 29,
+      "title": "皮皮钻进暖黄毛毯",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u04",
+          "start_char": 0,
+          "end_char": 30
+        }
+      ],
+      "text": "慢慢停下来了。\n他钻进暖黄色的毛毯里，把两只长耳朵轻轻放好，",
+      "location": "卧室木床",
+      "time_of_day": "深夜",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "皮皮换上浅色睡衣与深蓝星星睡帽，钻进软木床上暖黄色毛毯，把两只长耳朵轻放在枕边；眼神逐渐柔和困倦但未完全闭眼。",
+      "action": "皮皮换上浅色睡衣与深蓝星星睡帽，钻进软木床上暖黄色毛毯，把两只长耳朵轻放在枕边；眼神逐渐柔和困倦但未完全闭眼。",
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "CHAR_PIPI_01",
+        "PROP_BED_01",
+        "PROP_BLANKET_01",
+        "PROP_PILLOW_01"
+      ],
+      "state_before": "皮皮从书桌走向木床。",
+      "state_after": "皮皮入被窝，卧室换成夜间睡衣。",
+      "transition_from": 28,
+      "transition_to": 30,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_29.png",
+      "image": "images/shot_29.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_29.json",
+      "speech_start_s": 269.91014583333333,
+      "speech_end_s": 279.0567903333333,
+      "actual_start_s": 269.64,
+      "actual_end_s": 279.32,
+      "visible_start_s": 269.15999999999997,
+      "visible_end_s": 279.8,
+      "visible_duration_s": 10.64,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "6a08cb9268de680321ae406c1f9840e19cf18e814b2db1171d3065fc2950c861"
+    },
+    {
+      "id": 30,
+      "title": "胡萝卜玩偶贴着爪心",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u05",
+          "start_char": 0,
+          "end_char": 16
+        }
+      ],
+      "text": "让胡萝卜玩偶贴着自己温暖的爪心。",
+      "location": "卧室木床近景",
+      "time_of_day": "深夜",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "皮皮侧身把同一只橙色胡萝卜玩偶贴在爪心，暖黄色毛毯盖至肩部，长耳自然落在枕旁，神情安稳满足。",
+      "action": "皮皮侧身把同一只橙色胡萝卜玩偶贴在爪心，暖黄色毛毯盖至肩部，长耳自然落在枕旁，神情安稳满足。",
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "CHAR_PIPI_01",
+        "PROP_BED_01",
+        "PROP_BLANKET_01",
+        "PROP_CARROT_PLUSH_01"
+      ],
+      "state_before": "皮皮已钻进毛毯。",
+      "state_after": "玩偶贴近爪心，床上道具位置稳定。",
+      "transition_from": 29,
+      "transition_to": 31,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_30.png",
+      "image": "images/shot_30.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_30.json",
+      "speech_start_s": 279.5679166666667,
+      "speech_end_s": 284.014791,
+      "actual_start_s": 279.32,
+      "actual_end_s": 284.6,
+      "visible_start_s": 278.84,
+      "visible_end_s": 285.08000000000004,
+      "visible_duration_s": 6.24,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "b3dde13cf513145c3454c669d261ce51b67e992a6eee2a6960eac1817b6ce212"
+    },
+    {
+      "id": 31,
+      "title": "窗外小翅膀歇在绿叶背",
+      "paragraph_id": "p008",
+      "source_ranges": [
+        {
+          "unit_id": "p008_u01",
+          "start_char": 0,
+          "end_char": 28
+        }
+      ],
+      "text": "窗外的绿叶背上，歇着一双飞累了的小翅膀；屋里的软木床上，",
+      "location": "窗外丁香叶与卧室床的对应空间",
+      "time_of_day": "深夜",
+      "layer": "reality",
+      "characters": [
+        "butterfly_ep055"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "butterfly_ep055": [
+          "references/butterfly_ep055_identity.png"
+        ]
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "窗外绿叶背的小蝴蝶保持合翅停歇；画面从窗外叶片柔和转向玻璃内的床边，展示同一夜晚的室内外对应关系，不把蝴蝶放进房间。",
+      "action": "窗外绿叶背的小蝴蝶保持合翅停歇；画面从窗外叶片柔和转向玻璃内的床边，展示同一夜晚的室内外对应关系，不把蝴蝶放进房间。",
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "LOC_LILAC_BED_01",
+        "CHAR_BUTTERFLY_055",
+        "PROP_GLASS_WINDOW_01"
+      ],
+      "state_before": "蝴蝶在室外叶背，皮皮在室内床上。",
+      "state_after": "并置室外蝴蝶与室内休息空间，维持玻璃分隔。",
+      "transition_from": 30,
+      "transition_to": 32,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_31.png",
+      "image": "images/shot_31.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_31.json",
+      "speech_start_s": 285.16956250000004,
+      "speech_end_s": 293.61189450000006,
+      "actual_start_s": 284.6,
+      "actual_end_s": 293.88,
+      "visible_start_s": 284.12,
+      "visible_end_s": 294.36,
+      "visible_duration_s": 10.24,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "a40ca24af8a57721b94f6bd36dde9b3740f7ec889794e98e7bbf5f0a175c3cb7"
+    },
+    {
+      "id": 32,
+      "title": "软木床上玩累的小兔子",
+      "paragraph_id": "p008",
+      "source_ranges": [
+        {
+          "unit_id": "p008_u02",
+          "start_char": 0,
+          "end_char": 32
+        }
+      ],
+      "text": "歇着一只玩累了的小兔子。皮皮的眼皮越来越沉，慢慢地闭上了眼睛。\n",
+      "location": "卧室木床",
+      "time_of_day": "深夜",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "皮皮安静躺在同一木床上，暖黄毛毯、米白枕头、橙色胡萝卜玩偶位置连续；眼皮慢慢合上，表情自然放松，不强行微笑或睡着后变姿势。",
+      "action": "皮皮安静躺在同一木床上，暖黄毛毯、米白枕头、橙色胡萝卜玩偶位置连续；眼皮慢慢合上，表情自然放松，不强行微笑或睡着后变姿势。",
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "CHAR_PIPI_01",
+        "PROP_BED_01",
+        "PROP_BLANKET_01",
+        "PROP_PILLOW_01",
+        "PROP_CARROT_PLUSH_01"
+      ],
+      "state_before": "皮皮在床上躺好，眼睛仍开着。",
+      "state_after": "皮皮慢慢闭眼，仍在原位。",
+      "transition_from": 31,
+      "transition_to": 33,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_32.png",
+      "image": "images/shot_32.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_32.json",
+      "speech_start_s": 294.14358333333337,
+      "speech_end_s": 303.50499900000005,
+      "actual_start_s": 293.88,
+      "actual_end_s": 303.8,
+      "visible_start_s": 293.4,
+      "visible_end_s": 304.28000000000003,
+      "visible_duration_s": 10.88,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "a56c35a0583d497984214bb72e3888612a6e13e7a23ab37fd32791d0b3c70967"
+    },
+    {
+      "id": 33,
+      "title": "邀请小朋友像蝴蝶一样休息",
+      "paragraph_id": "p008",
+      "source_ranges": [
+        {
+          "unit_id": "p008_u03",
+          "start_char": 0,
+          "end_char": 29
+        }
+      ],
+      "text": "小朋友，今天你已经像小蝴蝶一样，快乐地飞舞、探索了一整天，",
+      "location": "卧室与夜空的柔和收尾画面",
+      "time_of_day": "深夜",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "butterfly_ep055"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "butterfly_ep055": [
+          "references/butterfly_ep055_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "双层自然景深，前景窗外丁香叶背合翅蝴蝶，后景室内床上的皮皮安静休息；两者都各在原位，画面留出下方低细节字幕区。",
+      "action": "双层自然景深，前景窗外丁香叶背合翅蝴蝶，后景室内床上的皮皮安静休息；两者都各在原位，画面留出下方低细节字幕区。",
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "LOC_LILAC_BED_01",
+        "CHAR_PIPI_01",
+        "CHAR_BUTTERFLY_055",
+        "PROP_GLASS_WINDOW_01",
+        "PROP_BLANKET_01"
+      ],
+      "state_before": "蝴蝶室外停歇，皮皮室内闭眼。",
+      "state_after": "把一天探索后的休息感分享给听众。",
+      "transition_from": 32,
+      "transition_to": 34,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_33.png",
+      "image": "images/shot_33.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_33.json",
+      "speech_start_s": 304.07545833333336,
+      "speech_end_s": 312.9758125,
+      "actual_start_s": 303.8,
+      "actual_end_s": 313.28,
+      "visible_start_s": 303.32,
+      "visible_end_s": 313.76,
+      "visible_duration_s": 10.44,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "7252b1d1dc80a5642badf1e493fe32345c013ac0a68efe0484ccdb944c67fad3"
+    },
+    {
+      "id": 34,
+      "title": "把小手小脚安顿好",
+      "paragraph_id": "p008",
+      "source_ranges": [
+        {
+          "unit_id": "p008_u04",
+          "start_char": 0,
+          "end_char": 25
+        },
+        {
+          "unit_id": "p008_u05",
+          "start_char": 0,
+          "end_char": 12
+        }
+      ],
+      "text": "现在不用再飞得很远啦。把小手小脚收进被窝里安顿好，舒舒服服地休息吧。晚安。",
+      "location": "卧室木床与窗外夜色",
+      "time_of_day": "深夜",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "butterfly_ep055"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "butterfly_ep055": [
+          "references/butterfly_ep055_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "皮皮把爪子和脚丫收进毛毯，双眼闭合，胡萝卜玩偶仍贴着胸前；窗外蝴蝶安静伏在丁香叶背，最后保持宁静夜景并留出字幕空间。",
+      "action": "皮皮把爪子和脚丫收进毛毯，双眼闭合，胡萝卜玩偶仍贴着胸前；窗外蝴蝶安静伏在丁香叶背，最后保持宁静夜景并留出字幕空间。",
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "LOC_LILAC_BED_01",
+        "CHAR_PIPI_01",
+        "CHAR_BUTTERFLY_055",
+        "PROP_BLANKET_01",
+        "PROP_CARROT_PLUSH_01"
+      ],
+      "state_before": "皮皮和蝴蝶各自留在房间内外。",
+      "state_after": "小朋友被邀请收好手脚休息，晚安收尾。",
+      "transition_from": 33,
+      "transition_to": null,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_34.png",
+      "image": "images/shot_34.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_34.json",
+      "speech_start_s": 313.56258333333335,
+      "speech_end_s": 326.1181246666667,
+      "actual_start_s": 313.28,
+      "actual_end_s": 327.24,
+      "visible_start_s": 312.79999999999995,
+      "visible_end_s": 327.24,
+      "visible_duration_s": 14.44,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "95132cc4320725176aa016682b7c19ff0b191ef07397ccb0fd21e0de8d11b966"
+    }
+  ],
+  "audio": "mix.wav",
+  "subtitles": "episode.ass",
+  "character_registry": "references/",
+  "fonts": [
+    {
+      "path": "fonts/NotoSansCJKsc-Regular.otf",
+      "sha256": "82e9bdfd176ce68c51f6ff89ca7e2abae7fdb82b4591aa7338638598ae3c91c8"
+    },
+    {
+      "path": "fonts/NotoSans-Regular.ttf",
+      "sha256": "89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d"
+    },
+    {
+      "path": "fonts/NotoSansCJKsc-Bold.otf",
+      "sha256": "85c969dbb2f927c8dbbe440d5755b7c9a714f13a7a58339459df43cfff3583b3"
+    },
+    {
+      "path": "fonts/Noto-Sans-copyright.txt",
+      "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125"
+    },
+    {
+      "path": "fonts/Noto-CJK-copyright.txt",
+      "sha256": "849f4ea9c214fa4ac3593b770c699f387534b11ce671264c1b10d85bdcb5997b"
+    }
+  ]
+}

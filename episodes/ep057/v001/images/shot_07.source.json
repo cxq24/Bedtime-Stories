@@ -1,0 +1,38 @@
+{
+  "id": 7,
+  "title": "晚风吹落一片花瓣",
+  "destination": "/workspace/Bedtime-Stories/episodes/ep057/v001/images/shot_07.png",
+  "prompt": "Single vertical 9:16 full-page children’s picture-book watercolor illustration. Fine paper grain, soft spring palette, gentle light, rounded natural forms. No text, letters, captions, logos, collage, panels, or watermark. Keep the lower 25% low-detail for subtitles. Use each supplied character image only to preserve identity and wardrobe; do not copy reference poses or expressions. Preserve story causality and the fixed appearance/location of all recurring props. 极轻晚风掠过同一树梢，一片淡粉色海棠花瓣从一朵粉白海棠上清楚脱离花蒂；皮皮摊开的爪保持空着，另一爪仍靠近盒盖，没有先接到花瓣。 Pipi is always a small gray rabbit with fur, round rabbit muzzle, pink nose, long drooping ears and rabbit paws. In daytime he wears a beige shirt and gray-blue short overalls, with no backpack. After washing at bedtime he wears pale pajamas and a dark navy star sleep cap. Show only characters listed for this shot.",
+  "reference_inputs": [
+    "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+    "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+    "/workspace/Bedtime-Stories/episodes/ep057/v001/references/petal_ep057_identity.png"
+  ],
+  "characters": [
+    "pipi",
+    "petal_ep057"
+  ],
+  "outfits": {
+    "pipi": "day_v001"
+  },
+  "source_ranges": [
+    {
+      "unit_id": "p002_u03",
+      "start_char": 0,
+      "end_char": 30
+    }
+  ],
+  "timing": {
+    "start_s": 62.16,
+    "end_s": 71.36
+  },
+  "source_generated_path": "/workspace/generated_images/exec-8ade4045-0929-44fc-be0e-653ee5ee42b6.png",
+  "sha256": "594e96fb4fbad34118891a2b2bdb77c202486be0830b04826f7137a2e75b9eb9",
+  "dimensions": [
+    941,
+    1672
+  ],
+  "provider": "built-in image_gen",
+  "status": "passed_full_contact_sheet_review",
+  "review_status": "passed_full_contact_sheet_review"
+}

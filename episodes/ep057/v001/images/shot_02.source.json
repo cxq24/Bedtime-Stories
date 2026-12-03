@@ -1,0 +1,36 @@
+{
+  "id": 2,
+  "title": "院里的海棠盛开",
+  "destination": "/workspace/Bedtime-Stories/episodes/ep057/v001/images/shot_02.png",
+  "prompt": "Single vertical 9:16 full-page children’s picture-book watercolor illustration. Fine paper grain, soft spring palette, gentle light, rounded natural forms. No text, letters, captions, logos, collage, panels, or watermark. Keep the lower 25% low-detail for subtitles. Use each supplied character image only to preserve identity and wardrobe; do not copy reference poses or expressions. Preserve story causality and the fixed appearance/location of all recurring props. 院子全景，唯一一棵粉白海棠树枝繁花盛，像轻柔云霞；木屋檐和院墙明确空间，皮皮由院门进入画面。皮皮穿米色上衣与灰蓝短背带裤，不背包。 Pipi is always a small gray rabbit with fur, round rabbit muzzle, pink nose, long drooping ears and rabbit paws. In daytime he wears a beige shirt and gray-blue short overalls, with no backpack. After washing at bedtime he wears pale pajamas and a dark navy star sleep cap. Show only characters listed for this shot.",
+  "reference_inputs": [
+    "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+    "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+  ],
+  "characters": [
+    "pipi"
+  ],
+  "outfits": {
+    "pipi": "day_v001"
+  },
+  "source_ranges": [
+    {
+      "unit_id": "p001_u01",
+      "start_char": 0,
+      "end_char": 26
+    }
+  ],
+  "timing": {
+    "start_s": 18.64,
+    "end_s": 27.2
+  },
+  "source_generated_path": "/workspace/generated_images/exec-11d443c0-9c86-42a1-a7fc-f8a72281c714.png",
+  "sha256": "750aa6f45bd6cc2a2e7de7709a1b87a4e3c5618cc612905521a1589998daa804",
+  "dimensions": [
+    941,
+    1672
+  ],
+  "provider": "built-in image_gen",
+  "status": "passed_full_contact_sheet_review",
+  "review_status": "passed_full_contact_sheet_review"
+}

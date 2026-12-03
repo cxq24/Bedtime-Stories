@@ -1,0 +1,37 @@
+{
+  "id": 18,
+  "title": "让花瓣在手心停一会儿",
+  "destination": "/workspace/Bedtime-Stories/episodes/ep057/v001/images/shot_18.png",
+  "prompt": "One vertical 9:16 watercolor picture-book image. One Pipi only, identity matches supplied gray rabbit reference. Pipi wears a plain beige shirt, gray-blue short overalls and simple blue cloth shoes. No backpack, no hat, no sleepwear. He stands peacefully under the same crabapple tree, looking down at one intact pale pink petal resting on his open paw. Late afternoon warm light but still daytime; he has not changed clothes or gone to bed. Preserve petal shape and color from the supplied petal identity image. Only one rabbit. Keep bottom 30 percent low-detail for subtitles. No text, extra characters, duplicate animals, collage, watermark.",
+  "reference_inputs": [
+    "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+    "/workspace/Bedtime-Stories/episodes/ep057/v001/references/petal_ep057_identity.png"
+  ],
+  "characters": [
+    "pipi",
+    "petal_ep057"
+  ],
+  "outfits": {
+    "pipi": "day_v001"
+  },
+  "source_ranges": [
+    {
+      "unit_id": "p004_u06",
+      "start_char": 0,
+      "end_char": 25
+    }
+  ],
+  "timing": {
+    "start_s": 164.6,
+    "end_s": 172.28
+  },
+  "source_generated_path": "/workspace/generated_images/exec-16e0689b-1d69-45ba-8f04-b30560dccbec.png",
+  "sha256": "b27b6df0cb3b8d21f5b3cb903af4c70b1bdfeb15b246fb312fadc8a820992804",
+  "dimensions": [
+    941,
+    1672
+  ],
+  "provider": "built-in image_gen",
+  "status": "passed_full_contact_sheet_review",
+  "review_status": "passed_full_contact_sheet_review"
+}

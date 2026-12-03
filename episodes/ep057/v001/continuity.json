@@ -1,0 +1,676 @@
+{
+  "episode": "ep057",
+  "title": "花瓣落在手心",
+  "review_status": "passed_full_contact_sheet_review",
+  "locations": {
+    "LOC_YARD_01": {
+      "anchor": "皮皮家春日院子，同一株粉白海棠树居中；小木屋在院子一侧，画画区域在树下。树枝、画板相对位置固定。"
+    },
+    "LOC_COTTAGE_01": {
+      "anchor": "同一小木屋室内连通起居桌与卧室；床、床头柜、床头灯和窗台花盆固定，窗台在床的对侧。"
+    }
+  },
+  "assets": {
+    "CHAR_PIPI_01": {
+      "appearance": "暖灰圆脸小兔、粉鼻、自然下垂长耳；院中及收花瓣阶段穿米色上衣、灰蓝短背带裤；洗漱后换浅色睡衣并戴深蓝星星睡帽。",
+      "references": "角色图库 pipi_identity_v001.png; pipi_wardrobe_v001.png"
+    },
+    "CHAR_YAYA_01": {
+      "appearance": "小鹿芽芽按角色图库身份图固定，春日画画活动装；只在院中画画并从院门离场，不进入木屋。",
+      "references": "角色图库 yaya"
+    },
+    "PROP_CRABAPPLE_TREE_01": {
+      "appearance": "同一棵粉白海棠树，树冠和主要枝杈固定；花朵自然开放，一朵在落瓣后少一片花瓣，花萼后有刚形成的小青果。"
+    },
+    "PROP_PETAL_01": {
+      "appearance": "唯一一片淡粉色海棠花瓣，浅弯船形、边缘微微上翘、细脉浅淡、中央接住夕阳；全程完整不破损、不变大、不增减。",
+      "state_progression": "花蒂上→晚风脱离→空中打旋→落在皮皮右手掌心→短暂停留→完整移至铺白纸的浅木碟中央→木碟固定于床头柜一角→整夜静置。",
+      "reference": "references/petal_ep057_identity.png (generated, reviewed)"
+    },
+    "PROP_DRAWING_BOARD_01": {
+      "appearance": "树下低矮画板与无字花朵草图，画画结束后留在院中。"
+    },
+    "PROP_CLIPS_01": {
+      "appearance": "几枚小夹子，从画板边缘逐个收进小盒。"
+    },
+    "PROP_BOX_LID_01": {
+      "appearance": "画具旁的小盒盖，皮皮准备拿取时花瓣落下；随后留在院中，不带进木屋。"
+    },
+    "PROP_WOODEN_DISH_01": {
+      "appearance": "浅色原木浅碟，椭圆圆润边缘，无把手无图案；从桌角取出后先放桌面，最后固定到床头柜一角。"
+    },
+    "PROP_PAPER_01": {
+      "appearance": "一张干净米白软纸，平整铺在浅木碟底部；花瓣置于正中央后不再移动。"
+    },
+    "PROP_BEDSIDE_TABLE_01": {
+      "appearance": "床边小柜，木碟置于靠内一角；此后位置不变。"
+    },
+    "PROP_BEDSIDE_LAMP_01": {
+      "appearance": "同一盏床头灯，木碟安放后点亮，发出柔和暖黄色光。"
+    },
+    "PROP_WINDOW_PLANT_01": {
+      "appearance": "窗台上的一盆小绿植，固定在窗台中央偏一侧，与床头柜上的木碟保留明显空间距离。"
+    },
+    "PROP_BED_01": {
+      "appearance": "小木床固定在卧室原位。"
+    },
+    "PROP_PILLOW_01": {
+      "appearance": "大而柔软的浅色枕头，皮皮靠入后保持。"
+    },
+    "PROP_CARROT_PLUSH_01": {
+      "appearance": "橙色胡萝卜玩偶、绿色叶顶；由皮皮抱在怀里直至入睡。"
+    }
+  },
+  "spatial_and_causal_review": [
+    "片头两镜分别邀请听故事和提出花瓣落入手心的问题；不复用正文接瓣构图。",
+    "芽芽仅在树下画画，傍晚离开院子后不进入小木屋。",
+    "花瓣从同一朵海棠花脱落，由风带动打旋，先空中下降再落入皮皮摊开的右掌。",
+    "皮皮不试图把花瓣按回枝头；他持续托着花瓣进入木屋，再用双手轻倾将其完整放进纸衬浅木碟。",
+    "浅木碟只移动一次：桌角→床头柜一角；随后固定。花瓣在木碟中始终居于白纸中央。",
+    "窗台小花盆和床头柜保持一段距离，花盆不移动。",
+    "皮皮洗漱后换睡衣、戴星星睡帽；抱同一胡萝卜玩偶靠枕入睡。",
+    "夜景结尾中，花瓣、木碟、玩偶、床头柜、窗台花盆均留在各自位置。"
+  ],
+  "shot_states": [
+    {
+      "shot_id": 0,
+      "location": "皮皮的小木屋窗边",
+      "characters": [
+        "pipi"
+      ],
+      "state_before": "独立片头，皮皮尚未出门。",
+      "action": "皮皮在窗边小木桌旁停下画画，向观众温和招手，眼神明亮亲切；灰兔圆脸粉鼻、下垂长耳保持身份，穿米色上衣与灰蓝短背带裤。室外可见粉白海棠花影，但此镜为独立邀请，不呈现后文接花动作。",
+      "state_after": "邀请听众进入故事。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01"
+      ],
+      "transition_from": null
+    },
+    {
+      "shot_id": 1,
+      "location": "海棠树花枝前",
+      "characters": [
+        "petal_ep057"
+      ],
+      "state_before": "花瓣尚在海棠花枝上。",
+      "action": "一片淡粉色海棠花瓣从粉白花簇中轻轻飘落，皮皮的小爪只作为画面下方远处的等待姿态，不接住花瓣；主题悬念画面，不重复正文落入手心的构图。",
+      "state_after": "提出花瓣会如何落入手心的问题。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "PROP_CRABAPPLE_TREE_01",
+        "PROP_PETAL_01"
+      ],
+      "transition_from": 0
+    },
+    {
+      "shot_id": 2,
+      "location": "皮皮家院子",
+      "characters": [
+        "pipi"
+      ],
+      "state_before": "春日院子安静，海棠尚未落瓣。",
+      "action": "院子全景，唯一一棵粉白海棠树枝繁花盛，像轻柔云霞；木屋檐和院墙明确空间，皮皮由院门进入画面。皮皮穿米色上衣与灰蓝短背带裤，不背包。",
+      "state_after": "建立海棠树与院落空间。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_CRABAPPLE_TREE_01"
+      ],
+      "transition_from": 1
+    },
+    {
+      "shot_id": 3,
+      "location": "海棠树下",
+      "characters": [
+        "pipi",
+        "yaya"
+      ],
+      "state_before": "芽芽刚来到院子，画具尚未摆好。",
+      "action": "皮皮邀请小鹿芽芽在树下画画，两人围着低矮画板坐好；皮皮亲切微笑，芽芽专注而开心；树枝、画板和小木屋位置清楚，画板上只有无字的花朵草图。",
+      "state_after": "芽芽加入画画，开始共同活动。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "CHAR_YAYA_01",
+        "PROP_CRABAPPLE_TREE_01",
+        "PROP_DRAWING_BOARD_01"
+      ],
+      "transition_from": 2
+    },
+    {
+      "shot_id": 4,
+      "location": "海棠树下",
+      "characters": [
+        "pipi",
+        "yaya"
+      ],
+      "state_before": "两位伙伴在树下画画。",
+      "action": "一阵春风掠过花枝，粉白花朵与叶子轻轻摇曳，少量香气用柔和空气光感表达而非可见文字；皮皮和芽芽继续作画，发丝、衣物和枝条仅有轻微风感。",
+      "state_after": "风吹花枝，伙伴仍在树下。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "CHAR_YAYA_01",
+        "PROP_CRABAPPLE_TREE_01",
+        "PROP_DRAWING_BOARD_01"
+      ],
+      "transition_from": 3
+    },
+    {
+      "shot_id": 5,
+      "location": "海棠树下",
+      "characters": [
+        "pipi",
+        "yaya"
+      ],
+      "state_before": "芽芽与皮皮共同画画，画具在树下。",
+      "action": "傍晚芽芽已走向院门离场，皮皮独自站在海棠树下收拾画板上的小夹子；画板仍在原地，夹子逐个放入小盒，皮皮神情平静专注。",
+      "state_after": "芽芽离场，皮皮留下收拾夹子。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "CHAR_YAYA_01",
+        "PROP_CRABAPPLE_TREE_01",
+        "PROP_DRAWING_BOARD_01",
+        "PROP_CLIPS_01"
+      ],
+      "transition_from": 4
+    },
+    {
+      "shot_id": 6,
+      "location": "海棠树下画具旁",
+      "characters": [
+        "pipi"
+      ],
+      "state_before": "夹子已收，盒盖在画具旁，皮皮双爪空着。",
+      "action": "皮皮将一只小爪摊开在胸前高度，另一爪朝画具旁的盒盖伸去；海棠树在上方，动作刚开始，手心仍空着。",
+      "state_after": "皮皮摊开右爪并准备拿盒盖。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "PROP_DRAWING_BOARD_01",
+        "PROP_CLIPS_01",
+        "PROP_BOX_LID_01"
+      ],
+      "transition_from": 5
+    },
+    {
+      "shot_id": 7,
+      "location": "海棠树梢与皮皮",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "state_before": "花瓣在花朵上，皮皮已摊开空手。",
+      "action": "极轻晚风掠过同一树梢，一片淡粉色海棠花瓣从一朵粉白海棠上清楚脱离花蒂；皮皮摊开的爪保持空着，另一爪仍靠近盒盖，没有先接到花瓣。",
+      "state_after": "花瓣离开花蒂，开始飘落。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "PROP_CRABAPPLE_TREE_01",
+        "PROP_PETAL_01",
+        "PROP_BOX_LID_01"
+      ],
+      "transition_from": 6
+    },
+    {
+      "shot_id": 8,
+      "location": "树枝与皮皮手心之间",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "state_before": "花瓣已离枝，仍在空中。",
+      "action": "同一片淡粉花瓣在海棠树下方的空气里轻缓旋转，花瓣边缘微卷，沿弧线向皮皮已经摊开的右爪缓慢下降；花瓣尚未触碰手心。",
+      "state_after": "花瓣打旋下降，接近手心。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "PROP_CRABAPPLE_TREE_01",
+        "PROP_PETAL_01"
+      ],
+      "transition_from": 7
+    },
+    {
+      "shot_id": 9,
+      "location": "海棠树下皮皮手部近景",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "state_before": "花瓣在皮皮手掌上方。",
+      "action": "特写皮皮摊开的右爪，一片完整淡粉海棠花瓣轻轻落在掌心中央；手指没有合拢或捏住，皮皮表情微微惊喜、目光下移，花瓣边缘与前镜一致。",
+      "state_after": "花瓣静落在掌心中央。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "PROP_PETAL_01"
+      ],
+      "transition_from": 8
+    },
+    {
+      "shot_id": 10,
+      "location": "手心与花瓣近景",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "state_before": "花瓣刚落入手心。",
+      "action": "安静近景：花瓣平稳躺在掌心绒毛上，周围空气静止；皮皮沒有惊动或吹动它，脸部只露出专注的下半侧面。",
+      "state_after": "确认轻轻无声的停留。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "PROP_PETAL_01"
+      ],
+      "transition_from": 9
+    },
+    {
+      "shot_id": 11,
+      "location": "皮皮掌心近景",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "state_before": "花瓣完整在右掌心。",
+      "action": "皮皮低头凝视掌心，空着的另一爪停在旁边不触碰；花瓣边缘轻贴手心短绒，微凉以柔和淡蓝光感示意，不画冰霜或水珠。",
+      "state_after": "皮皮感受到花瓣微凉柔软。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "PROP_PETAL_01"
+      ],
+      "transition_from": 10
+    },
+    {
+      "shot_id": 12,
+      "location": "掌心花瓣微距",
+      "characters": [
+        "petal_ep057"
+      ],
+      "state_before": "花瓣安稳置于掌心。",
+      "action": "只见淡粉色海棠花瓣边缘轻轻向上弯，中间承接一小片金橙色余晖；花瓣仍完整、没有折叠或撕裂，背景柔焦为海棠树与暮色。",
+      "state_after": "余晖映在微卷花瓣中央。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "PROP_PETAL_01"
+      ],
+      "transition_from": 11
+    },
+    {
+      "shot_id": 13,
+      "location": "皮皮掌心与花瓣",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "state_before": "花瓣仍在皮皮掌心。",
+      "action": "稍宽的手部近景：花瓣弯缘像安静停靠的小粉船，皮皮温暖的掌心托着它；皮皮目光柔和、姿势不夸张，背景树影不改。",
+      "state_after": "把花瓣看作停靠的小船。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "PROP_PETAL_01"
+      ],
+      "transition_from": 12
+    },
+    {
+      "shot_id": 14,
+      "location": "海棠树下仰视",
+      "characters": [
+        "pipi"
+      ],
+      "state_before": "花瓣在手中，海棠花缺口初现。",
+      "action": "皮皮托着花瓣的右爪不动，抬头看向同一枝头；镜头能找到一朵海棠花刚少了一片花瓣，花萼和剩余花瓣保持自然完整。",
+      "state_after": "皮皮看向花枝并注意到花瓣脱落。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "PROP_CRABAPPLE_TREE_01",
+        "PROP_PETAL_01"
+      ],
+      "transition_from": 13
+    },
+    {
+      "shot_id": 15,
+      "location": "海棠花与花萼近景",
+      "characters": [
+        "petal_ep057"
+      ],
+      "state_before": "花朵少一瓣，花萼完整。",
+      "action": "同一朵少一片花瓣的海棠花仍在枝头，花萼后方露出刚开始形成的小青果；枝叶、花朵位置连续，无夸张成熟果实。",
+      "state_after": "显示花萼后小果子正在孕育。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "PROP_CRABAPPLE_TREE_01",
+        "PROP_FRUIT_BUD_01"
+      ],
+      "transition_from": 14
+    },
+    {
+      "shot_id": 16,
+      "location": "海棠枝与傍晚天空",
+      "characters": [
+        "petal_ep057"
+      ],
+      "state_before": "花瓣脱落，小果子开始形成。",
+      "action": "海棠花朵自然留在枝头，花萼里的小果子初生；一片粉色花瓣在树下缓缓向下，夕阳向暮色过渡，表达春日向前，不画悲伤枯萎。",
+      "state_after": "表现花朵周期自然推进。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "PROP_CRABAPPLE_TREE_01",
+        "PROP_PETAL_01",
+        "PROP_FRUIT_BUD_01"
+      ],
+      "transition_from": 15
+    },
+    {
+      "shot_id": 17,
+      "location": "海棠树下",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "state_before": "花瓣在手心，树枝上的花朵自然少一瓣。",
+      "action": "皮皮没有踮脚或把花瓣按回枝头，而是保持手心向上、温和托住它；目光由树枝落回掌心，表情理解而平和。",
+      "state_after": "皮皮选择不强行复原花瓣。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "PROP_PETAL_01"
+      ],
+      "transition_from": 16
+    },
+    {
+      "shot_id": 18,
+      "location": "海棠树下手部近景",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "state_before": "花瓣在温热掌心，皮皮没有移动它。",
+      "action": "皮皮安静托着花瓣站在树下，手掌稳定，花瓣没有移动；暮色暖光逐渐柔和，皮皮神态安然。",
+      "state_after": "让花瓣安静停留一会儿。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "PROP_PETAL_01"
+      ],
+      "transition_from": 17
+    },
+    {
+      "shot_id": 19,
+      "location": "小木屋内木桌边",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "state_before": "皮皮从院子进入木屋，花瓣仍在手中。",
+      "action": "皮皮走进与卧室相连的小木屋，仍以右掌托着完整花瓣，左手从桌角取下一只浅色原木小碟；同一窗台花盆、木床和床头柜的固定布局可辨。",
+      "state_after": "从桌角取来浅木小碟。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_PETAL_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_DESK_01"
+      ],
+      "transition_from": 18
+    },
+    {
+      "shot_id": 20,
+      "location": "木桌近景",
+      "characters": [
+        "pipi"
+      ],
+      "state_before": "木碟空着，软纸尚未铺入，花瓣在手中。",
+      "action": "皮皮在浅木碟底部铺一张干净米白软纸，纸完整平整，花瓣仍由另一只手稳托着；木碟没有离开桌面。",
+      "state_after": "软纸平整铺在碟底。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PAPER_01",
+        "PROP_PETAL_01"
+      ],
+      "transition_from": 19
+    },
+    {
+      "shot_id": 21,
+      "location": "木桌与木碟",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "state_before": "花瓣在手中，纸已铺好，床头灯未亮。",
+      "action": "皮皮双手轻轻倾斜，把花瓣完整地送到白纸正中央；花瓣平放而非折起，床头灯刚亮起，光线从房间一侧暖暖照来。",
+      "state_after": "花瓣移至纸张中央，灯亮起。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PAPER_01",
+        "PROP_PETAL_01",
+        "PROP_BEDSIDE_LAMP_01"
+      ],
+      "transition_from": 20
+    },
+    {
+      "shot_id": 22,
+      "location": "卧室木桌与床头灯",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "state_before": "花瓣已在纸中央，床头灯亮起。",
+      "action": "床头灯暖黄光照在浅木碟和粉色花瓣上，花瓣完整且色泽柔和；皮皮在旁观察，室内布局保持固定，不另添光源。",
+      "state_after": "温暖灯光使花瓣更柔和。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PAPER_01",
+        "PROP_PETAL_01",
+        "PROP_BEDSIDE_LAMP_01"
+      ],
+      "transition_from": 21
+    },
+    {
+      "shot_id": 23,
+      "location": "木碟花瓣近景",
+      "characters": [
+        "petal_ep057"
+      ],
+      "state_before": "花瓣刚在木碟中安顿。",
+      "action": "一片淡粉花瓣安放在白纸和浅木碟的新位置，边缘微卷、中央柔润；用同一朵海棠树的柔焦影子作为背景提示它离枝后的新位置，不画花瓣复归枝头。",
+      "state_after": "呈现花瓣换了位置仍然美丽。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PAPER_01",
+        "PROP_PETAL_01"
+      ],
+      "transition_from": 22
+    },
+    {
+      "shot_id": 24,
+      "location": "床头柜",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "state_before": "木碟在桌上，由皮皮托持。",
+      "action": "皮皮双手托住同一只木碟，稳稳放到床头柜靠内的一角；碟中花瓣保持中央，白纸完整，不晃动、不滑向边缘。",
+      "state_after": "木碟安稳落在床头柜一角。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_BEDSIDE_TABLE_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PAPER_01",
+        "PROP_PETAL_01"
+      ],
+      "transition_from": 23
+    },
+    {
+      "shot_id": 25,
+      "location": "卧室床头柜与窗台的宽景",
+      "characters": [
+        "pipi"
+      ],
+      "state_before": "木碟固定在床头柜，花盆固定在窗台。",
+      "action": "卧室全景明确床头柜与对侧窗台花盆之间留有一段空隙；木碟留在床头柜原位，皮皮不再来回搬动它，窗台小花盆也不移动。",
+      "state_after": "确认两物间有舒适间隔并保持静置。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_BEDSIDE_TABLE_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PETAL_01",
+        "PROP_WINDOW_PLANT_01"
+      ],
+      "transition_from": 24
+    },
+    {
+      "shot_id": 26,
+      "location": "小木床",
+      "characters": [
+        "pipi"
+      ],
+      "state_before": "皮皮洗漱前，木碟已放稳。",
+      "action": "洗漱完毕的皮皮换浅色睡衣、戴深蓝星星睡帽，抱着橙色胡萝卜玩偶舒适靠进大枕头；木碟仍在床头柜角落。",
+      "state_after": "皮皮上床休息，抱好玩偶。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_BED_01",
+        "PROP_PILLOW_01",
+        "PROP_CARROT_PLUSH_01",
+        "PROP_WOODEN_DISH_01"
+      ],
+      "transition_from": 25
+    },
+    {
+      "shot_id": 27,
+      "location": "床上手部近景",
+      "characters": [
+        "pipi"
+      ],
+      "state_before": "花瓣已在床头木碟，皮皮在床上抱玩偶。",
+      "action": "皮皮靠在大枕头里，摊开刚才接住花瓣的右爪看一眼，另一爪抱着胡萝卜玩偶；手心已空，花瓣在远处木碟中。",
+      "state_after": "皮皮看看曾接住花瓣的空手心。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_BED_01",
+        "PROP_PILLOW_01",
+        "PROP_CARROT_PLUSH_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PETAL_01"
+      ],
+      "transition_from": 26
+    },
+    {
+      "shot_id": 28,
+      "location": "床与床头柜",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "state_before": "皮皮看过空掌心，花瓣仍在床头。",
+      "action": "皮皮放松右爪回到被褥上，仍抱着玩偶，木碟里的花瓣安静停在床头柜；画面以皮皮柔和安心的神情表现准备休息。",
+      "state_after": "手爪放松，皮皮准备入睡。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_BED_01",
+        "PROP_PILLOW_01",
+        "PROP_CARROT_PLUSH_01",
+        "PROP_BEDSIDE_TABLE_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PETAL_01"
+      ],
+      "transition_from": 27
+    },
+    {
+      "shot_id": 29,
+      "location": "卧室床与床头柜",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "state_before": "皮皮躺好，眼睛将闭未闭。",
+      "action": "皮皮在原位慢慢闭上眼睛，怀里的玩偶不移动，木碟和花瓣仍在床头柜角落；窗台花盆和灯的位置不变。",
+      "state_after": "皮皮闭眼，物件都安静。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_BED_01",
+        "PROP_CARROT_PLUSH_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PETAL_01"
+      ],
+      "transition_from": 28
+    },
+    {
+      "shot_id": 30,
+      "location": "小木屋内景",
+      "characters": [
+        "petal_ep057"
+      ],
+      "state_before": "皮皮已入睡，房间道具不动。",
+      "action": "安静宽景：木碟里的花瓣无声，床上的胡萝卜玩偶安静，皮皮已闭眼；床头灯柔和不刺眼，室内空间和物件位置固定。",
+      "state_after": "整座小木屋进入安静夜晚。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PETAL_01",
+        "PROP_BED_01",
+        "PROP_CARROT_PLUSH_01",
+        "PROP_BEDSIDE_LAMP_01"
+      ],
+      "transition_from": 29
+    },
+    {
+      "shot_id": 31,
+      "location": "窗边夜景与床头柜",
+      "characters": [
+        "petal_ep057"
+      ],
+      "state_before": "皮皮安睡，花瓣安静留在碟中。",
+      "action": "窗外夜色、窗台小花盆与床头柜木碟形成同一室内外空间，淡粉花瓣稳稳停在白纸上；画面温和传达小变化，无文字、无新的情节物件。",
+      "state_after": "呈现“花瓣落下”般的小变化。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "PROP_WINDOW_PLANT_01",
+        "PROP_BEDSIDE_TABLE_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PETAL_01"
+      ],
+      "transition_from": 30
+    },
+    {
+      "shot_id": 32,
+      "location": "小木屋卧室与床",
+      "characters": [
+        "pipi"
+      ],
+      "state_before": "皮皮已经闭眼，花瓣和玩偶各自静置。",
+      "action": "皮皮暖暖地歇在大枕头里，怀里抱着胡萝卜玩偶，右爪自然放松；床头木碟中的花瓣仍在原处。灯光渐暗、画面预留字幕区，轻声晚安收尾。",
+      "state_after": "为听众提供温柔休息的结尾。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_BED_01",
+        "PROP_PILLOW_01",
+        "PROP_CARROT_PLUSH_01",
+        "PROP_BEDSIDE_TABLE_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PETAL_01"
+      ],
+      "transition_from": 31
+    }
+  ]
+}

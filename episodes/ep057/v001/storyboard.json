@@ -1,0 +1,2029 @@
+{
+  "episode": "ep057",
+  "title": "花瓣落在手心",
+  "cover_title": "皮皮接住花瓣",
+  "cover_title_lines": [
+    "皮皮接住",
+    "花瓣"
+  ],
+  "theme": "温柔接住变化",
+  "version": "v001",
+  "script_version": "v5",
+  "status": "technical_passed_human_watch_pending",
+  "shots": [
+    {
+      "id": 0,
+      "title": "片头：邀请听故事",
+      "paragraph_id": "p000",
+      "source_ranges": [
+        {
+          "unit_id": "p000_u01",
+          "start_char": 0,
+          "end_char": 29
+        }
+      ],
+      "text": "小朋友们，准备好听故事了吗？今天的故事叫《花瓣落在手心》。",
+      "location": "皮皮的小木屋窗边",
+      "time_of_day": "春日午后",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "皮皮在窗边小木桌旁停下画画，向观众温和招手，眼神明亮亲切；灰兔圆脸粉鼻、下垂长耳保持身份，穿米色上衣与灰蓝短背带裤。室外可见粉白海棠花影，但此镜为独立邀请，不呈现后文接花动作。",
+      "action": "皮皮在窗边小木桌旁停下画画，向观众温和招手，眼神明亮亲切；灰兔圆脸粉鼻、下垂长耳保持身份，穿米色上衣与灰蓝短背带裤。室外可见粉白海棠花影，但此镜为独立邀请，不呈现后文接花动作。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01"
+      ],
+      "state_before": "独立片头，皮皮尚未出门。",
+      "state_after": "邀请听众进入故事。",
+      "transition_from": null,
+      "transition_to": 1,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_00.png",
+      "image": "images/shot_00.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_00.json",
+      "speech_start_s": 1.0,
+      "speech_end_s": 9.363436499999999,
+      "actual_start_s": 0.0,
+      "actual_end_s": 9.92,
+      "visible_start_s": 0.0,
+      "visible_end_s": 10.4,
+      "visible_duration_s": 10.4,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "692dcc2f20a6c029c3cba445e33303324b896d894dd2888f43357ed93eedc213"
+    },
+    {
+      "id": 1,
+      "title": "片头：花瓣轻轻落下",
+      "paragraph_id": "p000",
+      "source_ranges": [
+        {
+          "unit_id": "p000_u02",
+          "start_char": 0,
+          "end_char": 25
+        }
+      ],
+      "text": "海棠花瓣轻轻落下，皮皮会怎样用手心接住这份春天呢？",
+      "location": "海棠树花枝前",
+      "time_of_day": "春日午后",
+      "layer": "reality",
+      "characters": [
+        "petal_ep057"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "petal_ep057": [
+          "references/petal_ep057_identity.png"
+        ]
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "一片淡粉色海棠花瓣从粉白花簇中轻轻飘落，皮皮的小爪只作为画面下方远处的等待姿态，不接住花瓣；主题悬念画面，不重复正文落入手心的构图。",
+      "action": "一片淡粉色海棠花瓣从粉白花簇中轻轻飘落，皮皮的小爪只作为画面下方远处的等待姿态，不接住花瓣；主题悬念画面，不重复正文落入手心的构图。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "PROP_CRABAPPLE_TREE_01",
+        "PROP_PETAL_01"
+      ],
+      "state_before": "花瓣尚在海棠花枝上。",
+      "state_after": "提出花瓣会如何落入手心的问题。",
+      "transition_from": 0,
+      "transition_to": 2,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_01.png",
+      "image": "images/shot_01.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_01.json",
+      "speech_start_s": 10.498520833333332,
+      "speech_end_s": 18.099082666666668,
+      "actual_start_s": 9.92,
+      "actual_end_s": 18.64,
+      "visible_start_s": 9.44,
+      "visible_end_s": 19.12,
+      "visible_duration_s": 9.68,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "fe3ea47b3349c6a89124de3021b4a4c7da66f59185d8a8894771100fe529c9ee"
+    },
+    {
+      "id": 2,
+      "title": "院里的海棠盛开",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u01",
+          "start_char": 0,
+          "end_char": 26
+        }
+      ],
+      "text": "春天到了最繁盛的时候，皮皮家院子里的那棵粉白海棠树，",
+      "location": "皮皮家院子",
+      "time_of_day": "春日下午",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "院子全景，唯一一棵粉白海棠树枝繁花盛，像轻柔云霞；木屋檐和院墙明确空间，皮皮由院门进入画面。皮皮穿米色上衣与灰蓝短背带裤，不背包。",
+      "action": "院子全景，唯一一棵粉白海棠树枝繁花盛，像轻柔云霞；木屋檐和院墙明确空间，皮皮由院门进入画面。皮皮穿米色上衣与灰蓝短背带裤，不背包。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_CRABAPPLE_TREE_01"
+      ],
+      "state_before": "春日院子安静，海棠尚未落瓣。",
+      "state_after": "建立海棠树与院落空间。",
+      "transition_from": 1,
+      "transition_to": 3,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_02.png",
+      "image": "images/shot_02.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_02.json",
+      "speech_start_s": 19.21152083333333,
+      "speech_end_s": 26.917707,
+      "actual_start_s": 18.64,
+      "actual_end_s": 27.2,
+      "visible_start_s": 18.16,
+      "visible_end_s": 27.68,
+      "visible_duration_s": 9.52,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "750aa6f45bd6cc2a2e7de7709a1b87a4e3c5618cc612905521a1589998daa804"
+    },
+    {
+      "id": 3,
+      "title": "邀请芽芽树下画画",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u02",
+          "start_char": 0,
+          "end_char": 33
+        }
+      ],
+      "text": "开出了满树云霞一样的花朵。\n今天下午，皮皮邀请小鹿芽芽来树下画画。",
+      "location": "海棠树下",
+      "time_of_day": "春日下午",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "yaya"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "yaya": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/yaya_identity_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "yaya": "default_v001"
+      },
+      "visual_direction": "皮皮邀请小鹿芽芽在树下画画，两人围着低矮画板坐好；皮皮亲切微笑，芽芽专注而开心；树枝、画板和小木屋位置清楚，画板上只有无字的花朵草图。",
+      "action": "皮皮邀请小鹿芽芽在树下画画，两人围着低矮画板坐好；皮皮亲切微笑，芽芽专注而开心；树枝、画板和小木屋位置清楚，画板上只有无字的花朵草图。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "CHAR_YAYA_01",
+        "PROP_CRABAPPLE_TREE_01",
+        "PROP_DRAWING_BOARD_01"
+      ],
+      "state_before": "芽芽刚来到院子，画具尚未摆好。",
+      "state_after": "芽芽加入画画，开始共同活动。",
+      "transition_from": 2,
+      "transition_to": 4,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_03.png",
+      "image": "images/shot_03.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_03.json",
+      "speech_start_s": 27.486916666666666,
+      "speech_end_s": 37.316375,
+      "actual_start_s": 27.2,
+      "actual_end_s": 37.88,
+      "visible_start_s": 26.72,
+      "visible_end_s": 38.36,
+      "visible_duration_s": 11.64,
+      "image_dimensions": [
+        940,
+        1672
+      ],
+      "image_sha256": "45b2b04c6fd129f0fda4e605049959c9f6cec741813369aec74afab034b0d43c"
+    },
+    {
+      "id": 4,
+      "title": "春风摇动海棠花枝",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u03",
+          "start_char": 0,
+          "end_char": 24
+        }
+      ],
+      "text": "春风吹过，海棠花枝轻轻摇曳，香气飘满了整个院子。",
+      "location": "海棠树下",
+      "time_of_day": "春日下午",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "yaya"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "yaya": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/yaya_identity_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "yaya": "default_v001"
+      },
+      "visual_direction": "一阵春风掠过花枝，粉白花朵与叶子轻轻摇曳，少量香气用柔和空气光感表达而非可见文字；皮皮和芽芽继续作画，发丝、衣物和枝条仅有轻微风感。",
+      "action": "一阵春风掠过花枝，粉白花朵与叶子轻轻摇曳，少量香气用柔和空气光感表达而非可见文字；皮皮和芽芽继续作画，发丝、衣物和枝条仅有轻微风感。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "CHAR_YAYA_01",
+        "PROP_CRABAPPLE_TREE_01",
+        "PROP_DRAWING_BOARD_01"
+      ],
+      "state_before": "两位伙伴在树下画画。",
+      "state_after": "风吹花枝，伙伴仍在树下。",
+      "transition_from": 3,
+      "transition_to": 5,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_04.png",
+      "image": "images/shot_04.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_04.json",
+      "speech_start_s": 38.455416666666665,
+      "speech_end_s": 46.0011875,
+      "actual_start_s": 37.88,
+      "actual_end_s": 46.56,
+      "visible_start_s": 37.400000000000006,
+      "visible_end_s": 47.04,
+      "visible_duration_s": 9.64,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "d795e1a30223aeb3570cf82856494f93edd962cf5d2c9d604fcc76f6fab3abc0"
+    },
+    {
+      "id": 5,
+      "title": "芽芽离开皮皮收夹子",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u01",
+          "start_char": 0,
+          "end_char": 29
+        }
+      ],
+      "text": "傍晚送走芽芽后，皮皮站在海棠树下，正在收拾画板上的夹子。\n",
+      "location": "海棠树下",
+      "time_of_day": "傍晚",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "yaya"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "yaya": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/yaya_identity_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "yaya": "default_v001"
+      },
+      "visual_direction": "傍晚芽芽已走向院门离场，皮皮独自站在海棠树下收拾画板上的小夹子；画板仍在原地，夹子逐个放入小盒，皮皮神情平静专注。",
+      "action": "傍晚芽芽已走向院门离场，皮皮独自站在海棠树下收拾画板上的小夹子；画板仍在原地，夹子逐个放入小盒，皮皮神情平静专注。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "CHAR_YAYA_01",
+        "PROP_CRABAPPLE_TREE_01",
+        "PROP_DRAWING_BOARD_01",
+        "PROP_CLIPS_01"
+      ],
+      "state_before": "芽芽与皮皮共同画画，画具在树下。",
+      "state_after": "芽芽离场，皮皮留下收拾夹子。",
+      "transition_from": 4,
+      "transition_to": 6,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_05.png",
+      "image": "images/shot_05.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_05.json",
+      "speech_start_s": 47.128625,
+      "speech_end_s": 55.430437166666664,
+      "actual_start_s": 46.56,
+      "actual_end_s": 55.72,
+      "visible_start_s": 46.080000000000005,
+      "visible_end_s": 56.199999999999996,
+      "visible_duration_s": 10.12,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "8a0d46bb517899146b322c0a9fb0d11c398020d1fce7afda506ebee85e2b145b"
+    },
+    {
+      "id": 6,
+      "title": "摊开爪子准备拿盒盖",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u02",
+          "start_char": 0,
+          "end_char": 21
+        }
+      ],
+      "text": "就在他摊开一只小爪子，准备去拿盒盖的时候，",
+      "location": "海棠树下画具旁",
+      "time_of_day": "傍晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "皮皮将一只小爪摊开在胸前高度，另一爪朝画具旁的盒盖伸去；海棠树在上方，动作刚开始，手心仍空着。",
+      "action": "皮皮将一只小爪摊开在胸前高度，另一爪朝画具旁的盒盖伸去；海棠树在上方，动作刚开始，手心仍空着。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "PROP_DRAWING_BOARD_01",
+        "PROP_CLIPS_01",
+        "PROP_BOX_LID_01"
+      ],
+      "state_before": "夹子已收，盒盖在画具旁，皮皮双爪空着。",
+      "state_after": "皮皮摊开右爪并准备拿盒盖。",
+      "transition_from": 5,
+      "transition_to": 7,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_06.png",
+      "image": "images/shot_06.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_06.json",
+      "speech_start_s": 56.01591666666667,
+      "speech_end_s": 61.893479166666665,
+      "actual_start_s": 55.72,
+      "actual_end_s": 62.16,
+      "visible_start_s": 55.24,
+      "visible_end_s": 62.63999999999999,
+      "visible_duration_s": 7.4,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "5e41e3d469de378f0327e77fa2a023efa63ee25c58fa439bc4fa36233ba99146"
+    },
+    {
+      "id": 7,
+      "title": "晚风吹落一片花瓣",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u03",
+          "start_char": 0,
+          "end_char": 30
+        }
+      ],
+      "text": "一阵极轻的晚风拂过树梢——一片淡粉色的海棠花瓣，脱离了花蒂，",
+      "location": "海棠树梢与皮皮",
+      "time_of_day": "傍晚金色余晖",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "petal_ep057": [
+          "references/petal_ep057_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "极轻晚风掠过同一树梢，一片淡粉色海棠花瓣从一朵粉白海棠上清楚脱离花蒂；皮皮摊开的爪保持空着，另一爪仍靠近盒盖，没有先接到花瓣。",
+      "action": "极轻晚风掠过同一树梢，一片淡粉色海棠花瓣从一朵粉白海棠上清楚脱离花蒂；皮皮摊开的爪保持空着，另一爪仍靠近盒盖，没有先接到花瓣。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "PROP_CRABAPPLE_TREE_01",
+        "PROP_PETAL_01",
+        "PROP_BOX_LID_01"
+      ],
+      "state_before": "花瓣在花朵上，皮皮已摊开空手。",
+      "state_after": "花瓣离开花蒂，开始飘落。",
+      "transition_from": 6,
+      "transition_to": 8,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_07.png",
+      "image": "images/shot_07.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_07.json",
+      "speech_start_s": 62.46091666666667,
+      "speech_end_s": 71.0829785,
+      "actual_start_s": 62.16,
+      "actual_end_s": 71.36,
+      "visible_start_s": 61.68,
+      "visible_end_s": 71.84,
+      "visible_duration_s": 10.16,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "594e96fb4fbad34118891a2b2bdb77c202486be0830b04826f7137a2e75b9eb9"
+    },
+    {
+      "id": 8,
+      "title": "花瓣在空中打旋",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u04",
+          "start_char": 0,
+          "end_char": 30
+        }
+      ],
+      "text": "在空中像一只小蝴蝶似的打了个旋儿，慢悠悠、慢悠悠地落了下来，",
+      "location": "树枝与皮皮手心之间",
+      "time_of_day": "傍晚",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "petal_ep057": [
+          "references/petal_ep057_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "同一片淡粉花瓣在海棠树下方的空气里轻缓旋转，花瓣边缘微卷，沿弧线向皮皮已经摊开的右爪缓慢下降；花瓣尚未触碰手心。",
+      "action": "同一片淡粉花瓣在海棠树下方的空气里轻缓旋转，花瓣边缘微卷，沿弧线向皮皮已经摊开的右爪缓慢下降；花瓣尚未触碰手心。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "PROP_CRABAPPLE_TREE_01",
+        "PROP_PETAL_01"
+      ],
+      "state_before": "花瓣已离枝，仍在空中。",
+      "state_after": "花瓣打旋下降，接近手心。",
+      "transition_from": 7,
+      "transition_to": 9,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_08.png",
+      "image": "images/shot_08.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_08.json",
+      "speech_start_s": 71.62139583333334,
+      "speech_end_s": 79.9747285,
+      "actual_start_s": 71.36,
+      "actual_end_s": 80.28,
+      "visible_start_s": 70.88,
+      "visible_end_s": 80.76,
+      "visible_duration_s": 9.88,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "f8dd007a0118ea9424378e0c6212a1d8e5c1bb7fd7790011256726150f16733d"
+    },
+    {
+      "id": 9,
+      "title": "花瓣恰好落在手心",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u05",
+          "start_char": 0,
+          "end_char": 20
+        }
+      ],
+      "text": "不偏不倚，正好停在了皮皮摊开的小爪心里！",
+      "location": "海棠树下皮皮手部近景",
+      "time_of_day": "傍晚夕照",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "petal_ep057": [
+          "references/petal_ep057_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "特写皮皮摊开的右爪，一片完整淡粉海棠花瓣轻轻落在掌心中央；手指没有合拢或捏住，皮皮表情微微惊喜、目光下移，花瓣边缘与前镜一致。",
+      "action": "特写皮皮摊开的右爪，一片完整淡粉海棠花瓣轻轻落在掌心中央；手指没有合拢或捏住，皮皮表情微微惊喜、目光下移，花瓣边缘与前镜一致。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "PROP_PETAL_01"
+      ],
+      "state_before": "花瓣在皮皮手掌上方。",
+      "state_after": "花瓣静落在掌心中央。",
+      "transition_from": 8,
+      "transition_to": 10,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_09.png",
+      "image": "images/shot_09.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_09.json",
+      "speech_start_s": 80.56325000000001,
+      "speech_end_s": 85.99887366666668,
+      "actual_start_s": 80.28,
+      "actual_end_s": 86.56,
+      "visible_start_s": 79.8,
+      "visible_end_s": 87.04,
+      "visible_duration_s": 7.24,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "0677b13954f29453932efe42648b5e710b440dc3e43c88cc248dc105b4cc8b80"
+    },
+    {
+      "id": 10,
+      "title": "落下时没有声音",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u01",
+          "start_char": 0,
+          "end_char": 27
+        }
+      ],
+      "text": "那片花瓣实在是太轻了，落下来的时候连一点儿声音都没有，",
+      "location": "手心与花瓣近景",
+      "time_of_day": "傍晚",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "petal_ep057": [
+          "references/petal_ep057_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "安静近景：花瓣平稳躺在掌心绒毛上，周围空气静止；皮皮沒有惊动或吹动它，脸部只露出专注的下半侧面。",
+      "action": "安静近景：花瓣平稳躺在掌心绒毛上，周围空气静止；皮皮沒有惊动或吹动它，脸部只露出专注的下半侧面。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "PROP_PETAL_01"
+      ],
+      "state_before": "花瓣刚落入手心。",
+      "state_after": "确认轻轻无声的停留。",
+      "transition_from": 9,
+      "transition_to": 11,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_10.png",
+      "image": "images/shot_10.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_10.json",
+      "speech_start_s": 87.13843750000001,
+      "speech_end_s": 94.54489483333334,
+      "actual_start_s": 86.56,
+      "actual_end_s": 94.8,
+      "visible_start_s": 86.08,
+      "visible_end_s": 95.28,
+      "visible_duration_s": 9.2,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "62e03014122ed227135ca721344a3d5db3b32861764d08717a09b0f84e2e3a8d"
+    },
+    {
+      "id": 11,
+      "title": "掌心感觉微凉柔软",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u02",
+          "start_char": 0,
+          "end_char": 33
+        }
+      ],
+      "text": "只有手心绒毛感觉到了一丝微凉的、软绸缎一样的触感。\n皮皮低头看去，",
+      "location": "皮皮掌心近景",
+      "time_of_day": "傍晚余晖",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "petal_ep057": [
+          "references/petal_ep057_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "皮皮低头凝视掌心，空着的另一爪停在旁边不触碰；花瓣边缘轻贴手心短绒，微凉以柔和淡蓝光感示意，不画冰霜或水珠。",
+      "action": "皮皮低头凝视掌心，空着的另一爪停在旁边不触碰；花瓣边缘轻贴手心短绒，微凉以柔和淡蓝光感示意，不画冰霜或水珠。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "PROP_PETAL_01"
+      ],
+      "state_before": "花瓣完整在右掌心。",
+      "state_after": "皮皮感受到花瓣微凉柔软。",
+      "transition_from": 10,
+      "transition_to": 12,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_11.png",
+      "image": "images/shot_11.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_11.json",
+      "speech_start_s": 95.07600000000001,
+      "speech_end_s": 104.962957,
+      "actual_start_s": 94.8,
+      "actual_end_s": 105.24,
+      "visible_start_s": 94.32,
+      "visible_end_s": 105.72,
+      "visible_duration_s": 11.4,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "3ed0e43959c75d290d079aa4668604e902db1d77a5fe6e10313ebff10030a33e"
+    },
+    {
+      "id": 12,
+      "title": "花瓣盛着最后余晖",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u03",
+          "start_char": 0,
+          "end_char": 29
+        }
+      ],
+      "text": "只见花瓣的边缘微微向上弯着一点，中间盛着夕阳最后一点余晖，",
+      "location": "掌心花瓣微距",
+      "time_of_day": "夕阳最后余晖",
+      "layer": "reality",
+      "characters": [
+        "petal_ep057"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "petal_ep057": [
+          "references/petal_ep057_identity.png"
+        ]
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "只见淡粉色海棠花瓣边缘轻轻向上弯，中间承接一小片金橙色余晖；花瓣仍完整、没有折叠或撕裂，背景柔焦为海棠树与暮色。",
+      "action": "只见淡粉色海棠花瓣边缘轻轻向上弯，中间承接一小片金橙色余晖；花瓣仍完整、没有折叠或撕裂，背景柔焦为海棠树与暮色。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "PROP_PETAL_01"
+      ],
+      "state_before": "花瓣安稳置于掌心。",
+      "state_after": "余晖映在微卷花瓣中央。",
+      "transition_from": 11,
+      "transition_to": 13,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_12.png",
+      "image": "images/shot_12.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_12.json",
+      "speech_start_s": 105.49295833333335,
+      "speech_end_s": 114.13435316666668,
+      "actual_start_s": 105.24,
+      "actual_end_s": 114.44,
+      "visible_start_s": 104.75999999999999,
+      "visible_end_s": 114.92,
+      "visible_duration_s": 10.16,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "ae43f86cfd32fd4d78b9ad4067b7c267ea8a09f51810e67a59b95b251ec8a19d"
+    },
+    {
+      "id": 13,
+      "title": "掌心里的粉红小船",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u04",
+          "start_char": 0,
+          "end_char": 26
+        }
+      ],
+      "text": "看起来就像一艘小小的、安静停靠在他掌心里的粉红小船。",
+      "location": "皮皮掌心与花瓣",
+      "time_of_day": "傍晚",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "petal_ep057": [
+          "references/petal_ep057_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "稍宽的手部近景：花瓣弯缘像安静停靠的小粉船，皮皮温暖的掌心托着它；皮皮目光柔和、姿势不夸张，背景树影不改。",
+      "action": "稍宽的手部近景：花瓣弯缘像安静停靠的小粉船，皮皮温暖的掌心托着它；皮皮目光柔和、姿势不夸张，背景树影不改。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "PROP_PETAL_01"
+      ],
+      "state_before": "花瓣仍在皮皮掌心。",
+      "state_after": "把花瓣看作停靠的小船。",
+      "transition_from": 12,
+      "transition_to": 14,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_13.png",
+      "image": "images/shot_13.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_13.json",
+      "speech_start_s": 114.72475000000001,
+      "speech_end_s": 122.75656150000002,
+      "actual_start_s": 114.44,
+      "actual_end_s": 123.32,
+      "visible_start_s": 113.96,
+      "visible_end_s": 123.8,
+      "visible_duration_s": 9.84,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "1a49a3819a23a5cea525c08f2502982bd51e4a18464f5f15fe20f1cdbc650ee4"
+    },
+    {
+      "id": 14,
+      "title": "抬头看少了花瓣的枝头",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u01",
+          "start_char": 0,
+          "end_char": 25
+        }
+      ],
+      "text": "皮皮仰起头望了望头顶的花枝。那朵少了花瓣的海棠花，",
+      "location": "海棠树下仰视",
+      "time_of_day": "傍晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "皮皮托着花瓣的右爪不动，抬头看向同一枝头；镜头能找到一朵海棠花刚少了一片花瓣，花萼和剩余花瓣保持自然完整。",
+      "action": "皮皮托着花瓣的右爪不动，抬头看向同一枝头；镜头能找到一朵海棠花刚少了一片花瓣，花萼和剩余花瓣保持自然完整。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "PROP_CRABAPPLE_TREE_01",
+        "PROP_PETAL_01"
+      ],
+      "state_before": "花瓣在手中，海棠花缺口初现。",
+      "state_after": "皮皮看向花枝并注意到花瓣脱落。",
+      "transition_from": 13,
+      "transition_to": 15,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_14.png",
+      "image": "images/shot_14.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_14.json",
+      "speech_start_s": 123.88797916666668,
+      "speech_end_s": 131.64106216666667,
+      "actual_start_s": 123.32,
+      "actual_end_s": 131.92,
+      "visible_start_s": 122.83999999999999,
+      "visible_end_s": 132.39999999999998,
+      "visible_duration_s": 9.56,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "324a4c74f5169787db80a43a3c2c0fcfb8b2c1ab15fff34d0444fc9633cf07aa"
+    },
+    {
+      "id": 15,
+      "title": "花萼后孕育小果子",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u02",
+          "start_char": 0,
+          "end_char": 34
+        }
+      ],
+      "text": "在枝头依然很漂亮，而它的花萼后面，已经在悄悄孕育着夏天的小果子了。\n",
+      "location": "海棠花与花萼近景",
+      "time_of_day": "傍晚",
+      "layer": "reality",
+      "characters": [
+        "petal_ep057"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "petal_ep057": [
+          "references/petal_ep057_identity.png"
+        ]
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "同一朵少一片花瓣的海棠花仍在枝头，花萼后方露出刚开始形成的小青果；枝叶、花朵位置连续，无夸张成熟果实。",
+      "action": "同一朵少一片花瓣的海棠花仍在枝头，花萼后方露出刚开始形成的小青果；枝叶、花朵位置连续，无夸张成熟果实。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "PROP_CRABAPPLE_TREE_01",
+        "PROP_FRUIT_BUD_01"
+      ],
+      "state_before": "花朵少一瓣，花萼完整。",
+      "state_after": "显示花萼后小果子正在孕育。",
+      "transition_from": 14,
+      "transition_to": 16,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_15.png",
+      "image": "images/shot_15.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_15.json",
+      "speech_start_s": 132.17627083333335,
+      "speech_end_s": 141.90804133333336,
+      "actual_start_s": 131.92,
+      "actual_end_s": 142.16,
+      "visible_start_s": 131.44,
+      "visible_end_s": 142.64,
+      "visible_duration_s": 11.2,
+      "image_dimensions": [
+        940,
+        1672
+      ],
+      "image_sha256": "5d26bb378a2998e553c0daa03743bf60fc8ff910d3c5384f07947c27b4a4018b"
+    },
+    {
+      "id": 16,
+      "title": "花瓣自然落下",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u03",
+          "start_char": 0,
+          "end_char": 24
+        },
+        {
+          "unit_id": "p004_u04",
+          "start_char": 0,
+          "end_char": 14
+        }
+      ],
+      "text": "皮皮知道，花朵开够了，花瓣就会自然而然地落下来，这是春天往前走的脚步。所以，",
+      "location": "海棠枝与傍晚天空",
+      "time_of_day": "傍晚",
+      "layer": "reality",
+      "characters": [
+        "petal_ep057"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "petal_ep057": [
+          "references/petal_ep057_identity.png"
+        ]
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "海棠花朵自然留在枝头，花萼里的小果子初生；一片粉色花瓣在树下缓缓向下，夕阳向暮色过渡，表达春日向前，不画悲伤枯萎。",
+      "action": "海棠花朵自然留在枝头，花萼里的小果子初生；一片粉色花瓣在树下缓缓向下，夕阳向暮色过渡，表达春日向前，不画悲伤枯萎。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "PROP_CRABAPPLE_TREE_01",
+        "PROP_PETAL_01",
+        "PROP_FRUIT_BUD_01"
+      ],
+      "state_before": "花瓣脱落，小果子开始形成。",
+      "state_after": "表现花朵周期自然推进。",
+      "transition_from": 15,
+      "transition_to": 17,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_16.png",
+      "image": "images/shot_16.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_16.json",
+      "speech_start_s": 142.4486875,
+      "speech_end_s": 154.7338535,
+      "actual_start_s": 142.16,
+      "actual_end_s": 155.0,
+      "visible_start_s": 141.68,
+      "visible_end_s": 155.48,
+      "visible_duration_s": 13.8,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "f41317fbc5b307a542202d452fbd5d0aaf6d5b0b1e62188c37ed7f288f223629"
+    },
+    {
+      "id": 17,
+      "title": "没有把花瓣按回枝头",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u05",
+          "start_char": 0,
+          "end_char": 30
+        }
+      ],
+      "text": "他没有笨拙地想把花瓣重新按回高高的花枝上去，而是托着小爪子，",
+      "location": "海棠树下",
+      "time_of_day": "傍晚",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "petal_ep057": [
+          "references/petal_ep057_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "皮皮没有踮脚或把花瓣按回枝头，而是保持手心向上、温和托住它；目光由树枝落回掌心，表情理解而平和。",
+      "action": "皮皮没有踮脚或把花瓣按回枝头，而是保持手心向上、温和托住它；目光由树枝落回掌心，表情理解而平和。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "PROP_PETAL_01"
+      ],
+      "state_before": "花瓣在手心，树枝上的花朵自然少一瓣。",
+      "state_after": "皮皮选择不强行复原花瓣。",
+      "transition_from": 16,
+      "transition_to": 18,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_17.png",
+      "image": "images/shot_17.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_17.json",
+      "speech_start_s": 155.248375,
+      "speech_end_s": 164.33304033333334,
+      "actual_start_s": 155.0,
+      "actual_end_s": 164.6,
+      "visible_start_s": 154.52,
+      "visible_end_s": 165.07999999999998,
+      "visible_duration_s": 10.56,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "824f370af79dfcca21eb9944feda98e7cf5c3d47925c18d6af5b22da207c4dba"
+    },
+    {
+      "id": 18,
+      "title": "让花瓣在手心停一会儿",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u06",
+          "start_char": 0,
+          "end_char": 25
+        }
+      ],
+      "text": "让这片花瓣在自己温热的手心里安安静静地停了一会儿。",
+      "location": "海棠树下手部近景",
+      "time_of_day": "暮色",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "petal_ep057": [
+          "references/petal_ep057_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "皮皮安静托着花瓣站在树下，手掌稳定，花瓣没有移动；暮色暖光逐渐柔和，皮皮神态安然。",
+      "action": "皮皮安静托着花瓣站在树下，手掌稳定，花瓣没有移动；暮色暖光逐渐柔和，皮皮神态安然。",
+      "continuity_refs": [
+        "LOC_YARD_01",
+        "CHAR_PIPI_01",
+        "PROP_PETAL_01"
+      ],
+      "state_before": "花瓣在温热掌心，皮皮没有移动它。",
+      "state_after": "让花瓣安静停留一会儿。",
+      "transition_from": 17,
+      "transition_to": 19,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_18.png",
+      "image": "images/shot_18.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_18.json",
+      "speech_start_s": 164.872125,
+      "speech_end_s": 171.69460383333333,
+      "actual_start_s": 164.6,
+      "actual_end_s": 172.28,
+      "visible_start_s": 164.12,
+      "visible_end_s": 172.76,
+      "visible_duration_s": 8.64,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "b27b6df0cb3b8d21f5b3cb903af4c70b1bdfeb15b246fb312fadc8a820992804"
+    },
+    {
+      "id": 19,
+      "title": "走进木屋取浅木碟",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u01",
+          "start_char": 0,
+          "end_char": 25
+        }
+      ],
+      "text": "走进小木屋后，皮皮从桌角拿来一只浅浅的原木小碟子，",
+      "location": "小木屋内木桌边",
+      "time_of_day": "入夜前",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "petal_ep057": [
+          "references/petal_ep057_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "皮皮走进与卧室相连的小木屋，仍以右掌托着完整花瓣，左手从桌角取下一只浅色原木小碟；同一窗台花盆、木床和床头柜的固定布局可辨。",
+      "action": "皮皮走进与卧室相连的小木屋，仍以右掌托着完整花瓣，左手从桌角取下一只浅色原木小碟；同一窗台花盆、木床和床头柜的固定布局可辨。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_PETAL_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_DESK_01"
+      ],
+      "state_before": "皮皮从院子进入木屋，花瓣仍在手中。",
+      "state_after": "从桌角取来浅木小碟。",
+      "transition_from": 18,
+      "transition_to": 20,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_19.png",
+      "image": "images/shot_19.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_19.json",
+      "speech_start_s": 172.826375,
+      "speech_end_s": 180.03506216666668,
+      "actual_start_s": 172.28,
+      "actual_end_s": 180.32,
+      "visible_start_s": 171.8,
+      "visible_end_s": 180.79999999999998,
+      "visible_duration_s": 9.0,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "d0d0aabe1ff856b1c3480c23232bf8bce705ed0bbc82eeec251fd819a822eb68"
+    },
+    {
+      "id": 20,
+      "title": "给木碟铺好软纸",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u02",
+          "start_char": 0,
+          "end_char": 30
+        }
+      ],
+      "text": "在碟子底部铺好了一张干干净净的米白色软纸，然后双手轻轻一倾，",
+      "location": "木桌近景",
+      "time_of_day": "傍晚室内暖光",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "皮皮在浅木碟底部铺一张干净米白软纸，纸完整平整，花瓣仍由另一只手稳托着；木碟没有离开桌面。",
+      "action": "皮皮在浅木碟底部铺一张干净米白软纸，纸完整平整，花瓣仍由另一只手稳托着；木碟没有离开桌面。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PAPER_01",
+        "PROP_PETAL_01"
+      ],
+      "state_before": "木碟空着，软纸尚未铺入，花瓣在手中。",
+      "state_after": "软纸平整铺在碟底。",
+      "transition_from": 19,
+      "transition_to": 21,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_20.png",
+      "image": "images/shot_20.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_20.json",
+      "speech_start_s": 180.60975000000002,
+      "speech_end_s": 189.5426656666667,
+      "actual_start_s": 180.32,
+      "actual_end_s": 189.84,
+      "visible_start_s": 179.84,
+      "visible_end_s": 190.32,
+      "visible_duration_s": 10.48,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "d94b0b833492ddb7f51668c4c28f687668a80fe9b9d4cf1b8c960ac8eb0d3f8e"
+    },
+    {
+      "id": 21,
+      "title": "轻倾双手请花瓣入碟",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u03",
+          "start_char": 0,
+          "end_char": 33
+        }
+      ],
+      "text": "把那片淡粉色的花瓣完整地请到了白纸正中间。\n卧室的床头灯亮了起来，",
+      "location": "木桌与木碟",
+      "time_of_day": "夜幕初上",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "petal_ep057": [
+          "references/petal_ep057_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "皮皮双手轻轻倾斜，把花瓣完整地送到白纸正中央；花瓣平放而非折起，床头灯刚亮起，光线从房间一侧暖暖照来。",
+      "action": "皮皮双手轻轻倾斜，把花瓣完整地送到白纸正中央；花瓣平放而非折起，床头灯刚亮起，光线从房间一侧暖暖照来。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PAPER_01",
+        "PROP_PETAL_01",
+        "PROP_BEDSIDE_LAMP_01"
+      ],
+      "state_before": "花瓣在手中，纸已铺好，床头灯未亮。",
+      "state_after": "花瓣移至纸张中央，灯亮起。",
+      "transition_from": 20,
+      "transition_to": 22,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_21.png",
+      "image": "images/shot_21.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_21.json",
+      "speech_start_s": 190.13150000000002,
+      "speech_end_s": 200.34412500000002,
+      "actual_start_s": 189.84,
+      "actual_end_s": 200.64,
+      "visible_start_s": 189.36,
+      "visible_end_s": 201.11999999999998,
+      "visible_duration_s": 11.76,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "ef4dcedab055a036964e5735b0d794b5aa6e036b38d1d3fa49bc8c29f24e01bb"
+    },
+    {
+      "id": 22,
+      "title": "床头灯照亮粉色花瓣",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u04",
+          "start_char": 0,
+          "end_char": 33
+        }
+      ],
+      "text": "暖黄色的光芒照过来，让碟子里的淡粉色花瓣显得更加柔和、温润。你看，",
+      "location": "卧室木桌与床头灯",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "petal_ep057": [
+          "references/petal_ep057_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "床头灯暖黄光照在浅木碟和粉色花瓣上，花瓣完整且色泽柔和；皮皮在旁观察，室内布局保持固定，不另添光源。",
+      "action": "床头灯暖黄光照在浅木碟和粉色花瓣上，花瓣完整且色泽柔和；皮皮在旁观察，室内布局保持固定，不另添光源。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PAPER_01",
+        "PROP_PETAL_01",
+        "PROP_BEDSIDE_LAMP_01"
+      ],
+      "state_before": "花瓣已在纸中央，床头灯亮起。",
+      "state_after": "温暖灯光使花瓣更柔和。",
+      "transition_from": 21,
+      "transition_to": 23,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_22.png",
+      "image": "images/shot_22.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_22.json",
+      "speech_start_s": 200.90412500000002,
+      "speech_end_s": 211.69385383333335,
+      "actual_start_s": 200.64,
+      "actual_end_s": 211.96,
+      "visible_start_s": 200.16,
+      "visible_end_s": 212.44,
+      "visible_duration_s": 12.28,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "2a2c99258dcaf4823b79ada0f65d566ee85fd2186ae73457f73870223c7c791a"
+    },
+    {
+      "id": 23,
+      "title": "花瓣换了新地方仍好看",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u05",
+          "start_char": 0,
+          "end_char": 27
+        },
+        {
+          "unit_id": "p005_u06",
+          "start_char": 0,
+          "end_char": 10
+        }
+      ],
+      "text": "虽然它离开了树枝，换了一个新地方，可它被温柔地接住了，看起来依然那么好看。",
+      "location": "木碟花瓣近景",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "petal_ep057"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "petal_ep057": [
+          "references/petal_ep057_identity.png"
+        ]
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "一片淡粉花瓣安放在白纸和浅木碟的新位置，边缘微卷、中央柔润；用同一朵海棠树的柔焦影子作为背景提示它离枝后的新位置，不画花瓣复归枝头。",
+      "action": "一片淡粉花瓣安放在白纸和浅木碟的新位置，边缘微卷、中央柔润；用同一朵海棠树的柔焦影子作为背景提示它离枝后的新位置，不画花瓣复归枝头。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PAPER_01",
+        "PROP_PETAL_01"
+      ],
+      "state_before": "花瓣刚在木碟中安顿。",
+      "state_after": "呈现花瓣换了位置仍然美丽。",
+      "transition_from": 22,
+      "transition_to": 24,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_23.png",
+      "image": "images/shot_23.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_23.json",
+      "speech_start_s": 212.21150000000003,
+      "speech_end_s": 222.8917916666667,
+      "actual_start_s": 211.96,
+      "actual_end_s": 223.48,
+      "visible_start_s": 211.48000000000002,
+      "visible_end_s": 223.95999999999998,
+      "visible_duration_s": 12.48,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "015d3190033a56fb839de0392773c7b83180865ffe3774eaba21d9e2a8f16819"
+    },
+    {
+      "id": 24,
+      "title": "木碟稳放床头柜一角",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u01",
+          "start_char": 0,
+          "end_char": 26
+        }
+      ],
+      "text": "皮皮把这只盛着花瓣的小木碟，稳稳地放在床头柜的一角，",
+      "location": "床头柜",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "petal_ep057": [
+          "references/petal_ep057_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "皮皮双手托住同一只木碟，稳稳放到床头柜靠内的一角；碟中花瓣保持中央，白纸完整，不晃动、不滑向边缘。",
+      "action": "皮皮双手托住同一只木碟，稳稳放到床头柜靠内的一角；碟中花瓣保持中央，白纸完整，不晃动、不滑向边缘。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_BEDSIDE_TABLE_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PAPER_01",
+        "PROP_PETAL_01"
+      ],
+      "state_before": "木碟在桌上，由皮皮托持。",
+      "state_after": "木碟安稳落在床头柜一角。",
+      "transition_from": 23,
+      "transition_to": 25,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_24.png",
+      "image": "images/shot_24.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_24.json",
+      "speech_start_s": 224.04587500000002,
+      "speech_end_s": 231.6145621666667,
+      "actual_start_s": 223.48,
+      "actual_end_s": 231.84,
+      "visible_start_s": 223.0,
+      "visible_end_s": 232.32,
+      "visible_duration_s": 9.32,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "5d0e4b9b7dc448cbaab87d59dabc799233a9299189be6ba0222438937803783e"
+    },
+    {
+      "id": 25,
+      "title": "与窗台花盆留出距离",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u02",
+          "start_char": 0,
+          "end_char": 30
+        }
+      ],
+      "text": "跟窗台上的小花盆隔着一小段舒服的距离，没有再把它搬来搬去。\n",
+      "location": "卧室床头柜与窗台的宽景",
+      "time_of_day": "夜晚",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "卧室全景明确床头柜与对侧窗台花盆之间留有一段空隙；木碟留在床头柜原位，皮皮不再来回搬动它，窗台小花盆也不移动。",
+      "action": "卧室全景明确床头柜与对侧窗台花盆之间留有一段空隙；木碟留在床头柜原位，皮皮不再来回搬动它，窗台小花盆也不移动。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_BEDSIDE_TABLE_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PETAL_01",
+        "PROP_WINDOW_PLANT_01"
+      ],
+      "state_before": "木碟固定在床头柜，花盆固定在窗台。",
+      "state_after": "确认两物间有舒适间隔并保持静置。",
+      "transition_from": 24,
+      "transition_to": 26,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_25.png",
+      "image": "images/shot_25.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_25.json",
+      "speech_start_s": 232.09806250000003,
+      "speech_end_s": 240.16818716666668,
+      "actual_start_s": 231.84,
+      "actual_end_s": 240.44,
+      "visible_start_s": 231.36,
+      "visible_end_s": 240.92,
+      "visible_duration_s": 9.56,
+      "image_dimensions": [
+        940,
+        1672
+      ],
+      "image_sha256": "b795d83be7898cef6d44bb6b0b296da7cf4960210469016cfd337e751ca0b446"
+    },
+    {
+      "id": 26,
+      "title": "洗漱后抱玩偶靠进枕头",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u03",
+          "start_char": 0,
+          "end_char": 27
+        }
+      ],
+      "text": "洗漱完毕，皮皮抱好胡萝卜玩偶，舒舒服服地靠进大枕头里。",
+      "location": "小木床",
+      "time_of_day": "深夜",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "洗漱完毕的皮皮换浅色睡衣、戴深蓝星星睡帽，抱着橙色胡萝卜玩偶舒适靠进大枕头；木碟仍在床头柜角落。",
+      "action": "洗漱完毕的皮皮换浅色睡衣、戴深蓝星星睡帽，抱着橙色胡萝卜玩偶舒适靠进大枕头；木碟仍在床头柜角落。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_BED_01",
+        "PROP_PILLOW_01",
+        "PROP_CARROT_PLUSH_01",
+        "PROP_WOODEN_DISH_01"
+      ],
+      "state_before": "皮皮洗漱前，木碟已放稳。",
+      "state_after": "皮皮上床休息，抱好玩偶。",
+      "transition_from": 25,
+      "transition_to": 27,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_26.png",
+      "image": "images/shot_26.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_26.json",
+      "speech_start_s": 240.71368750000002,
+      "speech_end_s": 248.77318716666667,
+      "actual_start_s": 240.44,
+      "actual_end_s": 249.32,
+      "visible_start_s": 239.96,
+      "visible_end_s": 249.79999999999998,
+      "visible_duration_s": 9.84,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "adb84a9b5550e220eb6f1916e8a4c9edd00fbc9398134cf43b9fe6d94c545b45"
+    },
+    {
+      "id": 27,
+      "title": "摊开接花瓣的小爪子",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u04",
+          "start_char": 0,
+          "end_char": 19
+        }
+      ],
+      "text": "他摊开刚才接住花瓣的那只小爪子看了看，",
+      "location": "床上手部近景",
+      "time_of_day": "深夜",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "皮皮靠在大枕头里，摊开刚才接住花瓣的右爪看一眼，另一爪抱着胡萝卜玩偶；手心已空，花瓣在远处木碟中。",
+      "action": "皮皮靠在大枕头里，摊开刚才接住花瓣的右爪看一眼，另一爪抱着胡萝卜玩偶；手心已空，花瓣在远处木碟中。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_BED_01",
+        "PROP_PILLOW_01",
+        "PROP_CARROT_PLUSH_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PETAL_01"
+      ],
+      "state_before": "花瓣已在床头木碟，皮皮在床上抱玩偶。",
+      "state_after": "皮皮看看曾接住花瓣的空手心。",
+      "transition_from": 26,
+      "transition_to": 28,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_27.png",
+      "image": "images/shot_27.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_27.json",
+      "speech_start_s": 249.8663541666667,
+      "speech_end_s": 255.27645733333335,
+      "actual_start_s": 249.32,
+      "actual_end_s": 255.56,
+      "visible_start_s": 248.84,
+      "visible_end_s": 256.04,
+      "visible_duration_s": 7.2,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "22d2f821e7d293d42ac78c7386eae9eb253a1c1b10227eb8e97cb9a571bdb288"
+    },
+    {
+      "id": 28,
+      "title": "双手安顿了最轻柔的东西",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u05",
+          "start_char": 0,
+          "end_char": 30
+        }
+      ],
+      "text": "这双小爪子今天已经把最轻柔的东西安顿好了，现在也可以休息了。",
+      "location": "床与床头柜",
+      "time_of_day": "深夜",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "petal_ep057": [
+          "references/petal_ep057_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "皮皮放松右爪回到被褥上，仍抱着玩偶，木碟里的花瓣安静停在床头柜；画面以皮皮柔和安心的神情表现准备休息。",
+      "action": "皮皮放松右爪回到被褥上，仍抱着玩偶，木碟里的花瓣安静停在床头柜；画面以皮皮柔和安心的神情表现准备休息。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_BED_01",
+        "PROP_PILLOW_01",
+        "PROP_CARROT_PLUSH_01",
+        "PROP_BEDSIDE_TABLE_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PETAL_01"
+      ],
+      "state_before": "皮皮看过空掌心，花瓣仍在床头。",
+      "state_after": "手爪放松，皮皮准备入睡。",
+      "transition_from": 27,
+      "transition_to": 29,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_28.png",
+      "image": "images/shot_28.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_28.json",
+      "speech_start_s": 255.82202083333337,
+      "speech_end_s": 264.15806183333336,
+      "actual_start_s": 255.56,
+      "actual_end_s": 264.72,
+      "visible_start_s": 255.08,
+      "visible_end_s": 265.20000000000005,
+      "visible_duration_s": 10.12,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "5a7b98954a0c7f9cd171ff9062f9a01c768d4a1d1603261d881629384d72540c"
+    },
+    {
+      "id": 29,
+      "title": "皮皮慢慢闭上眼睛",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u01",
+          "start_char": 0,
+          "end_char": 31
+        }
+      ],
+      "text": "皮皮的眼睛慢慢闭上。木碟里的花瓣没有声音，怀里的玩偶没有声音，",
+      "location": "卧室床与床头柜",
+      "time_of_day": "深夜",
+      "layer": "reality",
+      "characters": [
+        "pipi",
+        "petal_ep057"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ],
+        "petal_ep057": [
+          "references/petal_ep057_identity.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "皮皮在原位慢慢闭上眼睛，怀里的玩偶不移动，木碟和花瓣仍在床头柜角落；窗台花盆和灯的位置不变。",
+      "action": "皮皮在原位慢慢闭上眼睛，怀里的玩偶不移动，木碟和花瓣仍在床头柜角落；窗台花盆和灯的位置不变。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_BED_01",
+        "PROP_CARROT_PLUSH_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PETAL_01"
+      ],
+      "state_before": "皮皮躺好，眼睛将闭未闭。",
+      "state_after": "皮皮闭眼，物件都安静。",
+      "transition_from": 28,
+      "transition_to": 30,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_29.png",
+      "image": "images/shot_29.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_29.json",
+      "speech_start_s": 265.2943958333334,
+      "speech_end_s": 274.6807288333334,
+      "actual_start_s": 264.72,
+      "actual_end_s": 274.96,
+      "visible_start_s": 264.24,
+      "visible_end_s": 275.44,
+      "visible_duration_s": 11.2,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "5775ffaeb5e6b91c8959dd456d037fcb2e47347ac492085ae049a28faff83ed9"
+    },
+    {
+      "id": 30,
+      "title": "整座小木屋安静下来",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u02",
+          "start_char": 0,
+          "end_char": 17
+        }
+      ],
+      "text": "整座小木屋都安静下来了。\n小朋友，",
+      "location": "小木屋内景",
+      "time_of_day": "深夜",
+      "layer": "reality",
+      "characters": [
+        "petal_ep057"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "petal_ep057": [
+          "references/petal_ep057_identity.png"
+        ]
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "安静宽景：木碟里的花瓣无声，床上的胡萝卜玩偶安静，皮皮已闭眼；床头灯柔和不刺眼，室内空间和物件位置固定。",
+      "action": "安静宽景：木碟里的花瓣无声，床上的胡萝卜玩偶安静，皮皮已闭眼；床头灯柔和不刺眼，室内空间和物件位置固定。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PETAL_01",
+        "PROP_BED_01",
+        "PROP_CARROT_PLUSH_01",
+        "PROP_BEDSIDE_LAMP_01"
+      ],
+      "state_before": "皮皮已入睡，房间道具不动。",
+      "state_after": "整座小木屋进入安静夜晚。",
+      "transition_from": 29,
+      "transition_to": 31,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_30.png",
+      "image": "images/shot_30.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_30.json",
+      "speech_start_s": 275.23641666666674,
+      "speech_end_s": 280.57966566666676,
+      "actual_start_s": 274.96,
+      "actual_end_s": 280.84,
+      "visible_start_s": 274.47999999999996,
+      "visible_end_s": 281.32,
+      "visible_duration_s": 6.84,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "1db9e925f9e27b602855e79b0dda29f5916e3b53bbc651b2a361079d7516a8db"
+    },
+    {
+      "id": 31,
+      "title": "变化像轻轻落下的花瓣",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u03",
+          "start_char": 0,
+          "end_char": 24
+        }
+      ],
+      "text": "生活里总会有一些像花瓣落下一样的小变化，别害怕，",
+      "location": "窗边夜景与床头柜",
+      "time_of_day": "深夜",
+      "layer": "reality",
+      "characters": [
+        "petal_ep057"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "petal_ep057": [
+          "references/petal_ep057_identity.png"
+        ]
+      },
+      "wardrobe_ids": {},
+      "visual_direction": "窗外夜色、窗台小花盆与床头柜木碟形成同一室内外空间，淡粉花瓣稳稳停在白纸上；画面温和传达小变化，无文字、无新的情节物件。",
+      "action": "窗外夜色、窗台小花盆与床头柜木碟形成同一室内外空间，淡粉花瓣稳稳停在白纸上；画面温和传达小变化，无文字、无新的情节物件。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "PROP_WINDOW_PLANT_01",
+        "PROP_BEDSIDE_TABLE_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PETAL_01"
+      ],
+      "state_before": "皮皮安睡，花瓣安静留在碟中。",
+      "state_after": "呈现“花瓣落下”般的小变化。",
+      "transition_from": 30,
+      "transition_to": 32,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_31.png",
+      "image": "images/shot_31.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_31.json",
+      "speech_start_s": 281.0632916666667,
+      "speech_end_s": 287.7443531666667,
+      "actual_start_s": 280.84,
+      "actual_end_s": 288.04,
+      "visible_start_s": 280.35999999999996,
+      "visible_end_s": 288.52000000000004,
+      "visible_duration_s": 8.16,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "8c3cc48d2029f8a72cb6b21f128e42da342840990c090242fb18119f44ecaf97"
+    },
+    {
+      "id": 32,
+      "title": "温柔接住变化安心晚安",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u04",
+          "start_char": 0,
+          "end_char": 33
+        },
+        {
+          "unit_id": "p007_u05",
+          "start_char": 0,
+          "end_char": 3
+        }
+      ],
+      "text": "只要我们温柔地接住它，变化也会变成新的美好。先让自己暖暖地歇着吧，晚安。",
+      "location": "小木屋卧室与床",
+      "time_of_day": "深夜",
+      "layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "character_reference_manifest": "references/episode_cast.json",
+      "character_references": {
+        "pipi": [
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+          "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+        ]
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "皮皮暖暖地歇在大枕头里，怀里抱着胡萝卜玩偶，右爪自然放松；床头木碟中的花瓣仍在原处。灯光渐暗、画面预留字幕区，轻声晚安收尾。",
+      "action": "皮皮暖暖地歇在大枕头里，怀里抱着胡萝卜玩偶，右爪自然放松；床头木碟中的花瓣仍在原处。灯光渐暗、画面预留字幕区，轻声晚安收尾。",
+      "continuity_refs": [
+        "LOC_COTTAGE_01",
+        "CHAR_PIPI_01",
+        "PROP_BED_01",
+        "PROP_PILLOW_01",
+        "PROP_CARROT_PLUSH_01",
+        "PROP_BEDSIDE_TABLE_01",
+        "PROP_WOODEN_DISH_01",
+        "PROP_PETAL_01"
+      ],
+      "state_before": "皮皮已经闭眼，花瓣和玩偶各自静置。",
+      "state_after": "为听众提供温柔休息的结尾。",
+      "transition_from": 31,
+      "transition_to": null,
+      "image_status": "generated_pending_visual_review",
+      "image_path": "images/shot_32.png",
+      "image": "images/shot_32.png",
+      "motion": "fixed",
+      "reference_manifest": "references/shot_32.json",
+      "speech_start_s": 288.3250833333334,
+      "speech_end_s": 299.36179066666676,
+      "actual_start_s": 288.04,
+      "actual_end_s": 300.52,
+      "visible_start_s": 287.56,
+      "visible_end_s": 300.52,
+      "visible_duration_s": 12.96,
+      "image_dimensions": [
+        941,
+        1672
+      ],
+      "image_sha256": "cc01b4a7da3ba1bb7611a06f5a1e14052c086e2488196f1b55b83f9e8574dd3c"
+    }
+  ],
+  "source_script": "script.snapshot.json",
+  "timing_basis": "actual_audio",
+  "fps": 25,
+  "within_shot_motion": "none",
+  "crossfade_s": 0.96,
+  "independent_opening_shots": [
+    0,
+    1
+  ],
+  "total_duration_s": 300.52,
+  "actual_audio_measured": true,
+  "max_visible_duration_s": 13.8,
+  "shot_count": 33
+}
