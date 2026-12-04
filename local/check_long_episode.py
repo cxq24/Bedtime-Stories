@@ -39,7 +39,8 @@ def main():
         assert previous <= cue['start_s'] < cue['end_s'] <= plan['total_duration_s']
         assert cue['layout_width_px'] <= 900
         assert ''.join(t['hanzi'] for t in cue['tokens']) == cue['text']
-        assert all(t['pinyin'] for t in cue['tokens'] if han(t['hanzi']))
+        assert all(t['pinyin'] or (t.get('erhua') and t.get('link_to_previous_character') is not None)
+                   for t in cue['tokens'] if han(t['hanzi']))
         previous = cue['end_s']
     assert voice['voice'] == {'voice': 'zh-CN-XiaoxiaoNeural', 'rate': '-35%', 'pitch': '-2Hz', 'volume': '+0%'}
     hashes, images = [], []

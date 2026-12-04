@@ -284,7 +284,11 @@ def context_tokens(text, reviews):
             reviews.append({'phrase': word, 'pinyin': reading, 'context': text, 'review': 'context_checked_not_audio_listen_certification'})
     tokens = []
     for i, (ch, reading) in enumerate(zip(text, values)):
-        token = {'hanzi': ch, 'pinyin': unicodedata.normalize('NFC', reading) if is_hanzi(ch) else '',
+        # For an erhua 儿 the preceding syllable already carries the r-coloring
+        # (for example 会儿 -> huìr). Keep 儿 as a linked Hanzi cell, but do not
+        # print a second standalone "r" above it.
+        display_reading = '' if ch == '儿' and reading == 'r' else reading
+        token = {'hanzi': ch, 'pinyin': unicodedata.normalize('NFC', display_reading) if is_hanzi(ch) else '',
                  'review': 'context_checked' if is_hanzi(ch) else 'punctuation'}
         if ch == '儿' and reading == 'r':
             token.update(erhua=True, link_to_previous_character=i - 1)
@@ -366,7 +370,8 @@ def main():
             cue['end_s'] = min(cue['end_s'], round(last_end * 25) / 25)
         assert cue['end_s'] > cue['start_s'], cue
         assert cue['layout_width_px'] <= 900
-        assert all(t['pinyin'] for t in cue['tokens'] if is_hanzi(t['hanzi']))
+        assert all(t['pinyin'] or (t.get('erhua') and t.get('link_to_previous_character') is not None)
+                   for t in cue['tokens'] if is_hanzi(t['hanzi']))
     header = '''[Script Info]
 ScriptType: v4.00+
 PlayResX: 1080

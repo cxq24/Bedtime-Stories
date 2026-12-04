@@ -1,0 +1,1691 @@
+{
+  "episode": "ep059",
+  "title": "屋檐下的小翅膀",
+  "version": "v001",
+  "script_version": "v5",
+  "cover_title": "皮皮看见燕子",
+  "cover_title_lines": [
+    "皮皮看见",
+    "燕子"
+  ],
+  "fps": 25,
+  "transition_s": 0.96,
+  "status": "art_reviewed_ready_for_render",
+  "shots": [
+    {
+      "id": 0,
+      "title": "邀请听故事",
+      "paragraph_id": "p000",
+      "source_ranges": [
+        {
+          "unit_id": "p000_u01",
+          "paragraph_id": "p000",
+          "start_char": 0,
+          "end_char": 14,
+          "text": "小朋友们，准备好听故事了吗？"
+        },
+        {
+          "unit_id": "p000_u02",
+          "paragraph_id": "p000",
+          "start_char": 0,
+          "end_char": 16,
+          "text": "今天的故事叫《屋檐下的小翅膀》。"
+        }
+      ],
+      "text": "小朋友们，准备好听故事了吗？今天的故事叫《屋檐下的小翅膀》。",
+      "scene_id": "opening",
+      "location": "opening",
+      "time_of_day": "绘本开场",
+      "story_layer": "standalone_opening",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "独立开场插画：绘本式暮春门廊意象，皮皮面向观众温和邀请，耳朵自然抬起、目光明亮；不复用封面或后续剧情图。",
+      "acting_direction": "皮皮表情友好期待，听众正要进入故事。",
+      "continuity_refs": [
+        "CHAR_PIPI_01"
+      ],
+      "state_before": "开场意象中皮皮在门廊",
+      "state_after": "皮皮邀请听故事；现实正文尚未开始。",
+      "transition_from": null,
+      "transition_to": 1,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_00.png",
+      "reference_manifest": "references/shot_00.json",
+      "motion": "fixed",
+      "speech_start_s": 1.0,
+      "speech_end_s": 9.859602833333334,
+      "actual_start_s": 0.0,
+      "actual_end_s": 10.4,
+      "visible_start_s": 0.0,
+      "visible_end_s": 10.88,
+      "visible_duration_s": 10.88
+    },
+    {
+      "id": 1,
+      "title": "听见屋檐小叫声",
+      "paragraph_id": "p000",
+      "source_ranges": [
+        {
+          "unit_id": "p000_u03",
+          "paragraph_id": "p000",
+          "start_char": 0,
+          "end_char": 29,
+          "text": "屋檐下传来小小的叫声，一只小鸟会在哪里找到自己的休息处呢？"
+        }
+      ],
+      "text": "屋檐下传来小小的叫声，一只小鸟会在哪里找到自己的休息处呢？",
+      "scene_id": "opening",
+      "location": "opening",
+      "time_of_day": "绘本开场",
+      "story_layer": "standalone_opening",
+      "characters": [
+        "pipi",
+        "swallow_ep059"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "独立开场插画：从温暖门廊仰看屋檐，皮皮侧耳听见轻叫并抬头寻找；用小小黑白身影暗示小鸟，不复用后续剧情图。",
+      "acting_direction": "片头中的皮皮好奇而安静，预告小鸟寻找休息处。",
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "CHAR_SWALLOW_059"
+      ],
+      "state_before": "独立开场中皮皮听到屋檐轻叫",
+      "state_after": "皮皮抬头寻找；燕子只作开场小身影，剧情巢位尚未揭示。",
+      "transition_from": 0,
+      "transition_to": 2,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_01.png",
+      "reference_manifest": "references/shot_01.json",
+      "motion": "fixed",
+      "speech_start_s": 10.938104166666665,
+      "speech_end_s": 19.203916,
+      "actual_start_s": 10.4,
+      "actual_end_s": 19.76,
+      "visible_start_s": 9.92,
+      "visible_end_s": 20.240000000000002,
+      "visible_duration_s": 10.32
+    },
+    {
+      "id": 2,
+      "title": "暮春傍晚门廊",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u01",
+          "paragraph_id": "p001",
+          "start_char": 0,
+          "end_char": 13,
+          "text": "暮春的傍晚，空气暖洋洋的。"
+        }
+      ],
+      "text": "暮春的傍晚，空气暖洋洋的。",
+      "scene_id": "porch",
+      "location": "porch",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "暮春傍晚同一木屋门廊的中近景，暖斜阳落在屋檐和木门上；竹垫仍挂在晒处，皮皮站在门边准备开始收拾。画面不展示门廊左墙地面角落，以免提前呈现尚未搬动的木凳。",
+      "acting_direction": "皮皮神情平和，站在门廊内准备做事；用构图让凳子的原始位置看不见，母亲只在口播中被提及、不入镜。",
+      "continuity_refs": [
+        "LOC_PORCH_01",
+        "PROP_BAMBOO_MAT_01",
+        "PROP_STOOL_01",
+        "PROP_DOOR_01"
+      ],
+      "state_before": "暮春暖空气，门廊小竹垫仍在晾晒、木凳在门外",
+      "state_after": "皮皮尚未触碰物件，准备开始整理；母亲不入镜。",
+      "transition_from": 1,
+      "transition_to": 3,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_02.png",
+      "reference_manifest": "references/shot_02.json",
+      "motion": "fixed",
+      "speech_start_s": 20.335729166666667,
+      "speech_end_s": 23.973624333333333,
+      "actual_start_s": 19.76,
+      "actual_end_s": 24.56,
+      "visible_start_s": 19.28,
+      "visible_end_s": 25.04,
+      "visible_duration_s": 5.76
+    },
+    {
+      "id": 3,
+      "title": "收起竹垫并安顿木凳",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u02",
+          "paragraph_id": "p001",
+          "start_char": 0,
+          "end_char": 21,
+          "text": "皮皮在门廊下帮妈妈把晾晒好的小竹垫收起来，"
+        },
+        {
+          "unit_id": "p001_u03",
+          "paragraph_id": "p001",
+          "start_char": 0,
+          "end_char": 20,
+          "text": "再把门廊外的小木凳搬到靠墙的角落放稳。\n"
+        }
+      ],
+      "text": "皮皮在门廊下帮妈妈把晾晒好的小竹垫收起来，再把门廊外的小木凳搬到靠墙的角落放稳。\n",
+      "scene_id": "porch",
+      "location": "porch",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "皮皮已把浅麦色编织小竹垫从晒处取下并折好拿在爪边，刚把同一矮木凳搬到左墙角落放稳；小竹垫与凳子两个结果都清楚可见。",
+      "acting_direction": "皮皮专注平静，目光从竹垫落到刚放稳的凳子；凳子此后留在角落，竹垫随后带入屋内。",
+      "continuity_refs": [
+        "LOC_PORCH_01",
+        "PROP_BAMBOO_MAT_01",
+        "PROP_STOOL_01"
+      ],
+      "state_before": "竹垫仍挂晒，木凳在门外原位",
+      "state_after": "皮皮依次收起竹垫并把凳子搬到靠墙角落；竹垫带入屋内。",
+      "transition_from": 2,
+      "transition_to": 4,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_03.png",
+      "reference_manifest": "references/shot_03.json",
+      "motion": "fixed",
+      "speech_start_s": 25.1065,
+      "speech_end_s": 36.624894833333336,
+      "actual_start_s": 24.56,
+      "actual_end_s": 37.2,
+      "visible_start_s": 24.08,
+      "visible_end_s": 37.68,
+      "visible_duration_s": 13.6
+    },
+    {
+      "id": 4,
+      "title": "拍爪准备回屋",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u04",
+          "paragraph_id": "p001",
+          "start_char": 0,
+          "end_char": 20,
+          "text": "就在他直起腰、拍拍小爪子准备回屋的时候，"
+        }
+      ],
+      "text": "就在他直起腰、拍拍小爪子准备回屋的时候，",
+      "scene_id": "porch",
+      "location": "porch",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "竹垫已收起、木凳已在靠墙角落，皮皮直起腰拍拍小爪子，准备回屋；物件状态承接上一镜。",
+      "acting_direction": "皮皮由做事转为准备离开，神情平和；不再次移动凳子或竹垫。",
+      "continuity_refs": [
+        "LOC_PORCH_01",
+        "CHAR_PIPI_01",
+        "PROP_BAMBOO_MAT_01",
+        "PROP_STOOL_01"
+      ],
+      "state_before": "竹垫已收起、木凳在左墙角",
+      "state_after": "皮皮直起腰拍拍爪子准备回屋；物件不再移动。",
+      "transition_from": 3,
+      "transition_to": 5,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_04.png",
+      "reference_manifest": "references/shot_04.json",
+      "motion": "fixed",
+      "speech_start_s": 37.74758333333334,
+      "speech_end_s": 43.61795833333334,
+      "actual_start_s": 37.2,
+      "actual_end_s": 43.88,
+      "visible_start_s": 36.720000000000006,
+      "visible_end_s": 44.36,
+      "visible_duration_s": 7.64
+    },
+    {
+      "id": 5,
+      "title": "夕阳中的燕子飞来",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u05",
+          "paragraph_id": "p001",
+          "start_char": 0,
+          "end_char": 31,
+          "text": "头顶上传来“啾”的一声轻叫，一道轻捷的黑白色身影从夕阳里掠过，"
+        }
+      ],
+      "text": "头顶上传来“啾”的一声轻叫，一道轻捷的黑白色身影从夕阳里掠过，",
+      "scene_id": "porch",
+      "location": "porch",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi",
+        "swallow_ep059"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "门廊屋檐下方的仰角，黑白小燕子从夕阳方向轻捷掠过，皮皮在下方听见叫声并抬眼；燕子尚未落梁。",
+      "acting_direction": "燕子飞行迅捷，皮皮惊喜但克制，目光追随。",
+      "continuity_refs": [
+        "LOC_PORCH_01",
+        "CHAR_PIPI_01",
+        "CHAR_SWALLOW_059",
+        "PROP_BEAM_01",
+        "PROP_TOOLBOX_01"
+      ],
+      "state_before": "皮皮在门廊，凳子靠墙、工具箱在有顶棚右角",
+      "state_after": "燕子从夕阳方向掠来但还未落梁。",
+      "transition_from": 4,
+      "transition_to": 6,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_05.png",
+      "reference_manifest": "references/shot_05.json",
+      "motion": "fixed",
+      "speech_start_s": 44.173208333333335,
+      "speech_end_s": 52.875645500000005,
+      "actual_start_s": 43.88,
+      "actual_end_s": 53.16,
+      "visible_start_s": 43.400000000000006,
+      "visible_end_s": 53.63999999999999,
+      "visible_duration_s": 10.24
+    },
+    {
+      "id": 6,
+      "title": "燕子落在高屋檐",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u06",
+          "paragraph_id": "p001",
+          "start_char": 0,
+          "end_char": 20,
+          "text": "稳稳地落在了小木屋门廊高高的木头屋檐下。"
+        }
+      ],
+      "text": "稳稳地落在了小木屋门廊高高的木头屋檐下。",
+      "scene_id": "porch",
+      "location": "porch",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi",
+        "swallow_ep059"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "同一门廊木檐和横梁，小燕子第一次稳稳落到梁上；巢在梁的固定位置，皮皮仍在门下仰望。",
+      "acting_direction": "燕子双翅刚收平衡，皮皮好奇仰头；保持燕子尺度小于皮皮头部。",
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "CHAR_SWALLOW_059",
+        "PROP_BEAM_01",
+        "PROP_NEST_01"
+      ],
+      "state_before": "燕子在屋檐横梁首次落稳，巢在梁右侧",
+      "state_after": "燕子停在横梁并保持在室外；皮皮仍在门下。",
+      "transition_from": 5,
+      "transition_to": 7,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_06.png",
+      "reference_manifest": "references/shot_06.json",
+      "motion": "fixed",
+      "speech_start_s": 53.42002083333334,
+      "speech_end_s": 58.807104166666676,
+      "actual_start_s": 53.16,
+      "actual_end_s": 59.36,
+      "visible_start_s": 52.68,
+      "visible_end_s": 59.839999999999996,
+      "visible_duration_s": 7.16
+    },
+    {
+      "id": 7,
+      "title": "认出新邻居燕子",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u01",
+          "paragraph_id": "p002",
+          "start_char": 0,
+          "end_char": 33,
+          "text": "皮皮仰起小脑袋一看，原来是今年春天刚搬来屋檐下筑巢的那只小燕子！\n"
+        }
+      ],
+      "text": "皮皮仰起小脑袋一看，原来是今年春天刚搬来屋檐下筑巢的那只小燕子！\n",
+      "scene_id": "porch",
+      "location": "porch",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi",
+        "swallow_ep059"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "皮皮仰起圆圆小脑袋，看见春天搬来此处筑巢的小燕子；燕巢是同一泥与干草编成的浅碗形巢，固定在门檐横梁内侧。",
+      "acting_direction": "皮皮眉眼微亮、神情认出后的欣喜；燕子停在梁边。",
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "CHAR_SWALLOW_059",
+        "PROP_BEAM_01",
+        "PROP_NEST_01"
+      ],
+      "state_before": "皮皮看见巢旁同一只燕子",
+      "state_after": "皮皮认出春天迁来的邻居；燕子在梁边安静停留。",
+      "transition_from": 6,
+      "transition_to": 8,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_07.png",
+      "reference_manifest": "references/shot_07.json",
+      "motion": "fixed",
+      "speech_start_s": 59.904812500000006,
+      "speech_end_s": 69.45954166666667,
+      "actual_start_s": 59.36,
+      "actual_end_s": 70.04,
+      "visible_start_s": 58.88,
+      "visible_end_s": 70.52000000000001,
+      "visible_duration_s": 11.64
+    },
+    {
+      "id": 8,
+      "title": "白天在学堂见过它",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u02",
+          "paragraph_id": "p002",
+          "start_char": 0,
+          "end_char": 18,
+          "text": "白天的时候，皮皮在学堂操场上见过它，"
+        },
+        {
+          "unit_id": "p002_u03",
+          "paragraph_id": "p002",
+          "start_char": 0,
+          "end_char": 15,
+          "text": "那时候它正张开剪刀似的小翅膀，"
+        }
+      ],
+      "text": "白天的时候，皮皮在学堂操场上见过它，那时候它正张开剪刀似的小翅膀，",
+      "scene_id": "school_memory",
+      "location": "school_memory",
+      "time_of_day": "白天回忆",
+      "story_layer": "memory",
+      "characters": [
+        "pipi",
+        "swallow_ep059"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "清楚标示为白天回忆：学堂操场远景，皮皮穿灰蓝短背带裤和米色上衣，远远看见同一黑白小燕子张开尖翅。",
+      "acting_direction": "皮皮带着回想的专注，燕子处于飞翔状态；不出现门廊夜景。",
+      "continuity_refs": [
+        "LOC_SCHOOL_01",
+        "CHAR_PIPI_01",
+        "CHAR_SWALLOW_059"
+      ],
+      "state_before": "现实黄昏暂作回忆停顿",
+      "state_after": "回到白天学堂操场；皮皮与同一燕子在操场附近。",
+      "transition_from": 7,
+      "transition_to": 9,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_08.png",
+      "reference_manifest": "references/shot_08.json",
+      "motion": "fixed",
+      "speech_start_s": 70.59087500000001,
+      "speech_end_s": 80.83787500000001,
+      "actual_start_s": 70.04,
+      "actual_end_s": 81.12,
+      "visible_start_s": 69.56,
+      "visible_end_s": 81.60000000000001,
+      "visible_duration_s": 12.04
+    },
+    {
+      "id": 9,
+      "title": "掠过草地和小溪",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u04",
+          "paragraph_id": "p002",
+          "start_char": 0,
+          "end_char": 28,
+          "text": "一会儿掠过绿油油的草地，一会儿贴着哗啦啦的小溪水面飞翔，"
+        },
+        {
+          "unit_id": "p002_u05",
+          "paragraph_id": "p002",
+          "start_char": 0,
+          "end_char": 7,
+          "text": "飞得又快又高。"
+        }
+      ],
+      "text": "一会儿掠过绿油油的草地，一会儿贴着哗啦啦的小溪水面飞翔，飞得又快又高。",
+      "scene_id": "school_memory",
+      "location": "school_memory",
+      "time_of_day": "白天回忆",
+      "story_layer": "memory",
+      "characters": [
+        "pipi",
+        "swallow_ep059"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "回忆中的白天小燕子贴近绿草地和小溪飞掠，再高高飞起；连续自然景深，不做分格或拼贴。",
+      "acting_direction": "燕子轻快高飞，翅尖舒展；水面与草地留出字幕低细节区。",
+      "continuity_refs": [
+        "LOC_SCHOOL_01",
+        "CHAR_PIPI_01",
+        "CHAR_SWALLOW_059"
+      ],
+      "state_before": "白天回忆中燕子在草地和溪面上方飞翔",
+      "state_after": "燕子继续向上飞，回忆结束后回到现实黄昏门廊。",
+      "transition_from": 8,
+      "transition_to": 10,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_09.png",
+      "reference_manifest": "references/shot_09.json",
+      "motion": "fixed",
+      "speech_start_s": 81.38479166666667,
+      "speech_end_s": 90.92718716666667,
+      "actual_start_s": 81.12,
+      "actual_end_s": 91.48,
+      "visible_start_s": 80.64,
+      "visible_end_s": 91.96000000000001,
+      "visible_duration_s": 11.32
+    },
+    {
+      "id": 10,
+      "title": "燕子回到泥草小巢",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u01",
+          "paragraph_id": "p003",
+          "start_char": 0,
+          "end_char": 33,
+          "text": "而现在，太阳落山了，小燕子飞回了自己用泥巴和干草搭成的温暖小巢边。"
+        }
+      ],
+      "text": "而现在，太阳落山了，小燕子飞回了自己用泥巴和干草搭成的温暖小巢边。",
+      "scene_id": "porch",
+      "location": "porch",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi",
+        "swallow_ep059"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "转回同一门廊黄昏，燕子从远处飞回固定泥草巢旁；屋檐横梁与巢的相对位置明确。",
+      "acting_direction": "燕子速度变缓，目光落向巢；皮皮在门下安静看着。",
+      "continuity_refs": [
+        "LOC_PORCH_01",
+        "CHAR_PIPI_01",
+        "CHAR_SWALLOW_059",
+        "PROP_BEAM_01",
+        "PROP_NEST_01"
+      ],
+      "state_before": "回到黄昏门廊；皮皮仍在门下，燕子在檐梁附近",
+      "state_after": "燕子飞回同一巢旁，不离开屋宅环境。",
+      "transition_from": 9,
+      "transition_to": 11,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_10.png",
+      "reference_manifest": "references/shot_10.json",
+      "motion": "fixed",
+      "speech_start_s": 92.06127083333334,
+      "speech_end_s": 102.2671035,
+      "actual_start_s": 91.48,
+      "actual_end_s": 102.84,
+      "visible_start_s": 91.0,
+      "visible_end_s": 103.32000000000001,
+      "visible_duration_s": 12.32
+    },
+    {
+      "id": 11,
+      "title": "小脚抓稳熟悉横梁",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u02",
+          "paragraph_id": "p003",
+          "start_char": 0,
+          "end_char": 29,
+          "text": "它那双细小却有力的小脚，稳稳地抓着屋檐下那根熟悉的横木梁，"
+        }
+      ],
+      "text": "它那双细小却有力的小脚，稳稳地抓着屋檐下那根熟悉的横木梁，",
+      "scene_id": "porch",
+      "location": "porch",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi",
+        "swallow_ep059"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "燕子细小有力的双脚抓住同一根木横梁；巢在旁边原位。",
+      "acting_direction": "燕子专注调整脚步，皮皮在下方不打扰。",
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "CHAR_SWALLOW_059",
+        "PROP_BEAM_01",
+        "PROP_NEST_01"
+      ],
+      "state_before": "燕子仍在同一横梁附近，巢固定右侧",
+      "state_after": "双脚抓住同一木梁下缘，保持在室外。",
+      "transition_from": 10,
+      "transition_to": 12,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_11.png",
+      "reference_manifest": "references/shot_11.json",
+      "motion": "fixed",
+      "speech_start_s": 103.3785625,
+      "speech_end_s": 112.2533115,
+      "actual_start_s": 102.84,
+      "actual_end_s": 112.52,
+      "visible_start_s": 102.36,
+      "visible_end_s": 113.0,
+      "visible_duration_s": 10.64
+    },
+    {
+      "id": 12,
+      "title": "翅膀安稳收在身侧",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u03",
+          "paragraph_id": "p003",
+          "start_char": 0,
+          "end_char": 14,
+          "text": "把白天张得大大的两只小翅膀，"
+        },
+        {
+          "unit_id": "p003_u04",
+          "paragraph_id": "p003",
+          "start_char": 0,
+          "end_char": 15,
+          "text": "顺顺当当地收拢在了身体两侧。\n"
+        }
+      ],
+      "text": "把白天张得大大的两只小翅膀，顺顺当当地收拢在了身体两侧。\n",
+      "scene_id": "porch",
+      "location": "porch",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi",
+        "swallow_ep059"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "同一横梁近景，燕子把白天张开的两片黑白尖翅顺势完全平贴身体两侧，站姿稳；巢仍在画面旁侧。",
+      "acting_direction": "燕子动作由舒展转为安定，不拟人微笑；皮皮可在下方虚化但保持原位。",
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "CHAR_SWALLOW_059",
+        "PROP_BEAM_01",
+        "PROP_NEST_01"
+      ],
+      "state_before": "燕子抓梁稳住，翅膀还在收拢",
+      "state_after": "两片翅膀完全平贴身体，进入休息姿态。",
+      "transition_from": 11,
+      "transition_to": 13,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_12.png",
+      "reference_manifest": "references/shot_12.json",
+      "motion": "fixed",
+      "speech_start_s": 112.79352083333333,
+      "speech_end_s": 121.62137366666667,
+      "actual_start_s": 112.52,
+      "actual_end_s": 122.2,
+      "visible_start_s": 112.03999999999999,
+      "visible_end_s": 122.68,
+      "visible_duration_s": 10.64
+    },
+    {
+      "id": 13,
+      "title": "皮皮准备拉开木门",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u05",
+          "paragraph_id": "p003",
+          "start_char": 0,
+          "end_char": 19,
+          "text": "皮皮站在门下，正想把小木门大大地拉开，"
+        },
+        {
+          "unit_id": "p003_u06",
+          "paragraph_id": "p003",
+          "start_char": 0,
+          "end_char": 22,
+          "text": "把门廊外剩下的小工具箱也叮叮当当地搬进屋里。"
+        }
+      ],
+      "text": "皮皮站在门下，正想把小木门大大地拉开，把门廊外剩下的小工具箱也叮叮当当地搬进屋里。",
+      "scene_id": "porch",
+      "location": "porch",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi",
+        "swallow_ep059"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "门下的皮皮一只爪已伸向同一木门，另一侧门廊角落可见一只小工具箱；表现他原本准备把门拉大并搬箱的瞬间。",
+      "acting_direction": "皮皮动作积极但尚未发出声响，目光在门和工具箱之间。",
+      "continuity_refs": [
+        "LOC_PORCH_01",
+        "CHAR_PIPI_01",
+        "CHAR_SWALLOW_059",
+        "PROP_DOOR_01",
+        "PROP_TOOLBOX_01"
+      ],
+      "state_before": "燕子已安稳收翼；木门关闭；工具箱仍在门廊角落",
+      "state_after": "皮皮伸爪准备拉门并搬工具箱，但尚未移动任何物件。",
+      "transition_from": 12,
+      "transition_to": 14,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_13.png",
+      "reference_manifest": "references/shot_13.json",
+      "motion": "fixed",
+      "speech_start_s": 122.755125,
+      "speech_end_s": 135.1766035,
+      "actual_start_s": 122.2,
+      "actual_end_s": 135.76,
+      "visible_start_s": 121.72,
+      "visible_end_s": 136.23999999999998,
+      "visible_duration_s": 14.52
+    },
+    {
+      "id": 14,
+      "title": "注意到燕子收羽",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u01",
+          "paragraph_id": "p004",
+          "start_char": 0,
+          "end_char": 22,
+          "text": "可他看了看头顶正在整理羽毛准备睡觉的小燕子，"
+        },
+        {
+          "unit_id": "p004_u02",
+          "paragraph_id": "p004",
+          "start_char": 0,
+          "end_char": 11,
+          "text": "立刻把拉门的手收住了，"
+        }
+      ],
+      "text": "可他看了看头顶正在整理羽毛准备睡觉的小燕子，立刻把拉门的手收住了，",
+      "scene_id": "porch",
+      "location": "porch",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi",
+        "swallow_ep059"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "皮皮抬眼看见高处燕子正在整理羽毛、准备睡觉，伸向门的爪子立刻停在半空。",
+      "acting_direction": "皮皮由动作中的专注转为体贴克制，目光轻柔望向燕子；燕子安静理羽。",
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "CHAR_SWALLOW_059",
+        "PROP_BEAM_01",
+        "PROP_NEST_01",
+        "PROP_DOOR_01"
+      ],
+      "state_before": "皮皮的手在门边停住，燕子在檐下整理羽毛",
+      "state_after": "皮皮收回拉门动作，决定避免惊扰燕子。",
+      "transition_from": 13,
+      "transition_to": 15,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_14.png",
+      "reference_manifest": "references/shot_14.json",
+      "motion": "fixed",
+      "speech_start_s": 136.31729166666668,
+      "speech_end_s": 146.02431183333334,
+      "actual_start_s": 135.76,
+      "actual_end_s": 146.32,
+      "visible_start_s": 135.28,
+      "visible_end_s": 146.79999999999998,
+      "visible_duration_s": 11.52
+    },
+    {
+      "id": 15,
+      "title": "门只留一条窄缝",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u03",
+          "paragraph_id": "p004",
+          "start_char": 0,
+          "end_char": 23,
+          "text": "只把木门轻轻推开一道够自己侧身走进去的窄缝。\n"
+        }
+      ],
+      "text": "只把木门轻轻推开一道够自己侧身走进去的窄缝。\n",
+      "scene_id": "porch",
+      "location": "porch",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi",
+        "swallow_ep059"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "皮皮轻轻把同一木门推开一条仅够自己侧身通过的窄缝，门仍基本关闭，屋檐下燕子不受惊。",
+      "acting_direction": "皮皮屏息侧身，耳朵放低，动作轻柔；燕子仍留在梁上。",
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "CHAR_SWALLOW_059",
+        "PROP_DOOR_01",
+        "PROP_BEAM_01",
+        "PROP_NEST_01"
+      ],
+      "state_before": "门仍基本关闭，皮皮在门前，燕子在室外梁上",
+      "state_after": "皮皮轻轻推开窄缝并侧身入屋；燕子不受惊，窗门关系不变。",
+      "transition_from": 14,
+      "transition_to": 16,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_15.png",
+      "reference_manifest": "references/shot_15.json",
+      "motion": "fixed",
+      "speech_start_s": 146.581375,
+      "speech_end_s": 153.0121445,
+      "actual_start_s": 146.32,
+      "actual_end_s": 153.56,
+      "visible_start_s": 145.84,
+      "visible_end_s": 154.04,
+      "visible_duration_s": 8.2
+    },
+    {
+      "id": 16,
+      "title": "工具箱留在有顶棚处",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u04",
+          "paragraph_id": "p004",
+          "start_char": 0,
+          "end_char": 22,
+          "text": "那个小工具箱放在有顶棚的门廊角落里也很安全，"
+        },
+        {
+          "unit_id": "p004_u05",
+          "paragraph_id": "p004",
+          "start_char": 0,
+          "end_char": 15,
+          "text": "今晚不用再去叮叮当当地搬动它，"
+        }
+      ],
+      "text": "那个小工具箱放在有顶棚的门廊角落里也很安全，今晚不用再去叮叮当当地搬动它，",
+      "scene_id": "porch",
+      "location": "porch",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [],
+      "wardrobe_ids": {},
+      "visual_direction": "门廊角落的同一小工具箱留在屋檐遮挡处，木凳继续靠墙、竹垫已收起；皮皮没有伸手搬动。",
+      "acting_direction": "画面表现安全安静的因果结果，不画工具箱进入屋内。",
+      "continuity_refs": [
+        "PROP_TOOLBOX_01",
+        "PROP_STOOL_01",
+        "LOC_PORCH_01"
+      ],
+      "state_before": "门廊工具箱在有顶棚的右角；木凳在左墙角",
+      "state_after": "物件原位保持安全；工具箱没有进屋，竹垫没有回到门廊。",
+      "transition_from": 15,
+      "transition_to": 17,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_16.png",
+      "reference_manifest": "references/shot_16.json",
+      "motion": "fixed",
+      "speech_start_s": 154.143125,
+      "speech_end_s": 165.29135383333332,
+      "actual_start_s": 153.56,
+      "actual_end_s": 165.56,
+      "visible_start_s": 153.08,
+      "visible_end_s": 166.04,
+      "visible_duration_s": 12.96
+    },
+    {
+      "id": 17,
+      "title": "不惊扰刚落脚的小邻居",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u06",
+          "paragraph_id": "p004",
+          "start_char": 0,
+          "end_char": 13,
+          "text": "免得吵到了刚落脚的小邻居。"
+        }
+      ],
+      "text": "免得吵到了刚落脚的小邻居。",
+      "scene_id": "porch",
+      "location": "porch",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "swallow_ep059"
+      ],
+      "wardrobe_ids": {},
+      "visual_direction": "由角落工具箱自然抬到屋檐上安静的小燕子，展示它仍留在巢旁、没有被惊起。",
+      "acting_direction": "燕子平稳收翼，皮皮只在画面下缘轻轻退开。",
+      "continuity_refs": [
+        "CHAR_SWALLOW_059",
+        "PROP_NEST_01",
+        "PROP_BEAM_01"
+      ],
+      "state_before": "燕子仍在原巢旁；皮皮已在室内",
+      "state_after": "燕子没有被惊飞，始终留在屋檐室外。",
+      "transition_from": 16,
+      "transition_to": 18,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_17.png",
+      "reference_manifest": "references/shot_17.json",
+      "motion": "fixed",
+      "speech_start_s": 165.86441666666664,
+      "speech_end_s": 169.2675618333333,
+      "actual_start_s": 165.56,
+      "actual_end_s": 169.84,
+      "visible_start_s": 165.08,
+      "visible_end_s": 170.32,
+      "visible_duration_s": 5.24
+    },
+    {
+      "id": 18,
+      "title": "轻步溜进屋内",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u01",
+          "paragraph_id": "p005",
+          "start_char": 0,
+          "end_char": 17,
+          "text": "皮皮放轻脚步溜进屋里，轻轻合上门。"
+        }
+      ],
+      "text": "皮皮放轻脚步溜进屋里，轻轻合上门。",
+      "scene_id": "interior",
+      "location": "interior",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "皮皮侧身穿过窄门缝进入同一木屋内侧，轻轻把木门合上；门外凳子和工具箱没有移动。",
+      "acting_direction": "皮皮脚步放轻、神情温柔；角色地点由门廊转为室内，燕子仍在室外。",
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "PROP_DOOR_01",
+        "LOC_PORCH_01"
+      ],
+      "state_before": "皮皮由门廊进入木屋，门只开窄缝",
+      "state_after": "皮皮轻声合上门，结束门廊到室内转场；燕子仍在屋外。",
+      "transition_from": 17,
+      "transition_to": 19,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_18.png",
+      "reference_manifest": "references/shot_18.json",
+      "motion": "fixed",
+      "speech_start_s": 170.38866666666664,
+      "speech_end_s": 175.59389516666664,
+      "actual_start_s": 169.84,
+      "actual_end_s": 176.16,
+      "visible_start_s": 169.36,
+      "visible_end_s": 176.64,
+      "visible_duration_s": 7.28
+    },
+    {
+      "id": 19,
+      "title": "木屋檐替小燕子挡风",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u02",
+          "paragraph_id": "p005",
+          "start_char": 0,
+          "end_char": 20,
+          "text": "高高的木屋檐替小燕子挡住夜风、留着安静；"
+        }
+      ],
+      "text": "高高的木屋檐替小燕子挡住夜风、留着安静；",
+      "scene_id": "porch_night",
+      "location": "porch_night",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "swallow_ep059"
+      ],
+      "wardrobe_ids": {},
+      "visual_direction": "黄昏至入夜，同一屋檐和泥草巢构成遮风处，燕子安稳伏在巢边，外面微风掠过叶梢。",
+      "acting_direction": "燕子缩颈靠近巢，神态平静；不加雨露或暴风等原文没有的天气。",
+      "continuity_refs": [
+        "CHAR_SWALLOW_059",
+        "PROP_BEAM_01",
+        "PROP_NEST_01"
+      ],
+      "state_before": "燕子在室外巢边，门廊屋檐覆盖横梁",
+      "state_after": "屋檐挡夜风，燕子安静留在巢边；没有天气突变。",
+      "transition_from": 18,
+      "transition_to": 20,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_19.png",
+      "reference_manifest": "references/shot_19.json",
+      "motion": "fixed",
+      "speech_start_s": 176.75779166666663,
+      "speech_end_s": 182.7693958333333,
+      "actual_start_s": 176.16,
+      "actual_end_s": 183.08,
+      "visible_start_s": 175.68,
+      "visible_end_s": 183.56,
+      "visible_duration_s": 7.88
+    },
+    {
+      "id": 20,
+      "title": "小木屋亮着床头灯",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u03",
+          "paragraph_id": "p005",
+          "start_char": 0,
+          "end_char": 25,
+          "text": "而温暖的小木屋则替皮皮亮着床头灯、留着柔软的小床。"
+        }
+      ],
+      "text": "而温暖的小木屋则替皮皮亮着床头灯、留着柔软的小床。",
+      "scene_id": "interior",
+      "location": "interior",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [],
+      "wardrobe_ids": {},
+      "visual_direction": "室内同一小木屋，床头灯暖亮、柔软木床安静等待；皮皮已回到屋中。",
+      "acting_direction": "温暖静谧，皮皮可在前景放轻脚步；床和灯位置固定。",
+      "continuity_refs": [
+        "LOC_BEDROOM_01",
+        "PROP_BED_01",
+        "PROP_BEDSIDE_LAMP_01"
+      ],
+      "state_before": "室内床头灯位置固定，小床空着或只见温暖床铺",
+      "state_after": "室内空间保持温暖，皮皮仍在屋内；无需跨地点瞬移。",
+      "transition_from": 19,
+      "transition_to": 21,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_20.png",
+      "reference_manifest": "references/shot_20.json",
+      "motion": "fixed",
+      "speech_start_s": 183.36187499999997,
+      "speech_end_s": 190.75368716666662,
+      "actual_start_s": 183.08,
+      "actual_end_s": 191.32,
+      "visible_start_s": 182.60000000000002,
+      "visible_end_s": 191.79999999999998,
+      "visible_duration_s": 9.2
+    },
+    {
+      "id": 21,
+      "title": "飞鸟与小兔各有归处",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u04",
+          "paragraph_id": "p005",
+          "start_char": 0,
+          "end_char": 20,
+          "text": "不管是天上飞的小鸟，还是地上跑的小兔子，"
+        }
+      ],
+      "text": "不管是天上飞的小鸟，还是地上跑的小兔子，",
+      "scene_id": "house_exterior",
+      "location": "house_exterior",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi",
+        "swallow_ep059"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "从门廊外侧看同一木屋的连贯空间：上方屋檐燕巢、下方窗内暖灯，皮皮已回到屋中；一幅连贯透视，不做拼贴。",
+      "acting_direction": "鸟在室外、兔在室内，彼此互不打扰。",
+      "continuity_refs": [
+        "LOC_PORCH_01",
+        "LOC_BEDROOM_01",
+        "CHAR_PIPI_01",
+        "CHAR_SWALLOW_059",
+        "PROP_NEST_01",
+        "PROP_BED_01"
+      ],
+      "state_before": "皮皮已回家、燕子在屋檐，彼此处于内外不同空间",
+      "state_after": "房屋外景揭示两处栖息点，燕子绝不进入室内。",
+      "transition_from": 20,
+      "transition_to": 22,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_21.png",
+      "reference_manifest": "references/shot_21.json",
+      "motion": "fixed",
+      "speech_start_s": 191.89810416666663,
+      "speech_end_s": 197.48439516666662,
+      "actual_start_s": 191.32,
+      "actual_end_s": 197.76,
+      "visible_start_s": 190.84,
+      "visible_end_s": 198.23999999999998,
+      "visible_duration_s": 7.4
+    },
+    {
+      "id": 22,
+      "title": "回到熟悉安心的地方",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u05",
+          "paragraph_id": "p005",
+          "start_char": 0,
+          "end_char": 25,
+          "text": "在傍晚的时候，都回到了自己最熟悉、最安心的地方。\n"
+        }
+      ],
+      "text": "在傍晚的时候，都回到了自己最熟悉、最安心的地方。\n",
+      "scene_id": "house_exterior",
+      "location": "house_exterior",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi",
+        "swallow_ep059"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "visual_direction": "同一木屋在暮色中安定下来，燕子靠着屋檐下的巢，窗内灯光照着皮皮回家的身影；保持房屋、屋檐和窗的同一方向关系。",
+      "acting_direction": "两者各回熟悉空间，神情安定。",
+      "continuity_refs": [
+        "LOC_PORCH_01",
+        "LOC_BEDROOM_01",
+        "CHAR_PIPI_01",
+        "CHAR_SWALLOW_059",
+        "PROP_NEST_01",
+        "PROP_BED_01"
+      ],
+      "state_before": "同一房屋内外关系保持，屋檐与窗内暖光位置不变",
+      "state_after": "突出两者回到各自熟悉空间，人物和物件不换位。",
+      "transition_from": 21,
+      "transition_to": 23,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_22.png",
+      "reference_manifest": "references/shot_22.json",
+      "motion": "fixed",
+      "speech_start_s": 198.05822916666662,
+      "speech_end_s": 204.8472281666666,
+      "actual_start_s": 197.76,
+      "actual_end_s": 205.4,
+      "visible_start_s": 197.28,
+      "visible_end_s": 205.88,
+      "visible_duration_s": 8.6
+    },
+    {
+      "id": 23,
+      "title": "洗漱后从窗内望檐下",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u06",
+          "paragraph_id": "p005",
+          "start_char": 0,
+          "end_char": 14,
+          "text": "洗漱完后，皮皮站在卧室窗内，"
+        },
+        {
+          "unit_id": "p005_u07",
+          "paragraph_id": "p005",
+          "start_char": 0,
+          "end_char": 15,
+          "text": "悄悄往屋檐的方向望了最后一眼。"
+        }
+      ],
+      "text": "洗漱完后，皮皮站在卧室窗内，悄悄往屋檐的方向望了最后一眼。",
+      "scene_id": "bedroom",
+      "location": "bedroom",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi",
+        "swallow_ep059"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "转入同一卧室夜景，皮皮已洗漱并换浅色睡衣，站在室内窗边，悄悄望向能看见门廊屋檐的方向。",
+      "acting_direction": "皮皮专注、轻声惊扰顾虑，身体靠近窗但窗户保持关闭。",
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "CHAR_SWALLOW_059",
+        "LOC_BEDROOM_01",
+        "PROP_CURTAIN_01",
+        "PROP_NEST_01"
+      ],
+      "state_before": "洗漱后皮皮已换睡衣，在关闭的卧室窗内",
+      "state_after": "皮皮望向室外屋檐；窗户保持关闭，燕子在巢旁。",
+      "transition_from": 22,
+      "transition_to": 24,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_23.png",
+      "reference_manifest": "references/shot_23.json",
+      "motion": "fixed",
+      "speech_start_s": 205.96754166666662,
+      "speech_end_s": 214.90329066666663,
+      "actual_start_s": 205.4,
+      "actual_end_s": 215.44,
+      "visible_start_s": 204.92000000000002,
+      "visible_end_s": 215.92,
+      "visible_duration_s": 11.0
+    },
+    {
+      "id": 24,
+      "title": "燕子把翅尖贴好",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u08",
+          "paragraph_id": "p005",
+          "start_char": 0,
+          "end_char": 19,
+          "text": "夜色里，小燕子的翅膀尖贴得平平整整的，"
+        },
+        {
+          "unit_id": "p005_u09",
+          "paragraph_id": "p005",
+          "start_char": 0,
+          "end_char": 18,
+          "text": "小脑袋缩在羽毛里，再也不准备起飞了。"
+        }
+      ],
+      "text": "夜色里，小燕子的翅膀尖贴得平平整整的，小脑袋缩在羽毛里，再也不准备起飞了。",
+      "scene_id": "porch_night",
+      "location": "porch_night",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "swallow_ep059"
+      ],
+      "wardrobe_ids": {},
+      "visual_direction": "从窗内望向屋檐的视角，小燕子翅尖平整贴身，脑袋缩进羽毛，安静在原巢旁休息。",
+      "acting_direction": "燕子眼睛半闭、身体松弛；不画成白天飞翔状态。",
+      "continuity_refs": [
+        "CHAR_SWALLOW_059",
+        "PROP_NEST_01",
+        "PROP_BEAM_01"
+      ],
+      "state_before": "燕子在巢旁的同一横梁上，白天翅膀已收起",
+      "state_after": "翅尖贴平、头缩入羽毛，仍停在室外原处。",
+      "transition_from": 23,
+      "transition_to": 25,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_24.png",
+      "reference_manifest": "references/shot_24.json",
+      "motion": "fixed",
+      "speech_start_s": 215.99024999999995,
+      "speech_end_s": 227.22083233333328,
+      "actual_start_s": 215.44,
+      "actual_end_s": 227.76,
+      "visible_start_s": 214.96,
+      "visible_end_s": 228.23999999999998,
+      "visible_duration_s": 13.28
+    },
+    {
+      "id": 25,
+      "title": "把叶子花窗帘拉近",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u01",
+          "paragraph_id": "p006",
+          "start_char": 0,
+          "end_char": 17,
+          "text": "皮皮微笑着把叶子花窗帘拉近了一点，"
+        },
+        {
+          "unit_id": "p006_u02",
+          "paragraph_id": "p006",
+          "start_char": 0,
+          "end_char": 25,
+          "text": "给自己的小木床也留下一块柔柔的、不被打扰的夜色。\n"
+        }
+      ],
+      "text": "皮皮微笑着把叶子花窗帘拉近了一点，给自己的小木床也留下一块柔柔的、不被打扰的夜色。\n",
+      "scene_id": "bedroom",
+      "location": "bedroom",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi",
+        "swallow_ep059"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "皮皮在同一卧室窗边轻轻拉近叶子花窗帘一点，为床边留下柔柔夜色；窗不打开，屋檐仍在窗外。",
+      "acting_direction": "皮皮带着安心的小微笑，目光看着窗帘边缘，动作轻缓。",
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "CHAR_SWALLOW_059",
+        "PROP_CURTAIN_01",
+        "PROP_NEST_01",
+        "PROP_BED_01"
+      ],
+      "state_before": "皮皮在床/窗之间，燕子在窗外；窗帘仅略向中间移动",
+      "state_after": "皮皮轻轻拉近叶子花窗帘，窗户未打开，燕巢不动。",
+      "transition_from": 24,
+      "transition_to": 26,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_25.png",
+      "reference_manifest": "references/shot_25.json",
+      "motion": "fixed",
+      "speech_start_s": 228.32331249999993,
+      "speech_end_s": 240.6342281666666,
+      "actual_start_s": 227.76,
+      "actual_end_s": 241.2,
+      "visible_start_s": 227.28,
+      "visible_end_s": 241.67999999999998,
+      "visible_duration_s": 14.4
+    },
+    {
+      "id": 26,
+      "title": "暖毯盖到肩头",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u03",
+          "paragraph_id": "p006",
+          "start_char": 0,
+          "end_char": 27,
+          "text": "暖黄色的毛毯盖到肩头，两只长耳朵舒舒服服地靠在枕头边。"
+        }
+      ],
+      "text": "暖黄色的毛毯盖到肩头，两只长耳朵舒舒服服地靠在枕头边。",
+      "scene_id": "bedroom",
+      "location": "bedroom",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "同一木床上皮皮躺好，暖黄色毛毯盖到肩头，两只长耳朵舒适放在米白枕边；窗帘位置连续。",
+      "acting_direction": "皮皮神情柔和放松、眼睛仍微睁，身体自然躺卧。",
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "PROP_BED_01",
+        "PROP_CURTAIN_01"
+      ],
+      "state_before": "皮皮在同一木床上，暖毯盖至肩，长耳在枕边",
+      "state_after": "身体放松，保持眼睛微睁；不新增胡萝卜玩偶或其他未提及道具。",
+      "transition_from": 25,
+      "transition_to": 27,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_26.png",
+      "reference_manifest": "references/shot_26.json",
+      "motion": "fixed",
+      "speech_start_s": 241.75631249999992,
+      "speech_end_s": 250.2109986666666,
+      "actual_start_s": 241.2,
+      "actual_end_s": 250.76,
+      "visible_start_s": 240.72,
+      "visible_end_s": 251.23999999999998,
+      "visible_duration_s": 10.52
+    },
+    {
+      "id": 27,
+      "title": "小爪子在被窝里停稳",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u04",
+          "paragraph_id": "p006",
+          "start_char": 0,
+          "end_char": 23,
+          "text": "忙碌了一整天的小爪子，也像小燕子收起翅膀一样，"
+        },
+        {
+          "unit_id": "p006_u05",
+          "paragraph_id": "p006",
+          "start_char": 0,
+          "end_char": 10,
+          "text": "在被窝里彻底停稳了。"
+        }
+      ],
+      "text": "忙碌了一整天的小爪子，也像小燕子收起翅膀一样，在被窝里彻底停稳了。",
+      "scene_id": "bedroom",
+      "location": "bedroom",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "被窝内皮皮的小爪子慢慢放松，停在暖毯下；以安静姿态呼应窗外燕子收起的翅膀，不把翅膀变成皮皮身上的道具。",
+      "acting_direction": "皮皮从忙碌转为完全放松，爪子不再活动。",
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "PROP_BED_01"
+      ],
+      "state_before": "皮皮的爪子还在被窝上方/毯下边缘",
+      "state_after": "爪子慢慢安静下来，留在毛毯内，不变成翅膀或新物件。",
+      "transition_from": 26,
+      "transition_to": 28,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_27.png",
+      "reference_manifest": "references/shot_27.json",
+      "motion": "fixed",
+      "speech_start_s": 251.31766666666658,
+      "speech_end_s": 261.1189368333333,
+      "actual_start_s": 250.76,
+      "actual_end_s": 261.68,
+      "visible_start_s": 250.28,
+      "visible_end_s": 262.16,
+      "visible_duration_s": 11.88
+    },
+    {
+      "id": 28,
+      "title": "皮皮慢慢闭上眼睛",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u01",
+          "paragraph_id": "p007",
+          "start_char": 0,
+          "end_char": 9,
+          "text": "皮皮慢慢闭上眼睛。"
+        }
+      ],
+      "text": "皮皮慢慢闭上眼睛。",
+      "scene_id": "bedroom",
+      "location": "bedroom",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "同一枕头和暖毯位置，皮皮眼皮缓缓合上，特写自然安睡表情。",
+      "acting_direction": "皮皮平静入睡，不夸张微笑；姿势保持连续。",
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "PROP_BED_01"
+      ],
+      "state_before": "皮皮躺在同一枕头和毛毯下，双眼尚未全闭",
+      "state_after": "眼皮慢慢合上，身体仍留在原位。",
+      "transition_from": 27,
+      "transition_to": 29,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_28.png",
+      "reference_manifest": "references/shot_28.json",
+      "motion": "fixed",
+      "speech_start_s": 262.23320833333327,
+      "speech_end_s": 264.80414449999995,
+      "actual_start_s": 261.68,
+      "actual_end_s": 265.4,
+      "visible_start_s": 261.2,
+      "visible_end_s": 265.88,
+      "visible_duration_s": 4.68
+    },
+    {
+      "id": 29,
+      "title": "屋檐下与屋里都在休息",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u02",
+          "paragraph_id": "p007",
+          "start_char": 0,
+          "end_char": 20,
+          "text": "屋檐下的小翅膀歇着，屋里小床上的小身体，"
+        },
+        {
+          "unit_id": "p007_u03",
+          "paragraph_id": "p007",
+          "start_char": 0,
+          "end_char": 10,
+          "text": "也安安静静地歇着。\n"
+        }
+      ],
+      "text": "屋檐下的小翅膀歇着，屋里小床上的小身体，也安安静静地歇着。\n",
+      "scene_id": "house_exterior",
+      "location": "house_exterior",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi",
+        "swallow_ep059"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "从屋檐外沿望入室内的同一纵深视角：近处屋檐燕巢，透过窗内可见皮皮在床上安静休息；鸟在室外、兔在室内，空间分隔清楚。",
+      "acting_direction": "燕子与皮皮都保持熟睡姿态，构图为单一场景而非双格画面。",
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "CHAR_SWALLOW_059",
+        "PROP_BED_01",
+        "PROP_NEST_01"
+      ],
+      "state_before": "皮皮已闭眼在室内床上，燕子在室外原巢旁",
+      "state_after": "同一纵深中两者各自休息，玻璃/屋墙明确分隔空间。",
+      "transition_from": 28,
+      "transition_to": 30,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_29.png",
+      "reference_manifest": "references/shot_29.json",
+      "motion": "fixed",
+      "speech_start_s": 265.95920833333327,
+      "speech_end_s": 274.70581183333326,
+      "actual_start_s": 265.4,
+      "actual_end_s": 275.24,
+      "visible_start_s": 264.91999999999996,
+      "visible_end_s": 275.72,
+      "visible_duration_s": 10.8
+    },
+    {
+      "id": 30,
+      "title": "一天的奔跑与飞行结束",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u04",
+          "paragraph_id": "p007",
+          "start_char": 0,
+          "end_char": 21,
+          "text": "小朋友，白天的奔跑和飞行都已经圆满结束啦。"
+        }
+      ],
+      "text": "小朋友，白天的奔跑和飞行都已经圆满结束啦。",
+      "scene_id": "bedroom",
+      "location": "bedroom",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "卧室安静夜景中皮皮已休息，窗外屋檐和夜空低调可见；画面温柔地结束忙碌一天。",
+      "acting_direction": "无新动作，氛围安心，适合对听众轻声邀请。",
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "PROP_BED_01"
+      ],
+      "state_before": "皮皮安睡，白天活动结束",
+      "state_after": "维持夜间房间，无新增动作或外出地点。",
+      "transition_from": 29,
+      "transition_to": 31,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_30.png",
+      "reference_manifest": "references/shot_30.json",
+      "motion": "fixed",
+      "speech_start_s": 275.79039583333326,
+      "speech_end_s": 281.9519156666666,
+      "actual_start_s": 275.24,
+      "actual_end_s": 282.52,
+      "visible_start_s": 274.76,
+      "visible_end_s": 283.0,
+      "visible_duration_s": 8.24
+    },
+    {
+      "id": 31,
+      "title": "邀请回到温暖被窝",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u05",
+          "paragraph_id": "p007",
+          "start_char": 0,
+          "end_char": 24,
+          "text": "现在，收起你的小翅膀，回到自己温暖舒服的被窝里，"
+        }
+      ],
+      "text": "现在，收起你的小翅膀，回到自己温暖舒服的被窝里，",
+      "scene_id": "bedroom_final",
+      "location": "bedroom_final",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "皮皮在暖黄色毛毯下安稳睡着，木窗与叶子花窗帘位置固定；以他的安睡回应听众回到被窝的邀请。",
+      "acting_direction": "皮皮闭眼，长耳自然靠枕；身体安稳，情绪柔和。",
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "PROP_BED_01"
+      ],
+      "state_before": "皮皮在暖毯下，燕子未动",
+      "state_after": "听众得到回到自己被窝的邀请；画面中不添加观众角色。",
+      "transition_from": 30,
+      "transition_to": 32,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_31.png",
+      "reference_manifest": "references/shot_31.json",
+      "motion": "fixed",
+      "speech_start_s": 283.07387499999993,
+      "speech_end_s": 290.1353736666666,
+      "actual_start_s": 282.52,
+      "actual_end_s": 290.4,
+      "visible_start_s": 282.03999999999996,
+      "visible_end_s": 290.88,
+      "visible_duration_s": 8.84
+    },
+    {
+      "id": 32,
+      "title": "轻声道晚安",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u06",
+          "paragraph_id": "p007",
+          "start_char": 0,
+          "end_char": 9,
+          "text": "慢慢睡去吧，晚安。"
+        }
+      ],
+      "text": "慢慢睡去吧，晚安。",
+      "scene_id": "bedroom_final",
+      "location": "bedroom_final",
+      "time_of_day": "暮春黄昏至夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi",
+        "swallow_ep059"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "visual_direction": "最后保持同一床、窗帘、屋檐与燕巢的关系，窗外燕子仍在巢旁；皮皮在暖毯下安睡，画面下方留字幕空间，末句后维持宁静夜色。",
+      "acting_direction": "不增加动作或角色；两处休息都稳定，安静收尾。",
+      "continuity_refs": [
+        "CHAR_PIPI_01",
+        "CHAR_SWALLOW_059",
+        "PROP_BED_01",
+        "PROP_NEST_01"
+      ],
+      "state_before": "皮皮在室内睡着，燕子留在室外巢边",
+      "state_after": "最终晚安画面保持安静；末句之后继续静止并留约8秒尾声。",
+      "transition_from": 31,
+      "transition_to": null,
+      "image_status": "art_reviewed_ready_for_render",
+      "image": "images/shot_32.png",
+      "reference_manifest": "references/shot_32.json",
+      "motion": "fixed",
+      "speech_start_s": 290.6987916666666,
+      "speech_end_s": 293.3232284999999,
+      "actual_start_s": 290.4,
+      "actual_end_s": 301.52,
+      "visible_start_s": 289.91999999999996,
+      "visible_end_s": 301.52,
+      "visible_duration_s": 11.6
+    }
+  ],
+  "shot_count": 33,
+  "source_script": "02_100集剧本/用户长稿v5/结构化JSON/ep059.json",
+  "timing_basis": "actual_audio",
+  "within_shot_motion": "none",
+  "cover_independent": true,
+  "total_duration_s": 301.52,
+  "actual_audio_measured": true,
+  "max_visible_duration_s": 14.52
+}
