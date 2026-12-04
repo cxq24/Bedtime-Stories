@@ -1,0 +1,5676 @@
+{
+  "episode": "ep058",
+  "title": "叶子印的小卡片",
+  "version": "v001",
+  "script_version": "v5",
+  "cover_title": "皮皮印枫叶卡",
+  "cover_title_lines": [
+    "皮皮印",
+    "枫叶卡"
+  ],
+  "fps": 25,
+  "transition_s": 0.96,
+  "status": "technical_passed_images_reviewed",
+  "shots": [
+    {
+      "id": 0,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p000",
+      "source_ranges": [
+        {
+          "unit_id": "p000_u01",
+          "paragraph_id": "p000",
+          "start_char": 0,
+          "end_char": 14,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 14,
+          "text": "小朋友们，准备好听故事了吗？"
+        }
+      ],
+      "text": "小朋友们，准备好听故事了吗？",
+      "title": "小朋友们，准备好听故事了吗？",
+      "scene_id": "opening",
+      "location": "卧室书桌的独立片头构图",
+      "time_of_day": "傍晚",
+      "story_layer": "standalone_opening",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01"
+      ],
+      "visual_direction": "独立开场。皮皮坐在小书桌旁看着一张空白卡纸，抬眼朝观众露出温和邀请的微笑。桌上没有制作结果。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": null,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_00.png",
+      "speech_start_s": 1.0,
+      "speech_end_s": 4.6634364999999995,
+      "actual_start_s": 0.0,
+      "actual_end_s": 5.12,
+      "visible_start_s": 0.0,
+      "visible_end_s": 5.6,
+      "visible_duration_s": 5.6,
+      "state_before": {
+        "location": "独立片头",
+        "visible_characters": [],
+        "assets": {
+          "CARD_IVORY_01": "按本镜首个明确出现的剧本状态进入画面",
+          "MAPLE_LEAF_01": "按本镜首个明确出现的剧本状态进入画面"
+        }
+      },
+      "state_after": {
+        "location": "卧室书桌的独立片头构图",
+        "time_of_day": "傍晚",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "卧室书桌的独立片头构图"
+        },
+        "action_result": "独立开场。皮皮坐在小书桌旁看着一张空白卡纸，抬眼朝观众露出温和邀请的微笑。桌上没有制作结果。",
+        "assets": {
+          "CARD_IVORY_01": "尚未绘制的厚米色卡纸在书桌右侧工作区",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_00.json",
+      "image": "images/shot_00.png",
+      "image_source": "shot_00.source.json",
+      "prop_state": "唯一一张干净的暖米色竖版卡纸仍完全空白，不可出现叶印、房子、字或多余卡片。"
+    },
+    {
+      "id": 1,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p000",
+      "source_ranges": [
+        {
+          "unit_id": "p000_u02",
+          "paragraph_id": "p000",
+          "start_char": 0,
+          "end_char": 16,
+          "paragraph_start_char": 14,
+          "paragraph_end_char": 30,
+          "text": "今天的故事叫《叶子印的小卡片》。"
+        }
+      ],
+      "text": "今天的故事叫《叶子印的小卡片》。",
+      "title": "今天的故事叫《叶子印的小卡片》。",
+      "scene_id": "opening",
+      "location": "卧室书桌的独立片头构图",
+      "time_of_day": "傍晚",
+      "story_layer": "standalone_opening",
+      "characters": [],
+      "wardrobe_ids": {},
+      "character_references": [],
+      "continuity_refs": [
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01"
+      ],
+      "visual_direction": "独立标题静物：空白米色卡纸与一片天然红橙三角枫叶并排放在桌上，周围留白，不出现最终成品。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 0,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_01.png",
+      "speech_start_s": 5.565125,
+      "speech_end_s": 9.591145833333332,
+      "actual_start_s": 5.12,
+      "actual_end_s": 10.04,
+      "visible_start_s": 4.640000000000001,
+      "visible_end_s": 10.52,
+      "visible_duration_s": 5.88,
+      "state_before": {
+        "location": "卧室书桌的独立片头构图",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "CARD_IVORY_01": "尚未绘制的厚米色卡纸在书桌右侧工作区",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印"
+        }
+      },
+      "state_after": {
+        "location": "卧室书桌的独立片头构图",
+        "time_of_day": "傍晚",
+        "visible_characters": [],
+        "character_locations": {},
+        "action_result": "独立标题静物：空白米色卡纸与一片天然红橙三角枫叶并排放在桌上，周围留白，不出现最终成品。",
+        "assets": {
+          "CARD_IVORY_01": "尚未绘制的厚米色卡纸在书桌右侧工作区",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_01.json",
+      "image": "images/shot_01.png",
+      "image_source": "shot_01.source.json",
+      "prop_state": "唯一一张干净的暖米色竖版卡纸仍完全空白，不可出现叶印、房子、字或多余卡片。"
+    },
+    {
+      "id": 2,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p000",
+      "source_ranges": [
+        {
+          "unit_id": "p000_u03",
+          "paragraph_id": "p000",
+          "start_char": 0,
+          "end_char": 23,
+          "paragraph_start_char": 30,
+          "paragraph_end_char": 53,
+          "text": "一张叶子印的小卡片，怎样表达祝福才恰到好处呢？"
+        }
+      ],
+      "text": "一张叶子印的小卡片，怎样表达祝福才恰到好处呢？",
+      "title": "一张叶子印的小卡片，怎样表达祝福",
+      "scene_id": "opening",
+      "location": "卧室书桌的独立片头构图",
+      "time_of_day": "傍晚",
+      "story_layer": "standalone_opening",
+      "characters": [],
+      "wardrobe_ids": {},
+      "character_references": [],
+      "continuity_refs": [
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01"
+      ],
+      "visual_direction": "独立问题静物近景：空白卡纸左下边放一片天然红橙三角枫叶，整张卡纸仍空白，画面安静好奇。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 1,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_02.png",
+      "speech_start_s": 10.463354166666667,
+      "speech_end_s": 17.40837366666667,
+      "actual_start_s": 10.04,
+      "actual_end_s": 17.96,
+      "visible_start_s": 9.559999999999999,
+      "visible_end_s": 18.44,
+      "visible_duration_s": 8.88,
+      "state_before": {
+        "location": "卧室书桌的独立片头构图",
+        "visible_characters": [],
+        "assets": {
+          "CARD_IVORY_01": "尚未绘制的厚米色卡纸在书桌右侧工作区",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印"
+        }
+      },
+      "state_after": {
+        "location": "卧室书桌的独立片头构图",
+        "time_of_day": "傍晚",
+        "visible_characters": [],
+        "character_locations": {},
+        "action_result": "独立问题静物近景：空白卡纸左下边放一片天然红橙三角枫叶，整张卡纸仍空白，画面安静好奇。",
+        "assets": {
+          "CARD_IVORY_01": "尚未绘制的厚米色卡纸在书桌右侧工作区",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_02.json",
+      "image": "images/shot_02.png",
+      "image_source": "shot_02.source.json",
+      "prop_state": "唯一一张干净的暖米色竖版卡纸仍完全空白，不可出现叶印、房子、字或多余卡片。"
+    },
+    {
+      "id": 3,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u04",
+          "paragraph_id": "p001",
+          "start_char": 0,
+          "end_char": 16,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 16,
+          "text": "明天是森林学堂里山羊老师的生日，"
+        }
+      ],
+      "text": "明天是森林学堂里山羊老师的生日，",
+      "title": "明天是森林学堂里山羊老师的生日，",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01"
+      ],
+      "visual_direction": "书桌边的皮皮听说山羊老师明天生日，神情想到要准备礼物，桌上只有空白卡纸与文具。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 2,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_03.png",
+      "speech_start_s": 18.525916666666667,
+      "speech_end_s": 23.2366455,
+      "actual_start_s": 17.96,
+      "actual_end_s": 23.44,
+      "visible_start_s": 17.48,
+      "visible_end_s": 23.92,
+      "visible_duration_s": 6.44,
+      "state_before": {
+        "location": "卧室书桌的独立片头构图",
+        "visible_characters": [],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "按本镜首个明确出现的剧本状态进入画面",
+          "CARD_IVORY_01": "尚未绘制的厚米色卡纸在书桌右侧工作区"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "书桌边的皮皮听说山羊老师明天生日，神情想到要准备礼物，桌上只有空白卡纸与文具。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "尚未绘制的厚米色卡纸在书桌右侧工作区"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_03.json",
+      "image": "images/shot_03.png",
+      "image_source": "shot_03.source.json",
+      "prop_state": "唯一一张干净的暖米色竖版卡纸仍完全空白，不可出现叶印、房子、字或多余卡片。"
+    },
+    {
+      "id": 4,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u04",
+          "paragraph_id": "p001",
+          "start_char": 16,
+          "end_char": 45,
+          "paragraph_start_char": 16,
+          "paragraph_end_char": 45,
+          "text": "小朋友们商量好，每个人亲手做一张独一无二的小贺卡送给老师。"
+        }
+      ],
+      "text": "小朋友们商量好，每个人亲手做一张独一无二的小贺卡送给老师。",
+      "title": "小朋友们商量好，每个人亲手做一张",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01"
+      ],
+      "visual_direction": "皮皮把一张空白卡纸轻轻摆在书桌中央，认真准备亲手做礼物，尚未开始作画。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 3,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_04.png",
+      "speech_start_s": 23.6789375,
+      "speech_end_s": 32.0520615,
+      "actual_start_s": 23.44,
+      "actual_end_s": 32.48,
+      "visible_start_s": 22.96,
+      "visible_end_s": 32.959999999999994,
+      "visible_duration_s": 10.0,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "尚未绘制的厚米色卡纸在书桌右侧工作区"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "皮皮把一张空白卡纸轻轻摆在书桌中央，认真准备亲手做礼物，尚未开始作画。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "尚未绘制的厚米色卡纸在书桌右侧工作区"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_04.json",
+      "image": "images/shot_04.png",
+      "image_source": "shot_04.source.json",
+      "prop_state": "唯一一张干净的暖米色竖版卡纸仍完全空白，不可出现叶印、房子、字或多余卡片。"
+    },
+    {
+      "id": 5,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u05",
+          "paragraph_id": "p001",
+          "start_char": 0,
+          "end_char": 22,
+          "paragraph_start_char": 46,
+          "paragraph_end_char": 68,
+          "text": "今天傍晚放学回家后，皮皮坐在卧室的小书桌前，"
+        }
+      ],
+      "text": "今天傍晚放学回家后，皮皮坐在卧室的小书桌前，",
+      "title": "今天傍晚放学回家后，皮皮坐在卧室",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01"
+      ],
+      "visual_direction": "傍晚的卧室书桌全景，皮皮刚坐到椅子上，面前是空卡纸、空调色盘和天然枫叶。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 4,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_05.png",
+      "speech_start_s": 32.94466666666667,
+      "speech_end_s": 39.60104066666667,
+      "actual_start_s": 32.48,
+      "actual_end_s": 39.76,
+      "visible_start_s": 31.999999999999996,
+      "visible_end_s": 40.239999999999995,
+      "visible_duration_s": 8.24,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "尚未绘制的厚米色卡纸在书桌右侧工作区"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "傍晚的卧室书桌全景，皮皮刚坐到椅子上，面前是空卡纸、空调色盘和天然枫叶。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "尚未绘制的厚米色卡纸在书桌右侧工作区"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_05.json",
+      "image": "images/shot_05.png",
+      "image_source": "shot_05.source.json",
+      "prop_state": "唯一一张干净的暖米色竖版卡纸仍完全空白，不可出现叶印、房子、字或多余卡片。"
+    },
+    {
+      "id": 6,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u05",
+          "paragraph_id": "p001",
+          "start_char": 22,
+          "end_char": 33,
+          "paragraph_start_char": 68,
+          "paragraph_end_char": 79,
+          "text": "准备制作他的生日卡片。"
+        }
+      ],
+      "text": "准备制作他的生日卡片。",
+      "title": "准备制作他的生日卡片。",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01"
+      ],
+      "visual_direction": "皮皮坐定后望向桌上的卡纸，准备开始制作；卡纸完全空白。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 5,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_06.png",
+      "speech_start_s": 39.92795766666667,
+      "speech_end_s": 42.85104166666667,
+      "actual_start_s": 39.76,
+      "actual_end_s": 43.4,
+      "visible_start_s": 39.28,
+      "visible_end_s": 43.879999999999995,
+      "visible_duration_s": 4.6,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "尚未绘制的厚米色卡纸在书桌右侧工作区"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "皮皮坐定后望向桌上的卡纸，准备开始制作；卡纸完全空白。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "尚未绘制的厚米色卡纸在书桌右侧工作区"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_06.json",
+      "image": "images/shot_06.png",
+      "image_source": "shot_06.source.json",
+      "prop_state": "唯一一张干净的暖米色竖版卡纸仍完全空白，不可出现叶印、房子、字或多余卡片。"
+    },
+    {
+      "id": 7,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u06",
+          "paragraph_id": "p002",
+          "start_char": 0,
+          "end_char": 23,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 23,
+          "text": "皮皮从院子里捡来了一片形状特别漂亮的三角枫叶，"
+        }
+      ],
+      "text": "皮皮从院子里捡来了一片形状特别漂亮的三角枫叶，",
+      "title": "皮皮从院子里捡来了一片形状特别漂",
+      "scene_id": "courtyard",
+      "location": "皮皮家有矮木围栏、石径和圆形陶花盆的小院",
+      "time_of_day": "傍晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_HOME_COURTYARD_01",
+        "MAPLE_LEAF_01"
+      ],
+      "visual_direction": "皮皮在小院石径边弯腰捡起一片红橙三角枫叶，神情好奇，花盆在旁。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 6,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_07.png",
+      "speech_start_s": 43.975500000000004,
+      "speech_end_s": 50.657582000000005,
+      "actual_start_s": 43.4,
+      "actual_end_s": 50.92,
+      "visible_start_s": 42.92,
+      "visible_end_s": 51.4,
+      "visible_duration_s": 8.48,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_HOME_COURTYARD_01": "按本镜首个明确出现的剧本状态进入画面",
+          "MAPLE_LEAF_01": "按本镜首个明确出现的剧本状态进入画面"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家有矮木围栏、石径和圆形陶花盆的小院",
+        "time_of_day": "傍晚",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮家有矮木围栏、石径和圆形陶花盆的小院"
+        },
+        "action_result": "皮皮在小院石径边弯腰捡起一片红橙三角枫叶，神情好奇，花盆在旁。",
+        "assets": {
+          "LOC_HOME_COURTYARD_01": "皮皮家有矮木围栏、石径和圆形陶花盆的小院",
+          "MAPLE_LEAF_01": "院中地上的一片红橙三角枫叶"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_07.json",
+      "prop_state": "唯一一张干净的暖米色竖版卡纸仍完全空白，不可出现叶印、房子、字或多余卡片。",
+      "image": "images/shot_07.png",
+      "image_source": "shot_07.source.json"
+    },
+    {
+      "id": 8,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u06",
+          "paragraph_id": "p002",
+          "start_char": 23,
+          "end_char": 37,
+          "paragraph_start_char": 23,
+          "paragraph_end_char": 37,
+          "text": "叶背上的叶脉凸起得清清楚楚。"
+        }
+      ],
+      "text": "叶背上的叶脉凸起得清清楚楚。",
+      "title": "叶背上的叶脉凸起得清清楚楚。",
+      "scene_id": "courtyard",
+      "location": "皮皮家有矮木围栏、石径和圆形陶花盆的小院",
+      "time_of_day": "傍晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_HOME_COURTYARD_01",
+        "MAPLE_LEAF_01"
+      ],
+      "visual_direction": "手与叶子的近景，皮皮仔细观察被托起的枫叶背面，清晰凸起的叶脉可见。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 7,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_08.png",
+      "speech_start_s": 51.176833,
+      "speech_end_s": 55.253750000000004,
+      "actual_start_s": 50.92,
+      "actual_end_s": 55.68,
+      "visible_start_s": 50.440000000000005,
+      "visible_end_s": 56.16,
+      "visible_duration_s": 5.72,
+      "state_before": {
+        "location": "皮皮家有矮木围栏、石径和圆形陶花盆的小院",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_HOME_COURTYARD_01": "皮皮家有矮木围栏、石径和圆形陶花盆的小院",
+          "MAPLE_LEAF_01": "院中地上的一片红橙三角枫叶"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家有矮木围栏、石径和圆形陶花盆的小院",
+        "time_of_day": "傍晚",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮家有矮木围栏、石径和圆形陶花盆的小院"
+        },
+        "action_result": "手与叶子的近景，皮皮仔细观察被托起的枫叶背面，清晰凸起的叶脉可见。",
+        "assets": {
+          "LOC_HOME_COURTYARD_01": "皮皮家有矮木围栏、石径和圆形陶花盆的小院",
+          "MAPLE_LEAF_01": "院中地上的一片红橙三角枫叶"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_08.json",
+      "prop_state": "唯一一张干净的暖米色竖版卡纸仍完全空白，不可出现叶印、房子、字或多余卡片。",
+      "image": "images/shot_08.png",
+      "image_source": "shot_08.source.json"
+    },
+    {
+      "id": 9,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u07",
+          "paragraph_id": "p002",
+          "start_char": 0,
+          "end_char": 21,
+          "paragraph_start_char": 37,
+          "paragraph_end_char": 58,
+          "text": "他在调色盘里挤了一点温和的草绿色水彩颜料，"
+        }
+      ],
+      "text": "他在调色盘里挤了一点温和的草绿色水彩颜料，",
+      "title": "他在调色盘里挤了一点温和的草绿色",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01"
+      ],
+      "visual_direction": "皮皮在白色调色盘里挤入一点柔和草绿色水彩，旁边空卡纸仍未使用。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 8,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_09.png",
+      "speech_start_s": 56.11779166666667,
+      "speech_end_s": 62.298749666666666,
+      "actual_start_s": 55.68,
+      "actual_end_s": 62.56,
+      "visible_start_s": 55.2,
+      "visible_end_s": 63.04,
+      "visible_duration_s": 7.84,
+      "state_before": {
+        "location": "皮皮家有矮木围栏、石径和圆形陶花盆的小院",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "按本镜首个明确出现的剧本状态进入画面",
+          "CARD_IVORY_01": "按本镜首个明确出现的剧本状态进入画面",
+          "MAPLE_LEAF_01": "院中地上的一片红橙三角枫叶",
+          "BRUSH_GREEN_01": "按本镜首个明确出现的剧本状态进入画面",
+          "PALETTE_GRASS_GREEN_01": "按本镜首个明确出现的剧本状态进入画面"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "皮皮在白色调色盘里挤入一点柔和草绿色水彩，旁边空卡纸仍未使用。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_09.json",
+      "prop_state": "唯一一张干净的暖米色竖版卡纸仍完全空白，不可出现叶印、房子、字或多余卡片。",
+      "image": "images/shot_09.png",
+      "image_source": "shot_09.source.json"
+    },
+    {
+      "id": 10,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u07",
+          "paragraph_id": "p002",
+          "start_char": 21,
+          "end_char": 41,
+          "paragraph_start_char": 58,
+          "paragraph_end_char": 78,
+          "text": "用小刷子蘸上一点水，轻轻涂在枫叶的背面。"
+        }
+      ],
+      "text": "用小刷子蘸上一点水，轻轻涂在枫叶的背面。",
+      "title": "用小刷子蘸上一点水，轻轻涂在枫叶",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01"
+      ],
+      "visual_direction": "皮皮用小号圆头画笔蘸少许清水和草绿颜料，轻涂在枫叶背面；卡纸仍空白。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 9,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_10.png",
+      "speech_start_s": 62.798749666666666,
+      "speech_end_s": 68.84491666666666,
+      "actual_start_s": 62.56,
+      "actual_end_s": 69.28,
+      "visible_start_s": 62.080000000000005,
+      "visible_end_s": 69.76,
+      "visible_duration_s": 7.68,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "皮皮用小号圆头画笔蘸少许清水和草绿颜料，轻涂在枫叶背面；卡纸仍空白。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_10.json",
+      "prop_state": "唯一一张干净的暖米色竖版卡纸仍完全空白，不可出现叶印、房子、字或多余卡片。",
+      "image": "images/shot_10.png",
+      "image_source": "shot_10.source.json"
+    },
+    {
+      "id": 11,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u08",
+          "paragraph_id": "p002",
+          "start_char": 0,
+          "end_char": 17,
+          "paragraph_start_char": 79,
+          "paragraph_end_char": 96,
+          "text": "接着，皮皮把涂好颜色的叶子翻过来，"
+        }
+      ],
+      "text": "接着，皮皮把涂好颜色的叶子翻过来，",
+      "title": "接着，皮皮把涂好颜色的叶子翻过来",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01"
+      ],
+      "visual_direction": "皮皮把已经薄涂草绿色的枫叶翻面，准备拓印，动作轻柔。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 10,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_11.png",
+      "speech_start_s": 69.724625,
+      "speech_end_s": 74.53916566666668,
+      "actual_start_s": 69.28,
+      "actual_end_s": 74.8,
+      "visible_start_s": 68.8,
+      "visible_end_s": 75.28,
+      "visible_duration_s": 6.48,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "皮皮把已经薄涂草绿色的枫叶翻面，准备拓印，动作轻柔。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_11.json",
+      "prop_state": "唯一一张干净的暖米色竖版卡纸仍完全空白，不可出现叶印、房子、字或多余卡片。",
+      "image": "images/shot_11.png",
+      "image_source": "shot_11.source.json"
+    },
+    {
+      "id": 12,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u08",
+          "paragraph_id": "p002",
+          "start_char": 17,
+          "end_char": 35,
+          "paragraph_start_char": 96,
+          "paragraph_end_char": 114,
+          "text": "平平地按在一张厚实的米色卡纸左下方，"
+        }
+      ],
+      "text": "平平地按在一张厚实的米色卡纸左下方，",
+      "title": "平平地按在一张厚实的米色卡纸左下",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01"
+      ],
+      "visual_direction": "皮皮把涂色枫叶平放在空卡纸左下角，卡纸其他部分留白。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 11,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_12.png",
+      "speech_start_s": 75.05837466666667,
+      "speech_end_s": 80.21224966666666,
+      "actual_start_s": 74.8,
+      "actual_end_s": 80.4,
+      "visible_start_s": 74.32,
+      "visible_end_s": 80.88000000000001,
+      "visible_duration_s": 6.56,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "皮皮把涂色枫叶平放在空卡纸左下角，卡纸其他部分留白。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_12.json",
+      "prop_state": "唯一一张干净的暖米色竖版卡纸仍完全空白，不可出现叶印、房子、字或多余卡片。",
+      "image": "images/shot_12.png",
+      "image_source": "shot_12.source.json"
+    },
+    {
+      "id": 13,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u08",
+          "paragraph_id": "p002",
+          "start_char": 35,
+          "end_char": 53,
+          "paragraph_start_char": 114,
+          "paragraph_end_char": 132,
+          "text": "用小爪子轻轻压了压，再小心地揭起来。"
+        }
+      ],
+      "text": "用小爪子轻轻压了压，再小心地揭起来。",
+      "title": "用小爪子轻轻压了压，再小心地揭起",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01"
+      ],
+      "visual_direction": "皮皮用小爪子轻轻按住枫叶，再小心揭起，卡纸只出现刚形成的一枚浅绿叶印。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 12,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_13.png",
+      "speech_start_s": 80.58529166666668,
+      "speech_end_s": 85.56604166666668,
+      "actual_start_s": 80.4,
+      "actual_end_s": 86.12,
+      "visible_start_s": 79.92,
+      "visible_end_s": 86.60000000000001,
+      "visible_duration_s": 6.68,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "皮皮用小爪子轻轻按住枫叶，再小心揭起，卡纸只出现刚形成的一枚浅绿叶印。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_13.json",
+      "prop_state": "唯一一张干净的暖米色竖版卡纸仍完全空白，不可出现叶印、房子、字或多余卡片。",
+      "image": "images/shot_13.png",
+      "image_source": "shot_13.source.json"
+    },
+    {
+      "id": 14,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u09",
+          "paragraph_id": "p003",
+          "start_char": 0,
+          "end_char": 18,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 18,
+          "text": "第一道绿色的叶脉印子出现在了卡纸上，"
+        }
+      ],
+      "text": "第一道绿色的叶脉印子出现在了卡纸上，",
+      "title": "第一道绿色的叶脉印子出现在了卡纸",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01"
+      ],
+      "visual_direction": "卡纸左下显出第一枚浅浅的草绿色叶脉印，皮皮俯身观察。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 13,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_14.png",
+      "speech_start_s": 86.68770833333333,
+      "speech_end_s": 91.81608333333334,
+      "actual_start_s": 86.12,
+      "actual_end_s": 92.04,
+      "visible_start_s": 85.64,
+      "visible_end_s": 92.52000000000001,
+      "visible_duration_s": 6.88,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "卡纸左下显出第一枚浅浅的草绿色叶脉印，皮皮俯身观察。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_14.json",
+      "prop_state": "卡纸左下仅有一枚很浅的草绿色三角枫叶印，其他位置保持干净米白。",
+      "image": "images/shot_14.png",
+      "image_source": "shot_14.source.json"
+    },
+    {
+      "id": 15,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u09",
+          "paragraph_id": "p003",
+          "start_char": 18,
+          "end_char": 45,
+          "paragraph_start_char": 18,
+          "paragraph_end_char": 45,
+          "text": "因为颜料蘸得少，印子有一点点浅，像笼罩在晨雾里的小树。"
+        }
+      ],
+      "text": "因为颜料蘸得少，印子有一点点浅，像笼罩在晨雾里的小树。",
+      "title": "因为颜料蘸得少，印子有一点点浅，",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01"
+      ],
+      "visual_direction": "近景强调左下只有一枚朦胧浅绿三角枫叶印，像晨雾中的小树，其他纸面空白。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 14,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_15.png",
+      "speech_start_s": 92.25837433333334,
+      "speech_end_s": 100.15070733333333,
+      "actual_start_s": 92.04,
+      "actual_end_s": 100.6,
+      "visible_start_s": 91.56,
+      "visible_end_s": 101.08,
+      "visible_duration_s": 9.52,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "近景强调左下只有一枚朦胧浅绿三角枫叶印，像晨雾中的小树，其他纸面空白。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_15.json",
+      "prop_state": "卡纸左下仅有一枚很浅的草绿色三角枫叶印，其他位置保持干净米白。",
+      "image": "images/shot_15.png",
+      "image_source": "shot_15.source.json"
+    },
+    {
+      "id": 16,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u10",
+          "paragraph_id": "p003",
+          "start_char": 0,
+          "end_char": 25,
+          "paragraph_start_char": 46,
+          "paragraph_end_char": 71,
+          "text": "皮皮没有觉得画坏了，他在叶子上稍微添了一点点颜料，"
+        }
+      ],
+      "text": "皮皮没有觉得画坏了，他在叶子上稍微添了一点点颜料，",
+      "title": "皮皮没有觉得画坏了，他在叶子上稍",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01"
+      ],
+      "visual_direction": "皮皮没有失望，微笑着给叶背再添一点点草绿颜料；卡纸仍只有一枚浅印。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 15,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_16.png",
+      "speech_start_s": 101.0530625,
+      "speech_end_s": 108.31766566666666,
+      "actual_start_s": 100.6,
+      "actual_end_s": 108.52,
+      "visible_start_s": 100.11999999999999,
+      "visible_end_s": 109.0,
+      "visible_duration_s": 8.88,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "皮皮没有失望，微笑着给叶背再添一点点草绿颜料；卡纸仍只有一枚浅印。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_16.json",
+      "prop_state": "卡纸左下仅有一枚很浅的草绿色三角枫叶印，其他位置保持干净米白。",
+      "image": "images/shot_16.png",
+      "image_source": "shot_16.source.json"
+    },
+    {
+      "id": 17,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u10",
+          "paragraph_id": "p003",
+          "start_char": 25,
+          "end_char": 42,
+          "paragraph_start_char": 71,
+          "paragraph_end_char": 88,
+          "text": "在第一道浅印子旁边又轻轻印了一次。"
+        }
+      ],
+      "text": "在第一道浅印子旁边又轻轻印了一次。",
+      "title": "在第一道浅印子旁边又轻轻印了一次",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01"
+      ],
+      "visual_direction": "皮皮把补过颜料的枫叶按在第一枚浅印旁边，专注拓印第二次。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 16,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_17.png",
+      "speech_start_s": 108.69074966666666,
+      "speech_end_s": 113.22920766666667,
+      "actual_start_s": 108.52,
+      "actual_end_s": 113.68,
+      "visible_start_s": 108.03999999999999,
+      "visible_end_s": 114.16000000000001,
+      "visible_duration_s": 6.12,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "皮皮把补过颜料的枫叶按在第一枚浅印旁边，专注拓印第二次。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_17.json",
+      "prop_state": "卡纸左下仅有一枚很浅的草绿色三角枫叶印，其他位置保持干净米白。",
+      "image": "images/shot_17.png",
+      "image_source": "shot_17.source.json"
+    },
+    {
+      "id": 18,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u11",
+          "paragraph_id": "p003",
+          "start_char": 0,
+          "end_char": 18,
+          "paragraph_start_char": 88,
+          "paragraph_end_char": 106,
+          "text": "这回，一深一浅两片绿色叶影挨在一起，"
+        }
+      ],
+      "text": "这回，一深一浅两片绿色叶影挨在一起，",
+      "title": "这回，一深一浅两片绿色叶影挨在一",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01"
+      ],
+      "visual_direction": "卡纸左下出现两枚相邻草绿叶印：一浅一深，皮皮欣喜观察；不出现房子。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 17,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_18.png",
+      "speech_start_s": 114.14508333333333,
+      "speech_end_s": 119.84295766666666,
+      "actual_start_s": 113.68,
+      "actual_end_s": 120.08,
+      "visible_start_s": 113.2,
+      "visible_end_s": 120.56,
+      "visible_duration_s": 7.36,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "卡纸左下出现两枚相邻草绿叶印：一浅一深，皮皮欣喜观察；不出现房子。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_18.json",
+      "prop_state": "唯一卡纸左下有两枚相邻草绿色三角枫叶印，左边较浅、右边较深；右上方大面积留白，不能多印。",
+      "image": "images/shot_18.png",
+      "image_source": "shot_18.source.json"
+    },
+    {
+      "id": 19,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u11",
+          "paragraph_id": "p003",
+          "start_char": 18,
+          "end_char": 31,
+          "paragraph_start_char": 106,
+          "paragraph_end_char": 119,
+          "text": "一下子就有了立体的层次感！"
+        }
+      ],
+      "text": "一下子就有了立体的层次感！",
+      "title": "一下子就有了立体的层次感！",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01"
+      ],
+      "visual_direction": "两枚相邻叶印的深浅层次清楚，空白纸面宽敞，皮皮露出惊喜赞赏的神情。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 18,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_19.png",
+      "speech_start_s": 120.30454166666667,
+      "speech_end_s": 123.32374866666666,
+      "actual_start_s": 120.08,
+      "actual_end_s": 123.88,
+      "visible_start_s": 119.6,
+      "visible_end_s": 124.36,
+      "visible_duration_s": 4.76,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "两枚相邻叶印的深浅层次清楚，空白纸面宽敞，皮皮露出惊喜赞赏的神情。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_19.json",
+      "prop_state": "唯一卡纸左下有两枚相邻草绿色三角枫叶印，左边较浅、右边较深；右上方大面积留白，不能多印。",
+      "image": "images/shot_19.png",
+      "image_source": "shot_19.source.json"
+    },
+    {
+      "id": 20,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u12",
+          "paragraph_id": "p004",
+          "start_char": 0,
+          "end_char": 20,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 20,
+          "text": "看着这么漂亮的叶子印，皮皮兴致高涨起来。"
+        }
+      ],
+      "text": "看着这么漂亮的叶子印，皮皮兴致高涨起来。",
+      "title": "看着这么漂亮的叶子印，皮皮兴致高",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01"
+      ],
+      "visual_direction": "皮皮欣赏两枚漂亮的叶印，神情兴奋，卡纸右上保持大片干净空白。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 19,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_20.png",
+      "speech_start_s": 124.41425,
+      "speech_end_s": 129.65924933333332,
+      "actual_start_s": 123.88,
+      "actual_end_s": 130.12,
+      "visible_start_s": 123.39999999999999,
+      "visible_end_s": 130.6,
+      "visible_duration_s": 7.2,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "皮皮欣赏两枚漂亮的叶印，神情兴奋，卡纸右上保持大片干净空白。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_20.json",
+      "prop_state": "唯一卡纸左下有两枚相邻草绿色三角枫叶印，左边较浅、右边较深；右上方大面积留白，不能多印。",
+      "image": "images/shot_20.png",
+      "image_source": "shot_20.source.json"
+    },
+    {
+      "id": 21,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u13",
+          "paragraph_id": "p004",
+          "start_char": 0,
+          "end_char": 22,
+          "paragraph_start_char": 20,
+          "paragraph_end_char": 42,
+          "text": "他再次举起枫叶，心里想着：这张卡纸还这么大，"
+        }
+      ],
+      "text": "他再次举起枫叶，心里想着：这张卡纸还这么大，",
+      "title": "他再次举起枫叶，心里想着：这张卡",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01"
+      ],
+      "visual_direction": "皮皮再次举起天然枫叶，眼神期待，桌上卡纸左下为两片叶印。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 20,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_21.png",
+      "speech_start_s": 130.57739583333333,
+      "speech_end_s": 137.1670205,
+      "actual_start_s": 130.12,
+      "actual_end_s": 137.4,
+      "visible_start_s": 129.64000000000001,
+      "visible_end_s": 137.88,
+      "visible_duration_s": 8.24,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "皮皮再次举起天然枫叶，眼神期待，桌上卡纸左下为两片叶印。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_21.json",
+      "prop_state": "唯一卡纸左下有两枚相邻草绿色三角枫叶印，左边较浅、右边较深；右上方大面积留白，不能多印。",
+      "image": "images/shot_21.png",
+      "image_source": "shot_21.source.json"
+    },
+    {
+      "id": 22,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u13",
+          "paragraph_id": "p004",
+          "start_char": 22,
+          "end_char": 40,
+          "paragraph_start_char": 42,
+          "paragraph_end_char": 60,
+          "text": "我要不要把整张纸从上到下、从左到右，"
+        }
+      ],
+      "text": "我要不要把整张纸从上到下、从左到右，",
+      "title": "我要不要把整张纸从上到下、从左到",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01"
+      ],
+      "visual_direction": "皮皮举着叶片打量整张大卡纸，像在想要不要继续拓印，纸面仍只在左下有两片叶印。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 21,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_22.png",
+      "speech_start_s": 137.6669785,
+      "speech_end_s": 142.8593115,
+      "actual_start_s": 137.4,
+      "actual_end_s": 143.04,
+      "visible_start_s": 136.92000000000002,
+      "visible_end_s": 143.51999999999998,
+      "visible_duration_s": 6.6,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "皮皮举着叶片打量整张大卡纸，像在想要不要继续拓印，纸面仍只在左下有两片叶印。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_22.json",
+      "prop_state": "唯一卡纸左下有两枚相邻草绿色三角枫叶印，左边较浅、右边较深；右上方大面积留白，不能多印。",
+      "image": "images/shot_22.png",
+      "image_source": "shot_22.source.json"
+    },
+    {
+      "id": 23,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u13",
+          "paragraph_id": "p004",
+          "start_char": 40,
+          "end_char": 64,
+          "paragraph_start_char": 60,
+          "paragraph_end_char": 84,
+          "text": "密密麻麻全都印满绿叶子，让老师看到我有多用心呢？"
+        }
+      ],
+      "text": "密密麻麻全都印满绿叶子，让老师看到我有多用心呢？",
+      "title": "密密麻麻全都印满绿叶子，让老师看",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01"
+      ],
+      "visual_direction": "皮皮想象把纸面铺满许多绿色叶子，构图仍只呈现真实卡纸上的两枚叶印，不额外生成印迹。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 22,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_23.png",
+      "speech_start_s": 143.2516035,
+      "speech_end_s": 150.4246875,
+      "actual_start_s": 143.04,
+      "actual_end_s": 150.84,
+      "visible_start_s": 142.56,
+      "visible_end_s": 151.32,
+      "visible_duration_s": 8.76,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "皮皮想象把纸面铺满许多绿色叶子，构图仍只呈现真实卡纸上的两枚叶印，不额外生成印迹。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_23.json",
+      "prop_state": "唯一卡纸左下有两枚相邻草绿色三角枫叶印，左边较浅、右边较深；右上方大面积留白，不能多印。",
+      "image": "images/shot_23.png",
+      "image_source": "shot_23.source.json"
+    },
+    {
+      "id": 24,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u14",
+          "paragraph_id": "p004",
+          "start_char": 0,
+          "end_char": 24,
+          "paragraph_start_char": 85,
+          "paragraph_end_char": 109,
+          "text": "可是，就在他的小爪子举在半空，低头往下看的时候，"
+        }
+      ],
+      "text": "可是，就在他的小爪子举在半空，低头往下看的时候，",
+      "title": "可是，就在他的小爪子举在半空，低",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01"
+      ],
+      "visual_direction": "皮皮举叶的爪子停在半空，低头望向卡纸右上大片留白，表情开始思考。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 23,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_24.png",
+      "speech_start_s": 151.28752083333333,
+      "speech_end_s": 158.333208,
+      "actual_start_s": 150.84,
+      "actual_end_s": 158.48,
+      "visible_start_s": 150.36,
+      "visible_end_s": 158.95999999999998,
+      "visible_duration_s": 8.6,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "皮皮举叶的爪子停在半空，低头望向卡纸右上大片留白，表情开始思考。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_24.json",
+      "prop_state": "唯一卡纸左下有两枚相邻草绿色三角枫叶印，左边较浅、右边较深；右上方大面积留白，不能多印。",
+      "image": "images/shot_24.png",
+      "image_source": "shot_24.source.json"
+    },
+    {
+      "id": 25,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u14",
+          "paragraph_id": "p004",
+          "start_char": 24,
+          "end_char": 47,
+          "paragraph_start_char": 109,
+          "paragraph_end_char": 132,
+          "text": "他忽然注意到：在左下方那两片绿色叶影的右上方，"
+        }
+      ],
+      "text": "他忽然注意到：在左下方那两片绿色叶影的右上方，",
+      "title": "他忽然注意到：在左下方那两片绿色",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01"
+      ],
+      "visual_direction": "皮皮俯视左下两枚叶印和它们右上方空白的关系，神情安静专注。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 24,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_25.png",
+      "speech_start_s": 158.621666,
+      "speech_end_s": 165.187083,
+      "actual_start_s": 158.48,
+      "actual_end_s": 165.48,
+      "visible_start_s": 158.0,
+      "visible_end_s": 165.95999999999998,
+      "visible_duration_s": 7.96,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一米色卡纸平放桌面，左下浅深两片绿叶印，右上保持米白留白",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "皮皮俯视左下两枚叶印和它们右上方空白的关系，神情安静专注。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_25.json",
+      "prop_state": "唯一卡纸左下有两枚相邻草绿色三角枫叶印，左边较浅、右边较深；右上方大面积留白，不能多印。",
+      "image": "images/shot_25.png",
+      "image_source": "shot_25.source.json"
+    },
+    {
+      "id": 26,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u14",
+          "paragraph_id": "p004",
+          "start_char": 47,
+          "end_char": 66,
+          "paragraph_start_char": 132,
+          "paragraph_end_char": 151,
+          "text": "留着一大块干干净净、米白色的卡纸空白。"
+        }
+      ],
+      "text": "留着一大块干干净净、米白色的卡纸空白。",
+      "title": "留着一大块干干净净、米白色的卡纸",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01"
+      ],
+      "visual_direction": "卡纸细节：左下两枚草绿叶印，右上大片干净米白空白；皮皮的视线落在空白处。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 25,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_26.png",
+      "speech_start_s": 165.74475,
+      "speech_end_s": 171.283249,
+      "actual_start_s": 165.48,
+      "actual_end_s": 171.84,
+      "visible_start_s": 165.0,
+      "visible_end_s": 172.32,
+      "visible_duration_s": 7.32,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "卡纸细节：左下两枚草绿叶印，右上大片干净米白空白；皮皮的视线落在空白处。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_26.json",
+      "prop_state": "唯一卡纸左下有两枚相邻草绿色三角枫叶印，左边较浅、右边较深；右上方大面积留白，不能多印。",
+      "image": "images/shot_26.png",
+      "image_source": "shot_26.source.json"
+    },
+    {
+      "id": 27,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u15",
+          "paragraph_id": "p005",
+          "start_char": 0,
+          "end_char": 28,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 28,
+          "text": "在柔和的床头灯光下，那一大块空白就像一片宁静的阳光草地，"
+        }
+      ],
+      "text": "在柔和的床头灯光下，那一大块空白就像一片宁静的阳光草地，",
+      "title": "在柔和的床头灯光下，那一大块空白",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01"
+      ],
+      "visual_direction": "暖床头灯照亮卡纸留白，像安静的阳光草地；左下两枚叶印清晰，纸面不可添画。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 26,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_27.png",
+      "speech_start_s": 172.3953125,
+      "speech_end_s": 180.68426983333333,
+      "actual_start_s": 171.84,
+      "actual_end_s": 180.88,
+      "visible_start_s": 171.36,
+      "visible_end_s": 181.35999999999999,
+      "visible_duration_s": 10.0,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "暖床头灯照亮卡纸留白，像安静的阳光草地；左下两枚叶印清晰，纸面不可添画。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_27.json",
+      "prop_state": "唯一卡纸左下有两枚相邻草绿色三角枫叶印，左边较浅、右边较深；右上方大面积留白，不能多印。",
+      "image": "images/shot_27.png",
+      "image_source": "shot_27.source.json"
+    },
+    {
+      "id": 28,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u15",
+          "paragraph_id": "p005",
+          "start_char": 28,
+          "end_char": 48,
+          "paragraph_start_char": 28,
+          "paragraph_end_char": 48,
+          "text": "衬得左下角的两片绿叶格外清新、格外显眼。"
+        }
+      ],
+      "text": "衬得左下角的两片绿叶格外清新、格外显眼。",
+      "title": "衬得左下角的两片绿叶格外清新、格",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01"
+      ],
+      "visual_direction": "柔和灯光下，左下两片绿叶显得清新突出，右上米白空白宽阔。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 27,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_28.png",
+      "speech_start_s": 181.07656183333333,
+      "speech_end_s": 187.34581183333333,
+      "actual_start_s": 180.88,
+      "actual_end_s": 187.76,
+      "visible_start_s": 180.4,
+      "visible_end_s": 188.23999999999998,
+      "visible_duration_s": 7.84,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "柔和灯光下，左下两片绿叶显得清新突出，右上米白空白宽阔。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_28.json",
+      "prop_state": "唯一卡纸左下有两枚相邻草绿色三角枫叶印，左边较浅、右边较深；右上方大面积留白，不能多印。",
+      "image": "images/shot_28.png",
+      "image_source": "shot_28.source.json"
+    },
+    {
+      "id": 29,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u16",
+          "paragraph_id": "p005",
+          "start_char": 0,
+          "end_char": 24,
+          "paragraph_start_char": 48,
+          "paragraph_end_char": 72,
+          "text": "如果把空白全都印满，这两片好不容易印出来的叶子，"
+        }
+      ],
+      "text": "如果把空白全都印满，这两片好不容易印出来的叶子，",
+      "title": "如果把空白全都印满，这两片好不容",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01"
+      ],
+      "visual_direction": "皮皮望着两枚叶印与大片空白，克制地没有继续盖印；桌面整洁。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 28,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_29.png",
+      "speech_start_s": 188.20983333333334,
+      "speech_end_s": 194.99897916666666,
+      "actual_start_s": 187.76,
+      "actual_end_s": 195.2,
+      "visible_start_s": 187.28,
+      "visible_end_s": 195.67999999999998,
+      "visible_duration_s": 8.4,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "皮皮望着两枚叶印与大片空白，克制地没有继续盖印；桌面整洁。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_29.json",
+      "prop_state": "唯一卡纸左下有两枚相邻草绿色三角枫叶印，左边较浅、右边较深；右上方大面积留白，不能多印。",
+      "image": "images/shot_29.png",
+      "image_source": "shot_29.source.json"
+    },
+    {
+      "id": 30,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u16",
+          "paragraph_id": "p005",
+          "start_char": 24,
+          "end_char": 40,
+          "paragraph_start_char": 72,
+          "paragraph_end_char": 88,
+          "text": "反而要被淹没在乱糟糟的颜色里了。"
+        }
+      ],
+      "text": "反而要被淹没在乱糟糟的颜色里了。",
+      "title": "反而要被淹没在乱糟糟的颜色里了。",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01"
+      ],
+      "visual_direction": "卡纸留白仍完整，两枚叶印清晰；画面用少量虚化的杂乱色彩作远处想象，不得覆盖卡纸。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 29,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_30.png",
+      "speech_start_s": 195.39127016666666,
+      "speech_end_s": 199.52589516666666,
+      "actual_start_s": 195.2,
+      "actual_end_s": 199.96,
+      "visible_start_s": 194.72,
+      "visible_end_s": 200.44,
+      "visible_duration_s": 5.72,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "MAPLE_LEAF_01": "皮皮手中或桌上的同一片三角枫叶，叶脉面用于涂色拓印",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "卡纸留白仍完整，两枚叶印清晰；画面用少量虚化的杂乱色彩作远处想象，不得覆盖卡纸。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "MAPLE_LEAF_01": "擦干后放在院落花盆旁",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_30.json",
+      "prop_state": "唯一卡纸左下有两枚相邻草绿色三角枫叶印，左边较浅、右边较深；右上方大面积留白，不能多印。",
+      "image": "images/shot_30.png",
+      "image_source": "shot_30.source.json"
+    },
+    {
+      "id": 31,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u17",
+          "paragraph_id": "p005",
+          "start_char": 0,
+          "end_char": 16,
+          "paragraph_start_char": 89,
+          "paragraph_end_char": 105,
+          "text": "皮皮立刻停下了举着叶子的小爪子。"
+        }
+      ],
+      "text": "皮皮立刻停下了举着叶子的小爪子。",
+      "title": "皮皮立刻停下了举着叶子的小爪子。",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01"
+      ],
+      "visual_direction": "皮皮立刻停下举叶的小爪子，表情从兴奋转为领悟，卡纸保持两片叶印与大片空白。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 30,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_31.png",
+      "speech_start_s": 200.38197916666667,
+      "speech_end_s": 205.06885283333332,
+      "actual_start_s": 199.96,
+      "actual_end_s": 205.52,
+      "visible_start_s": 199.48000000000002,
+      "visible_end_s": 206.0,
+      "visible_duration_s": 6.52,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "MAPLE_LEAF_01": "擦干后放在院落花盆旁",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "皮皮立刻停下举叶的小爪子，表情从兴奋转为领悟，卡纸保持两片叶印与大片空白。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "MAPLE_LEAF_01": "擦干后放在院落花盆旁",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_31.json",
+      "prop_state": "唯一卡纸左下有两枚相邻草绿色三角枫叶印，左边较浅、右边较深；右上方大面积留白，不能多印。",
+      "image": "images/shot_31.png",
+      "image_source": "shot_31.source.json"
+    },
+    {
+      "id": 32,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u18",
+          "paragraph_id": "p005",
+          "start_char": 0,
+          "end_char": 19,
+          "paragraph_start_char": 105,
+          "paragraph_end_char": 124,
+          "text": "他放下枫叶，只拿起一支细细的棕色画笔，"
+        }
+      ],
+      "text": "他放下枫叶，只拿起一支细细的棕色画笔，",
+      "title": "他放下枫叶，只拿起一支细细的棕色",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01",
+        "BRUSH_BROWN_01"
+      ],
+      "visual_direction": "皮皮把枫叶放回桌上，拿起另一支细棕色画笔；绿色画笔留在一旁，卡纸尚无房子。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 31,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_32.png",
+      "speech_start_s": 205.97020833333335,
+      "speech_end_s": 211.32322850000003,
+      "actual_start_s": 205.52,
+      "actual_end_s": 211.56,
+      "visible_start_s": 205.04000000000002,
+      "visible_end_s": 212.04,
+      "visible_duration_s": 7.0,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "MAPLE_LEAF_01": "擦干后放在院落花盆旁",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中",
+          "BRUSH_BROWN_01": "按本镜首个明确出现的剧本状态进入画面"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "皮皮把枫叶放回桌上，拿起另一支细棕色画笔；绿色画笔留在一旁，卡纸尚无房子。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "MAPLE_LEAF_01": "擦干后放在院落花盆旁",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中",
+          "BRUSH_BROWN_01": "独立细棕柄画笔，只用于卡纸树洞画，使用后放回桌面"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_32.json",
+      "prop_state": "唯一卡纸左下有两枚相邻草绿色三角枫叶印，左边较浅、右边较深；右上方大面积留白，不能多印。",
+      "image": "images/shot_32.png",
+      "image_source": "shot_32.source.json"
+    },
+    {
+      "id": 33,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u18",
+          "paragraph_id": "p005",
+          "start_char": 19,
+          "end_char": 48,
+          "paragraph_start_char": 124,
+          "paragraph_end_char": 153,
+          "text": "在那块好看的空白边缘，画了一座小小的、屋顶弯弯的树洞教室。"
+        }
+      ],
+      "text": "在那块好看的空白边缘，画了一座小小的、屋顶弯弯的树洞教室。",
+      "title": "在那块好看的空白边缘，画了一座小",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "MAPLE_LEAF_01",
+        "BRUSH_GREEN_01",
+        "PALETTE_GRASS_GREEN_01",
+        "BRUSH_BROWN_01"
+      ],
+      "visual_direction": "皮皮用细棕画笔在空白边缘画一座小小弯顶树洞教室，两枚叶印仍在左下。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 32,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_33.png",
+      "speech_start_s": 211.7847705,
+      "speech_end_s": 219.96552050000003,
+      "actual_start_s": 211.56,
+      "actual_end_s": 220.52,
+      "visible_start_s": 211.08,
+      "visible_end_s": 221.0,
+      "visible_duration_s": 9.92,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "MAPLE_LEAF_01": "擦干后放在院落花盆旁",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中",
+          "BRUSH_BROWN_01": "独立细棕柄画笔，只用于卡纸树洞画，使用后放回桌面"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "皮皮用细棕画笔在空白边缘画一座小小弯顶树洞教室，两枚叶印仍在左下。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "MAPLE_LEAF_01": "擦干后放在院落花盆旁",
+          "BRUSH_GREEN_01": "细小浅棕柄绿颜料拓印刷，书桌上，必要时皮皮持用",
+          "PALETTE_GRASS_GREEN_01": "唯一白色小调色盘，少量草绿颜料留在盘中",
+          "BRUSH_BROWN_01": "独立细棕柄画笔，只用于卡纸树洞画，使用后放回桌面"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_33.json",
+      "prop_state": "唯一卡纸左下是相邻的一浅一深两枚草绿色三角枫叶印，旁边边缘有一幅很小的棕色弯顶树洞教室画；右上方大面积保持干净米白，无文字。",
+      "image": "images/shot_33.png",
+      "image_source": "shot_33.source.json"
+    },
+    {
+      "id": 34,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u19",
+          "paragraph_id": "p006",
+          "start_char": 0,
+          "end_char": 27,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 27,
+          "text": "两片绿叶守在树洞教室门前，上面是开阔又明亮的空白天空。"
+        }
+      ],
+      "text": "两片绿叶守在树洞教室门前，上面是开阔又明亮的空白天空。",
+      "title": "两片绿叶守在树洞教室门前，上面是",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "BRUSH_BROWN_01"
+      ],
+      "visual_direction": "成品卡片近景：两片绿叶守在小小树洞教室门前，上方宽阔明亮米白留白。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 33,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_34.png",
+      "speech_start_s": 221.0852291666667,
+      "speech_end_s": 229.57879100000002,
+      "actual_start_s": 220.52,
+      "actual_end_s": 230.04,
+      "visible_start_s": 220.04000000000002,
+      "visible_end_s": 230.51999999999998,
+      "visible_duration_s": 10.48,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BRUSH_BROWN_01": "独立细棕柄画笔，只用于卡纸树洞画，使用后放回桌面"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "成品卡片近景：两片绿叶守在小小树洞教室门前，上方宽阔明亮米白留白。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BRUSH_BROWN_01": "独立细棕柄画笔，只用于卡纸树洞画，使用后放回桌面"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_34.json",
+      "prop_state": "唯一卡纸左下是相邻的一浅一深两枚草绿色三角枫叶印，旁边边缘有一幅很小的棕色弯顶树洞教室画；右上方大面积保持干净米白，无文字。",
+      "image": "images/shot_34.png",
+      "image_source": "shot_34.source.json"
+    },
+    {
+      "id": 35,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u20",
+          "paragraph_id": "p006",
+          "start_char": 0,
+          "end_char": 18,
+          "paragraph_start_char": 28,
+          "paragraph_end_char": 46,
+          "text": "这张小卡片，明天送给山羊老师刚刚好！"
+        }
+      ],
+      "text": "这张小卡片，明天送给山羊老师刚刚好！",
+      "title": "这张小卡片，明天送给山羊老师刚刚",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "BRUSH_BROWN_01"
+      ],
+      "visual_direction": "皮皮看着完整的小卡片露出满意微笑；卡面只有一浅一深两片绿叶与小树洞教室，大片留白。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 34,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_35.png",
+      "speech_start_s": 230.4857916666667,
+      "speech_end_s": 235.7054996666667,
+      "actual_start_s": 230.04,
+      "actual_end_s": 236.16,
+      "visible_start_s": 229.56,
+      "visible_end_s": 236.64,
+      "visible_duration_s": 7.08,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BRUSH_BROWN_01": "独立细棕柄画笔，只用于卡纸树洞画，使用后放回桌面"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "皮皮看着完整的小卡片露出满意微笑；卡面只有一浅一深两片绿叶与小树洞教室，大片留白。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BRUSH_BROWN_01": "独立细棕柄画笔，只用于卡纸树洞画，使用后放回桌面"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_35.json",
+      "prop_state": "唯一卡纸左下是相邻的一浅一深两枚草绿色三角枫叶印，旁边边缘有一幅很小的棕色弯顶树洞教室画；右上方大面积保持干净米白，无文字。",
+      "image": "images/shot_35.png",
+      "image_source": "shot_35.source.json"
+    },
+    {
+      "id": 36,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u21",
+          "paragraph_id": "p006",
+          "start_char": 0,
+          "end_char": 20,
+          "paragraph_start_char": 46,
+          "paragraph_end_char": 66,
+          "text": "原来，根本不用在纸上添满密密麻麻的颜色，"
+        }
+      ],
+      "text": "原来，根本不用在纸上添满密密麻麻的颜色，",
+      "title": "原来，根本不用在纸上添满密密麻麻",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "BRUSH_BROWN_01"
+      ],
+      "visual_direction": "皮皮轻轻放下画笔，卡片没有添满图案或文字，画面表现懂得适时停下。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 35,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_36.png",
+      "speech_start_s": 236.5826041666667,
+      "speech_end_s": 242.6926451666667,
+      "actual_start_s": 236.16,
+      "actual_end_s": 242.92,
+      "visible_start_s": 235.68,
+      "visible_end_s": 243.39999999999998,
+      "visible_duration_s": 7.72,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BRUSH_BROWN_01": "独立细棕柄画笔，只用于卡纸树洞画，使用后放回桌面"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "皮皮轻轻放下画笔，卡片没有添满图案或文字，画面表现懂得适时停下。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BRUSH_BROWN_01": "独立细棕柄画笔，只用于卡纸树洞画，使用后放回桌面"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_36.json",
+      "prop_state": "唯一卡纸左下是相邻的一浅一深两枚草绿色三角枫叶印，旁边边缘有一幅很小的棕色弯顶树洞教室画；右上方大面积保持干净米白，无文字。",
+      "image": "images/shot_36.png",
+      "image_source": "shot_36.source.json"
+    },
+    {
+      "id": 37,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u21",
+          "paragraph_id": "p006",
+          "start_char": 20,
+          "end_char": 41,
+          "paragraph_start_char": 66,
+          "paragraph_end_char": 87,
+          "text": "也不用写满挤挤挨挨的字，恰到好处地停下来，"
+        }
+      ],
+      "text": "也不用写满挤挤挨挨的字，恰到好处地停下来，",
+      "title": "也不用写满挤挤挨挨的字，恰到好处",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "BRUSH_BROWN_01"
+      ],
+      "visual_direction": "皮皮安静欣赏留白和简洁小画，神情温柔真诚；卡片保持最终状态。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 36,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_37.png",
+      "speech_start_s": 243.1349371666667,
+      "speech_end_s": 248.8734371666667,
+      "actual_start_s": 242.92,
+      "actual_end_s": 249.08,
+      "visible_start_s": 242.44,
+      "visible_end_s": 249.56,
+      "visible_duration_s": 7.12,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BRUSH_BROWN_01": "独立细棕柄画笔，只用于卡纸树洞画，使用后放回桌面"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "皮皮安静欣赏留白和简洁小画，神情温柔真诚；卡片保持最终状态。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BRUSH_BROWN_01": "独立细棕柄画笔，只用于卡纸树洞画，使用后放回桌面"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_37.json",
+      "prop_state": "唯一卡纸左下是相邻的一浅一深两枚草绿色三角枫叶印，旁边边缘有一幅很小的棕色弯顶树洞教室画；右上方大面积保持干净米白，无文字。",
+      "image": "images/shot_37.png",
+      "image_source": "shot_37.source.json"
+    },
+    {
+      "id": 38,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u21",
+          "paragraph_id": "p006",
+          "start_char": 41,
+          "end_char": 56,
+          "paragraph_start_char": 87,
+          "paragraph_end_char": 102,
+          "text": "里面就已经装满了最真诚的心意。"
+        }
+      ],
+      "text": "里面就已经装满了最真诚的心意。",
+      "title": "里面就已经装满了最真诚的心意。",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "BRUSH_BROWN_01"
+      ],
+      "visual_direction": "完成的卡片平放桌面，皮皮轻轻点头；构图清爽克制，绝不添加文字。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 37,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_38.png",
+      "speech_start_s": 249.3157291666667,
+      "speech_end_s": 253.0080201666667,
+      "actual_start_s": 249.08,
+      "actual_end_s": 253.56,
+      "visible_start_s": 248.60000000000002,
+      "visible_end_s": 254.04,
+      "visible_duration_s": 5.44,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BRUSH_BROWN_01": "独立细棕柄画笔，只用于卡纸树洞画，使用后放回桌面"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "完成的卡片平放桌面，皮皮轻轻点头；构图清爽克制，绝不添加文字。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BRUSH_BROWN_01": "独立细棕柄画笔，只用于卡纸树洞画，使用后放回桌面"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_38.json",
+      "prop_state": "唯一卡纸左下是相邻的一浅一深两枚草绿色三角枫叶印，旁边边缘有一幅很小的棕色弯顶树洞教室画；右上方大面积保持干净米白，无文字。",
+      "image": "images/shot_38.png",
+      "image_source": "shot_38.source.json"
+    },
+    {
+      "id": 39,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u22",
+          "paragraph_id": "p007",
+          "start_char": 0,
+          "end_char": 21,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 21,
+          "text": "皮皮高高兴兴地去洗手间洗净小爪子上的颜料，"
+        }
+      ],
+      "text": "皮皮高高兴兴地去洗手间洗净小爪子上的颜料，",
+      "title": "皮皮高高兴兴地去洗手间洗净小爪子",
+      "scene_id": "bathroom",
+      "location": "温暖整洁的家庭洗手间小洗手池",
+      "time_of_day": "傍晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_BATHROOM_01"
+      ],
+      "visual_direction": "皮皮在洗手间小洗手池前洗净爪子上的水彩，神情轻松，水槽与毛巾简洁。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 38,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_39.png",
+      "speech_start_s": 254.14150000000004,
+      "speech_end_s": 260.2662285,
+      "actual_start_s": 253.56,
+      "actual_end_s": 260.56,
+      "visible_start_s": 253.08,
+      "visible_end_s": 261.04,
+      "visible_duration_s": 7.96,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_BATHROOM_01": "按本镜首个明确出现的剧本状态进入画面"
+        }
+      },
+      "state_after": {
+        "location": "温暖整洁的家庭洗手间小洗手池",
+        "time_of_day": "傍晚",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "温暖整洁的家庭洗手间小洗手池"
+        },
+        "action_result": "皮皮在洗手间小洗手池前洗净爪子上的水彩，神情轻松，水槽与毛巾简洁。",
+        "assets": {
+          "LOC_BATHROOM_01": "温暖整洁的家庭洗手间小洗手池"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_39.json",
+      "prop_state": "贺卡留在卧室书桌晾干，本镜洗手间不出现卡片。",
+      "image": "images/shot_39.png",
+      "image_source": "shot_39.source.json"
+    },
+    {
+      "id": 40,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u22",
+          "paragraph_id": "p007",
+          "start_char": 21,
+          "end_char": 39,
+          "paragraph_start_char": 21,
+          "paragraph_end_char": 39,
+          "text": "把那片立了功的枫叶擦干净放回花盆旁，"
+        }
+      ],
+      "text": "把那片立了功的枫叶擦干净放回花盆旁，",
+      "title": "把那片立了功的枫叶擦干净放回花盆",
+      "scene_id": "courtyard",
+      "location": "皮皮家有矮木围栏、石径和圆形陶花盆的小院",
+      "time_of_day": "傍晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_HOME_COURTYARD_01",
+        "MAPLE_LEAF_01"
+      ],
+      "visual_direction": "小院花盆旁，皮皮用软布擦净天然枫叶并把它放回陶花盆边，傍晚柔光。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 39,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_40.png",
+      "speech_start_s": 260.82389550000005,
+      "speech_end_s": 266.32393750000006,
+      "actual_start_s": 260.56,
+      "actual_end_s": 266.52,
+      "visible_start_s": 260.08,
+      "visible_end_s": 267.0,
+      "visible_duration_s": 6.92,
+      "state_before": {
+        "location": "温暖整洁的家庭洗手间小洗手池",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_HOME_COURTYARD_01": "按本镜首个明确出现的剧本状态进入画面",
+          "MAPLE_LEAF_01": "按本镜首个明确出现的剧本状态进入画面"
+        }
+      },
+      "state_after": {
+        "location": "皮皮家有矮木围栏、石径和圆形陶花盆的小院",
+        "time_of_day": "傍晚",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮家有矮木围栏、石径和圆形陶花盆的小院"
+        },
+        "action_result": "小院花盆旁，皮皮用软布擦净天然枫叶并把它放回陶花盆边，傍晚柔光。",
+        "assets": {
+          "LOC_HOME_COURTYARD_01": "皮皮家有矮木围栏、石径和圆形陶花盆的小院",
+          "MAPLE_LEAF_01": "院中地上的一片红橙三角枫叶"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_40.json",
+      "prop_state": "贺卡留在卧室书桌晾干，本镜只出现擦干净后放回花盆旁的同一片枫叶。",
+      "image": "images/shot_40.png",
+      "image_source": "shot_40.source.json"
+    },
+    {
+      "id": 41,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u22",
+          "paragraph_id": "p007",
+          "start_char": 39,
+          "end_char": 64,
+          "paragraph_start_char": 39,
+          "paragraph_end_char": 64,
+          "text": "而那张印好的小卡片，则安安静静地平放在书桌上晾干。"
+        }
+      ],
+      "text": "而那张印好的小卡片，则安安静静地平放在书桌上晾干。",
+      "title": "而那张印好的小卡片，则安安静静地",
+      "scene_id": "bedroom",
+      "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+      "time_of_day": "傍晚至夜间",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01"
+      ],
+      "visual_direction": "最终贺卡安静平放在卧室书桌上晾干，左下两片绿叶与小树洞教室，右上留白。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 40,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_41.png",
+      "speech_start_s": 266.69697850000006,
+      "speech_end_s": 274.21622850000006,
+      "actual_start_s": 266.52,
+      "actual_end_s": 274.68,
+      "visible_start_s": 266.03999999999996,
+      "visible_end_s": 275.16,
+      "visible_duration_s": 9.12,
+      "state_before": {
+        "location": "皮皮家有矮木围栏、石径和圆形陶花盆的小院",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "按本镜首个明确出现的剧本状态进入画面",
+          "CARD_IVORY_01": "按本镜首个明确出现的剧本状态进入画面"
+        }
+      },
+      "state_after": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "time_of_day": "傍晚至夜间",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯"
+        },
+        "action_result": "最终贺卡安静平放在卧室书桌上晾干，左下两片绿叶与小树洞教室，右上留白。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_41.json",
+      "prop_state": "唯一卡纸左下是相邻的一浅一深两枚草绿色三角枫叶印，旁边边缘有一幅很小的棕色弯顶树洞教室画；右上方大面积保持干净米白，无文字。",
+      "image": "images/shot_41.png",
+      "image_source": "shot_41.source.json"
+    },
+    {
+      "id": 42,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u23",
+          "paragraph_id": "p007",
+          "start_char": 0,
+          "end_char": 23,
+          "paragraph_start_char": 65,
+          "paragraph_end_char": 88,
+          "text": "爬上床，皮皮盖好暖黄色的毛毯，抱住胡萝卜玩偶。"
+        }
+      ],
+      "text": "爬上床，皮皮盖好暖黄色的毛毯，抱住胡萝卜玩偶。",
+      "title": "爬上床，皮皮盖好暖黄色的毛毯，抱",
+      "scene_id": "bedroom_night",
+      "location": "同一卧室床边，木床与暖色床头灯",
+      "time_of_day": "夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "sleep_v001",
+            "description": "换装表右：原深蓝星星睡帽和黄色帽球，保留原兔体型；玩偶和毛毯是另行配置的场景道具。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "BLANKET_YELLOW_01",
+        "CARROT_PLUSH_01"
+      ],
+      "visual_direction": "夜晚皮皮爬上床，穿浅色睡衣和深蓝星星睡帽，盖好暖黄色毛毯，抱住胡萝卜玩偶。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 41,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_42.png",
+      "speech_start_s": 275.12081250000006,
+      "speech_end_s": 282.0726871666667,
+      "actual_start_s": 274.68,
+      "actual_end_s": 282.52,
+      "visible_start_s": 274.2,
+      "visible_end_s": 283.0,
+      "visible_duration_s": 8.8,
+      "state_before": {
+        "location": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "皮皮卧室木书桌，右侧木窗、左侧木床与暖色灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BLANKET_YELLOW_01": "按本镜首个明确出现的剧本状态进入画面",
+          "CARROT_PLUSH_01": "按本镜首个明确出现的剧本状态进入画面"
+        }
+      },
+      "state_after": {
+        "location": "同一卧室床边，木床与暖色床头灯",
+        "time_of_day": "夜晚",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "同一卧室床边，木床与暖色床头灯"
+        },
+        "action_result": "夜晚皮皮爬上床，穿浅色睡衣和深蓝星星睡帽，盖好暖黄色毛毯，抱住胡萝卜玩偶。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "同一卧室床边，木床与暖色床头灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BLANKET_YELLOW_01": "暖黄色毛毯固定在床上，盖住皮皮脚",
+          "CARROT_PLUSH_01": "橙色胡萝卜玩偶靠近皮皮臂弯"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_42.json",
+      "prop_state": "唯一卡纸左下是相邻的一浅一深两枚草绿色三角枫叶印，旁边边缘有一幅很小的棕色弯顶树洞教室画；右上方大面积保持干净米白，无文字。",
+      "image": "images/shot_42.png",
+      "image_source": "shot_42.source.json"
+    },
+    {
+      "id": 43,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u24",
+          "paragraph_id": "p007",
+          "start_char": 0,
+          "end_char": 30,
+          "paragraph_start_char": 88,
+          "paragraph_end_char": 118,
+          "text": "今晚，想要对老师表达的祝福，已经有了一个既柔软又体面的地方。"
+        }
+      ],
+      "text": "今晚，想要对老师表达的祝福，已经有了一个既柔软又体面的地方。",
+      "title": "今晚，想要对老师表达的祝福，已经",
+      "scene_id": "bedroom_night",
+      "location": "同一卧室床边，木床与暖色床头灯",
+      "time_of_day": "夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "BLANKET_YELLOW_01",
+        "CARROT_PLUSH_01"
+      ],
+      "visual_direction": "夜晚皮皮已躺好抱着胡萝卜玩偶，满足安宁，背景书桌上的小卡片仍平放晾干。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 42,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_43.png",
+      "speech_start_s": 282.9448750000001,
+      "speech_end_s": 291.37418650000006,
+      "actual_start_s": 282.52,
+      "actual_end_s": 292.0,
+      "visible_start_s": 282.03999999999996,
+      "visible_end_s": 292.48,
+      "visible_duration_s": 10.44,
+      "state_before": {
+        "location": "同一卧室床边，木床与暖色床头灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "同一卧室床边，木床与暖色床头灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BLANKET_YELLOW_01": "暖黄色毛毯固定在床上，盖住皮皮脚",
+          "CARROT_PLUSH_01": "橙色胡萝卜玩偶靠近皮皮臂弯"
+        }
+      },
+      "state_after": {
+        "location": "同一卧室床边，木床与暖色床头灯",
+        "time_of_day": "夜晚",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "同一卧室床边，木床与暖色床头灯"
+        },
+        "action_result": "夜晚皮皮已躺好抱着胡萝卜玩偶，满足安宁，背景书桌上的小卡片仍平放晾干。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "同一卧室床边，木床与暖色床头灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BLANKET_YELLOW_01": "暖黄色毛毯固定在床上，盖住皮皮脚",
+          "CARROT_PLUSH_01": "橙色胡萝卜玩偶靠近皮皮臂弯"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_43.json",
+      "prop_state": "唯一卡纸左下是相邻的一浅一深两枚草绿色三角枫叶印，旁边边缘有一幅很小的棕色弯顶树洞教室画；右上方大面积保持干净米白，无文字。",
+      "image": "images/shot_43.png",
+      "image_source": "shot_43.source.json"
+    },
+    {
+      "id": 44,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p008",
+      "source_ranges": [
+        {
+          "unit_id": "p008_u25",
+          "paragraph_id": "p008",
+          "start_char": 0,
+          "end_char": 22,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 22,
+          "text": "他闭上眼睛，脑海里还留着小卡片上那座小屋旁，"
+        }
+      ],
+      "text": "他闭上眼睛，脑海里还留着小卡片上那座小屋旁，",
+      "title": "他闭上眼睛，脑海里还留着小卡片上",
+      "scene_id": "bedroom_night",
+      "location": "同一卧室床边，木床与暖色床头灯",
+      "time_of_day": "夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "sleep_v001",
+            "description": "换装表右：原深蓝星星睡帽和黄色帽球，保留原兔体型；玩偶和毛毯是另行配置的场景道具。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "BLANKET_YELLOW_01",
+        "CARROT_PLUSH_01"
+      ],
+      "visual_direction": "皮皮闭上眼睛准备入睡，安稳抱着胡萝卜玩偶；远处书桌上的卡片隐约可见。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 43,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_44.png",
+      "speech_start_s": 292.6586458333334,
+      "speech_end_s": 299.18266566666676,
+      "actual_start_s": 292.0,
+      "actual_end_s": 299.48,
+      "visible_start_s": 291.52,
+      "visible_end_s": 299.96000000000004,
+      "visible_duration_s": 8.44,
+      "state_before": {
+        "location": "同一卧室床边，木床与暖色床头灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "同一卧室床边，木床与暖色床头灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BLANKET_YELLOW_01": "暖黄色毛毯固定在床上，盖住皮皮脚",
+          "CARROT_PLUSH_01": "橙色胡萝卜玩偶靠近皮皮臂弯"
+        }
+      },
+      "state_after": {
+        "location": "同一卧室床边，木床与暖色床头灯",
+        "time_of_day": "夜晚",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "同一卧室床边，木床与暖色床头灯"
+        },
+        "action_result": "皮皮闭上眼睛准备入睡，安稳抱着胡萝卜玩偶；远处书桌上的卡片隐约可见。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "同一卧室床边，木床与暖色床头灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BLANKET_YELLOW_01": "暖黄色毛毯固定在床上，盖住皮皮脚",
+          "CARROT_PLUSH_01": "橙色胡萝卜玩偶靠近皮皮臂弯"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_44.json",
+      "prop_state": "唯一卡纸左下是相邻的一浅一深两枚草绿色三角枫叶印，旁边边缘有一幅很小的棕色弯顶树洞教室画；右上方大面积保持干净米白，无文字。",
+      "image": "images/shot_44.png",
+      "image_source": "shot_44.source.json"
+    },
+    {
+      "id": 45,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p008",
+      "source_ranges": [
+        {
+          "unit_id": "p008_u25",
+          "paragraph_id": "p008",
+          "start_char": 22,
+          "end_char": 43,
+          "paragraph_start_char": 22,
+          "paragraph_end_char": 43,
+          "text": "那一大块干干净净、让人心里无比敞亮的空白。"
+        }
+      ],
+      "text": "那一大块干干净净、让人心里无比敞亮的空白。",
+      "title": "那一大块干干净净、让人心里无比敞",
+      "scene_id": "bedroom_night",
+      "location": "同一卧室床边，木床与暖色床头灯",
+      "time_of_day": "夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "BLANKET_YELLOW_01",
+        "CARROT_PLUSH_01"
+      ],
+      "visual_direction": "安睡近景，皮皮闭眼微笑，画面留出柔和空白，暗示脑海里小屋旁开阔的空白。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 44,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_45.png",
+      "speech_start_s": 299.75958266666674,
+      "speech_end_s": 305.53649966666677,
+      "actual_start_s": 299.48,
+      "actual_end_s": 306.0,
+      "visible_start_s": 299.0,
+      "visible_end_s": 306.48,
+      "visible_duration_s": 7.48,
+      "state_before": {
+        "location": "同一卧室床边，木床与暖色床头灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "同一卧室床边，木床与暖色床头灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BLANKET_YELLOW_01": "暖黄色毛毯固定在床上，盖住皮皮脚",
+          "CARROT_PLUSH_01": "橙色胡萝卜玩偶靠近皮皮臂弯"
+        }
+      },
+      "state_after": {
+        "location": "同一卧室床边，木床与暖色床头灯",
+        "time_of_day": "夜晚",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "同一卧室床边，木床与暖色床头灯"
+        },
+        "action_result": "安睡近景，皮皮闭眼微笑，画面留出柔和空白，暗示脑海里小屋旁开阔的空白。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "同一卧室床边，木床与暖色床头灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BLANKET_YELLOW_01": "暖黄色毛毯固定在床上，盖住皮皮脚",
+          "CARROT_PLUSH_01": "橙色胡萝卜玩偶靠近皮皮臂弯"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_45.json",
+      "prop_state": "唯一卡纸左下是相邻的一浅一深两枚草绿色三角枫叶印，旁边边缘有一幅很小的棕色弯顶树洞教室画；右上方大面积保持干净米白，无文字。",
+      "image": "images/shot_45.png",
+      "image_source": "shot_45.source.json"
+    },
+    {
+      "id": 46,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p008",
+      "source_ranges": [
+        {
+          "unit_id": "p008_u26",
+          "paragraph_id": "p008",
+          "start_char": 0,
+          "end_char": 31,
+          "paragraph_start_char": 44,
+          "paragraph_end_char": 75,
+          "text": "小朋友，今天认真做过的小事情，做到刚刚好的程度就可以先放下啦。"
+        }
+      ],
+      "text": "小朋友，今天认真做过的小事情，做到刚刚好的程度就可以先放下啦。",
+      "title": "小朋友，今天认真做过的小事情，做",
+      "scene_id": "bedroom_night",
+      "location": "同一卧室床边，木床与暖色床头灯",
+      "time_of_day": "夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "BLANKET_YELLOW_01",
+        "CARROT_PLUSH_01"
+      ],
+      "visual_direction": "皮皮安静熟睡，暖黄色毛毯覆盖身体，房间简洁温暖。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 45,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_46.png",
+      "speech_start_s": 306.4498958333334,
+      "speech_end_s": 315.3630823333334,
+      "actual_start_s": 306.0,
+      "actual_end_s": 315.8,
+      "visible_start_s": 305.52,
+      "visible_end_s": 316.28000000000003,
+      "visible_duration_s": 10.76,
+      "state_before": {
+        "location": "同一卧室床边，木床与暖色床头灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "同一卧室床边，木床与暖色床头灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BLANKET_YELLOW_01": "暖黄色毛毯固定在床上，盖住皮皮脚",
+          "CARROT_PLUSH_01": "橙色胡萝卜玩偶靠近皮皮臂弯"
+        }
+      },
+      "state_after": {
+        "location": "同一卧室床边，木床与暖色床头灯",
+        "time_of_day": "夜晚",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "同一卧室床边，木床与暖色床头灯"
+        },
+        "action_result": "皮皮安静熟睡，暖黄色毛毯覆盖身体，房间简洁温暖。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "同一卧室床边，木床与暖色床头灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BLANKET_YELLOW_01": "暖黄色毛毯固定在床上，盖住皮皮脚",
+          "CARROT_PLUSH_01": "橙色胡萝卜玩偶靠近皮皮臂弯"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_46.json",
+      "prop_state": "唯一卡纸左下是相邻的一浅一深两枚草绿色三角枫叶印，旁边边缘有一幅很小的棕色弯顶树洞教室画；右上方大面积保持干净米白，无文字。",
+      "image": "images/shot_46.png",
+      "image_source": "shot_46.source.json"
+    },
+    {
+      "id": 47,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p008",
+      "source_ranges": [
+        {
+          "unit_id": "p008_u27",
+          "paragraph_id": "p008",
+          "start_char": 0,
+          "end_char": 17,
+          "paragraph_start_char": 75,
+          "paragraph_end_char": 92,
+          "text": "在心里也留出一点干净的空白和安静，"
+        }
+      ],
+      "text": "在心里也留出一点干净的空白和安静，",
+      "title": "在心里也留出一点干净的空白和安静",
+      "scene_id": "bedroom_night",
+      "location": "同一卧室床边，木床与暖色床头灯",
+      "time_of_day": "夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "day_v001",
+            "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "BLANKET_YELLOW_01",
+        "CARROT_PLUSH_01"
+      ],
+      "visual_direction": "同一夜晚静谧卧室，皮皮平稳呼吸熟睡，暖灯柔和，画面开阔安静。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 46,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_47.png",
+      "speech_start_s": 316.27037500000006,
+      "speech_end_s": 320.94541666666674,
+      "actual_start_s": 315.8,
+      "actual_end_s": 321.16,
+      "visible_start_s": 315.32,
+      "visible_end_s": 321.64000000000004,
+      "visible_duration_s": 6.32,
+      "state_before": {
+        "location": "同一卧室床边，木床与暖色床头灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "同一卧室床边，木床与暖色床头灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BLANKET_YELLOW_01": "暖黄色毛毯固定在床上，盖住皮皮脚",
+          "CARROT_PLUSH_01": "橙色胡萝卜玩偶靠近皮皮臂弯"
+        }
+      },
+      "state_after": {
+        "location": "同一卧室床边，木床与暖色床头灯",
+        "time_of_day": "夜晚",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "同一卧室床边，木床与暖色床头灯"
+        },
+        "action_result": "同一夜晚静谧卧室，皮皮平稳呼吸熟睡，暖灯柔和，画面开阔安静。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "同一卧室床边，木床与暖色床头灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BLANKET_YELLOW_01": "暖黄色毛毯固定在床上，盖住皮皮脚",
+          "CARROT_PLUSH_01": "橙色胡萝卜玩偶靠近皮皮臂弯"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_47.json",
+      "prop_state": "唯一卡纸左下是相邻的一浅一深两枚草绿色三角枫叶印，旁边边缘有一幅很小的棕色弯顶树洞教室画；右上方大面积保持干净米白，无文字。",
+      "image": "images/shot_47.png",
+      "image_source": "shot_47.source.json"
+    },
+    {
+      "id": 48,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p008",
+      "source_ranges": [
+        {
+          "unit_id": "p008_u27",
+          "paragraph_id": "p008",
+          "start_char": 17,
+          "end_char": 27,
+          "paragraph_start_char": 92,
+          "paragraph_end_char": 102,
+          "text": "陪自己香甜地睡觉吧。"
+        }
+      ],
+      "text": "陪自己香甜地睡觉吧。",
+      "title": "陪自己香甜地睡觉吧。",
+      "scene_id": "bedroom_night",
+      "location": "同一卧室床边，木床与暖色床头灯",
+      "time_of_day": "夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "sleep_v001",
+            "description": "换装表右：原深蓝星星睡帽和黄色帽球，保留原兔体型；玩偶和毛毯是另行配置的场景道具。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "BLANKET_YELLOW_01",
+        "CARROT_PLUSH_01"
+      ],
+      "visual_direction": "皮皮抱着胡萝卜玩偶进入香甜睡眠，耳朵自然放松，夜色宁静。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 47,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_48.png",
+      "speech_start_s": 321.3877076666667,
+      "speech_end_s": 323.90691666666675,
+      "actual_start_s": 321.16,
+      "actual_end_s": 324.36,
+      "visible_start_s": 320.68,
+      "visible_end_s": 324.84000000000003,
+      "visible_duration_s": 4.16,
+      "state_before": {
+        "location": "同一卧室床边，木床与暖色床头灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "同一卧室床边，木床与暖色床头灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BLANKET_YELLOW_01": "暖黄色毛毯固定在床上，盖住皮皮脚",
+          "CARROT_PLUSH_01": "橙色胡萝卜玩偶靠近皮皮臂弯"
+        }
+      },
+      "state_after": {
+        "location": "同一卧室床边，木床与暖色床头灯",
+        "time_of_day": "夜晚",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "同一卧室床边，木床与暖色床头灯"
+        },
+        "action_result": "皮皮抱着胡萝卜玩偶进入香甜睡眠，耳朵自然放松，夜色宁静。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "同一卧室床边，木床与暖色床头灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BLANKET_YELLOW_01": "暖黄色毛毯固定在床上，盖住皮皮脚",
+          "CARROT_PLUSH_01": "橙色胡萝卜玩偶靠近皮皮臂弯"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_48.json",
+      "prop_state": "唯一卡纸左下是相邻的一浅一深两枚草绿色三角枫叶印，旁边边缘有一幅很小的棕色弯顶树洞教室画；右上方大面积保持干净米白，无文字。",
+      "image": "images/shot_48.png",
+      "image_source": "shot_48.source.json"
+    },
+    {
+      "id": 49,
+      "episode": "ep058",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p008",
+      "source_ranges": [
+        {
+          "unit_id": "p008_u28",
+          "paragraph_id": "p008",
+          "start_char": 0,
+          "end_char": 3,
+          "paragraph_start_char": 102,
+          "paragraph_end_char": 105,
+          "text": "晚安。"
+        }
+      ],
+      "text": "晚安。",
+      "title": "晚安。",
+      "scene_id": "bedroom_night",
+      "location": "同一卧室床边，木床与暖色床头灯",
+      "time_of_day": "夜晚",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "character_references": [
+        {
+          "id": "pipi",
+          "name": "皮皮",
+          "identity_version": "v001",
+          "identity_paths": [
+            "/workspace/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+          ],
+          "identity_anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+          "outfit": {
+            "id": "sleep_v001",
+            "description": "换装表右：原深蓝星星睡帽和黄色帽球，保留原兔体型；玩偶和毛毯是另行配置的场景道具。",
+            "files": [
+              {
+                "path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+                "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+                "size": [
+                  1536,
+                  1024
+                ],
+                "format": "PNG",
+                "source": "built-in image_gen",
+                "review": "assistant_visually_reviewed",
+                "user_acceptance": "not_recorded",
+                "prompt_file": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/prompts/pipi_wardrobe.json",
+                "reference_inputs": [
+                  "/Users/ww/视频/Bedtime-Stories/03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "continuity_refs": [
+        "LOC_PIPI_BEDROOM_01",
+        "CARD_IVORY_01",
+        "BLANKET_YELLOW_01",
+        "CARROT_PLUSH_01"
+      ],
+      "visual_direction": "晚安结尾定格：皮皮安睡在暖黄色毛毯下，窗外深蓝夜色与柔和灯光。",
+      "timing_status": "actual_word_boundaries_available",
+      "transition_from": 48,
+      "image_status": "generated_reviewed",
+      "planned_image": "images/shot_49.png",
+      "speech_start_s": 324.8107291666667,
+      "speech_end_s": 325.5770198333334,
+      "actual_start_s": 324.36,
+      "actual_end_s": 333.76,
+      "visible_start_s": 323.88,
+      "visible_end_s": 333.76,
+      "visible_duration_s": 9.88,
+      "state_before": {
+        "location": "同一卧室床边，木床与暖色床头灯",
+        "visible_characters": [
+          "pipi"
+        ],
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "同一卧室床边，木床与暖色床头灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BLANKET_YELLOW_01": "暖黄色毛毯固定在床上，盖住皮皮脚",
+          "CARROT_PLUSH_01": "橙色胡萝卜玩偶靠近皮皮臂弯"
+        }
+      },
+      "state_after": {
+        "location": "同一卧室床边，木床与暖色床头灯",
+        "time_of_day": "夜晚",
+        "visible_characters": [
+          "pipi"
+        ],
+        "character_locations": {
+          "pipi": "同一卧室床边，木床与暖色床头灯"
+        },
+        "action_result": "晚安结尾定格：皮皮安睡在暖黄色毛毯下，窗外深蓝夜色与柔和灯光。",
+        "assets": {
+          "LOC_PIPI_BEDROOM_01": "同一卧室床边，木床与暖色床头灯",
+          "CARD_IVORY_01": "同一张卡片左下双叶印、边缘小树洞图，大块空白保留，桌面晾干",
+          "BLANKET_YELLOW_01": "暖黄色毛毯固定在床上，盖住皮皮脚",
+          "CARROT_PLUSH_01": "橙色胡萝卜玩偶靠近皮皮臂弯"
+        }
+      },
+      "motion": "fixed",
+      "reference_manifest": "references/shot_49.json",
+      "prop_state": "唯一卡纸左下是相邻的一浅一深两枚草绿色三角枫叶印，旁边边缘有一幅很小的棕色弯顶树洞教室画；右上方大面积保持干净米白，无文字。",
+      "image": "images/shot_49.png",
+      "image_source": "shot_49.source.json"
+    }
+  ],
+  "total_duration_s": 333.76,
+  "actual_audio_measured": true,
+  "max_visible_duration_s": 10.76,
+  "shot_count": 50,
+  "illustrations_generated": 50
+}
