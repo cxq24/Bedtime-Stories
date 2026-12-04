@@ -1,0 +1,678 @@
+{
+  "episode": "ep060",
+  "version": "v001",
+  "review": {
+    "narrative_order": "按完整v5顺序；p000三镜独立片头，正文从皮皮读书开始，解决窗帘布角受阻，轻柔关窗后回床入睡。空间连续：卧室床左、窗右、小椅在窗下；窗外花园仅在窗外建立。",
+    "asset_state": "已为窗、窗帘、床、图画书、小木椅、毛毯、胡萝卜布偶和窗外花园建立固定asset_id；逐镜登记前后状态、进出场与承接关系。文字连续性待图像生成后按全片接触表复核。",
+    "image_contact_sheet": "33张唯一剧情插画已完成接触表复核；确认p000独立画面、卧室窗/帘/床的空间连续、窗帘布角动作前后状态、窗外花园转场与床上玩偶/毛毯终态。第014、015镜经定向修正后复核。",
+    "status": "passed_full_33_shot_contact_sheet"
+  },
+  "assets": {
+    "WINDOW_WOOD_DOUBLE_01": {
+      "asset_id": "WINDOW_WOOD_DOUBLE_01",
+      "visual_anchor": "固定双扇深蜂蜜色木窗、中央对合缝、两个圆润木把手与木窗栓；屋内窗台，画面右侧。",
+      "first_shot": 3,
+      "shots": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        26,
+        29,
+        30,
+        31,
+        32
+      ],
+      "standard_reference": "images/shot_03.png",
+      "reference_status": "generated_and_reviewed_against_contact_sheet"
+    },
+    "CURTAIN_LEAF_SAGE_01": {
+      "asset_id": "CURTAIN_LEAF_SAGE_01",
+      "visual_anchor": "浅鼠尾草绿软棉布窗帘，重复小叶印花，从窗上沿垂至窗台；固定在屋内侧。唯一右下角角片最初停在中央木窗缝边，随后被皮皮理回室内。",
+      "first_shot": 3,
+      "shots": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        26,
+        29,
+        30,
+        31,
+        32
+      ],
+      "standard_reference": "images/shot_03.png",
+      "reference_status": "generated_and_reviewed_against_contact_sheet"
+    },
+    "BED_WOOD_01": {
+      "asset_id": "BED_WOOD_01",
+      "visual_anchor": "蜂蜜色矮木床，床头靠左墙；枕头在床头，床在窗左侧。",
+      "first_shot": 3,
+      "shots": [
+        3,
+        6,
+        7,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "standard_reference": "images/shot_03.png",
+      "reference_status": "generated_and_reviewed_against_contact_sheet"
+    },
+    "BOOK_PICTURE_01": {
+      "asset_id": "BOOK_PICTURE_01",
+      "visual_anchor": "一本合页柔软的图画书，封面无字、淡蓝绿水彩小树图案；皮皮读完后放在木床床脚左侧的黄色被面上，此后留在原处。",
+      "first_shot": 3,
+      "shots": [
+        3,
+        6
+      ],
+      "standard_reference": "references/props_reference.png",
+      "reference_status": "generated_and_reviewed_against_contact_sheet"
+    },
+    "CHAIR_WOOD_SMALL_01": {
+      "asset_id": "CHAIR_WOOD_SMALL_01",
+      "visual_anchor": "一把矮小蜂蜜色木椅，圆角木背，固定放在木窗下方，皮皮最后推回窗台下。",
+      "first_shot": 3,
+      "shots": [
+        3,
+        7,
+        23,
+        24,
+        25,
+        29,
+        30,
+        31
+      ],
+      "standard_reference": "images/shot_03.png",
+      "reference_status": "generated_and_reviewed_against_contact_sheet"
+    },
+    "BLANKET_YELLOW_01": {
+      "asset_id": "BLANKET_YELLOW_01",
+      "visual_anchor": "暖黄色薄软织物毛毯，细布纹，无图案；松松盖住身体和脚，不盖长耳。",
+      "first_shot": 26,
+      "shots": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "standard_reference": "references/props_reference.png",
+      "reference_status": "generated_and_reviewed_against_contact_sheet"
+    },
+    "CARROT_PLUSH_01": {
+      "asset_id": "CARROT_PLUSH_01",
+      "visual_anchor": "唯一一只橙色胡萝卜布偶，短深绿叶柄、黑豆小眼，无文字；最终靠皮皮手臂。",
+      "first_shot": 24,
+      "shots": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "standard_reference": "references/props_reference.png",
+      "reference_status": "generated_and_reviewed_against_contact_sheet"
+    },
+    "GARDEN_PATH_SPRING_01": {
+      "asset_id": "GARDEN_PATH_SPRING_01",
+      "visual_anchor": "窗外小花园草地与弯曲窄小路，春夜灰蓝色，散布柔嫩叶片与淡紫丁香。",
+      "first_shot": 21,
+      "shots": [
+        21,
+        22
+      ],
+      "standard_reference": "images/shot_21.png",
+      "reference_status": "generated_and_reviewed_against_contact_sheet"
+    }
+  },
+  "shots": [
+    {
+      "id": 0,
+      "location": "夜晚卧室的独立片头构图；片头插画仅服务p000，与封面和正文第一镜分别绘制。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [],
+      "transition_from": null,
+      "state_before": "独立片头，不改正文道具状态",
+      "action": "独立片头：夜色卧室一角，皮皮坐在床沿，转头看向微开的木窗，眼神温和好奇，身体放松，不展示最终关窗动作。",
+      "state_after": "片头画面结束；正文从卧室读书重新起镜。"
+    },
+    {
+      "id": 1,
+      "location": "同一睡前主题的独立片头画面；小兔卧室与木窗仅作氛围，不复用正文图。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [],
+      "transition_from": 0,
+      "state_before": "独立片头；不复用第一镜图像",
+      "action": "独立片头：皮皮在床头拿着合起的图画书，望向窗边飘起的浅绿叶纹窗帘，像在想象今晚的故事。",
+      "state_after": "片头继续讲述标题，不进入正文时序。"
+    },
+    {
+      "id": 2,
+      "location": "从窗外看的独立片头构图，春夜花园与室内窗景。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [],
+      "transition_from": 1,
+      "state_before": "独立片头从窗外望入；不改变正文窗帘状态",
+      "action": "独立片头：从窗外春夜花园望向亮着暖灯的窗户，浅绿叶纹窗帘柔和扬起，皮皮在室内窗边。",
+      "state_after": "正文将从卧室床边读书开始。"
+    },
+    {
+      "id": 3,
+      "location": "夜晚、现实；卧室建立：木床靠左，木窗在右，窗台下小木椅，柔和暖灯。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "CURTAIN_LEAF_SAGE_01",
+        "BED_WOOD_01",
+        "BOOK_PICTURE_01",
+        "CHAIR_WOOD_SMALL_01"
+      ],
+      "transition_from": 2,
+      "state_before": "卧室：Pipi靠床读图画书；双扇木窗微开；窗帘在室内，弧起；椅子在窗下",
+      "action": "春夜卧室中，皮皮戴深蓝星星睡帽，半靠在木床枕头上读图画书；微开木窗在画面右侧。",
+      "state_after": "风吹窗帘形成小弧；Pipi继续看书。"
+    },
+    {
+      "id": 4,
+      "location": "同一卧室木窗；内侧一片浅绿色叶纹布帘轻轻鼓起。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "CURTAIN_LEAF_SAGE_01"
+      ],
+      "transition_from": 3,
+      "state_before": "窗户微开；浅绿叶纹窗帘在室内扬起",
+      "action": "近景：夜风从微开的双扇木窗吹入，浅绿色叶纹窗帘被托起成柔和弧线，皮皮在床边看向它。",
+      "state_after": "窗帘形成圆弧；帘角尚未卡在窗缝。"
+    },
+    {
+      "id": 5,
+      "location": "同一木窗和叶纹窗帘的静态近景。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "CURTAIN_LEAF_SAGE_01"
+      ],
+      "transition_from": 4,
+      "state_before": "窗帘形成柔和弧线；Pipi仍在床头",
+      "action": "窗帘弯成圆润的小弧，细叶纹在夜风中轻轻舒展，皮皮仍安静地看着书页末尾。",
+      "state_after": "Pipi看完书，打哈欠并准备放下书。"
+    },
+    {
+      "id": 6,
+      "location": "卧室木床床脚左侧；木窗仍微开。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "CURTAIN_LEAF_SAGE_01",
+        "BED_WOOD_01",
+        "BOOK_PICTURE_01"
+      ],
+      "transition_from": 5,
+      "state_before": "Pipi在床上读完图画书；窗微开、帘在室内。",
+      "action": "皮皮看完最后一页书，轻轻打哈欠，把合起的图画书放到床脚左侧的被面上，准备起身。",
+      "state_after": "Pipi离开床边走向窗户；书留在床脚左侧被面上，不再移动。"
+    },
+    {
+      "id": 7,
+      "location": "卧室右侧同一双扇窗，床在左侧，小木椅在窗下。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "CURTAIN_LEAF_SAGE_01",
+        "BED_WOOD_01",
+        "CHAIR_WOOD_SMALL_01"
+      ],
+      "transition_from": 6,
+      "state_before": "Pipi到窗内侧，握住把手；窗微开",
+      "action": "皮皮走到窗边，伸出一只小爪子握住右侧窗扇的木把手。",
+      "state_after": "Pipi轻轻拉窗扇向中间。"
+    },
+    {
+      "id": 8,
+      "location": "从室内侧看固定双扇木窗，窗台与浅绿叶纹帘位置不变。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "CURTAIN_LEAF_SAGE_01"
+      ],
+      "transition_from": 7,
+      "state_before": "窗扇渐近，窗帘仍在室内；尚未碰窗栓",
+      "action": "皮皮将两扇木窗轻轻向中间拉，窗缝渐窄，叶纹窗帘仍在窗框内侧。",
+      "state_after": "出现柔软阻力，Pipi立即停手。"
+    },
+    {
+      "id": 9,
+      "location": "同一木窗近景，双扇只留一条细缝。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "CURTAIN_LEAF_SAGE_01"
+      ],
+      "transition_from": 8,
+      "state_before": "Pipi手停在把手；窗只留细缝",
+      "action": "把手处近景：窗框几乎合上，皮皮握把的爪子感到一点软阻力，动作突然停住。",
+      "state_after": "Pipi低头检查，不加力，不扣栓。"
+    },
+    {
+      "id": 10,
+      "location": "窗内侧近景，窗帘与窗框仍在同一位置。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "CURTAIN_LEAF_SAGE_01"
+      ],
+      "transition_from": 9,
+      "state_before": "Pipi检查同一木窗；窗帘角在缝边",
+      "action": "皮皮停下手，低头查看窗框边，耳朵轻轻向前倾。",
+      "state_after": "发现浅绿帘角将要被夹；帘角未被压紧。"
+    },
+    {
+      "id": 11,
+      "location": "窗框内侧的布角细节，双扇木框构造与前镜一致。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "CURTAIN_LEAF_SAGE_01"
+      ],
+      "transition_from": 10,
+      "state_before": "窗帘一小角停在窗框边；木框未压住",
+      "action": "极近景：一小截浅绿色叶纹布角落在双窗框之间，布纤维柔软，窗框没有夹紧它。",
+      "state_after": "Pipi看见布角并松一口气。"
+    },
+    {
+      "id": 12,
+      "location": "同一窗边中景，木窗停在微合状态。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "CURTAIN_LEAF_SAGE_01"
+      ],
+      "transition_from": 11,
+      "state_before": "窗未合；布角仍靠近窗框缝",
+      "action": "皮皮看到布角后露出松了一口气的笑容，另一只爪子轻轻靠近窗帘。",
+      "state_after": "Pipi先把窗扇向外推开，扩大空隙。"
+    },
+    {
+      "id": 13,
+      "location": "固定木窗，窗扇由近合退回微开；窗帘位置不变。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "CURTAIN_LEAF_SAGE_01"
+      ],
+      "transition_from": 12,
+      "state_before": "窗扇稍微打开；帘角松开但仍靠窗缝",
+      "action": "皮皮把木窗往外轻轻推开一点，重新留出宽松缝隙，窗帘布角松开。",
+      "state_after": "Pipi另一只爪轻轻拿住布角。"
+    },
+    {
+      "id": 14,
+      "location": "室内侧窗框与叶纹窗帘细节。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "CURTAIN_LEAF_SAGE_01"
+      ],
+      "transition_from": 13,
+      "state_before": "帘角在Pipi爪中，由窗缝处向室内移动",
+      "action": "皮皮另一只爪子轻轻捏住那一小截浅绿布角，顺着布纹向室内带回。",
+      "state_after": "Pipi顺布纹慢慢抚平，不扯紧布料。"
+    },
+    {
+      "id": 15,
+      "location": "同一浅绿窗帘，细密布纹和叶片印花。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "CURTAIN_LEAF_SAGE_01"
+      ],
+      "transition_from": 14,
+      "state_before": "窗扇保留空隙；布角正回到室内",
+      "action": "布纹特写：小爪沿着软布纹理慢慢抚平布角，叶片图案没有被拉扯变形。",
+      "state_after": "整截布角回到屋内；帘子松垂于窗台内侧。"
+    },
+    {
+      "id": 16,
+      "location": "室内窗边，浅绿叶纹帘回到窗台内侧。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "CURTAIN_LEAF_SAGE_01"
+      ],
+      "transition_from": 15,
+      "state_before": "窗帘完全在屋内；木窗仍微开",
+      "action": "皮皮把布角完整理回室内，窗帘柔软垂在窗台内侧，窗框留有空隙。",
+      "state_after": "Pipi重新握住把手，缓缓合窗。"
+    },
+    {
+      "id": 17,
+      "location": "同一木窗中景，帘子自然垂在室内。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "CURTAIN_LEAF_SAGE_01"
+      ],
+      "transition_from": 16,
+      "state_before": "布帘安全垂在室内；两扇木框缓慢靠拢",
+      "action": "皮皮重新握住木把手，让两扇窗框缓缓靠近，窗帘整片在窗框内侧。",
+      "state_after": "木窗框贴合，Pipi轻扣木窗栓。"
+    },
+    {
+      "id": 18,
+      "location": "木窗把手和窗栓近景，暖灯映在木纹上。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "CURTAIN_LEAF_SAGE_01"
+      ],
+      "transition_from": 17,
+      "state_before": "木窗闭合、窗栓扣好；帘角在室内",
+      "action": "窗栓对齐并轻轻扣合，皮皮的小爪停在木把手上，动作柔和。",
+      "state_after": "Pipi停手检查，窗未碰撞。"
+    },
+    {
+      "id": 19,
+      "location": "同一卧室窗边，关闭的木窗与柔和灯光。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01"
+      ],
+      "transition_from": 18,
+      "state_before": "同一木窗已合好；室内帘面自然垂落",
+      "action": "皮皮站在已合好的木窗边，安静地看一眼窗栓，房间没有任何急促碰撞的迹象。",
+      "state_after": "呈现整理后的窗帘与窗台，不改变窗状态。"
+    },
+    {
+      "id": 20,
+      "location": "同一木窗，内侧帘子的完整垂落状态。",
+      "characters": [],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01"
+      ],
+      "transition_from": 19,
+      "state_before": "室内帘角全在屋内；木窗闭合",
+      "action": "叶子花窗帘自然垂落在窗台内侧，布角松软舒展，窗框没有拉住帘布。",
+      "state_after": "转外景；窗外叶片仍随春风轻摆。"
+    },
+    {
+      "id": 21,
+      "location": "同一卧室窗外小花园，夜色灰蓝，几片树叶轻轻摆动。",
+      "characters": [],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "GARDEN_PATH_SPRING_01"
+      ],
+      "transition_from": 20,
+      "state_before": "外景仅树叶和花园；屋内窗户保持闭合",
+      "action": "窗外春夜的叶片仍在柔风中轻轻摇晃，窗框和室内暖光在前景安静相隔。",
+      "state_after": "外景小路承接春风留在屋外的比喻，不出现实体风精灵。"
+    },
+    {
+      "id": 22,
+      "location": "同一房屋外观，木窗闭合，花园小路、草叶和丁香花。",
+      "characters": [],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "GARDEN_PATH_SPRING_01"
+      ],
+      "transition_from": 21,
+      "state_before": "春夜花园小路；风只由叶片轻动表现",
+      "action": "从花园小路看小屋窗口：窗内暖光温柔，春风留在屋外的树叶与花园小路边。",
+      "state_after": "转回卧室；Pipi在窗边把小椅推回原位。"
+    },
+    {
+      "id": 23,
+      "location": "卧室窗下同一张小木椅，窗仍闭合，床在左。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "CHAIR_WOOD_SMALL_01"
+      ],
+      "transition_from": 22,
+      "state_before": "Pipi扶窗下同一小木椅；窗闭合",
+      "action": "皮皮把窗下小木椅轻轻推回原位，椅腿整齐靠近窗台下方。",
+      "state_after": "木椅归位；Pipi转身回床。"
+    },
+    {
+      "id": 24,
+      "location": "卧室从窗边到床的空间，窗关闭，小椅复位。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "BED_WOOD_01",
+        "CHAIR_WOOD_SMALL_01"
+      ],
+      "transition_from": 23,
+      "state_before": "Pipi由窗边回到床边；木椅已复位；窗闭合",
+      "action": "皮皮转身离开窗边，慢慢走回温暖的床边，星星睡帽软软垂下。",
+      "state_after": "Pipi已到床边，开始收尾，不再回窗。"
+    },
+    {
+      "id": 25,
+      "location": "卧室床与窗同框，窗下椅子复位，空间安静。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "BED_WOOD_01",
+        "CHAIR_WOOD_SMALL_01"
+      ],
+      "transition_from": 24,
+      "state_before": "Pipi在床边；黄毛毯平铺、橙胡萝卜玩偶留在枕边",
+      "action": "皮皮站在床边看一眼已经整齐的窗边，露出温和满意的神情。",
+      "state_after": "Pipi爬上床，钻入毛毯并整理毯角。"
+    },
+    {
+      "id": 26,
+      "location": "同一木床，暖黄色毛毯铺在床上，窗仍关闭。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "CURTAIN_LEAF_SAGE_01",
+        "BED_WOOD_01",
+        "BLANKET_YELLOW_01"
+      ],
+      "transition_from": 25,
+      "state_before": "Pipi躺在床上；黄毯松松盖脚；长耳在毯外",
+      "action": "皮皮爬上木床，钻进暖黄色毛毯，双爪把毯角松松整理好。",
+      "state_after": "姿态安稳，准备放松闭眼。"
+    },
+    {
+      "id": 27,
+      "location": "床上近景，黄色布毯保持柔软织物质感。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "BED_WOOD_01",
+        "BLANKET_YELLOW_01"
+      ],
+      "transition_from": 26,
+      "state_before": "唯一橙胡萝卜玩偶靠到Pipi手臂；毯盖脚、耳露外",
+      "action": "近景：暖黄毯角松松盖住皮皮的小脚丫，长耳朵舒展在枕边，留出舒服空间。",
+      "state_after": "Pipi慢慢闭眼；玩偶留在手臂边。"
+    },
+    {
+      "id": 28,
+      "location": "卧室床上；唯一一只橙色胡萝卜玩偶，窗在远处保持关闭。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "BED_WOOD_01",
+        "BLANKET_YELLOW_01",
+        "CARROT_PLUSH_01"
+      ],
+      "transition_from": 27,
+      "state_before": "Pipi安睡；窗已关；帘垂在窗内；玩偶在手臂边",
+      "action": "橙色胡萝卜玩偶静静靠在皮皮手臂边，皮皮慢慢闭上眼睛。",
+      "state_after": "全景维持同一卧室与最终状态。"
+    },
+    {
+      "id": 29,
+      "location": "同一卧室全景，床左、窗右、小椅在窗下。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "CURTAIN_LEAF_SAGE_01",
+        "BED_WOOD_01",
+        "CHAIR_WOOD_SMALL_01",
+        "BLANKET_YELLOW_01",
+        "CARROT_PLUSH_01"
+      ],
+      "transition_from": 28,
+      "state_before": "同一床铺、关闭窗、室内垂帘；Pipi和玩偶保持静卧",
+      "action": "安静房间全景：床上皮皮安睡，窗帘在闭合木窗内侧自然垂着，暖光平静。",
+      "state_after": "安睡状态不变，过渡到睡前寄语画面。"
+    },
+    {
+      "id": 30,
+      "location": "卧室安睡构图，与前景窗户的安静状态呼应。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "CURTAIN_LEAF_SAGE_01",
+        "BED_WOOD_01",
+        "CHAIR_WOOD_SMALL_01",
+        "BLANKET_YELLOW_01",
+        "CARROT_PLUSH_01"
+      ],
+      "transition_from": 29,
+      "state_before": "Pipi熟睡，窗栓扣合，玩偶在臂边",
+      "action": "皮皮在安静房间里安心休息，画面留出柔和夜色与暖灯，呼应轻轻合好的窗。",
+      "state_after": "继续轻柔收尾，不添加活动或新物件。"
+    },
+    {
+      "id": 31,
+      "location": "同一卧室睡前场景，床、闭合窗、自然垂落的浅绿叶纹帘。",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "CURTAIN_LEAF_SAGE_01",
+        "BED_WOOD_01",
+        "CHAIR_WOOD_SMALL_01",
+        "BLANKET_YELLOW_01",
+        "CARROT_PLUSH_01"
+      ],
+      "transition_from": 30,
+      "state_before": "最终定格：Pipi安睡于松软黄毯下；长耳露在外；窗关闭",
+      "action": "最后一幅安静的睡前画面：皮皮睡在暖黄毯下，胡萝卜玩偶靠着手臂，木窗闭合，夜色柔和。",
+      "state_after": "保持完整故事终态，留约8秒安静尾声。"
+    },
+    {
+      "id": 32,
+      "location": "卧室床边近景",
+      "characters": [
+        "pipi"
+      ],
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "CURTAIN_LEAF_SAGE_01",
+        "BED_WOOD_01",
+        "BLANKET_YELLOW_01",
+        "CARROT_PLUSH_01"
+      ],
+      "transition_from": 31,
+      "state_before": "Pipi熟睡、窗栓扣合、玩偶在臂边",
+      "action": "近景安静收尾：皮皮的长耳在枕头上自然铺开，眼睛闭合，唯一的橙色胡萝卜玩偶靠在手臂；后方同一木窗闭合、叶纹窗帘自然垂在室内，夜色柔和。",
+      "state_after": "最终定格：Pipi安睡于松软黄毯下；长耳在枕头外；窗关闭，尾声安静持续。"
+    }
+  ]
+}

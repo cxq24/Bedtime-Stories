@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-04",
+  "updated_on": "2026-12-05",
   "repository": "https://github.com/cxq24/Bedtime-Stories",
   "branch": "main",
   "adopted_script_version": "v5",
@@ -20,8 +20,8 @@
     "record": "episodes/ep006/v002/用户验收记录.json"
   },
   "next_candidate": {
-    "id": "ep060",
-    "title": "春风把窗合轻",
+    "id": "ep062",
+    "title": "拼图留到明天",
     "authorized": false,
     "media_status": "not_started"
   },
@@ -231,6 +231,32 @@
       "github_sync_commit": "928e9209e69782d4c43b082e48097ff78ed655ea",
       "github_sync_scope": "complete_ep059_v001_project_and_delivery_including_both_videos",
       "github_sync_record": "docs/production/维护记录/2026-12-04_第059集GitHub同步/RECORD.md"
+    },
+    {
+      "id": "ep060",
+      "version": "v001",
+      "title": "春风把窗合轻",
+      "script_version": "v5",
+      "duration_s": 279.44,
+      "shots": 33,
+      "hanzi": 759,
+      "subtitle_cues": 131,
+      "status": "technical_passed_human_watch_pending",
+      "record": "episodes/ep060/v001/RECORD.md",
+      "published": false,
+      "user_acceptance": "pending",
+      "github_sync": "sync_pending",
+      "technical_checks": "passed_full_decode_both_files",
+      "continuity_text_review": "passed",
+      "continuity_image_review": "passed_full_33_shot_contact_sheet",
+      "human_full_watch": "not_certified",
+      "delivery": "Outputs/2026-12-04/ep060-v001/README.md",
+      "phone_subtitle_review": "passed_10_samples_at_360px",
+      "cover_phone_review": "passed",
+      "delivery_video_bytes": {
+        "ep060.mp4": 63392842,
+        "ep060_clean.mp4": 61202257
+      }
     },
     {
       "id": "ep058",

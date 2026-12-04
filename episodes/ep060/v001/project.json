@@ -1,0 +1,1977 @@
+{
+  "episode": "ep060",
+  "duration_s": 279.44,
+  "fps": 25,
+  "frames": 6986,
+  "preview": false,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "shot_count": 33,
+  "crossfade_s": 0.96,
+  "curve": "linear",
+  "within_shot_motion": "none",
+  "subtitles_after_picture_transitions": true,
+  "clean": "/workspace/Bedtime-Stories/Outputs/2026-12-04/ep060-v001/ep060_clean.mp4",
+  "publish": "/workspace/Bedtime-Stories/Outputs/2026-12-04/ep060-v001/ep060.mp4",
+  "delivery_directory": "/workspace/Bedtime-Stories/Outputs/2026-12-04/ep060-v001",
+  "shots": [
+    {
+      "id": 0,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p000",
+      "source_ranges": [
+        {
+          "unit_id": "p000_u01",
+          "paragraph_id": "p000",
+          "start_char": 0,
+          "end_char": 14,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 14,
+          "text": "小朋友们，准备好听故事了吗？"
+        }
+      ],
+      "text": "小朋友们，准备好听故事了吗？",
+      "title": "小朋友们，准备好听故事了吗？",
+      "scene_id": "opening",
+      "setting": "夜晚卧室的独立片头构图；片头插画仅服务p000，与封面和正文第一镜分别绘制。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "夜晚卧室的独立片头构图；片头插画仅服务p000，与封面和正文第一镜分别绘制。",
+      "time_of_day": "春夜",
+      "story_layer": "standalone_opening",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "独立片头：夜色卧室一角，皮皮坐在床沿，转头看向微开的木窗，眼神温和好奇，身体放松，不展示最终关窗动作。",
+      "visual_direction": "独立片头：夜色卧室一角，皮皮坐在床沿，转头看向微开的木窗，眼神温和好奇，身体放松，不展示最终关窗动作。",
+      "emotional_performance": "皮皮以轻柔邀请的微笑抬眼望向观众；长耳自然垂落。",
+      "visual_constraints": "开场单独成图；画面不出现封面标题或文字。",
+      "continuity_refs": [],
+      "transition_from": null,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_00.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_00.json",
+      "prompt_file": "prompts/shot_00.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 1.0,
+      "speech_end_s": 4.6634364999999995,
+      "actual_start_s": 0.0,
+      "actual_end_s": 5.12,
+      "visible_start_s": 0.0,
+      "visible_end_s": 5.6,
+      "visible_duration_s": 5.6,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 1,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p000",
+      "source_ranges": [
+        {
+          "unit_id": "p000_u02",
+          "paragraph_id": "p000",
+          "start_char": 0,
+          "end_char": 15,
+          "paragraph_start_char": 14,
+          "paragraph_end_char": 29,
+          "text": "今天的故事叫《春风把窗合轻》。"
+        }
+      ],
+      "text": "今天的故事叫《春风把窗合轻》。",
+      "title": "今天的故事叫《春风把窗合轻》。",
+      "scene_id": "opening",
+      "setting": "同一睡前主题的独立片头画面；小兔卧室与木窗仅作氛围，不复用正文图。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "同一睡前主题的独立片头画面；小兔卧室与木窗仅作氛围，不复用正文图。",
+      "time_of_day": "春夜",
+      "story_layer": "standalone_opening",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "独立片头：皮皮在床头拿着合起的图画书，望向窗边飘起的浅绿叶纹窗帘，像在想象今晚的故事。",
+      "visual_direction": "独立片头：皮皮在床头拿着合起的图画书，望向窗边飘起的浅绿叶纹窗帘，像在想象今晚的故事。",
+      "emotional_performance": "皮皮专注而期待，眼睛望向窗帘，肩膀放松。",
+      "visual_constraints": "画面独立；不描绘后续夹布情节。",
+      "continuity_refs": [],
+      "transition_from": 0,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_01.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_01.json",
+      "prompt_file": "prompts/shot_01.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 5.565125,
+      "speech_end_s": 9.456583333333333,
+      "actual_start_s": 5.12,
+      "actual_end_s": 9.92,
+      "visible_start_s": 4.640000000000001,
+      "visible_end_s": 10.4,
+      "visible_duration_s": 5.76,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 2,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p000",
+      "source_ranges": [
+        {
+          "unit_id": "p000_u03",
+          "paragraph_id": "p000",
+          "start_char": 0,
+          "end_char": 29,
+          "paragraph_start_char": 29,
+          "paragraph_end_char": 58,
+          "text": "夜风吹起窗帘时，皮皮怎样轻轻把窗合好，又留住春风的温柔呢？"
+        }
+      ],
+      "text": "夜风吹起窗帘时，皮皮怎样轻轻把窗合好，又留住春风的温柔呢？",
+      "title": "夜风吹起窗帘时，皮皮怎样轻轻把窗合好，又留住春风的温柔呢？",
+      "scene_id": "opening",
+      "setting": "从窗外看的独立片头构图，春夜花园与室内窗景。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "从窗外看的独立片头构图，春夜花园与室内窗景。",
+      "time_of_day": "春夜",
+      "story_layer": "standalone_opening",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "独立片头：从窗外春夜花园望向亮着暖灯的窗户，浅绿叶纹窗帘柔和扬起，皮皮在室内窗边。",
+      "visual_direction": "独立片头：从窗外春夜花园望向亮着暖灯的窗户，浅绿叶纹窗帘柔和扬起，皮皮在室内窗边。",
+      "emotional_performance": "皮皮在窗边侧身观察，神情温和、略带好奇。",
+      "visual_constraints": "作为p000专属插画，与封面、正文图均不同。",
+      "continuity_refs": [],
+      "transition_from": 1,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_02.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_02.json",
+      "prompt_file": "prompts/shot_02.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 10.36375,
+      "speech_end_s": 19.39764483333333,
+      "actual_start_s": 9.92,
+      "actual_end_s": 19.84,
+      "visible_start_s": 9.44,
+      "visible_end_s": 20.32,
+      "visible_duration_s": 10.88,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 3,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u01",
+          "paragraph_id": "p001",
+          "start_char": 0,
+          "end_char": 28,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 28,
+          "text": "春天的夜晚，风是软绵绵的，带着淡淡的青草和丁香花的气息。"
+        }
+      ],
+      "text": "春天的夜晚，风是软绵绵的，带着淡淡的青草和丁香花的气息。",
+      "title": "春天的夜晚，风是软绵绵的，带着淡淡的青草和丁香花的气息。",
+      "scene_id": "bedroom",
+      "setting": "夜晚、现实；卧室建立：木床靠左，木窗在右，窗台下小木椅，柔和暖灯。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "夜晚、现实；卧室建立：木床靠左，木窗在右，窗台下小木椅，柔和暖灯。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "春夜卧室中，皮皮戴深蓝星星睡帽，半靠在木床枕头上读图画书；微开木窗在画面右侧。",
+      "visual_direction": "春夜卧室中，皮皮戴深蓝星星睡帽，半靠在木床枕头上读图画书；微开木窗在画面右侧。",
+      "emotional_performance": "皮皮安静专注看书，身体靠床头，耳朵自然垂在肩侧。",
+      "visual_constraints": "书本在皮皮手中；窗为双扇木窗，叶纹窗帘挂在室内。",
+      "continuity_refs": [],
+      "transition_from": 2,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_03.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_03.json",
+      "prompt_file": "prompts/shot_03.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 20.287666666666667,
+      "speech_end_s": 29.37281216666667,
+      "actual_start_s": 19.84,
+      "actual_end_s": 29.84,
+      "visible_start_s": 19.36,
+      "visible_end_s": 30.32,
+      "visible_duration_s": 10.96,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 4,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u02",
+          "paragraph_id": "p001",
+          "start_char": 0,
+          "end_char": 23,
+          "paragraph_start_char": 28,
+          "paragraph_end_char": 51,
+          "text": "今天晚上睡觉前，皮皮靠在床头看了一会儿图画书。"
+        }
+      ],
+      "text": "今天晚上睡觉前，皮皮靠在床头看了一会儿图画书。",
+      "title": "今天晚上睡觉前，皮皮靠在床头看了一会儿图画书。",
+      "scene_id": "bedroom",
+      "setting": "同一卧室木窗；内侧一片浅绿色叶纹布帘轻轻鼓起。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "同一卧室木窗；内侧一片浅绿色叶纹布帘轻轻鼓起。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "近景：夜风从微开的双扇木窗吹入，浅绿色叶纹窗帘被托起成柔和弧线，皮皮在床边看向它。",
+      "visual_direction": "近景：夜风从微开的双扇木窗吹入，浅绿色叶纹窗帘被托起成柔和弧线，皮皮在床边看向它。",
+      "emotional_performance": "皮皮抬眼跟随窗帘，表情平静而好奇。",
+      "visual_constraints": "窗户保持微开；窗帘布完全在屋内，尚未夹入窗缝。",
+      "continuity_refs": [],
+      "transition_from": 3,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_04.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_04.json",
+      "prompt_file": "prompts/shot_04.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 30.2813125,
+      "speech_end_s": 36.81097916666666,
+      "actual_start_s": 29.84,
+      "actual_end_s": 37.28,
+      "visible_start_s": 29.36,
+      "visible_end_s": 37.76,
+      "visible_duration_s": 8.4,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 5,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u03",
+          "paragraph_id": "p001",
+          "start_char": 0,
+          "end_char": 33,
+          "paragraph_start_char": 51,
+          "paragraph_end_char": 84,
+          "text": "半开的木窗户里，一阵温柔的春风吹进来，把窗边的叶子花窗帘轻轻托起，"
+        }
+      ],
+      "text": "半开的木窗户里，一阵温柔的春风吹进来，把窗边的叶子花窗帘轻轻托起，",
+      "title": "半开的木窗户里，一阵温柔的春风吹进来，把窗边的叶子花窗帘轻轻托起，",
+      "scene_id": "bedroom",
+      "setting": "同一木窗和叶纹窗帘的静态近景。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "同一木窗和叶纹窗帘的静态近景。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "窗帘弯成圆润的小弧，细叶纹在夜风中轻轻舒展，皮皮仍安静地看着书页末尾。",
+      "visual_direction": "窗帘弯成圆润的小弧，细叶纹在夜风中轻轻舒展，皮皮仍安静地看着书页末尾。",
+      "emotional_performance": "皮皮温和微笑，目光从书页移向风吹窗帘。",
+      "visual_constraints": "同一窗帘延续上一镜弧形，未夹住。",
+      "continuity_refs": [],
+      "transition_from": 4,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_05.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_05.json",
+      "prompt_file": "prompts/shot_05.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 37.725479166666666,
+      "speech_end_s": 47.368270833333334,
+      "actual_start_s": 37.28,
+      "actual_end_s": 47.56,
+      "visible_start_s": 36.800000000000004,
+      "visible_end_s": 48.04,
+      "visible_duration_s": 11.24,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 6,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p001",
+      "source_ranges": [
+        {
+          "unit_id": "p001_u04",
+          "paragraph_id": "p001",
+          "start_char": 0,
+          "end_char": 14,
+          "paragraph_start_char": 84,
+          "paragraph_end_char": 98,
+          "text": "吹成了一个圆润好看的小弯弧。"
+        }
+      ],
+      "text": "吹成了一个圆润好看的小弯弧。",
+      "title": "吹成了一个圆润好看的小弯弧。",
+      "scene_id": "bedroom",
+      "setting": "卧室床脚左侧，木窗仍微开；图画书放在黄色被面上。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "卧室床脚左侧，木窗仍微开。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "皮皮看完最后一页书，轻轻打哈欠，把合起的图画书放在床脚左侧的被面上，准备起身。",
+      "visual_direction": "皮皮看完最后一页书，轻轻打哈欠，把合起的图画书放在床脚左侧的被面上，准备起身。",
+      "emotional_performance": "皮皮困倦但舒适，哈欠后伸手放书，动作轻缓。",
+      "visual_constraints": "图画书从手中转移到床脚左侧被面；窗仍微开、窗帘在室内；椅子保持空置。",
+      "continuity_refs": [],
+      "transition_from": 5,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_06.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_06.json",
+      "prompt_file": "prompts/shot_06.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 47.788666666666664,
+      "speech_end_s": 51.3981035,
+      "actual_start_s": 47.56,
+      "actual_end_s": 51.84,
+      "visible_start_s": 47.080000000000005,
+      "visible_end_s": 52.32,
+      "visible_duration_s": 5.24,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 7,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u01",
+          "paragraph_id": "p002",
+          "start_char": 0,
+          "end_char": 34,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 34,
+          "text": "看完了最后一页书，皮皮打了个哈欠，放下书本，准备去把窗户合上睡觉了。"
+        }
+      ],
+      "text": "看完了最后一页书，皮皮打了个哈欠，放下书本，准备去把窗户合上睡觉了。",
+      "title": "看完了最后一页书，皮皮打了个哈欠，放下书本，准备去把窗户合上睡觉了。",
+      "scene_id": "bedroom",
+      "setting": "卧室右侧同一双扇窗，床在左侧，小木椅在窗下。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "卧室右侧同一双扇窗，床在左侧，小木椅在窗下。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "皮皮走到窗边，伸出一只小爪子握住右侧窗扇的木把手。",
+      "visual_direction": "皮皮走到窗边，伸出一只小爪子握住右侧窗扇的木把手。",
+      "emotional_performance": "皮皮站在窗内侧，认真看把手，身体轻轻前倾。",
+      "visual_constraints": "书本留在床脚左侧被面上，不再移动；窗仍微开；窗帘垂在室内。",
+      "continuity_refs": [],
+      "transition_from": 6,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_07.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_07.json",
+      "prompt_file": "prompts/shot_07.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 52.310229166666666,
+      "speech_end_s": 61.88181216666666,
+      "actual_start_s": 51.84,
+      "actual_end_s": 62.32,
+      "visible_start_s": 51.36000000000001,
+      "visible_end_s": 62.8,
+      "visible_duration_s": 11.44,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 8,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u02",
+          "paragraph_id": "p002",
+          "start_char": 0,
+          "end_char": 27,
+          "paragraph_start_char": 34,
+          "paragraph_end_char": 61,
+          "text": "他走到窗边，伸出小爪子握住木窗的把手，往中间轻轻一拉。"
+        }
+      ],
+      "text": "他走到窗边，伸出小爪子握住木窗的把手，往中间轻轻一拉。",
+      "title": "他走到窗边，伸出小爪子握住木窗的把手，往中间轻轻一拉。",
+      "scene_id": "bedroom",
+      "setting": "从室内侧看固定双扇木窗，窗台与浅绿叶纹帘位置不变。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "从室内侧看固定双扇木窗，窗台与浅绿叶纹帘位置不变。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "皮皮将两扇木窗轻轻向中间拉，窗缝渐窄，叶纹窗帘仍在窗框内侧。",
+      "visual_direction": "皮皮将两扇木窗轻轻向中间拉，窗缝渐窄，叶纹窗帘仍在窗框内侧。",
+      "emotional_performance": "皮皮谨慎平稳地拉把手，目光在手和窗框之间。",
+      "visual_constraints": "两窗扇接近但未合；窗帘尚未夹住。",
+      "continuity_refs": [],
+      "transition_from": 7,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_08.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_08.json",
+      "prompt_file": "prompts/shot_08.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 62.7920625,
+      "speech_end_s": 71.1855615,
+      "actual_start_s": 62.32,
+      "actual_end_s": 71.64,
+      "visible_start_s": 61.84,
+      "visible_end_s": 72.12,
+      "visible_duration_s": 10.28,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 9,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u03",
+          "paragraph_id": "p002",
+          "start_char": 0,
+          "end_char": 33,
+          "paragraph_start_char": 61,
+          "paragraph_end_char": 94,
+          "text": "就在两扇窗框快要合拢的时候，皮皮忽然觉得手底下有一点点软软的阻力，"
+        }
+      ],
+      "text": "就在两扇窗框快要合拢的时候，皮皮忽然觉得手底下有一点点软软的阻力，",
+      "title": "就在两扇窗框快要合拢的时候，皮皮忽然觉得手底下有一点点软软的阻力，",
+      "scene_id": "bedroom",
+      "setting": "同一木窗近景，双扇只留一条细缝。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "同一木窗近景，双扇只留一条细缝。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "把手处近景：窗框几乎合上，皮皮握把的爪子感到一点软阻力，动作突然停住。",
+      "visual_direction": "把手处近景：窗框几乎合上，皮皮握把的爪子感到一点软阻力，动作突然停住。",
+      "emotional_performance": "皮皮的手停住而不加力，神情转为专注。",
+      "visual_constraints": "窗扇未合，木栓未扣；不得出现撞击。",
+      "continuity_refs": [],
+      "transition_from": 8,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_09.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_09.json",
+      "prompt_file": "prompts/shot_09.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 72.10679166666667,
+      "speech_end_s": 81.50572816666667,
+      "actual_start_s": 71.64,
+      "actual_end_s": 81.72,
+      "visible_start_s": 71.16,
+      "visible_end_s": 82.2,
+      "visible_duration_s": 11.04,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 10,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p002",
+      "source_ranges": [
+        {
+          "unit_id": "p002_u04",
+          "paragraph_id": "p002",
+          "start_char": 0,
+          "end_char": 18,
+          "paragraph_start_char": 94,
+          "paragraph_end_char": 112,
+          "text": "窗户没有像平时那样顺畅地贴合在一起。"
+        }
+      ],
+      "text": "窗户没有像平时那样顺畅地贴合在一起。",
+      "title": "窗户没有像平时那样顺畅地贴合在一起。",
+      "scene_id": "bedroom",
+      "setting": "窗内侧近景，窗帘与窗框仍在同一位置。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "窗内侧近景，窗帘与窗框仍在同一位置。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "皮皮停下手，低头查看窗框边，耳朵轻轻向前倾。",
+      "visual_direction": "皮皮停下手，低头查看窗框边，耳朵轻轻向前倾。",
+      "emotional_performance": "皮皮眉眼专注、平和，身体微蹲检查，不显惊吓。",
+      "visual_constraints": "皮皮没有推窗栓或用力；窗户仍留缝。",
+      "continuity_refs": [],
+      "transition_from": 9,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_10.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_10.json",
+      "prompt_file": "prompts/shot_10.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 81.937375,
+      "speech_end_s": 86.97131116666667,
+      "actual_start_s": 81.72,
+      "actual_end_s": 87.44,
+      "visible_start_s": 81.24,
+      "visible_end_s": 87.92,
+      "visible_duration_s": 6.68,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 11,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u01",
+          "paragraph_id": "p003",
+          "start_char": 0,
+          "end_char": 30,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 30,
+          "text": "皮皮没有使劲去推窗栓，而是立刻停住了手，低头仔细检查了一下。"
+        }
+      ],
+      "text": "皮皮没有使劲去推窗栓，而是立刻停住了手，低头仔细检查了一下。",
+      "title": "皮皮没有使劲去推窗栓，而是立刻停住了手，低头仔细检查了一下。",
+      "scene_id": "bedroom",
+      "setting": "窗框内侧的布角细节，双扇木框构造与前镜一致。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "窗框内侧的布角细节，双扇木框构造与前镜一致。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "极近景：一小截浅绿色叶纹布角落在双窗框之间，布纤维柔软，窗框没有夹紧它。",
+      "visual_direction": "极近景：一小截浅绿色叶纹布角落在双窗框之间，布纤维柔软，窗框没有夹紧它。",
+      "emotional_performance": "只显示皮皮一只小爪子停在旁边，谨慎不碰撞。",
+      "visual_constraints": "布角刚好抵在窗框缝边；尚未拉回；不是整片窗帘被夹。",
+      "continuity_refs": [],
+      "transition_from": 10,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_11.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_11.json",
+      "prompt_file": "prompts/shot_11.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 87.89681250000001,
+      "speech_end_s": 96.77662500000001,
+      "actual_start_s": 87.44,
+      "actual_end_s": 97.24,
+      "visible_start_s": 86.96,
+      "visible_end_s": 97.72,
+      "visible_duration_s": 10.76,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 12,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u02",
+          "paragraph_id": "p003",
+          "start_char": 0,
+          "end_char": 32,
+          "paragraph_start_char": 30,
+          "paragraph_end_char": 62,
+          "text": "原来，刚才春风吹动窗帘的时候，有一小截浅绿色的窗帘布角太调皮了，"
+        }
+      ],
+      "text": "原来，刚才春风吹动窗帘的时候，有一小截浅绿色的窗帘布角太调皮了，",
+      "title": "原来，刚才春风吹动窗帘的时候，有一小截浅绿色的窗帘布角太调皮了，",
+      "scene_id": "bedroom",
+      "setting": "同一窗边中景，木窗停在微合状态。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "同一窗边中景，木窗停在微合状态。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "皮皮看到布角后露出松了一口气的笑容，另一只爪子轻轻靠近窗帘。",
+      "visual_direction": "皮皮看到布角后露出松了一口气的笑容，另一只爪子轻轻靠近窗帘。",
+      "emotional_performance": "皮皮微笑庆幸、眼神柔和，不夸张；身体松下来。",
+      "visual_constraints": "窗仍未合，浅绿布角仍在窗框旁。",
+      "continuity_refs": [],
+      "transition_from": 11,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_12.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_12.json",
+      "prompt_file": "prompts/shot_12.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 97.68081250000002,
+      "speech_end_s": 107.62295700000001,
+      "actual_start_s": 97.24,
+      "actual_end_s": 107.8,
+      "visible_start_s": 96.75999999999999,
+      "visible_end_s": 108.28,
+      "visible_duration_s": 11.52,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 13,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p003",
+      "source_ranges": [
+        {
+          "unit_id": "p003_u03",
+          "paragraph_id": "p003",
+          "start_char": 0,
+          "end_char": 31,
+          "paragraph_start_char": 62,
+          "paragraph_end_char": 93,
+          "text": "还留在窗框的缝隙边上，差一点儿就要被合拢的窗户紧紧夹在外面了！"
+        }
+      ],
+      "text": "还留在窗框的缝隙边上，差一点儿就要被合拢的窗户紧紧夹在外面了！",
+      "title": "还留在窗框的缝隙边上，差一点儿就要被合拢的窗户紧紧夹在外面了！",
+      "scene_id": "bedroom",
+      "setting": "固定木窗，窗扇由近合退回微开；窗帘位置不变。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "固定木窗，窗扇由近合退回微开；窗帘位置不变。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "皮皮把木窗往外轻轻推开一点，重新留出宽松缝隙，窗帘布角松开。",
+      "visual_direction": "皮皮把木窗往外轻轻推开一点，重新留出宽松缝隙，窗帘布角松开。",
+      "emotional_performance": "皮皮一只爪推窗，动作小而稳定，另一只爪准备整理布角。",
+      "visual_constraints": "窗扇更开；布角不再被压，仍在室内一侧。",
+      "continuity_refs": [],
+      "transition_from": 12,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_13.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_13.json",
+      "prompt_file": "prompts/shot_13.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 108.01456250000001,
+      "speech_end_s": 116.45329133333334,
+      "actual_start_s": 107.8,
+      "actual_end_s": 116.92,
+      "visible_start_s": 107.32,
+      "visible_end_s": 117.4,
+      "visible_duration_s": 10.08,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 14,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u01",
+          "paragraph_id": "p004",
+          "start_char": 0,
+          "end_char": 21,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 21,
+          "text": "皮皮笑了笑，幸好自己没有急匆匆地用力关窗。"
+        }
+      ],
+      "text": "皮皮笑了笑，幸好自己没有急匆匆地用力关窗。",
+      "title": "皮皮笑了笑，幸好自己没有急匆匆地用力关窗。",
+      "scene_id": "bedroom",
+      "setting": "室内侧窗框与叶纹窗帘细节。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "室内侧窗框与叶纹窗帘细节。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "皮皮另一只爪子轻轻捏住那一小截浅绿布角，顺着布纹向室内带回。",
+      "visual_direction": "皮皮另一只爪子轻轻捏住那一小截浅绿布角，顺着布纹向室内带回。",
+      "emotional_performance": "皮皮眼神跟随布角，手势细致轻柔。",
+      "visual_constraints": "窗维持留出的空当；布角由窗缝向屋内移动。",
+      "continuity_refs": [],
+      "transition_from": 13,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_14.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_14.json",
+      "prompt_file": "prompts/shot_14.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 117.35654166666667,
+      "speech_end_s": 123.563083,
+      "actual_start_s": 116.92,
+      "actual_end_s": 124.0,
+      "visible_start_s": 116.44,
+      "visible_end_s": 124.48,
+      "visible_duration_s": 8.04,
+      "illustration_status": "generated_unique_image_contact_reviewed",
+      "visual_revision": "corrected_pulled-whole-curtain error; only small corner is handled"
+    },
+    {
+      "id": 15,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u02",
+          "paragraph_id": "p004",
+          "start_char": 0,
+          "end_char": 24,
+          "paragraph_start_char": 21,
+          "paragraph_end_char": 45,
+          "text": "他先把木窗户往外稍微推开一点点，留出宽松的空当；"
+        }
+      ],
+      "text": "他先把木窗户往外稍微推开一点点，留出宽松的空当；",
+      "title": "他先把木窗户往外稍微推开一点点，留出宽松的空当；",
+      "scene_id": "bedroom",
+      "setting": "同一浅绿窗帘，细密布纹和叶片印花。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "同一浅绿窗帘，细密布纹和叶片印花。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "布纹特写：小爪沿着软布纹理慢慢抚平布角，叶片图案没有被拉扯变形。",
+      "visual_direction": "布纹特写：小爪沿着软布纹理慢慢抚平布角，叶片图案没有被拉扯变形。",
+      "emotional_performance": "只露皮皮的一只手，轻柔慢动作。",
+      "visual_constraints": "布角正在离开窗缝，帘面没有被扯紧。",
+      "continuity_refs": [],
+      "transition_from": 14,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_15.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_15.json",
+      "prompt_file": "prompts/shot_15.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 124.47325000000001,
+      "speech_end_s": 131.56997850000002,
+      "actual_start_s": 124.0,
+      "actual_end_s": 131.88,
+      "visible_start_s": 123.52,
+      "visible_end_s": 132.35999999999999,
+      "visible_duration_s": 8.84,
+      "illustration_status": "generated_unique_image_contact_reviewed",
+      "visual_revision": "corrected_pulled-whole-curtain error; only small corner is handled"
+    },
+    {
+      "id": 16,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u03",
+          "paragraph_id": "p004",
+          "start_char": 0,
+          "end_char": 34,
+          "paragraph_start_char": 45,
+          "paragraph_end_char": 79,
+          "text": "然后用另一只小爪子，把那一小截夹在边上的窗帘布角，顺着布纹慢吞吞地、"
+        }
+      ],
+      "text": "然后用另一只小爪子，把那一小截夹在边上的窗帘布角，顺着布纹慢吞吞地、",
+      "title": "然后用另一只小爪子，把那一小截夹在边上的窗帘布角，顺着布纹慢吞吞地、",
+      "scene_id": "bedroom",
+      "setting": "室内窗边，浅绿叶纹帘回到窗台内侧。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "室内窗边，浅绿叶纹帘回到窗台内侧。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "皮皮把布角完整理回室内，窗帘柔软垂在窗台内侧，窗框留有空隙。",
+      "visual_direction": "皮皮把布角完整理回室内，窗帘柔软垂在窗台内侧，窗框留有空隙。",
+      "emotional_performance": "皮皮看着帘子安稳落下，神情安心。",
+      "visual_constraints": "整个帘角已在屋内；窗扇仍稍微打开。",
+      "continuity_refs": [],
+      "transition_from": 15,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_16.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_16.json",
+      "prompt_file": "prompts/shot_16.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 132.18025,
+      "speech_end_s": 142.27808266666668,
+      "actual_start_s": 131.88,
+      "actual_end_s": 142.48,
+      "visible_start_s": 131.4,
+      "visible_end_s": 142.95999999999998,
+      "visible_duration_s": 11.56,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 17,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p004",
+      "source_ranges": [
+        {
+          "unit_id": "p004_u04",
+          "paragraph_id": "p004",
+          "start_char": 0,
+          "end_char": 9,
+          "paragraph_start_char": 79,
+          "paragraph_end_char": 88,
+          "text": "温柔地理回了屋里。"
+        }
+      ],
+      "text": "温柔地理回了屋里。",
+      "title": "温柔地理回了屋里。",
+      "scene_id": "bedroom",
+      "setting": "同一木窗中景，帘子自然垂在室内。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "同一木窗中景，帘子自然垂在室内。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "皮皮重新握住木把手，让两扇窗框缓缓靠近，窗帘整片在窗框内侧。",
+      "visual_direction": "皮皮重新握住木把手，让两扇窗框缓缓靠近，窗帘整片在窗框内侧。",
+      "emotional_performance": "皮皮动作专注、从容，身体保持轻微前倾。",
+      "visual_constraints": "窗框逐渐合拢，帘角远离窗缝，状态已安全。",
+      "continuity_refs": [],
+      "transition_from": 16,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_17.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_17.json",
+      "prompt_file": "prompts/shot_17.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 142.66327083333334,
+      "speech_end_s": 144.93687500000001,
+      "actual_start_s": 142.48,
+      "actual_end_s": 145.4,
+      "visible_start_s": 142.0,
+      "visible_end_s": 145.88,
+      "visible_duration_s": 3.88,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 18,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u01",
+          "paragraph_id": "p005",
+          "start_char": 0,
+          "end_char": 37,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 37,
+          "text": "等窗帘乖乖地垂在窗台内侧后，皮皮这才重新握住窗把手，让两扇木头窗框轻轻地、"
+        }
+      ],
+      "text": "等窗帘乖乖地垂在窗台内侧后，皮皮这才重新握住窗把手，让两扇木头窗框轻轻地、",
+      "title": "等窗帘乖乖地垂在窗台内侧后，皮皮这才重新握住窗把手，让两扇木头窗框轻轻地、",
+      "scene_id": "bedroom",
+      "setting": "木窗把手和窗栓近景，暖灯映在木纹上。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "木窗把手和窗栓近景，暖灯映在木纹上。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "窗栓对齐并轻轻扣合，皮皮的小爪停在木把手上，动作柔和。",
+      "visual_direction": "窗栓对齐并轻轻扣合，皮皮的小爪停在木把手上，动作柔和。",
+      "emotional_performance": "手轻轻完成扣合，不用力推撞。",
+      "visual_constraints": "双扇闭合，木栓扣好；帘子完全在室内。",
+      "continuity_refs": [],
+      "transition_from": 17,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_18.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_18.json",
+      "prompt_file": "prompts/shot_18.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 145.84460416666667,
+      "speech_end_s": 157.6058955,
+      "actual_start_s": 145.4,
+      "actual_end_s": 157.8,
+      "visible_start_s": 144.92000000000002,
+      "visible_end_s": 158.28,
+      "visible_duration_s": 13.36,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 19,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u02",
+          "paragraph_id": "p005",
+          "start_char": 0,
+          "end_char": 27,
+          "paragraph_start_char": 37,
+          "paragraph_end_char": 64,
+          "text": "缓缓地靠拢在一起，“咔哒”一声轻响，窗栓稳稳地扣好了。"
+        }
+      ],
+      "text": "缓缓地靠拢在一起，“咔哒”一声轻响，窗栓稳稳地扣好了。",
+      "title": "缓缓地靠拢在一起，“咔哒”一声轻响，窗栓稳稳地扣好了。",
+      "scene_id": "bedroom",
+      "setting": "同一卧室窗边，关闭的木窗与柔和灯光。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "同一卧室窗边，关闭的木窗与柔和灯光。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "皮皮站在已合好的木窗边，安静地看一眼窗栓，房间没有任何急促碰撞的迹象。",
+      "visual_direction": "皮皮站在已合好的木窗边，安静地看一眼窗栓，房间没有任何急促碰撞的迹象。",
+      "emotional_performance": "皮皮表情安心、嘴角轻轻上扬，肩膀放松。",
+      "visual_constraints": "窗保持关闭，窗栓已扣；室内无物被夹住。",
+      "continuity_refs": [],
+      "transition_from": 18,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_19.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_19.json",
+      "prompt_file": "prompts/shot_19.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 157.967875,
+      "speech_end_s": 165.04927016666664,
+      "actual_start_s": 157.8,
+      "actual_end_s": 165.52,
+      "visible_start_s": 157.32000000000002,
+      "visible_end_s": 166.0,
+      "visible_duration_s": 8.68,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 20,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u03",
+          "paragraph_id": "p005",
+          "start_char": 0,
+          "end_char": 27,
+          "paragraph_start_char": 64,
+          "paragraph_end_char": 91,
+          "text": "整个关窗的过程，没有发出一丁点儿急促或者生硬的碰撞声。"
+        }
+      ],
+      "text": "整个关窗的过程，没有发出一丁点儿急促或者生硬的碰撞声。",
+      "title": "整个关窗的过程，没有发出一丁点儿急促或者生硬的碰撞声。",
+      "scene_id": "garden",
+      "setting": "同一木窗，内侧帘子的完整垂落状态。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "同一木窗，内侧帘子的完整垂落状态。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [],
+      "outfits": {},
+      "wardrobe_ids": {},
+      "action": "叶子花窗帘自然垂落在窗台内侧，布角松软舒展，窗框没有拉住帘布。",
+      "visual_direction": "叶子花窗帘自然垂落在窗台内侧，布角松软舒展，窗框没有拉住帘布。",
+      "emotional_performance": "不必出现角色；静物氛围柔和。",
+      "visual_constraints": "窗关好、帘子完整在室内，与前镜一致。",
+      "continuity_refs": [],
+      "transition_from": 19,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_20.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_20.json",
+      "prompt_file": "prompts/shot_20.json",
+      "reference_sources": [],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 165.951,
+      "speech_end_s": 173.42093683333331,
+      "actual_start_s": 165.52,
+      "actual_end_s": 173.88,
+      "visible_start_s": 165.04000000000002,
+      "visible_end_s": 174.35999999999999,
+      "visible_duration_s": 9.32,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 21,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u04",
+          "paragraph_id": "p005",
+          "start_char": 0,
+          "end_char": 28,
+          "paragraph_start_char": 91,
+          "paragraph_end_char": 119,
+          "text": "屋里的叶子花窗帘柔软地自然垂下，没有哪一角被拽得紧紧的；"
+        }
+      ],
+      "text": "屋里的叶子花窗帘柔软地自然垂下，没有哪一角被拽得紧紧的；",
+      "title": "屋里的叶子花窗帘柔软地自然垂下，没有哪一角被拽得紧紧的；",
+      "scene_id": "garden",
+      "setting": "同一卧室窗外小花园，夜色灰蓝，几片树叶轻轻摆动。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "同一卧室窗外小花园，夜色灰蓝，几片树叶轻轻摆动。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [],
+      "outfits": {},
+      "wardrobe_ids": {},
+      "action": "窗外春夜的叶片仍在柔风中轻轻摇晃，窗框和室内暖光在前景安静相隔。",
+      "visual_direction": "窗外春夜的叶片仍在柔风中轻轻摇晃，窗框和室内暖光在前景安静相隔。",
+      "emotional_performance": "不出现角色；表现户外风仍自然吹拂。",
+      "visual_constraints": "窗已关闭；树叶在窗外，不能进入房间。",
+      "continuity_refs": [],
+      "transition_from": 20,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_21.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_21.json",
+      "prompt_file": "prompts/shot_21.json",
+      "reference_sources": [],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 174.36914583333333,
+      "speech_end_s": 182.82187366666668,
+      "actual_start_s": 173.88,
+      "actual_end_s": 183.12,
+      "visible_start_s": 173.4,
+      "visible_end_s": 183.6,
+      "visible_duration_s": 10.2,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 22,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u05",
+          "paragraph_id": "p005",
+          "start_char": 0,
+          "end_char": 17,
+          "paragraph_start_char": 119,
+          "paragraph_end_char": 136,
+          "text": "而窗外的树叶依然在春风里轻轻摇晃。"
+        }
+      ],
+      "text": "而窗外的树叶依然在春风里轻轻摇晃。",
+      "title": "而窗外的树叶依然在春风里轻轻摇晃。",
+      "scene_id": "bedroom",
+      "setting": "同一房屋外观，木窗闭合，花园小路、草叶和丁香花。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "同一房屋外观，木窗闭合，花园小路、草叶和丁香花。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [],
+      "outfits": {},
+      "wardrobe_ids": {},
+      "action": "从花园小路看小屋窗口：窗内暖光温柔，春风留在屋外的树叶与花园小路边。",
+      "visual_direction": "从花园小路看小屋窗口：窗内暖光温柔，春风留在屋外的树叶与花园小路边。",
+      "emotional_performance": "不把春风画成实体人物或精灵；用叶片轻摆表达风。",
+      "visual_constraints": "窗内外空间关系明确，风在屋外，不穿过关好的窗。",
+      "continuity_refs": [],
+      "transition_from": 21,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_22.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_22.json",
+      "prompt_file": "prompts/shot_22.json",
+      "reference_sources": [],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 183.39591666666666,
+      "speech_end_s": 188.575957,
+      "actual_start_s": 183.12,
+      "actual_end_s": 189.0,
+      "visible_start_s": 182.64000000000001,
+      "visible_end_s": 189.48,
+      "visible_duration_s": 6.84,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 23,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p005",
+      "source_ranges": [
+        {
+          "unit_id": "p005_u06",
+          "paragraph_id": "p005",
+          "start_char": 0,
+          "end_char": 26,
+          "paragraph_start_char": 136,
+          "paragraph_end_char": 162,
+          "text": "调皮的春风，就这样被礼貌地留在了它自己的花园小路上。"
+        }
+      ],
+      "text": "调皮的春风，就这样被礼貌地留在了它自己的花园小路上。",
+      "title": "调皮的春风，就这样被礼貌地留在了它自己的花园小路上。",
+      "scene_id": "bedroom",
+      "setting": "卧室窗下同一张小木椅，窗仍闭合，床在左。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "卧室窗下同一张小木椅，窗仍闭合，床在左。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "皮皮把窗下小木椅轻轻推回原位，椅腿整齐靠近窗台下方。",
+      "visual_direction": "皮皮把窗下小木椅轻轻推回原位，椅腿整齐靠近窗台下方。",
+      "emotional_performance": "皮皮双爪扶椅背，小步平稳，神情满足。",
+      "visual_constraints": "窗栓保持扣好，椅子由略偏位置回到窗下。",
+      "continuity_refs": [],
+      "transition_from": 22,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_23.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_23.json",
+      "prompt_file": "prompts/shot_23.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 189.45414583333334,
+      "speech_end_s": 196.65954100000002,
+      "actual_start_s": 189.0,
+      "actual_end_s": 197.08,
+      "visible_start_s": 188.52,
+      "visible_end_s": 197.56,
+      "visible_duration_s": 9.04,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 24,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u01",
+          "paragraph_id": "p006",
+          "start_char": 0,
+          "end_char": 23,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 23,
+          "text": "皮皮把窗边的小木椅推好，转过身回到温暖的床边。"
+        }
+      ],
+      "text": "皮皮把窗边的小木椅推好，转过身回到温暖的床边。",
+      "title": "皮皮把窗边的小木椅推好，转过身回到温暖的床边。",
+      "scene_id": "bedroom",
+      "setting": "卧室从窗边到床的空间，窗关闭，小椅复位。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "卧室从窗边到床的空间，窗关闭，小椅复位。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "皮皮转身离开窗边，慢慢走回温暖的床边，星星睡帽软软垂下。",
+      "visual_direction": "皮皮转身离开窗边，慢慢走回温暖的床边，星星睡帽软软垂下。",
+      "emotional_performance": "皮皮转身回床，步伐轻，目光转向床铺。",
+      "visual_constraints": "皮皮由窗边移动到床边，木窗继续关闭。",
+      "continuity_refs": [],
+      "transition_from": 23,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_24.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_24.json",
+      "prompt_file": "prompts/shot_24.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 197.51470833333335,
+      "speech_end_s": 203.91399900000002,
+      "actual_start_s": 197.08,
+      "actual_end_s": 204.36,
+      "visible_start_s": 196.60000000000002,
+      "visible_end_s": 204.84,
+      "visible_duration_s": 8.24,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 25,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u02",
+          "paragraph_id": "p006",
+          "start_char": 0,
+          "end_char": 24,
+          "paragraph_start_char": 23,
+          "paragraph_end_char": 47,
+          "text": "窗边收尾的小事情，已经被他用最温柔的方式做完了。"
+        }
+      ],
+      "text": "窗边收尾的小事情，已经被他用最温柔的方式做完了。",
+      "title": "窗边收尾的小事情，已经被他用最温柔的方式做完了。",
+      "scene_id": "bedroom",
+      "setting": "卧室床与窗同框，窗下椅子复位，空间安静。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "卧室床与窗同框，窗下椅子复位，空间安静。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "皮皮站在床边看一眼已经整齐的窗边，露出温和满意的神情。",
+      "visual_direction": "皮皮站在床边看一眼已经整齐的窗边，露出温和满意的神情。",
+      "emotional_performance": "皮皮安然放松，轻轻点头。",
+      "visual_constraints": "窗边事情已完成；床被和胡萝卜玩偶保持床上原位。",
+      "continuity_refs": [],
+      "transition_from": 24,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_25.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_25.json",
+      "prompt_file": "prompts/shot_25.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 204.79435416666666,
+      "speech_end_s": 211.2503955,
+      "actual_start_s": 204.36,
+      "actual_end_s": 211.72,
+      "visible_start_s": 203.88000000000002,
+      "visible_end_s": 212.2,
+      "visible_duration_s": 8.32,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 26,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u03",
+          "paragraph_id": "p006",
+          "start_char": 0,
+          "end_char": 38,
+          "paragraph_start_char": 47,
+          "paragraph_end_char": 85,
+          "text": "爬上床钻进被窝时，皮皮也用同样温柔的动作，把暖黄色毛毯的被角理得松松软软的，"
+        }
+      ],
+      "text": "爬上床钻进被窝时，皮皮也用同样温柔的动作，把暖黄色毛毯的被角理得松松软软的，",
+      "title": "爬上床钻进被窝时，皮皮也用同样温柔的动作，把暖黄色毛毯的被角理得松松软软的，",
+      "scene_id": "bedroom",
+      "setting": "同一木床，暖黄色毛毯铺在床上，窗仍关闭。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "同一木床，暖黄色毛毯铺在床上，窗仍关闭。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "皮皮爬上木床，钻进暖黄色毛毯，双爪把毯角松松整理好。",
+      "visual_direction": "皮皮爬上木床，钻进暖黄色毛毯，双爪把毯角松松整理好。",
+      "emotional_performance": "皮皮舒适地躺下，手势轻柔；耳朵露在毯外。",
+      "visual_constraints": "皮皮从床边进到床上；毛毯由平铺覆盖身体。",
+      "continuity_refs": [],
+      "transition_from": 25,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_26.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_26.json",
+      "prompt_file": "prompts/shot_26.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 212.1573125,
+      "speech_end_s": 223.63012433333333,
+      "actual_start_s": 211.72,
+      "actual_end_s": 223.84,
+      "visible_start_s": 211.24,
+      "visible_end_s": 224.32,
+      "visible_duration_s": 13.08,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 27,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p006",
+      "source_ranges": [
+        {
+          "unit_id": "p006_u04",
+          "paragraph_id": "p006",
+          "start_char": 0,
+          "end_char": 28,
+          "paragraph_start_char": 85,
+          "paragraph_end_char": 113,
+          "text": "让里面的小脚丫和外面的长耳朵，都有最自在、最舒服的地方。"
+        }
+      ],
+      "text": "让里面的小脚丫和外面的长耳朵，都有最自在、最舒服的地方。",
+      "title": "让里面的小脚丫和外面的长耳朵，都有最自在、最舒服的地方。",
+      "scene_id": "bedroom",
+      "setting": "床上近景，黄色布毯保持柔软织物质感。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "床上近景，黄色布毯保持柔软织物质感。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "近景：暖黄毯角松松盖住皮皮的小脚丫，长耳朵舒展在枕边，留出舒服空间。",
+      "visual_direction": "近景：暖黄毯角松松盖住皮皮的小脚丫，长耳朵舒展在枕边，留出舒服空间。",
+      "emotional_performance": "皮皮闭眼前露出放松神情，耳朵自然铺开。",
+      "visual_constraints": "双脚在毯内、耳朵在毯外，没有挤压或遮住。",
+      "continuity_refs": [],
+      "transition_from": 26,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_27.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_27.json",
+      "prompt_file": "prompts/shot_27.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 224.0263125,
+      "speech_end_s": 232.315124,
+      "actual_start_s": 223.84,
+      "actual_end_s": 232.76,
+      "visible_start_s": 223.36,
+      "visible_end_s": 233.23999999999998,
+      "visible_duration_s": 9.88,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 28,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u01",
+          "paragraph_id": "p007",
+          "start_char": 0,
+          "end_char": 25,
+          "paragraph_start_char": 0,
+          "paragraph_end_char": 25,
+          "text": "胡萝卜玩偶静静地靠住他的手臂，皮皮慢慢闭上了眼睛。"
+        }
+      ],
+      "text": "胡萝卜玩偶静静地靠住他的手臂，皮皮慢慢闭上了眼睛。",
+      "title": "胡萝卜玩偶静静地靠住他的手臂，皮皮慢慢闭上了眼睛。",
+      "scene_id": "bedroom",
+      "setting": "卧室床上；唯一一只橙色胡萝卜玩偶，窗在远处保持关闭。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "卧室床上；唯一一只橙色胡萝卜玩偶，窗在远处保持关闭。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "橙色胡萝卜玩偶静静靠在皮皮手臂边，皮皮慢慢闭上眼睛。",
+      "visual_direction": "橙色胡萝卜玩偶静静靠在皮皮手臂边，皮皮慢慢闭上眼睛。",
+      "emotional_performance": "皮皮缓缓闭眼，嘴角平静；手臂轻靠玩偶。",
+      "visual_constraints": "玩偶靠手臂，不复制第二只；毛毯松软盖脚。",
+      "continuity_refs": [],
+      "transition_from": 27,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_28.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_28.json",
+      "prompt_file": "prompts/shot_28.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 233.20772916666667,
+      "speech_end_s": 240.50337466666667,
+      "actual_start_s": 232.76,
+      "actual_end_s": 240.96,
+      "visible_start_s": 232.28,
+      "visible_end_s": 241.44,
+      "visible_duration_s": 9.16,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 29,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u02",
+          "paragraph_id": "p007",
+          "start_char": 0,
+          "end_char": 32,
+          "paragraph_start_char": 25,
+          "paragraph_end_char": 57,
+          "text": "此刻的房间，就像那扇刚刚被轻轻合好的木窗一样，妥帖、柔和又安静。"
+        }
+      ],
+      "text": "此刻的房间，就像那扇刚刚被轻轻合好的木窗一样，妥帖、柔和又安静。",
+      "title": "此刻的房间，就像那扇刚刚被轻轻合好的木窗一样，妥帖、柔和又安静。",
+      "scene_id": "bedroom",
+      "setting": "同一卧室全景，床左、窗右、小椅在窗下。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "同一卧室全景，床左、窗右、小椅在窗下。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "安静房间全景：床上皮皮安睡，窗帘在闭合木窗内侧自然垂着，暖光平静。",
+      "visual_direction": "安静房间全景：床上皮皮安睡，窗帘在闭合木窗内侧自然垂着，暖光平静。",
+      "emotional_performance": "皮皮熟睡；胡萝卜玩偶靠手臂，动作安稳。",
+      "visual_constraints": "窗闭合，帘在室内；角色未移动。",
+      "continuity_refs": [],
+      "transition_from": 28,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_29.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_29.json",
+      "prompt_file": "prompts/shot_29.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 241.42202083333333,
+      "speech_end_s": 251.49493716666666,
+      "actual_start_s": 240.96,
+      "actual_end_s": 251.96,
+      "visible_start_s": 240.48000000000002,
+      "visible_end_s": 252.44,
+      "visible_duration_s": 11.96,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 30,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u03",
+          "paragraph_id": "p007",
+          "start_char": 0,
+          "end_char": 31,
+          "paragraph_start_char": 57,
+          "paragraph_end_char": 88,
+          "text": "小朋友，在结束今天所有活动的时候，也让我们把动作放轻、放慢吧。"
+        }
+      ],
+      "text": "小朋友，在结束今天所有活动的时候，也让我们把动作放轻、放慢吧。",
+      "title": "小朋友，在结束今天所有活动的时候，也让我们把动作放轻、放慢吧。",
+      "scene_id": "bedroom",
+      "setting": "卧室安睡构图，与前景窗户的安静状态呼应。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "卧室安睡构图，与前景窗户的安静状态呼应。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "皮皮在安静房间里安心休息，画面留出柔和夜色与暖灯，呼应轻轻合好的窗。",
+      "visual_direction": "皮皮在安静房间里安心休息，画面留出柔和夜色与暖灯，呼应轻轻合好的窗。",
+      "emotional_performance": "皮皮放松熟睡，不张眼、不夸张微笑。",
+      "visual_constraints": "维持故事结果；用画面承接面向小朋友的收尾。",
+      "continuity_refs": [],
+      "transition_from": 29,
+      "state_before": "",
+      "state_after": "",
+      "image": "images/shot_30.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_30.json",
+      "prompt_file": "prompts/shot_30.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 252.39233333333334,
+      "speech_end_s": 261.3196653333333,
+      "actual_start_s": 251.96,
+      "actual_end_s": 261.76,
+      "visible_start_s": 251.48000000000002,
+      "visible_end_s": 262.24,
+      "visible_duration_s": 10.76,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 31,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u04",
+          "paragraph_id": "p007",
+          "start_char": 0,
+          "end_char": 19,
+          "paragraph_start_char": 88,
+          "paragraph_end_char": 107,
+          "text": "把今天轻轻合好，让明天的故事留在明天，"
+        }
+      ],
+      "text": "把今天轻轻合好，让明天的故事留在明天，",
+      "title": "把今天轻轻合好，让明天的故事留在明天，",
+      "scene_id": "bedroom",
+      "setting": "同一卧室睡前场景，床、闭合窗、自然垂落的浅绿叶纹帘。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "同一卧室睡前场景，床、闭合窗、自然垂落的浅绿叶纹帘。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "皮皮睡在暖黄毛毯下，安静的房间与合好的窗相呼应；作为结束活动时放慢动作的柔和画面。",
+      "visual_direction": "皮皮睡在暖黄毛毯下，安静的房间与合好的窗相呼应；作为结束活动时放慢动作的柔和画面。",
+      "emotional_performance": "熟睡状态平静、舒适。",
+      "visual_constraints": "保持所有物件的位置与关窗后的最终状态，不新增剧情物件。",
+      "continuity_refs": [],
+      "transition_from": 30,
+      "state_before": "",
+      "state_after": "Pipi平静安睡；木窗闭合、室内叶纹帘自然垂落、唯一胡萝卜玩偶靠在手臂。",
+      "image": "images/shot_31.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_31.json",
+      "prompt_file": "prompts/shot_31.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 262.2141041666667,
+      "speech_end_s": 267.380625,
+      "actual_start_s": 261.76,
+      "actual_end_s": 267.6,
+      "visible_start_s": 261.28,
+      "visible_end_s": 268.08000000000004,
+      "visible_duration_s": 6.8,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    },
+    {
+      "id": 32,
+      "episode": "ep060",
+      "version": "v001",
+      "script_version": "v5",
+      "paragraph_id": "p007",
+      "source_ranges": [
+        {
+          "unit_id": "p007_u04",
+          "paragraph_id": "p007",
+          "start_char": 19,
+          "end_char": 30,
+          "paragraph_start_char": 107,
+          "paragraph_end_char": 118,
+          "text": "现在，安心休息，晚安。"
+        }
+      ],
+      "text": "现在，安心休息，晚安。",
+      "title": "现在，安心休息，晚安。",
+      "scene_id": "bedroom",
+      "setting": "同一卧室睡前场景，床、闭合窗、自然垂落的浅绿叶纹帘。；皮皮为小灰兔，暖灰毛、圆脸、粉鼻、自然垂耳；统一戴深蓝星星睡帽与黄色帽球。",
+      "location": "同一卧室睡前场景，床、闭合窗、自然垂落的浅绿叶纹帘。",
+      "time_of_day": "春夜",
+      "story_layer": "reality",
+      "characters": [
+        "pipi"
+      ],
+      "outfits": {
+        "pipi": "sleep_v001"
+      },
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "action": "近景安静收尾：皮皮的长耳在枕头上自然铺开，眼睛闭合，唯一的橙色胡萝卜玩偶靠在手臂；后方同一木窗闭合、叶纹窗帘自然垂在室内，夜色柔和。",
+      "visual_direction": "近景安静收尾：皮皮的长耳在枕头上自然铺开，眼睛闭合，唯一的橙色胡萝卜玩偶靠在手臂；后方同一木窗闭合、叶纹窗帘自然垂在室内，夜色柔和。",
+      "emotional_performance": "已安心入睡，面容松弛，长耳平展于枕边；不再有动作。",
+      "visual_constraints": "本镜承接前镜同一睡姿与物件位置，只改变取景为面部和手臂近景；窗和窗帘保持最终状态。作为8秒静音尾声前最后的说晚安画面。",
+      "continuity_refs": [
+        "WINDOW_WOOD_DOUBLE_01",
+        "CURTAIN_LEAF_SAGE_01",
+        "BED_WOOD_01",
+        "BLANKET_YELLOW_01",
+        "CARROT_PLUSH_01"
+      ],
+      "transition_from": 31,
+      "state_before": "Pipi熟睡、窗栓扣合、玩偶在臂边",
+      "state_after": "最终定格：Pipi安睡于松软黄毯下；长耳在枕头外；窗关闭，尾声安静持续。",
+      "image": "images/shot_32.png",
+      "motion": "fixed",
+      "timing_status": "awaiting_actual_audio",
+      "reference_manifest": "references/shot_32.json",
+      "prompt_file": "prompts/shot_32.json",
+      "reference_sources": [
+        "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+      ],
+      "source": "image_gen generated per shot prompt; no historical episode illustration reuse",
+      "speech_start_s": 267.78445800000003,
+      "speech_end_s": 271.26520800000003,
+      "actual_start_s": 267.6,
+      "actual_end_s": 279.44,
+      "visible_start_s": 267.12,
+      "visible_end_s": 279.44,
+      "visible_duration_s": 12.32,
+      "illustration_status": "generated_unique_image_contact_reviewed"
+    }
+  ],
+  "audio": "mix.wav",
+  "subtitles": "episode.ass",
+  "character_registry": "references/",
+  "fonts": [
+    {
+      "path": "fonts/NotoSansCJKsc-Regular.otf",
+      "sha256": "82e9bdfd176ce68c51f6ff89ca7e2abae7fdb82b4591aa7338638598ae3c91c8"
+    },
+    {
+      "path": "fonts/NotoSans-Regular.ttf",
+      "sha256": "89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d"
+    },
+    {
+      "path": "fonts/Noto-Sans-copyright.txt",
+      "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125"
+    },
+    {
+      "path": "fonts/Noto-CJK-copyright.txt",
+      "sha256": "849f4ea9c214fa4ac3593b770c699f387534b11ce671264c1b10d85bdcb5997b"
+    },
+    {
+      "path": "fonts/NotoSansCJKsc-Bold.otf",
+      "sha256": "85c969dbb2f927c8dbbe440d5755b7c9a714f13a7a58339459df43cfff3583b3"
+    }
+  ]
+}
