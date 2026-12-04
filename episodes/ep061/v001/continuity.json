@@ -1,0 +1,491 @@
+{
+  "episode": "ep061",
+  "version": "v001",
+  "review": {
+    "text_readthrough": "passed",
+    "shot_sequence_and_source_coverage": "passed",
+    "contact_sheet_review": "passed_with_five_corrective_regenerations_for_character_presence",
+    "full_human_video_review": "pending",
+    "scope": "文本分镜连续性、逐镜参考和接触表预审；成片完整人工听看尚未认证。"
+  },
+  "assets": {
+    "CHAR_PIPI_61": {
+      "asset_id": "CHAR_PIPI_61",
+      "description": "同一只浅灰兔孩子皮皮，圆脸粉鼻、自然下垂长耳；日常米色上衣、灰蓝短背带裤。晚间不额外假定换衣，沿用白天衣着。",
+      "reference": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png"
+    },
+    "CHAR_GOAT_TEACHER": {
+      "asset_id": "CHAR_GOAT_TEACHER",
+      "description": "唯一山羊美术老师，米棕毛、短棕角、鼠尾草绿开衫和奶油围裙，仅出现在课堂回忆。",
+      "reference": "references/goat_teacher_identity.png"
+    },
+    "LOC_ART_BEDROOM": {
+      "asset_id": "LOC_ART_BEDROOM",
+      "description": "同一温暖木卧室兼畫桌空間，左侧关闭的叶纹窗、右侧木床、床头灯、桌位固定。",
+      "reference": "references/bedroom_reference.png"
+    },
+    "LOC_ART_CLASSROOM": {
+      "asset_id": "LOC_ART_CLASSROOM",
+      "description": "白天美术教室回忆；不出现文字，空间与家中画桌分开。",
+      "reference": "references/classroom_reference.png"
+    },
+    "LOC_HANDWASH": {
+      "asset_id": "LOC_HANDWASH",
+      "description": "独立小洗手台与水龙头，无新增人物。",
+      "reference": "references/handwash_reference.png"
+    },
+    "PROP_PAINTING": {
+      "asset_id": "PROP_PAINTING",
+      "description": "单张春日橡树林水彩画，先由皮皮绘制，完成后平放在画桌上晾干，不装入画册。",
+      "reference": "references/art_tools_reference.png"
+    },
+    "PROP_BRUSH": {
+      "asset_id": "PROP_BRUSH",
+      "description": "单支浅木柄银色笔箍的软毛水彩笔；先有浅绿色残颜料且笔毛轻黏，水洗后干净聚拢，最后平放木笔架让笔尖悬空。",
+      "reference": "references/art_tools_reference.png"
+    },
+    "PROP_RINSE_SET": {
+      "asset_id": "PROP_RINSE_SET",
+      "description": "透明直筒玻璃杯、三色绿色调色盘、白棉布巾、低木笔架、小木托盘；杯水由清水变浅薄荷色后倒换成清水。",
+      "reference": "references/art_tools_reference.png"
+    }
+  },
+  "shots": [
+    {
+      "shot_id": 0,
+      "location": "opening",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "绘本独立开场，不复用封面或剧情图。",
+      "action": "绘本式独立开场：皮皮面向观众温和邀请，独立画面，不复用剧情图或封面。",
+      "state_after": "皮皮邀请听众进入故事，随后提出画笔该如何收拾的问题。",
+      "image": "images/shot_00.png",
+      "image_sha256": "25eab2a7eebe6f283521adcf2f61e7e5831145b988a4691167ce18f408a8cfcf",
+      "reference_manifest": "references/shot_00.json"
+    },
+    {
+      "shot_id": 1,
+      "location": "opening",
+      "characters_present": [],
+      "state_before": "绘本独立开场，不复用封面或剧情图。",
+      "action": "独立开场：木桌上的一支小画笔、清水杯与春日水彩画，暖色绘本构图。",
+      "state_after": "皮皮邀请听众进入故事，随后提出画笔该如何收拾的问题。",
+      "image": "images/shot_01.png",
+      "image_sha256": "c4b34b203a652687bbb9533231d6fc0be71410a085e37179c5e41204dd53e40e",
+      "reference_manifest": "references/shot_01.json"
+    },
+    {
+      "shot_id": 2,
+      "location": "opening",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "绘本独立开场，不复用封面或剧情图。",
+      "action": "独立开场：皮皮看着画笔和春日画作思考，画面保持简洁，提出温和问题。",
+      "state_after": "皮皮邀请听众进入故事，随后提出画笔该如何收拾的问题。",
+      "image": "images/shot_02.png",
+      "image_sha256": "609c68f5c42867dd5990f57134b7c155b6b77b76efb7432daa55025aee9d7daf",
+      "reference_manifest": "references/shot_02.json"
+    },
+    {
+      "shot_id": 3,
+      "location": "school",
+      "characters_present": [
+        "pipi",
+        "goat_teacher"
+      ],
+      "state_before": "白天课堂后回到傍晚卧室，画纸与用具逐步出现。",
+      "action": "白天美术教室，皮皮听山羊老师介绍水彩与软毛画笔，黑板不出现文字。",
+      "state_after": "皮皮完成春日橡树林画作，发现画笔尖上残留浅绿色颜料。",
+      "image": "images/shot_03.png",
+      "image_sha256": "188c89bab7e65dbfa7b4720df8c8f2f63a7a8de87f2f5a1d68d22bbc00585eed",
+      "reference_manifest": "references/shot_03.json"
+    },
+    {
+      "shot_id": 4,
+      "location": "bedroom",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "白天课堂后回到傍晚卧室，画纸与用具逐步出现。",
+      "action": "同一卧室与画桌，左侧关闭的叶纹窗帘窗户、右侧木床；皮皮回家在桌前开始画画。",
+      "state_after": "皮皮完成春日橡树林画作，发现画笔尖上残留浅绿色颜料。",
+      "image": "images/shot_04.png",
+      "image_sha256": "3afcf1b982074fc8cfb7290f8bee7671ca7c0f158c7c962ec8ea73611e1182a8",
+      "reference_manifest": "references/shot_04.json"
+    },
+    {
+      "shot_id": 5,
+      "location": "bedroom",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "白天课堂后回到傍晚卧室，画纸与用具逐步出现。",
+      "action": "桌上水彩纸出现春日橡树林，皮皮用软毛笔继续绘制，画纸平放。",
+      "state_after": "皮皮完成春日橡树林画作，发现画笔尖上残留浅绿色颜料。",
+      "image": "images/shot_05.png",
+      "image_sha256": "6f6759cb827e9a894f3348fbdf26831aa347c8a64861dd25530e903063fcb25d",
+      "reference_manifest": "references/shot_05.json"
+    },
+    {
+      "shot_id": 6,
+      "location": "bedroom",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "白天课堂后回到傍晚卧室，画纸与用具逐步出现。",
+      "action": "三格绿色调色盘、单支浅木柄画笔、画纸；皮皮落下最后一笔。",
+      "state_after": "皮皮完成春日橡树林画作，发现画笔尖上残留浅绿色颜料。",
+      "image": "images/shot_06.png",
+      "image_sha256": "9cf3d188ba3ecdf1a3554d6df2c7f3a7ff02b895003a9b0bbe4437f7ee11bb48",
+      "reference_manifest": "references/shot_06.json"
+    },
+    {
+      "shot_id": 7,
+      "location": "bedroom",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "白天课堂后回到傍晚卧室，画纸与用具逐步出现。",
+      "action": "皮皮看着完成的水彩橡树林，神情满足；作品平放在桌上。",
+      "state_after": "皮皮完成春日橡树林画作，发现画笔尖上残留浅绿色颜料。",
+      "image": "images/shot_07.png",
+      "image_sha256": "4123d8d808e0944d2763448b6c383fd605ba4a076e6aea81737d972fc623931b",
+      "reference_manifest": "references/shot_07.json"
+    },
+    {
+      "shot_id": 8,
+      "location": "bedroom",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "白天课堂后回到傍晚卧室，画纸与用具逐步出现。",
+      "action": "皮皮放下画笔，注意到画笔尖上浅绿色残色与黏在一起的细软笔毛。",
+      "state_after": "皮皮完成春日橡树林画作，发现画笔尖上残留浅绿色颜料。",
+      "image": "images/shot_08.png",
+      "image_sha256": "05a75b78707ed83afdc8cf5ff72db73a8a1d42468ffa7cfde02b8066fdbd00f3",
+      "reference_manifest": "references/shot_08.json"
+    },
+    {
+      "shot_id": 9,
+      "location": "school_memory",
+      "characters_present": [
+        "pipi",
+        "goat_teacher"
+      ],
+      "state_before": "皮皮察觉笔毛黏合，切入课堂回忆。",
+      "action": "白天课堂回忆，唯一山羊老师温和提醒爱护画笔，皮皮在旁倾听。",
+      "state_after": "山羊老师提醒颜料干后会损伤软毛；回忆结束回到家中。",
+      "image": "images/shot_09.png",
+      "image_sha256": "f36aa2b3e74624878ad4f075aa4b1d4bf05581810df4e774e0dedd7fe8f9e6ee",
+      "reference_manifest": "references/shot_09.json"
+    },
+    {
+      "shot_id": 10,
+      "location": "school_memory",
+      "characters_present": [
+        "pipi",
+        "goat_teacher"
+      ],
+      "state_before": "皮皮察觉笔毛黏合，切入课堂回忆。",
+      "action": "课堂回忆中山羊老师温和提醒画完要清洗画笔，皮皮认真听讲。",
+      "state_after": "山羊老师提醒颜料干后会损伤软毛；回忆结束回到家中。",
+      "image": "images/shot_10.png",
+      "image_sha256": "868c6d1809358aeaf0a4a476b66cb74eacb8572528c5eb49ffa2e64627e1be1c",
+      "reference_manifest": "references/shot_10.json"
+    },
+    {
+      "shot_id": 11,
+      "location": "school_memory",
+      "characters_present": [
+        "pipi",
+        "goat_teacher"
+      ],
+      "state_before": "皮皮察觉笔毛黏合，切入课堂回忆。",
+      "action": "同一课堂回忆近景，山羊老师展示软毛笔，解释颜料干了会变硬，不出现文字。",
+      "state_after": "山羊老师提醒颜料干后会损伤软毛；回忆结束回到家中。",
+      "image": "images/shot_11.png",
+      "image_sha256": "d4524caf88b5bdfea77e912ce9a7dea7e6b17ddec5fd778ab6ea39153e9dd2d5",
+      "reference_manifest": "references/shot_11.json"
+    },
+    {
+      "shot_id": 12,
+      "location": "bedroom",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "画桌上有清水杯、同一画笔和水彩画；笔尖有浅绿颜料。",
+      "action": "切回傍晚画桌，皮皮拿来透明直筒玻璃杯，杯中清水；其他道具位置固定。",
+      "state_after": "皮皮轻柔旋转清洗，杯水呈浅薄荷色，最终用白棉布轻按吸水。",
+      "image": "images/shot_12.png",
+      "image_sha256": "094accca7aa22c7eee326df23837b730dec9b5907c1b3d54fb422fdc3f0f2c91",
+      "reference_manifest": "references/shot_12.json"
+    },
+    {
+      "shot_id": 13,
+      "location": "bedroom",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "画桌上有清水杯、同一画笔和水彩画；笔尖有浅绿颜料。",
+      "action": "皮皮握浅木柄画笔，只将绿色笔尖轻轻浸入玻璃杯，不触杯底。",
+      "state_after": "皮皮轻柔旋转清洗，杯水呈浅薄荷色，最终用白棉布轻按吸水。",
+      "image": "images/shot_13.png",
+      "image_sha256": "a53c1c73fd3b747e29599a8700a6c901783d93dad622280540c643dc7eff50a8",
+      "reference_manifest": "references/shot_13.json"
+    },
+    {
+      "shot_id": 14,
+      "location": "bedroom",
+      "characters_present": [],
+      "state_before": "画桌上有清水杯、同一画笔和水彩画；笔尖有浅绿颜料。",
+      "action": "透明杯近景，笔尖在水中缓慢旋转，初始一缕绿色扩散。",
+      "state_after": "皮皮轻柔旋转清洗，杯水呈浅薄荷色，最终用白棉布轻按吸水。",
+      "image": "images/shot_14.png",
+      "image_sha256": "ba4a280e90e3261cfd7e70a41456426a47069aea883119befdf7d89defbbcc2d",
+      "reference_manifest": "references/shot_14.json"
+    },
+    {
+      "shot_id": 15,
+      "location": "bedroom",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "画桌上有清水杯、同一画笔和水彩画；笔尖有浅绿颜料。",
+      "action": "水杯特写，柔和绿色颜料像云朵一样扩散，保持水彩绘本真实感。",
+      "state_after": "皮皮轻柔旋转清洗，杯水呈浅薄荷色，最终用白棉布轻按吸水。",
+      "image": "images/shot_15.png",
+      "image_sha256": "a75ce21c073f341095d1c66a39a801a9b92cdb8a0162835e9d61f2e5042394bb",
+      "reference_manifest": "references/shot_15.json"
+    },
+    {
+      "shot_id": 16,
+      "location": "bedroom",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "画桌上有清水杯、同一画笔和水彩画；笔尖有浅绿颜料。",
+      "action": "杯中水呈极淡薄荷绿，皮皮专注观察，画笔仍握在手中。",
+      "state_after": "皮皮轻柔旋转清洗，杯水呈浅薄荷色，最终用白棉布轻按吸水。",
+      "image": "images/shot_16.png",
+      "image_sha256": "cd8bef93c8adbbc87c8a62ef4517295aa2dfc18b810784231b3a87ad107f4632",
+      "reference_manifest": "references/shot_16.json"
+    },
+    {
+      "shot_id": 17,
+      "location": "bedroom",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "画桌上有清水杯、同一画笔和水彩画；笔尖有浅绿颜料。",
+      "action": "皮皮轻柔握笔，笔尖悬在水中，不压杯底、不猛搓，画面表现耐心。",
+      "state_after": "皮皮轻柔旋转清洗，杯水呈浅薄荷色，最终用白棉布轻按吸水。",
+      "image": "images/shot_17.png",
+      "image_sha256": "e2b286fd279aeda7879f3320752c97d270d3e05bea7950f5401bac74edb4e471",
+      "reference_manifest": "references/shot_17.json"
+    },
+    {
+      "shot_id": 18,
+      "location": "bedroom",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "画桌上有清水杯、同一画笔和水彩画；笔尖有浅绿颜料。",
+      "action": "只沿柔软笔毛方向轻轻晃动，绿色逐渐洗净；手势轻巧。",
+      "state_after": "皮皮轻柔旋转清洗，杯水呈浅薄荷色，最终用白棉布轻按吸水。",
+      "image": "images/shot_18.png",
+      "image_sha256": "723dedfd1d6cfb9650e1917b222ef10cad4fd9967b417219a6679f59a11db3e8",
+      "reference_manifest": "references/shot_18.json"
+    },
+    {
+      "shot_id": 19,
+      "location": "bedroom",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "画桌上有清水杯、同一画笔和水彩画；笔尖有浅绿颜料。",
+      "action": "皮皮把画笔提起，在折叠的白色吸水棉布巾上轻轻按干。",
+      "state_after": "皮皮轻柔旋转清洗，杯水呈浅薄荷色，最终用白棉布轻按吸水。",
+      "image": "images/shot_19.png",
+      "image_sha256": "100f0ea2964a39a39e5eea3a1e86c038b9fdee2bf5374c2dac235e1f14a301a6",
+      "reference_manifest": "references/shot_19.json"
+    },
+    {
+      "shot_id": 20,
+      "location": "bedroom",
+      "characters_present": [],
+      "state_before": "画笔已洗净、笔毛聚拢。",
+      "action": "单支水彩笔干净的奶油色笔毛近景，笔尖自然聚拢，不再有绿色。",
+      "state_after": "画笔平放木架、笔尖悬空；清水杯回木托盘；未干画作继续平放桌上。",
+      "image": "images/shot_20.png",
+      "image_sha256": "2418d30e658d410c93d809dc4be60248c69d9ceac779df4e515b156893a1d0a3",
+      "reference_manifest": "references/shot_20.json"
+    },
+    {
+      "shot_id": 21,
+      "location": "bedroom",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "画笔已洗净、笔毛聚拢。",
+      "action": "浅木柄画笔平放于专用木笔架，笔尖悬空不被压弯；固定道具清晰。",
+      "state_after": "画笔平放木架、笔尖悬空；清水杯回木托盘；未干画作继续平放桌上。",
+      "image": "images/shot_21.png",
+      "image_sha256": "4a175fddb7e9d6da5bab2d4873e1ca39c6555c4290cf0aa48a882f969f58ee69",
+      "reference_manifest": "references/shot_21.json"
+    },
+    {
+      "shot_id": 22,
+      "location": "bedroom",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "画笔已洗净、笔毛聚拢。",
+      "action": "透明杯换成清水，放回小木托盘；笔架与画纸位置不变。",
+      "state_after": "画笔平放木架、笔尖悬空；清水杯回木托盘；未干画作继续平放桌上。",
+      "image": "images/shot_22.png",
+      "image_sha256": "312768ca7bbcb6be1de4e92e5a80bca8911459c9f6d1543bdd10444f5cd6a064",
+      "reference_manifest": "references/shot_22.json"
+    },
+    {
+      "shot_id": 23,
+      "location": "bedroom",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "画笔已洗净、笔毛聚拢。",
+      "action": "皮皮望着仍微湿的画纸，没有将它放入画册，双手离开作品。",
+      "state_after": "画笔平放木架、笔尖悬空；清水杯回木托盘；未干画作继续平放桌上。",
+      "image": "images/shot_23.png",
+      "image_sha256": "5832e88f9369873a36e3459740bcf078c1d95ddf8b38e90e3b1b7c79d1f7abbe",
+      "reference_manifest": "references/shot_23.json"
+    },
+    {
+      "shot_id": 24,
+      "location": "bedroom_evening",
+      "characters_present": [],
+      "state_before": "夜间灯光温和，画具各在桌面稳定位置。",
+      "action": "床头灯亮起，照着桌角重新换好的清水杯与收好的画笔。",
+      "state_after": "用品归位，皮皮洗手后回床边，毛毯盖好。",
+      "image": "images/shot_24.png",
+      "image_sha256": "7c1ebaacfb085b649c8df8348e56592f17e0d6d2d052bbc1cf25f5959fbd0505",
+      "reference_manifest": "references/shot_24.json"
+    },
+    {
+      "shot_id": 25,
+      "location": "bedroom",
+      "characters_present": [],
+      "state_before": "夜间灯光温和，画具各在桌面稳定位置。",
+      "action": "春日橡树林画平放在桌面自然晾干，旁边笔架、干净水杯和木托盘各归其位。",
+      "state_after": "用品归位，皮皮洗手后回床边，毛毯盖好。",
+      "image": "images/shot_25.png",
+      "image_sha256": "88b2878a7898df6fb58be963c14dd6b14151658e72f30395530749c6318fee05",
+      "reference_manifest": "references/shot_25.json"
+    },
+    {
+      "shot_id": 26,
+      "location": "bedroom_evening",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "夜间灯光温和，画具各在桌面稳定位置。",
+      "action": "夜晚床头灯温暖照亮画桌一角，干净清水杯静置在木托盘内。",
+      "state_after": "用品归位，皮皮洗手后回床边，毛毯盖好。",
+      "image": "images/shot_26.png",
+      "image_sha256": "dc87ba2201bb3ac7f9deaf41f663a255f6d198216d9ffdaf9e63d6621f988363",
+      "reference_manifest": "references/shot_26.json"
+    },
+    {
+      "shot_id": 27,
+      "location": "bedroom_evening",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "夜间灯光温和，画具各在桌面稳定位置。",
+      "action": "皮皮穿日常米色上衣和灰蓝短背带裤，无鞋，在木床上盖好暖黄色毛毯。",
+      "state_after": "用品归位，皮皮洗手后回床边，毛毯盖好。",
+      "image": "images/shot_27.png",
+      "image_sha256": "5773938095292fb5eea95f4c46038a60b604a54e3da4ded8733a609561a6e756",
+      "reference_manifest": "references/shot_27.json"
+    },
+    {
+      "shot_id": 28,
+      "location": "wash",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "皮皮已回卧室床上，画具在桌面/笔架处保持前镜状态。",
+      "action": "皮皮在家中洗手台洗净双爪，随后回到卧室床边，空间转换自然。",
+      "state_after": "皮皮抱胡萝卜玩偶安睡，画笔与画作保持收纳晾干状态，口播晚安后静止结束。",
+      "image": "images/shot_28.png",
+      "image_sha256": "3da6e5468681cdd9546e78f0bb6747eb549e9657d02ccf75522e806b8fd3c0ae",
+      "reference_manifest": "references/shot_28.json"
+    },
+    {
+      "shot_id": 29,
+      "location": "bedroom_evening",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "皮皮已回卧室床上，画具在桌面/笔架处保持前镜状态。",
+      "action": "皮皮在同一木床躺好，暖黄色毛毯轻轻盖过认真画了一傍晚画的小手臂。",
+      "state_after": "皮皮抱胡萝卜玩偶安睡，画笔与画作保持收纳晾干状态，口播晚安后静止结束。",
+      "image": "images/shot_29.png",
+      "image_sha256": "692300b4a8caee84fbc0a6ad4e92ac975f5ceefba69b4b9905d69acc1ab5013b",
+      "reference_manifest": "references/shot_29.json"
+    },
+    {
+      "shot_id": 30,
+      "location": "bedroom_evening",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "皮皮已回卧室床上，画具在桌面/笔架处保持前镜状态。",
+      "action": "皮皮在同一枕头与毛毯下抱着胡萝卜玩偶，轻轻闭眼。",
+      "state_after": "皮皮抱胡萝卜玩偶安睡，画笔与画作保持收纳晾干状态，口播晚安后静止结束。",
+      "image": "images/shot_30.png",
+      "image_sha256": "1e576e6154f562e6fc90cf7336ae147836cd04cf35dcbfa48e3361b9426d84bf",
+      "reference_manifest": "references/shot_30.json"
+    },
+    {
+      "shot_id": 31,
+      "location": "bedroom_evening",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "皮皮已回卧室床上，画具在桌面/笔架处保持前镜状态。",
+      "action": "皮皮在暖黄毛毯里安静歇着，画笔留在桌上笔架中。",
+      "state_after": "皮皮抱胡萝卜玩偶安睡，画笔与画作保持收纳晾干状态，口播晚安后静止结束。",
+      "image": "images/shot_31.png",
+      "image_sha256": "04a20c2da8f7b8c5610d46eb5615ae50e2f7c4eb7c67134c3c32c4bd0891aec5",
+      "reference_manifest": "references/shot_31.json"
+    },
+    {
+      "shot_id": 32,
+      "location": "bedroom_evening",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "皮皮已回卧室床上，画具在桌面/笔架处保持前镜状态。",
+      "action": "桌上笔架中的干净画笔与床上熟睡的皮皮同处一幅安静室内景，不做拼贴。",
+      "state_after": "皮皮抱胡萝卜玩偶安睡，画笔与画作保持收纳晾干状态，口播晚安后静止结束。",
+      "image": "images/shot_32.png",
+      "image_sha256": "8997fa2759a7a24d76af18f78f4a86dae59a4d1698346db334f93cf42629bbdc",
+      "reference_manifest": "references/shot_32.json"
+    },
+    {
+      "shot_id": 33,
+      "location": "bedroom_evening",
+      "characters_present": [
+        "pipi"
+      ],
+      "state_before": "皮皮已回卧室床上，画具在桌面/笔架处保持前镜状态。",
+      "action": "皮皮安睡，画作平放晾干，桌上工具安稳收好；构图留出字幕区，静谧结束。",
+      "state_after": "皮皮抱胡萝卜玩偶安睡，画笔与画作保持收纳晾干状态，口播晚安后静止结束。",
+      "image": "images/shot_33.png",
+      "image_sha256": "171753090aecf59c52b6a0e1829b8c30ab005641653d090190b7b1afc712fcf8",
+      "reference_manifest": "references/shot_33.json"
+    }
+  ]
+}
