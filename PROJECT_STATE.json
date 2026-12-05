@@ -20,8 +20,8 @@
     "record": "episodes/ep006/v002/用户验收记录.json"
   },
   "next_candidate": {
-    "id": "ep062",
-    "title": "拼图留到明天",
+    "id": "ep063",
+    "title": "圆纽扣的小位置",
     "authorized": false,
     "media_status": "not_started"
   },
@@ -130,42 +130,23 @@
     }
   },
   "current_production": {
-    "id": "ep059",
+    "id": "ep062",
     "version": "v001",
-    "title": "屋檐下的小翅膀",
+    "title": "拼图留到明天",
     "script_version": "v5",
-    "duration_s": 301.52,
-    "shots": 33,
-    "hanzi": 805,
-    "subtitle_cues": 143,
     "status": "technical_passed_human_watch_pending",
-    "record": "episodes/ep059/v001/RECORD.md",
+    "hanzi": 876,
+    "record": "episodes/ep062/v001/RECORD.md",
     "published": false,
     "user_acceptance": "pending",
-    "github_sync": "synced_to_main",
-    "technical_checks": "passed_full_decode_both_files",
-    "continuity_text_review": "passed",
-    "continuity_image_review": "passed_full_33_shot_contact_sheet",
+    "github_sync": "authorized_by_user; pending_remote_verification",
+    "delivery": "Outputs/2026-12-05/ep062-v001/README.md",
+    "duration_s": 324.0,
+    "shots": 40,
+    "subtitle_cues": 151,
+    "technical_checks": "passed",
     "human_full_watch": "not_certified",
-    "audio_pronunciation_listen_review": "not_certified",
-    "delivery": "Outputs/2026-12-04/ep059-v001/README.md",
-    "phone_subtitle_review": "passed_10_samples_at_360px",
-    "cover_phone_review": "passed",
-    "publication": "not_published",
-    "videos": {
-      "ep059.mp4": {
-        "bytes": 74932534
-      },
-      "ep059_clean.mp4": {
-        "bytes": 71468498
-      }
-    },
-    "github_remote_verified": true,
-    "github_sync_date": "2026-12-04",
-    "github_sync_source_commit": "8ab617403259afb0a9175e0b2a47632d8b82494f",
-    "github_sync_commit": "928e9209e69782d4c43b082e48097ff78ed655ea",
-    "github_sync_scope": "complete_ep059_v001_project_and_delivery_including_both_videos",
-    "github_sync_record": "docs/production/维护记录/2026-12-04_第059集GitHub同步/RECORD.md"
+    "phone_subtitle_review": "passed_8_samples_at_360px"
   },
   "previous_script_version": "v4",
   "script_revision": {
@@ -194,6 +175,25 @@
     "opening_requires_standalone_illustration": true
   },
   "recent_productions": [
+    {
+      "id": "ep062",
+      "version": "v001",
+      "title": "拼图留到明天",
+      "script_version": "v5",
+      "status": "technical_passed_human_watch_pending",
+      "hanzi": 876,
+      "record": "episodes/ep062/v001/RECORD.md",
+      "published": false,
+      "user_acceptance": "pending",
+      "github_sync": "authorized_by_user; pending_remote_verification",
+      "delivery": "Outputs/2026-12-05/ep062-v001/README.md",
+      "duration_s": 324.0,
+      "shots": 40,
+      "subtitle_cues": 151,
+      "technical_checks": "passed",
+      "phone_subtitle_review": "passed_8_samples_at_360px",
+      "human_full_watch": "not_certified"
+    },
     {
       "id": "ep059",
       "version": "v001",
