@@ -1,0 +1,969 @@
+{
+  "episode": "ep063",
+  "version": "v001",
+  "review": {
+    "narrative_order": "passed_text_review",
+    "asset_state": "passed_preimage_continuity_review",
+    "scope": "Text continuity only; images not yet generated.",
+    "image_contact_sheet": "not_started",
+    "evidence": [
+      "checks/continuity-review.md"
+    ]
+  },
+  "assets": {
+    "CHAR_PIPI": {
+      "asset_id": "CHAR_PIPI",
+      "kind": "character",
+      "appearance": "暖灰兔，圆脸粉鼻、自然下垂长耳；白天米色上衣、灰蓝短背带裤、蓝鞋；睡前星星睡帽。",
+      "standard_reference": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+      "shots": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "first_shot": 0
+    },
+    "CHAR_MIMI": {
+      "asset_id": "CHAR_MIMI",
+      "kind": "character",
+      "appearance": "暖灰棕小田鼠，圆大耳、细胡须、细长尾，柔暗灰紫围裙。",
+      "standard_reference": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/mimi_identity_v001.png",
+      "shots": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        26
+      ],
+      "first_shot": 6
+    },
+    "LOC_MAIN": {
+      "asset_id": "LOC_MAIN",
+      "kind": "location",
+      "appearance": "温暖木屋主屋，木桌居中，入口门与矮木架在一侧。",
+      "standard_reference": "references/home_main_reference.png",
+      "shots": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "first_shot": 3
+    },
+    "LOC_PORCH": {
+      "asset_id": "LOC_PORCH",
+      "kind": "location",
+      "appearance": "与主屋入口相连的门廊。",
+      "standard_reference": "references/porch_reference.png",
+      "shots": [
+        26
+      ],
+      "first_shot": 26
+    },
+    "LOC_BED": {
+      "asset_id": "LOC_BED",
+      "kind": "location",
+      "appearance": "同一木屋小卧室，固定木床、枕头、床头灯和暖黄毛毯。",
+      "standard_reference": "references/bedroom_reference.png",
+      "shots": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "first_shot": 28
+    },
+    "PROP_BAG": {
+      "asset_id": "PROP_BAG",
+      "kind": "prop",
+      "appearance": "唯一浅蜂蜜色帆布挎包、软口、两侧窄布带；袋口一侧固定木纽扣，对侧固定浅帆布环。",
+      "standard_reference": "references/bag_button_reference.png",
+      "shots": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        27
+      ],
+      "first_shot": 1
+    },
+    "PROP_BEDDING": {
+      "asset_id": "PROP_BEDDING",
+      "kind": "prop",
+      "appearance": "小木床、米白枕头、暖黄毛毯；只理松被角，不改变摆放。",
+      "standard_reference": "references/bedroom_reference.png",
+      "shots": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "first_shot": 28
+    },
+    "PROP_CARROT": {
+      "asset_id": "PROP_CARROT",
+      "kind": "prop",
+      "appearance": "唯一橙色胡萝卜布玩偶，短绿叶冠，只在睡前抱于怀中。",
+      "standard_reference": "references/bedroom_reference.png",
+      "shots": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "first_shot": 28
+    }
+  },
+  "shots": [
+    {
+      "shot_id": 0,
+      "location": "opening",
+      "characters_present": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "state_before": "片头独立意象，不计入正文时序。",
+      "action": "独立片头：皮皮站在家门边面向听众，神情温和好奇，爪边只出现小挎包轮廓；不复用封面或剧情图。",
+      "state_after": "独立片头：皮皮站在家门边面向听众，神情温和好奇，爪边只出现小挎包轮廓；不复用封面或剧情图。",
+      "asset_refs": [
+        "CHAR_PIPI"
+      ],
+      "transition_from": null,
+      "transition_to": 1
+    },
+    {
+      "shot_id": 1,
+      "location": "opening",
+      "characters_present": [],
+      "wardrobe_ids": {},
+      "state_before": "片头独立意象，不计入正文时序。",
+      "action": "独立片头静物：一只浅帆布挎包、一枚暖棕圆木纽扣和柔软扣环，构图如绘本标题意象，不复用后续画面。",
+      "state_after": "独立片头静物：一只浅帆布挎包、一枚暖棕圆木纽扣和柔软扣环，构图如绘本标题意象，不复用后续画面。",
+      "asset_refs": [
+        "PROP_BAG"
+      ],
+      "transition_from": 0,
+      "transition_to": 2
+    },
+    {
+      "shot_id": 2,
+      "location": "opening",
+      "characters_present": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "state_before": "片头独立意象，不计入正文时序。",
+      "action": "独立片头：皮皮低头看着桌上一只袋口未扣的小挎包，表情疑惑、耳朵微微抬起，预告谜题；独立绘本画面。",
+      "state_after": "独立片头：皮皮低头看着桌上一只袋口未扣的小挎包，表情疑惑、耳朵微微抬起，预告谜题；独立绘本画面。",
+      "asset_refs": [
+        "CHAR_PIPI"
+      ],
+      "transition_from": 1,
+      "transition_to": 3
+    },
+    {
+      "shot_id": 3,
+      "location": "home_main",
+      "characters_present": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "state_before": "温暖木屋主屋，固定木桌在画面中央、门与矮木架在左后方。皮皮身旁放着帆布小挎包，神情喜爱、目光看包。",
+      "action": "温暖木屋主屋，固定木桌在画面中央、门与矮木架在左后方。皮皮身旁放着帆布小挎包，神情喜爱、目光看包。",
+      "state_after": "温暖木屋主屋，固定木桌在画面中央、门与矮木架在左后方。皮皮身旁放着帆布小挎包，神情喜爱、目光看包。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG",
+        "CHAR_PIPI"
+      ],
+      "transition_from": 2,
+      "transition_to": 4
+    },
+    {
+      "shot_id": 4,
+      "location": "home_main",
+      "characters_present": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "state_before": "同一主屋木桌，皮皮介绍小挎包平时装放大镜和标本夹，是去森林学堂自然探索课最喜欢的装备；物品可整齐露在袋口。",
+      "action": "同一主屋木桌，皮皮介绍小挎包平时装放大镜和标本夹，是去森林学堂自然探索课最喜欢的装备；物品可整齐露在袋口。",
+      "state_after": "同一主屋木桌，皮皮介绍小挎包平时装放大镜和标本夹，是去森林学堂自然探索课最喜欢的装备；物品可整齐露在袋口。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG",
+        "CHAR_PIPI"
+      ],
+      "transition_from": 3,
+      "transition_to": 5
+    },
+    {
+      "shot_id": 5,
+      "location": "home_main",
+      "characters_present": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "state_before": "同一小挎包放在木桌上，暖棕圆木纽扣已从袋口脱开、松放在旁边；袋口对侧的软布环仍完整，明确呈现问题起点。",
+      "action": "同一小挎包放在木桌上，暖棕圆木纽扣已从袋口脱开、松放在旁边；袋口对侧的软布环仍完整，明确呈现问题起点。",
+      "state_after": "同一小挎包放在木桌上，暖棕圆木纽扣已从袋口脱开、松放在旁边；袋口对侧的软布环仍完整，明确呈现问题起点。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG",
+        "CHAR_PIPI"
+      ],
+      "transition_from": 4,
+      "transition_to": 6
+    },
+    {
+      "shot_id": 6,
+      "location": "home_main",
+      "characters_present": [
+        "pipi",
+        "mimi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "mimi": "default_v001"
+      },
+      "state_before": "同一主屋与木桌，米米小田鼠刚来到皮皮家，与皮皮相对站在桌边；皮皮略显担心，米米带着专注的友善神情。",
+      "action": "同一主屋与木桌，米米小田鼠刚来到皮皮家，与皮皮相对站在桌边；皮皮略显担心，米米带着专注的友善神情。",
+      "state_after": "同一主屋与木桌，米米小田鼠刚来到皮皮家，与皮皮相对站在桌边；皮皮略显担心，米米带着专注的友善神情。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG",
+        "CHAR_PIPI",
+        "CHAR_MIMI"
+      ],
+      "transition_from": 5,
+      "transition_to": 7
+    },
+    {
+      "shot_id": 7,
+      "location": "home_main",
+      "characters_present": [
+        "pipi",
+        "mimi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "mimi": "default_v001"
+      },
+      "state_before": "同一桌位近景，米米用结实麻线把原来那枚暖棕圆木纽扣缝回同一袋口；皮皮在旁认真看着，纽扣位置与袋口正中锚点一致。",
+      "action": "同一桌位近景，米米用结实麻线把原来那枚暖棕圆木纽扣缝回同一袋口；皮皮在旁认真看着，纽扣位置与袋口正中锚点一致。",
+      "state_after": "同一桌位近景，米米用结实麻线把原来那枚暖棕圆木纽扣缝回同一袋口；皮皮在旁认真看着，纽扣位置与袋口正中锚点一致。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG",
+        "CHAR_PIPI",
+        "CHAR_MIMI"
+      ],
+      "transition_from": 6,
+      "transition_to": 8
+    },
+    {
+      "shot_id": 8,
+      "location": "home_main",
+      "characters_present": [
+        "pipi",
+        "mimi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "mimi": "default_v001"
+      },
+      "state_before": "米米刚完成缝补、同一木纽扣端正牢靠。皮皮开心接过包，把干净方巾和小本子放入袋口，米米留在桌边。",
+      "action": "米米刚完成缝补、同一木纽扣端正牢靠。皮皮开心接过包，把干净方巾和小本子放入袋口，米米留在桌边。",
+      "state_after": "米米刚完成缝补、同一木纽扣端正牢靠。皮皮开心接过包，把干净方巾和小本子放入袋口，米米留在桌边。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG",
+        "CHAR_PIPI",
+        "CHAR_MIMI"
+      ],
+      "transition_from": 7,
+      "transition_to": 9
+    },
+    {
+      "shot_id": 9,
+      "location": "home_main",
+      "characters_present": [
+        "pipi",
+        "mimi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "mimi": "default_v001"
+      },
+      "state_before": "皮皮捏住同一袋口另一侧的软布环，轻轻往木纽扣方向试套；包在桌前，米米在旁看着，皮皮神情期待。",
+      "action": "皮皮捏住同一袋口另一侧的软布环，轻轻往木纽扣方向试套；包在桌前，米米在旁看着，皮皮神情期待。",
+      "state_after": "皮皮捏住同一袋口另一侧的软布环，轻轻往木纽扣方向试套；包在桌前，米米在旁看着，皮皮神情期待。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG",
+        "CHAR_PIPI",
+        "CHAR_MIMI"
+      ],
+      "transition_from": 8,
+      "transition_to": 10
+    },
+    {
+      "shot_id": 10,
+      "location": "home_main",
+      "characters_present": [
+        "pipi",
+        "mimi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "mimi": "default_v001"
+      },
+      "state_before": "皮皮试扣不顺，手仍拉着柔软扣环往下，帆布袋口明显绷紧；圆木纽扣的麻线仍牢固。皮皮眉眼转为疑惑。",
+      "action": "皮皮试扣不顺，手仍拉着柔软扣环往下，帆布袋口明显绷紧；圆木纽扣的麻线仍牢固。皮皮眉眼转为疑惑。",
+      "state_after": "皮皮试扣不顺，手仍拉着柔软扣环往下，帆布袋口明显绷紧；圆木纽扣的麻线仍牢固。皮皮眉眼转为疑惑。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG",
+        "CHAR_PIPI",
+        "CHAR_MIMI"
+      ],
+      "transition_from": 9,
+      "transition_to": 11
+    },
+    {
+      "shot_id": 11,
+      "location": "home_main",
+      "characters_present": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "state_before": "同一袋口特写：扣环紧绷地碰到纽扣边沿但未扣上，布口过鼓、线缝完好；不要画纽扣脱落。",
+      "action": "同一袋口特写：扣环紧绷地碰到纽扣边沿但未扣上，布口过鼓、线缝完好；不要画纽扣脱落。",
+      "state_after": "同一袋口特写：扣环紧绷地碰到纽扣边沿但未扣上，布口过鼓、线缝完好；不要画纽扣脱落。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG",
+        "CHAR_PIPI"
+      ],
+      "transition_from": 10,
+      "transition_to": 12
+    },
+    {
+      "shot_id": 12,
+      "location": "home_main",
+      "characters_present": [
+        "pipi",
+        "mimi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "mimi": "default_v001"
+      },
+      "state_before": "皮皮停止下拉，奇怪地眨眼并转向米米发问；手指松开拉力但仍靠近扣环，米米在旁耐心听。",
+      "action": "皮皮停止下拉，奇怪地眨眼并转向米米发问；手指松开拉力但仍靠近扣环，米米在旁耐心听。",
+      "state_after": "皮皮停止下拉，奇怪地眨眼并转向米米发问；手指松开拉力但仍靠近扣环，米米在旁耐心听。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG",
+        "CHAR_PIPI",
+        "CHAR_MIMI"
+      ],
+      "transition_from": 11,
+      "transition_to": 13
+    },
+    {
+      "shot_id": 13,
+      "location": "home_main",
+      "characters_present": [
+        "pipi",
+        "mimi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "mimi": "default_v001"
+      },
+      "state_before": "米米凑近同一挎包，轻轻摸袋身检查，含笑摇头，温和解释不是扣环变小；皮皮看着她。",
+      "action": "米米凑近同一挎包，轻轻摸袋身检查，含笑摇头，温和解释不是扣环变小；皮皮看着她。",
+      "state_after": "米米凑近同一挎包，轻轻摸袋身检查，含笑摇头，温和解释不是扣环变小；皮皮看着她。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG",
+        "CHAR_PIPI",
+        "CHAR_MIMI"
+      ],
+      "transition_from": 12,
+      "transition_to": 14
+    },
+    {
+      "shot_id": 14,
+      "location": "home_main",
+      "characters_present": [
+        "pipi",
+        "mimi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "mimi": "default_v001"
+      },
+      "state_before": "从袋口略俯视：干净方巾与小本子被放在帆布袋内靠近开口的上层，撑得袋口鼓起；米米用眼神指出原因。",
+      "action": "从袋口略俯视：干净方巾与小本子被放在帆布袋内靠近开口的上层，撑得袋口鼓起；米米用眼神指出原因。",
+      "state_after": "从袋口略俯视：干净方巾与小本子被放在帆布袋内靠近开口的上层，撑得袋口鼓起；米米用眼神指出原因。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG",
+        "CHAR_PIPI",
+        "CHAR_MIMI"
+      ],
+      "transition_from": 13,
+      "transition_to": 15
+    },
+    {
+      "shot_id": 15,
+      "location": "home_main",
+      "characters_present": [
+        "pipi",
+        "mimi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "mimi": "default_v001"
+      },
+      "state_before": "同一内装状态侧近景，方巾和小本子仍堆在袋口下方，袋口轮廓被顶得圆鼓；皮皮恍然看懂原因。",
+      "action": "同一内装状态侧近景，方巾和小本子仍堆在袋口下方，袋口轮廓被顶得圆鼓；皮皮恍然看懂原因。",
+      "state_after": "同一内装状态侧近景，方巾和小本子仍堆在袋口下方，袋口轮廓被顶得圆鼓；皮皮恍然看懂原因。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG",
+        "CHAR_PIPI",
+        "CHAR_MIMI"
+      ],
+      "transition_from": 14,
+      "transition_to": 16
+    },
+    {
+      "shot_id": 16,
+      "location": "home_main",
+      "characters_present": [
+        "pipi",
+        "mimi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "mimi": "default_v001"
+      },
+      "state_before": "米米示范将同一帆布挎包平平放到同一桌面；皮皮配合让袋口朝向自己和镜头，内容物仍在上层。",
+      "action": "米米示范将同一帆布挎包平平放到同一桌面；皮皮配合让袋口朝向自己和镜头，内容物仍在上层。",
+      "state_after": "米米示范将同一帆布挎包平平放到同一桌面；皮皮配合让袋口朝向自己和镜头，内容物仍在上层。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG",
+        "CHAR_PIPI",
+        "CHAR_MIMI"
+      ],
+      "transition_from": 15,
+      "transition_to": 17
+    },
+    {
+      "shot_id": 17,
+      "location": "home_main",
+      "characters_present": [
+        "pipi",
+        "mimi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "mimi": "default_v001"
+      },
+      "state_before": "米米一只小爪伸入同一袋口，把方巾和小本子沿袋身轻轻向包底推；皮皮扶稳包身，动作轻柔不拉扯纽扣。",
+      "action": "米米一只小爪伸入同一袋口，把方巾和小本子沿袋身轻轻向包底推；皮皮扶稳包身，动作轻柔不拉扯纽扣。",
+      "state_after": "米米一只小爪伸入同一袋口，把方巾和小本子沿袋身轻轻向包底推；皮皮扶稳包身，动作轻柔不拉扯纽扣。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG",
+        "CHAR_PIPI",
+        "CHAR_MIMI"
+      ],
+      "transition_from": 16,
+      "transition_to": 18
+    },
+    {
+      "shot_id": 18,
+      "location": "home_main",
+      "characters_present": [
+        "pipi",
+        "mimi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "mimi": "default_v001"
+      },
+      "state_before": "同一袋内俯视，干净方巾和小本子现在平整叠放在宽敞包底，上方袋口不再被撑起；两人看着整理结果。",
+      "action": "同一袋内俯视，干净方巾和小本子现在平整叠放在宽敞包底，上方袋口不再被撑起；两人看着整理结果。",
+      "state_after": "同一袋内俯视，干净方巾和小本子现在平整叠放在宽敞包底，上方袋口不再被撑起；两人看着整理结果。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG",
+        "CHAR_PIPI",
+        "CHAR_MIMI"
+      ],
+      "transition_from": 17,
+      "transition_to": 19
+    },
+    {
+      "shot_id": 19,
+      "location": "home_main",
+      "characters_present": [
+        "pipi",
+        "mimi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "mimi": "default_v001"
+      },
+      "state_before": "同一袋内俯视，方巾与小本子已经在宽敞包底坐稳，上方袋口留出空间。",
+      "action": "同一袋内俯视，方巾与小本子已经在宽敞包底坐稳，上方袋口留出空间。",
+      "state_after": "同一袋内俯视，方巾与小本子已经在宽敞包底坐稳，上方袋口留出空间。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG",
+        "CHAR_PIPI",
+        "CHAR_MIMI"
+      ],
+      "transition_from": 18,
+      "transition_to": 20
+    },
+    {
+      "shot_id": 20,
+      "location": "home_main",
+      "characters_present": [
+        "pipi",
+        "mimi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "mimi": "default_v001"
+      },
+      "state_before": "切回同一桌面袋口近景，内容物留在底部，原本绷鼓的帆布袋口自然松弛，扣环恢复平缓弧度。",
+      "action": "切回同一桌面袋口近景，内容物留在底部，原本绷鼓的帆布袋口自然松弛，扣环恢复平缓弧度。",
+      "state_after": "切回同一桌面袋口近景，内容物留在底部，原本绷鼓的帆布袋口自然松弛，扣环恢复平缓弧度。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG",
+        "CHAR_PIPI",
+        "CHAR_MIMI"
+      ],
+      "transition_from": 19,
+      "transition_to": 21
+    },
+    {
+      "shot_id": 21,
+      "location": "home_main",
+      "characters_present": [
+        "pipi",
+        "mimi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "mimi": "default_v001"
+      },
+      "state_before": "皮皮不再用力，只把同一软布扣环轻轻向下送，扣环自然套过同一暖棕木纽扣；米米在旁露出安心神情。",
+      "action": "皮皮不再用力，只把同一软布扣环轻轻向下送，扣环自然套过同一暖棕木纽扣；米米在旁露出安心神情。",
+      "state_after": "皮皮不再用力，只把同一软布扣环轻轻向下送，扣环自然套过同一暖棕木纽扣；米米在旁露出安心神情。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG",
+        "CHAR_PIPI",
+        "CHAR_MIMI"
+      ],
+      "transition_from": 20,
+      "transition_to": 22
+    },
+    {
+      "shot_id": 22,
+      "location": "home_main",
+      "characters_present": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "state_before": "袋口正面清晰呈现扣环完整坐在纽扣上，帆布平整、麻线牢固，皮皮满意但克制地看着结果。",
+      "action": "袋口正面清晰呈现扣环完整坐在纽扣上，帆布平整、麻线牢固，皮皮满意但克制地看着结果。",
+      "state_after": "袋口正面清晰呈现扣环完整坐在纽扣上，帆布平整、麻线牢固，皮皮满意但克制地看着结果。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG",
+        "CHAR_PIPI"
+      ],
+      "transition_from": 21,
+      "transition_to": 23
+    },
+    {
+      "shot_id": 23,
+      "location": "home_main",
+      "characters_present": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "state_before": "皮皮伸爪轻轻触摸同一圆木纽扣，神情满足，手指动作柔和；构图保留修好的扣环与袋口。",
+      "action": "皮皮伸爪轻轻触摸同一圆木纽扣，神情满足，手指动作柔和；构图保留修好的扣环与袋口。",
+      "state_after": "皮皮伸爪轻轻触摸同一圆木纽扣，神情满足，手指动作柔和；构图保留修好的扣环与袋口。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG",
+        "CHAR_PIPI"
+      ],
+      "transition_from": 22,
+      "transition_to": 24
+    },
+    {
+      "shot_id": 24,
+      "location": "home_evening",
+      "characters_present": [],
+      "wardrobe_ids": {},
+      "state_before": "傍晚灯光落在同一暖棕圆木纽扣上，表面温润发亮；挎包安静在桌前，不出现真实月亮或新物件。",
+      "action": "傍晚灯光落在同一暖棕圆木纽扣上，表面温润发亮；挎包安静在桌前，不出现真实月亮或新物件。",
+      "state_after": "傍晚灯光落在同一暖棕圆木纽扣上，表面温润发亮；挎包安静在桌前，不出现真实月亮或新物件。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG"
+      ],
+      "transition_from": 23,
+      "transition_to": 25
+    },
+    {
+      "shot_id": 25,
+      "location": "home_evening",
+      "characters_present": [],
+      "wardrobe_ids": {},
+      "state_before": "继续同一挎包与纽扣，柔和傍晚光下纽扣如小小圆月亮，安静守着挎包入口。",
+      "action": "继续同一挎包与纽扣，柔和傍晚光下纽扣如小小圆月亮，安静守着挎包入口。",
+      "state_after": "继续同一挎包与纽扣，柔和傍晚光下纽扣如小小圆月亮，安静守着挎包入口。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG"
+      ],
+      "transition_from": 24,
+      "transition_to": 26
+    },
+    {
+      "shot_id": 26,
+      "location": "porch",
+      "characters_present": [
+        "pipi",
+        "mimi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001",
+        "mimi": "default_v001"
+      },
+      "state_before": "从主屋连续转到门廊：皮皮和米米已把桌面整理干净，站在门前轻声道别；米米朝门外离开，皮皮留在门边。",
+      "action": "从主屋连续转到门廊：皮皮和米米已把桌面整理干净，站在门前轻声道别；米米朝门外离开，皮皮留在门边。",
+      "state_after": "从主屋连续转到门廊：皮皮和米米已把桌面整理干净，站在门前轻声道别；米米朝门外离开，皮皮留在门边。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "LOC_PORCH",
+        "CHAR_PIPI",
+        "CHAR_MIMI"
+      ],
+      "transition_from": 25,
+      "transition_to": 27
+    },
+    {
+      "shot_id": 27,
+      "location": "entry",
+      "characters_present": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "day_v001"
+      },
+      "state_before": "同一挎包保持闭合，挂在家门旁固定的矮木架上；米米已离开，皮皮仍在门内看着收好的包。",
+      "action": "同一挎包保持闭合，挂在家门旁固定的矮木架上；米米已离开，皮皮仍在门内看着收好的包。",
+      "state_after": "同一挎包保持闭合，挂在家门旁固定的矮木架上；米米已离开，皮皮仍在门内看着收好的包。",
+      "asset_refs": [
+        "LOC_MAIN",
+        "PROP_BAG",
+        "CHAR_PIPI"
+      ],
+      "transition_from": 26,
+      "transition_to": 28
+    },
+    {
+      "shot_id": 28,
+      "location": "bedroom",
+      "characters_present": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "state_before": "夜间卧室，皮皮洗漱后回到固定木床边，床与暖黄毛毯位置稳定；人物已与米米分开。",
+      "action": "夜间卧室，皮皮洗漱后回到固定木床边，床与暖黄毛毯位置稳定；人物已与米米分开。",
+      "state_after": "夜间卧室，皮皮洗漱后回到固定木床边，床与暖黄毛毯位置稳定；人物已与米米分开。",
+      "asset_refs": [
+        "LOC_BED",
+        "PROP_BEDDING",
+        "PROP_CARROT",
+        "CHAR_PIPI"
+      ],
+      "transition_from": 27,
+      "transition_to": 29
+    },
+    {
+      "shot_id": 29,
+      "location": "bedroom",
+      "characters_present": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "state_before": "皮皮躺在同一床上，想起袋口变松的窍门，身体从绷着转为向床垫下方舒展，眼神安静思考。",
+      "action": "皮皮躺在同一床上，想起袋口变松的窍门，身体从绷着转为向床垫下方舒展，眼神安静思考。",
+      "state_after": "皮皮躺在同一床上，想起袋口变松的窍门，身体从绷着转为向床垫下方舒展，眼神安静思考。",
+      "asset_refs": [
+        "LOC_BED",
+        "PROP_BEDDING",
+        "PROP_CARROT",
+        "CHAR_PIPI"
+      ],
+      "transition_from": 28,
+      "transition_to": 30
+    },
+    {
+      "shot_id": 30,
+      "location": "bedroom",
+      "characters_present": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "state_before": "皮皮轻轻理松同一暖黄毛毯的被角，不再拉紧；身体舒展，卧室光线安静温暖。",
+      "action": "皮皮轻轻理松同一暖黄毛毯的被角，不再拉紧；身体舒展，卧室光线安静温暖。",
+      "state_after": "皮皮轻轻理松同一暖黄毛毯的被角，不再拉紧；身体舒展，卧室光线安静温暖。",
+      "asset_refs": [
+        "LOC_BED",
+        "PROP_BEDDING",
+        "PROP_CARROT",
+        "CHAR_PIPI"
+      ],
+      "transition_from": 29,
+      "transition_to": 31
+    },
+    {
+      "shot_id": 31,
+      "location": "bedroom",
+      "characters_present": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "state_before": "皮皮躺好，胡萝卜玩偶抱在怀里，两只长耳朵舒适地放在枕边，动作细致、神情放松。",
+      "action": "皮皮躺好，胡萝卜玩偶抱在怀里，两只长耳朵舒适地放在枕边，动作细致、神情放松。",
+      "state_after": "皮皮躺好，胡萝卜玩偶抱在怀里，两只长耳朵舒适地放在枕边，动作细致、神情放松。",
+      "asset_refs": [
+        "LOC_BED",
+        "PROP_BEDDING",
+        "PROP_CARROT",
+        "CHAR_PIPI"
+      ],
+      "transition_from": 30,
+      "transition_to": 32
+    },
+    {
+      "shot_id": 32,
+      "location": "bedroom",
+      "characters_present": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "state_before": "皮皮在同一毛毯与枕头位置慢慢闭上眼睛，小爪子自然松开，不再抓握；安稳入睡。",
+      "action": "皮皮在同一毛毯与枕头位置慢慢闭上眼睛，小爪子自然松开，不再抓握；安稳入睡。",
+      "state_after": "皮皮在同一毛毯与枕头位置慢慢闭上眼睛，小爪子自然松开，不再抓握；安稳入睡。",
+      "asset_refs": [
+        "LOC_BED",
+        "PROP_BEDDING",
+        "PROP_CARROT",
+        "CHAR_PIPI"
+      ],
+      "transition_from": 31,
+      "transition_to": 33
+    },
+    {
+      "shot_id": 33,
+      "location": "bedroom",
+      "characters_present": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "state_before": "皮皮安静躺在床上，柔软松开的被角形成平顺舒适的线条；画面克制呈现放松主题，不出现字幕文字或新角色。",
+      "action": "皮皮安静躺在床上，柔软松开的被角形成平顺舒适的线条；画面克制呈现放松主题，不出现字幕文字或新角色。",
+      "state_after": "皮皮安静躺在床上，柔软松开的被角形成平顺舒适的线条；画面克制呈现放松主题，不出现字幕文字或新角色。",
+      "asset_refs": [
+        "LOC_BED",
+        "PROP_BEDDING",
+        "PROP_CARROT",
+        "CHAR_PIPI"
+      ],
+      "transition_from": 32,
+      "transition_to": 34
+    },
+    {
+      "shot_id": 34,
+      "location": "bedroom",
+      "characters_present": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "state_before": "同一床上皮皮身体平顺放软，被角宽松，胡萝卜玩偶在怀里；温暖而安定的睡前画面。",
+      "action": "同一床上皮皮身体平顺放软，被角宽松，胡萝卜玩偶在怀里；温暖而安定的睡前画面。",
+      "state_after": "同一床上皮皮身体平顺放软，被角宽松，胡萝卜玩偶在怀里；温暖而安定的睡前画面。",
+      "asset_refs": [
+        "LOC_BED",
+        "PROP_BEDDING",
+        "PROP_CARROT",
+        "CHAR_PIPI"
+      ],
+      "transition_from": 33,
+      "transition_to": 35
+    },
+    {
+      "shot_id": 35,
+      "location": "bedroom",
+      "characters_present": [
+        "pipi"
+      ],
+      "wardrobe_ids": {
+        "pipi": "sleep_v001"
+      },
+      "state_before": "最终镜头继续保持皮皮安睡、耳朵放稳、胡萝卜玩偶抱好，卧室宁静；末句后留静止尾声与字幕安全区。",
+      "action": "最终镜头继续保持皮皮安睡、耳朵放稳、胡萝卜玩偶抱好，卧室宁静；末句后留静止尾声与字幕安全区。",
+      "state_after": "最终镜头继续保持皮皮安睡、耳朵放稳、胡萝卜玩偶抱好，卧室宁静；末句后留静止尾声与字幕安全区。",
+      "asset_refs": [
+        "LOC_BED",
+        "PROP_BEDDING",
+        "PROP_CARROT",
+        "CHAR_PIPI"
+      ],
+      "transition_from": 34,
+      "transition_to": null
+    }
+  ]
+}
