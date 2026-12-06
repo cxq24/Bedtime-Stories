@@ -15,21 +15,24 @@
     "note": "本稿自行改写英文原作，不使用现代中译本及其插画；Gutenberg的公版说明以美国为准，不据此声称所有地区及版本均无权利限制。"
   },
   "voice_policy": {
-    "status": "proposed_for_post_script_review_audition_not_voice_approved",
-    "narrator_identity": "neutral_storyteller_not_pipi_mother",
-    "shared_voice": [
-      "narrator",
-      "pipi"
-    ],
-    "reference_voice": "zh-CN-XiaoxiaoNeural",
+    "status": "narrator_source_confirmed_actor_casting_pending",
+    "narrator_identity": "pipi_mother",
+    "narrator_voice": "zh-CN-XiaoxiaoNeural",
     "reference_pitch": "-2Hz",
     "speech_rate": "normal_1x_no_time_stretch",
+    "shared_voice": [],
     "separate_speaker_ids": true,
-    "narrator_delivery": "自然讲述，以场景推进情绪，不固定困倦、机械或播报腔",
-    "pipi_delivery": "同一音色，以直接回应、停顿和情绪表现角色；不把夸张变调当作角色声线",
-    "other_roles": "剧本审核后逐个选择独立固定音色；同一角色跨集沿用，逐句按说话人路由",
-    "audition_required": "后续试听须含中性、情绪与相邻旁白对白，确认同音色是否可辨；当前无新配音",
-    "limitation": "现有音色偏成年女性，同声叙述与皮皮可能弱化角色年龄感、混淆语句归属；需试听确认。文案情绪标注不代表TTS已实现该表演。"
+    "pipi_voice": {
+      "status": "unselected_pending_script_review_and_user_audition",
+      "distinct_from_narrator": true
+    },
+    "narrator_delivery": "温暖自然讲述，情绪随剧情变化；不增加固定自我介绍或强制妈妈出镜",
+    "pipi_delivery": "独立角色声线，符合年龄感与形象，随场景表达情绪",
+    "other_roles": "剧本审核后各选独立固定音色，跨集沿用，逐句按说话人使用",
+    "audition_required": "剧本统一审核后，提供皮皮及其他角色中性、情绪与对话试听，用户确认具体音色",
+    "audio_generation_status": "not_started_for_this_series",
+    "supersedes": "previous_narrator_and_pipi_shared_voice_proposal",
+    "limitation": "已确认沿用旁白声源，不代表已生成本系列旁白或完成角色声音听审；情绪标注不代表TTS已实现表演。"
   },
   "adaptation_rules": [
     "按原书顺序保留16个对应位置，全篇供统一审核；篇数完整不表示每篇已获采用。",
