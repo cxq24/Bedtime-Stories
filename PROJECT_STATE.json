@@ -262,7 +262,7 @@
       "user_acceptance": "pending",
       "github_sync": "synced_to_main:866e4a7826718cfd181a6da1a07860e7bd5f6e96",
       "delivery": "Outputs/2026-12-05/ep062-v001/README.md",
-      "duration_s": 324.0,
+      "duration_s": 324,
       "shots": 40,
       "subtitle_cues": 151,
       "technical_checks": "passed",
@@ -859,5 +859,37 @@
       "github_sync_scope": "reproducible_project_sources_and_both_videos; reconstructable_WAV_and_intermediate_tests_retained_locally",
       "github_sync_record": "episodes/fable001/v001/checks/github-sync-verification.json"
     }
-  ]
+  ],
+  "active_story_development": {
+    "id": "old_mother_west_wind_book1",
+    "version": "v001",
+    "status": "complete_16_drafts_pending_user_review",
+    "draft_count": 16,
+    "reviewed_positive_drafts": [
+      1,
+      2,
+      3
+    ],
+    "final_script_approval": "pending",
+    "source_book": "Old Mother West Wind (Thornton W. Burgess)",
+    "script_source": "docs/story-development/mother-west-wind/结构化JSON/series_v001.json",
+    "reading_document": "docs/story-development/mother-west-wind/全系列16篇改编审阅稿_v001.md",
+    "entry": "docs/story-development/mother-west-wind/README.md",
+    "voice_plan": {
+      "status": "proposed_pending_audition",
+      "shared_voice_roles": [
+        "narrator",
+        "pipi"
+      ],
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "narrator_identity": "neutral_storyteller_not_pipi_mother",
+      "normal_speed": true,
+      "other_roles": "individual_fixed_voices_after_script_review"
+    },
+    "character_design": "not_started",
+    "voice_auditions": "not_started",
+    "storyboards": "not_started",
+    "video_production": "not_started",
+    "next_step": "user_reviews_all_16_scripts_before_cast_and_voice_approval"
+  }
 }

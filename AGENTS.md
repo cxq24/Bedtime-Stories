@@ -14,3 +14,5 @@
 
 12. 独立寓言改编试行版按用户2026-12-06的新指示执行，制作规范见`docs/production/FABLE_PILOT_SPEC.md`，唯一稿源在`02_100集剧本/寓言改编试行版/结构化JSON/`；原001–100集仍保留v5。本次已授权制作fable001试片，采用事件开场、正常语速和逐句对白节奏；后续集数仍需用户指定。新指示优先于上文旧长稿开场、-35%语速和片尾规则；角色身份、连续性、逐字拼音及技术检查继续执行。
 
+
+13. 《西风妈妈》第一本为独立故事开发项目，最新阶段和声音方案以`docs/story-development/mother-west-wind/README.md`为入口。用户已授权完成16篇改编初稿并要求统一审核；唯一可编辑稿源`docs/story-development/mother-west-wind/结构化JSON/series_v001.json`，阅读Markdown由`docs/story-development/mother-west-wind/export_review.py`导出，用`--check`验证。正常语速；旁白与皮皮拟共用现有晓晓音色，旁白不再设为皮皮妈妈，其他角色待剧本审核后选独立固定音色。不得把“初稿写完”记为剧本最终批准、角色/声音批准或视频已制作。先统一审稿，再确认角色参考图及音色，之后分镜/情绪，最后视频；原100集v5与此前试片不被本项目覆盖。
