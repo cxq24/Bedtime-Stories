@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-05",
+  "updated_on": "2026-12-06",
   "repository": "https://github.com/cxq24/Bedtime-Stories",
   "branch": "main",
   "adopted_script_version": "v5",
@@ -761,6 +761,93 @@
       "github_sync_date": "2026-11-26",
       "github_sync_scope": "complete_ep041_v001_project_and_delivery_including_both_videos",
       "github_sync_record": "docs/production/维护记录/2026-11-26_第041集GitHub同步/RECORD.md"
+    }
+  ],
+  "active_experiment": {
+    "id": "fable001",
+    "version": "v001",
+    "series": "皮皮森林寓言",
+    "title": "你先退，还是我先退？",
+    "cover_title": "皮皮桥上让路",
+    "script_version": "fable_pilot_v001",
+    "duration_s": 76.28,
+    "shots": 15,
+    "hanzi": 294,
+    "subtitle_cues": 57,
+    "record": "episodes/fable001/v001/RECORD.md",
+    "delivery": "Outputs/2026-12-06/fable001-v001/README.md",
+    "status": "technical_passed_user_review_pending",
+    "technical_checks": "passed_full_decode_both_files",
+    "continuity_image_review": "passed_full_contact_sheet_after_apple_contact_fix",
+    "phone_subtitle_review": "passed_10_samples_at_360px",
+    "cover_phone_review": "passed",
+    "human_full_watch": "not_certified",
+    "audio_pronunciation_listen_review": "not_certified",
+    "user_acceptance": "pending",
+    "published": false,
+    "voice": {
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "baseline_rate": "0%",
+      "dialogue_rate_range": "+0% to +4%",
+      "time_stretch": false,
+      "emotional_style_api": false,
+      "note": "逐句停顿和轻微音高/速度差异；专用情感控制不可用，听感待用户审片"
+    },
+    "videos": {
+      "fable001.mp4": {
+        "bytes": 25676865,
+        "sha256": "9c0c9f7d8d9944e7817dc2ecb4924e84c3cb7c1f41342c1d7e503d29abb68c45"
+      },
+      "fable001_clean.mp4": {
+        "bytes": 25339219,
+        "sha256": "6fabc96d3b90304245c26a5333006cbb6c5429e0cec145c3c6b16ca3908aff3a"
+      }
+    },
+    "github_sync": "prepared_pending_push"
+  },
+  "experimental_script_directory": "02_100集剧本/寓言改编试行版/结构化JSON",
+  "experimental_productions": [
+    {
+      "id": "fable001",
+      "version": "v001",
+      "series": "皮皮森林寓言",
+      "title": "你先退，还是我先退？",
+      "cover_title": "皮皮桥上让路",
+      "script_version": "fable_pilot_v001",
+      "duration_s": 76.28,
+      "shots": 15,
+      "hanzi": 294,
+      "subtitle_cues": 57,
+      "record": "episodes/fable001/v001/RECORD.md",
+      "delivery": "Outputs/2026-12-06/fable001-v001/README.md",
+      "status": "technical_passed_user_review_pending",
+      "technical_checks": "passed_full_decode_both_files",
+      "continuity_image_review": "passed_full_contact_sheet_after_apple_contact_fix",
+      "phone_subtitle_review": "passed_10_samples_at_360px",
+      "cover_phone_review": "passed",
+      "human_full_watch": "not_certified",
+      "audio_pronunciation_listen_review": "not_certified",
+      "user_acceptance": "pending",
+      "published": false,
+      "voice": {
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "baseline_rate": "0%",
+        "dialogue_rate_range": "+0% to +4%",
+        "time_stretch": false,
+        "emotional_style_api": false,
+        "note": "逐句停顿和轻微音高/速度差异；专用情感控制不可用，听感待用户审片"
+      },
+      "videos": {
+        "fable001.mp4": {
+          "bytes": 25676865,
+          "sha256": "9c0c9f7d8d9944e7817dc2ecb4924e84c3cb7c1f41342c1d7e503d29abb68c45"
+        },
+        "fable001_clean.mp4": {
+          "bytes": 25339219,
+          "sha256": "6fabc96d3b90304245c26a5333006cbb6c5429e0cec145c3c6b16ca3908aff3a"
+        }
+      },
+      "github_sync": "prepared_pending_push"
     }
   ]
 }

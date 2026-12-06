@@ -1,0 +1,46 @@
+{
+  "fable001.mp4": {
+    "bytes": 25676865,
+    "sha256": "9c0c9f7d8d9944e7817dc2ecb4924e84c3cb7c1f41342c1d7e503d29abb68c45",
+    "duration_s": 76.28,
+    "frames": 1907,
+    "resolution": [
+      1080,
+      1920
+    ],
+    "full_decode": "passed"
+  },
+  "fable001_clean.mp4": {
+    "bytes": 25339219,
+    "sha256": "6fabc96d3b90304245c26a5333006cbb6c5429e0cec145c3c6b16ca3908aff3a",
+    "duration_s": 76.28,
+    "frames": 1907,
+    "resolution": [
+      1080,
+      1920
+    ],
+    "full_decode": "passed"
+  },
+  "audio": {
+    "peak_pcm": 20715,
+    "clipping": false,
+    "normal_speed": "synthesized_baseline_rate_0_no_time_stretch",
+    "emotional_style_api": false,
+    "full_listen": "not_certified"
+  },
+  "subtitles": {
+    "cues": 57,
+    "hanzi": 294,
+    "coverage": 1,
+    "text_match": "passed",
+    "timings": "passed",
+    "contextual_pinyin_review": "passed",
+    "audio_pronunciation_listen": "not_certified"
+  },
+  "visual": {
+    "unique_images": 15,
+    "contact_sheet": "reviewed",
+    "continuity": "passed_after_shot06_contact_fix",
+    "phone_review": "passed_10_samples_at_360px_after_semantic_phrase_rebalancing"
+  }
+}
