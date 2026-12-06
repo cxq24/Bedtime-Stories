@@ -863,7 +863,7 @@
   "active_story_development": {
     "id": "old_mother_west_wind_book1",
     "version": "v001",
-    "status": "complete_16_drafts_pending_user_review",
+    "status": "cast_and_voice_auditions_ready_pending_user_review",
     "draft_count": 16,
     "reviewed_positive_drafts": [
       1,
@@ -876,19 +876,33 @@
     "reading_document": "docs/story-development/mother-west-wind/全系列16篇改编审阅稿_v001.md",
     "entry": "docs/story-development/mother-west-wind/README.md",
     "voice_plan": {
-      "status": "narrator_source_confirmed_actor_casting_pending",
+      "status": "narrator_source_confirmed_actor_auditions_pending_user_review",
       "narrator_identity": "pipi_mother",
       "narrator_voice": "zh-CN-XiaoxiaoNeural",
       "shared_voice_roles": [],
-      "pipi_voice": "independent_voice_not_yet_selected",
+      "pipi_voice": "candidate_A_zh-CN-YunxiaNeural_B_zh-TW-YunJheNeural",
       "normal_speed": true,
       "other_roles": "individual_fixed_voices_after_script_review",
-      "audio_generation": "not_started"
+      "audio_generation": "auditions_generated_not_full_episode_audio",
+      "voice_parameter_source": "downloads/westwind-cast-v001/cast_manifest.json"
     },
-    "character_design": "not_started",
-    "voice_auditions": "not_started",
+    "character_design": "8_existing_reused_10_new_candidates_ready_pending_user_review",
+    "voice_auditions": "19_roles_plus_pipi_B_synthesized_pending_user_review",
     "storyboards": "not_started",
     "video_production": "not_started",
-    "next_step": "user_reviews_all_16_scripts_before_cast_and_voice_approval"
+    "next_step": "user_reviews_images_and_voice_auditions_then_opening_storyboards_before_first_video",
+    "script_feedback": "用户认为初稿基本无问题并授权角色与声音试样；开场继续约2秒短引子试行。",
+    "voice_audition_count": 20,
+    "cast_review_entry": "downloads/westwind-cast-v001/README.md",
+    "cast_manifest": "downloads/westwind-cast-v001/cast_manifest.json",
+    "cast_zip": "downloads/westwind-cast-v001/westwind-character-voice-audition-v001.zip",
+    "cast_zip_sha256": "7ab4b8c7aa25732443f2bc8160cc358d1c540d52d46d6e01d169d7220906a7a1",
+    "opening_trial": {
+      "target_s": "about_2_seconds",
+      "structure": "本集场景先建立，皮皮妈妈一句短引子，再角色对白",
+      "first_line": "鸟蛋能拿吗？",
+      "first_audio_opening_with_pause_s": 1.738,
+      "status": "trial_not_final_video_approval"
+    }
   }
 }

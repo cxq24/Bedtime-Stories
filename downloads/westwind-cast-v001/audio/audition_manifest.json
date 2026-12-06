@@ -1,0 +1,1212 @@
+{
+  "roles": {
+    "narrator": {
+      "id": "narrator",
+      "name": "皮皮妈妈／旁白",
+      "audio": "audio/roles/01_narrator.mp3",
+      "duration_s": 12.4086,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "故事发生在芦苇边。皮皮走近时，听见有人在说话。",
+          "start_s": 0.15,
+          "end_s": 5.1523,
+          "source": "audio/source/narrator_neutral.mp3",
+          "trim_start_s": 0.080125,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "-2Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-XiaoxiaoNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "他忽然停下脚步，有点担心，却没有急着往前走。",
+          "start_s": 5.7523,
+          "end_s": 9.9653,
+          "source": "audio/source/narrator_emotion.mp3",
+          "trim_start_s": 0.07647916666666667,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "-2Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-XiaoxiaoNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "鸟蛋能拿吗？",
+          "start_s": 10.5653,
+          "end_s": 11.8086,
+          "source": "audio/source/narrator_dialogue.mp3",
+          "trim_start_s": 0.06016666666666667,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "-2Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-XiaoxiaoNeural"
+          }
+        }
+      ],
+      "peak": 0.4371020793914795,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    },
+    "pipi": {
+      "id": "pipi",
+      "name": "皮皮",
+      "audio": "audio/roles/02_pipi.mp3",
+      "duration_s": 13.4688,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "我们先在这里休息一会儿，等朋友来了，再一起回家。",
+          "start_s": 0.15,
+          "end_s": 4.3504,
+          "source": "audio/source/pipi_neutral.mp3",
+          "trim_start_s": 0.10147916666666666,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-YunxiaNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "你别着急，我看见你了！先在那里等，我去叫你妈妈！",
+          "start_s": 4.9504,
+          "end_s": 10.0891,
+          "source": "audio/source/pipi_emotion.mp3",
+          "trim_start_s": 0.091,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-YunxiaNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "轻轻拿，也不能拿回家。",
+          "start_s": 10.6891,
+          "end_s": 12.8688,
+          "source": "audio/source/pipi_dialogue.mp3",
+          "trim_start_s": 0.07810416666666667,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-YunxiaNeural"
+          }
+        }
+      ],
+      "peak": 0.5609796643257141,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    },
+    "lili": {
+      "id": "lili",
+      "name": "栗栗",
+      "audio": "audio/roles/03_lili.mp3",
+      "duration_s": 11.9385,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "我把篮子放在这里，等大家回来，就可以一起吃。",
+          "start_s": 0.15,
+          "end_s": 3.8499,
+          "source": "audio/source/lili_neutral.mp3",
+          "trim_start_s": 0.07975,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-XiaoyiNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "你别过来！我刚才真的被吓到了。",
+          "start_s": 4.4499,
+          "end_s": 7.5096,
+          "source": "audio/source/lili_emotion.mp3",
+          "trim_start_s": 0.060645833333333336,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-XiaoyiNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "现在是蛋，以后会有小鸟从里面出来。",
+          "start_s": 8.1096,
+          "end_s": 11.3385,
+          "source": "audio/source/lili_dialogue.mp3",
+          "trim_start_s": 0.11341666666666667,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-XiaoyiNeural"
+          }
+        }
+      ],
+      "peak": 0.509365975856781,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    },
+    "young_fox": {
+      "id": "young_fox",
+      "name": "小狐狸",
+      "audio": "audio/roles/04_young_fox.mp3",
+      "duration_s": 10.6163,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "我刚才从那边走过，可以带你们去看看。",
+          "start_s": 0.15,
+          "end_s": 2.8834,
+          "source": "audio/source/young_fox_neutral.mp3",
+          "trim_start_s": 0.11225,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-YunxiNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "哎！我的帽子！别掉进水里呀！",
+          "start_s": 3.4834,
+          "end_s": 7.1375,
+          "source": "audio/source/young_fox_emotion.mp3",
+          "trim_start_s": 0.095125,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-YunxiNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "我只拿一颗，又不全拿走。",
+          "start_s": 7.7375,
+          "end_s": 10.0162,
+          "source": "audio/source/young_fox_dialogue.mp3",
+          "trim_start_s": 0.11233333333333333,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-YunxiNeural"
+          }
+        }
+      ],
+      "peak": 0.5833657383918762,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    },
+    "redwing_mother": {
+      "id": "redwing_mother",
+      "name": "红翼鸟妈妈",
+      "audio": "audio/roles/05_redwing_mother.mp3",
+      "duration_s": 10.8199,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "这里的芦苇很密，我的小巢就藏在里面。",
+          "start_s": 0.15,
+          "end_s": 3.7898,
+          "source": "audio/source/redwing_mother_neutral.mp3",
+          "trim_start_s": 0.015333333333333332,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "en-US-AvaMultilingualNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "请别碰，那是我的蛋！",
+          "start_s": 4.3898,
+          "end_s": 6.5224,
+          "source": "audio/source/redwing_mother_emotion.mp3",
+          "trim_start_s": 0.005958333333333334,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "en-US-AvaMultilingualNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "可以。不过，你们要站远一点。",
+          "start_s": 7.1224,
+          "end_s": 10.2199,
+          "source": "audio/source/redwing_mother_dialogue.mp3",
+          "trim_start_s": 0.0160625,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "en-US-AvaMultilingualNeural"
+          }
+        }
+      ],
+      "peak": 0.535143256187439,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    },
+    "grandfather_frog": {
+      "id": "grandfather_frog",
+      "name": "青蛙爷爷",
+      "audio": "audio/roles/06_grandfather_frog.mp3",
+      "duration_s": 14.6665,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "我小时候，也拖着一条长尾巴。后来，身体慢慢长大了。",
+          "start_s": 0.15,
+          "end_s": 5.2682,
+          "source": "audio/source/grandfather_frog_neutral.mp3",
+          "trim_start_s": 0.11239583333333333,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "-12Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-YunyangNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "哎哟！我的座位翻啦！让我先坐稳。",
+          "start_s": 5.8682,
+          "end_s": 9.5848,
+          "source": "audio/source/grandfather_frog_emotion.mp3",
+          "trim_start_s": 0.10220833333333333,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "-12Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-YunyangNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "别急，身体还在长。先试着轻轻蹬一下。",
+          "start_s": 10.1848,
+          "end_s": 14.0665,
+          "source": "audio/source/grandfather_frog_dialogue.mp3",
+          "trim_start_s": 0.10139583333333334,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "-12Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-YunyangNeural"
+          }
+        }
+      ],
+      "peak": 0.7200000286102295,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    },
+    "tadpole": {
+      "id": "tadpole",
+      "name": "小蝌蚪",
+      "audio": "audio/roles/07_tadpole.mp3",
+      "duration_s": 12.8925,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "我昨天还在这片叶子旁边游泳，今天想再试一次。",
+          "start_s": 0.15,
+          "end_s": 4.5658,
+          "source": "audio/source/tadpole_neutral.mp3",
+          "trim_start_s": 0.09672916666666667,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+6Hz",
+            "volume": "+0%",
+            "voice": "zh-TW-HsiaoChenNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "皮皮，你快来！我的尾巴少了一截！",
+          "start_s": 5.1658,
+          "end_s": 9.2207,
+          "source": "audio/source/tadpole_emotion.mp3",
+          "trim_start_s": 0.10839583333333333,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+6Hz",
+            "volume": "+0%",
+            "voice": "zh-TW-HsiaoChenNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "说不定，我又长大了一点。",
+          "start_s": 9.8207,
+          "end_s": 12.2925,
+          "source": "audio/source/tadpole_dialogue.mp3",
+          "trim_start_s": 0.0939375,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+6Hz",
+            "volume": "+0%",
+            "voice": "zh-TW-HsiaoChenNeural"
+          }
+        }
+      ],
+      "peak": 0.43807417154312134,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    },
+    "young_skunk": {
+      "id": "young_skunk",
+      "name": "小臭鼬",
+      "audio": "audio/roles/08_young_skunk.mp3",
+      "duration_s": 15.6463,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "我想找一只亮亮的甲虫，带皮皮一起看看。",
+          "start_s": 0.15,
+          "end_s": 4.6756,
+          "source": "audio/source/young_skunk_neutral.mp3",
+          "trim_start_s": 0.07108333333333333,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+4Hz",
+            "volume": "+0%",
+            "voice": "ko-KR-HyunsuMultilingualNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "对不起！我不知道这是你的屋顶，我来放回去。",
+          "start_s": 5.2756,
+          "end_s": 10.0581,
+          "source": "audio/source/young_skunk_emotion.mp3",
+          "trim_start_s": 0.0621875,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+4Hz",
+            "volume": "+0%",
+            "voice": "ko-KR-HyunsuMultilingualNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "我本来只想尝一口。后来又拿了一块。",
+          "start_s": 10.6581,
+          "end_s": 15.0463,
+          "source": "audio/source/young_skunk_dialogue.mp3",
+          "trim_start_s": 0.07285416666666666,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+4Hz",
+            "volume": "+0%",
+            "voice": "ko-KR-HyunsuMultilingualNeural"
+          }
+        }
+      ],
+      "peak": 0.47701340913772583,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    },
+    "goat_teacher": {
+      "id": "goat_teacher",
+      "name": "山羊老师",
+      "audio": "audio/roles/09_goat_teacher.mp3",
+      "duration_s": 11.2624,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "大家先听清楚，再选自己愿意走的那条路。",
+          "start_s": 0.15,
+          "end_s": 3.9339,
+          "source": "audio/source/goat_teacher_neutral.mp3",
+          "trim_start_s": 0.0725,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "-4Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-YunjianNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "别着急。我在这里，我们一起慢慢来。",
+          "start_s": 4.5339,
+          "end_s": 8.1025,
+          "source": "audio/source/goat_teacher_emotion.mp3",
+          "trim_start_s": 0.07560416666666667,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "-4Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-YunjianNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "走吧，我们一起回去。",
+          "start_s": 8.7025,
+          "end_s": 10.6624,
+          "source": "audio/source/goat_teacher_dialogue.mp3",
+          "trim_start_s": 0.05364583333333333,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "-4Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-YunjianNeural"
+          }
+        }
+      ],
+      "peak": 0.6013393402099609,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    },
+    "young_trout": {
+      "id": "young_trout",
+      "name": "小鳟鱼",
+      "audio": "audio/roles/10_young_trout.mp3",
+      "duration_s": 14.3026,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "我想看看石头后面的水草，那里一定和这里不一样。",
+          "start_s": 0.15,
+          "end_s": 5.5823,
+          "source": "audio/source/young_trout_neutral.mp3",
+          "trim_start_s": 0.19902083333333334,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+4Hz",
+            "volume": "+0%",
+            "voice": "zh-TW-HsiaoYuNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "皮皮！我回不去了！",
+          "start_s": 6.1822,
+          "end_s": 9.3545,
+          "source": "audio/source/young_trout_emotion.mp3",
+          "trim_start_s": 0.07060416666666666,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+4Hz",
+            "volume": "+0%",
+            "voice": "zh-TW-HsiaoYuNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "我以为只远了一点，就能自己回来。",
+          "start_s": 9.9545,
+          "end_s": 13.7026,
+          "source": "audio/source/young_trout_dialogue.mp3",
+          "trim_start_s": 0.19804166666666667,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+4Hz",
+            "volume": "+0%",
+            "voice": "zh-TW-HsiaoYuNeural"
+          }
+        }
+      ],
+      "peak": 0.5777837634086609,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    },
+    "diandian": {
+      "id": "diandian",
+      "name": "点点",
+      "audio": "audio/roles/11_diandian.mp3",
+      "duration_s": 13.714,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "我刚把门口整理好，想坐下来歇一会儿。",
+          "start_s": 0.15,
+          "end_s": 3.8513,
+          "source": "audio/source/diandian_neutral.mp3",
+          "trim_start_s": 0.03175,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+2Hz",
+            "volume": "+0%",
+            "voice": "pt-BR-ThalitaMultilingualNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "外面是谁？我的门口怎么一直响？",
+          "start_s": 4.4513,
+          "end_s": 7.906,
+          "source": "audio/source/diandian_emotion.mp3",
+          "trim_start_s": 0.035270833333333335,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+2Hz",
+            "volume": "+0%",
+            "voice": "pt-BR-ThalitaMultilingualNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "我想睡觉。还有，门口能不能先空出来？",
+          "start_s": 8.506,
+          "end_s": 13.114,
+          "source": "audio/source/diandian_dialogue.mp3",
+          "trim_start_s": 0.035708333333333335,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+2Hz",
+            "volume": "+0%",
+            "voice": "pt-BR-ThalitaMultilingualNeural"
+          }
+        }
+      ],
+      "peak": 0.49400877952575684,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    },
+    "tuantuan": {
+      "id": "tuantuan",
+      "name": "团团",
+      "audio": "audio/roles/12_tuantuan.mp3",
+      "duration_s": 14.4702,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "这些榛子是我一颗一颗收好的，准备留到冬天。",
+          "start_s": 0.15,
+          "end_s": 5.1068,
+          "source": "audio/source/tuantuan_neutral.mp3",
+          "trim_start_s": 0.07927083333333333,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-liaoning-XiaobeiNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "怎么一颗都没有了？我昨天明明放在这里！",
+          "start_s": 5.7068,
+          "end_s": 10.0265,
+          "source": "audio/source/tuantuan_emotion.mp3",
+          "trim_start_s": 0.06985416666666666,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-liaoning-XiaobeiNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "那三颗要补。我也想先自己待一会儿。",
+          "start_s": 10.6265,
+          "end_s": 13.8702,
+          "source": "audio/source/tuantuan_dialogue.mp3",
+          "trim_start_s": 0.08816666666666667,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-liaoning-XiaobeiNeural"
+          }
+        }
+      ],
+      "peak": 0.6203188300132751,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    },
+    "mimi": {
+      "id": "mimi",
+      "name": "米米",
+      "audio": "audio/roles/13_mimi.mp3",
+      "duration_s": 10.2871,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "我去捡几粒草籽，一会儿就从这里回来。",
+          "start_s": 0.15,
+          "end_s": 3.4135,
+          "source": "audio/source/mimi_neutral.mp3",
+          "trim_start_s": 0.0985,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-shaanxi-XiaoniNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "有！那是我的尾巴！先别拉！",
+          "start_s": 4.0135,
+          "end_s": 7.8429,
+          "source": "audio/source/mimi_emotion.mp3",
+          "trim_start_s": 0.09795833333333333,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-shaanxi-XiaoniNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "你们找什么？",
+          "start_s": 8.4429,
+          "end_s": 9.6871,
+          "source": "audio/source/mimi_dialogue.mp3",
+          "trim_start_s": 0.09535416666666667,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-shaanxi-XiaoniNeural"
+          }
+        }
+      ],
+      "peak": 0.5184192061424255,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    },
+    "young_otter": {
+      "id": "young_otter",
+      "name": "小水獭",
+      "audio": "audio/roles/14_young_otter.mp3",
+      "duration_s": 16.5341,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "今天水很清。我想请朋友们来，一起玩一会儿。",
+          "start_s": 0.15,
+          "end_s": 5.6479,
+          "source": "audio/source/young_otter_neutral.mp3",
+          "trim_start_s": 0.034166666666666665,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+6Hz",
+            "volume": "+0%",
+            "voice": "en-US-AndrewMultilingualNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "你们怎么收篮子了？聚会才刚开始呀！",
+          "start_s": 6.2479,
+          "end_s": 10.343,
+          "source": "audio/source/young_otter_emotion.mp3",
+          "trim_start_s": 0.0394375,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+6Hz",
+            "volume": "+0%",
+            "voice": "en-US-AndrewMultilingualNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "那这个确实不适合你。我刚才没想到。",
+          "start_s": 10.943,
+          "end_s": 15.9341,
+          "source": "audio/source/young_otter_dialogue.mp3",
+          "trim_start_s": 0.029625,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+6Hz",
+            "volume": "+0%",
+            "voice": "en-US-AndrewMultilingualNeural"
+          }
+        }
+      ],
+      "peak": 0.5057964324951172,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    },
+    "rongrong": {
+      "id": "rongrong",
+      "name": "绒绒",
+      "audio": "audio/roles/15_rongrong.mp3",
+      "duration_s": 12.9726,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "我带了一个小篮子，可以帮大家装东西。",
+          "start_s": 0.15,
+          "end_s": 3.9288,
+          "source": "audio/source/rongrong_neutral.mp3",
+          "trim_start_s": 0.09747916666666667,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+2Hz",
+            "volume": "+0%",
+            "voice": "en-US-BrianMultilingualNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "先等等！你得告诉我，那边到底是什么。",
+          "start_s": 4.5288,
+          "end_s": 9.0411,
+          "source": "audio/source/rongrong_emotion.mp3",
+          "trim_start_s": 0.0415625,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+2Hz",
+            "volume": "+0%",
+            "voice": "en-US-BrianMultilingualNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "我现在觉得，能坐下最好。",
+          "start_s": 9.6411,
+          "end_s": 12.3726,
+          "source": "audio/source/rongrong_dialogue.mp3",
+          "trim_start_s": 0.04175,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+2Hz",
+            "volume": "+0%",
+            "voice": "en-US-BrianMultilingualNeural"
+          }
+        }
+      ],
+      "peak": 0.5292313694953918,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    },
+    "jay": {
+      "id": "jay",
+      "name": "松鸦",
+      "audio": "audio/roles/16_jay.mp3",
+      "duration_s": 13.9361,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "我今天很早就出来了，树上树下都看过一遍。",
+          "start_s": 0.15,
+          "end_s": 4.6144,
+          "source": "audio/source/jay_neutral.mp3",
+          "trim_start_s": 0.035354166666666666,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+2Hz",
+            "volume": "+0%",
+            "voice": "en-AU-WilliamMultilingualNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "我怕你知道，就不理我了。对不起。",
+          "start_s": 5.2144,
+          "end_s": 8.8166,
+          "source": "audio/source/jay_emotion.mp3",
+          "trim_start_s": 0.029770833333333333,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+2Hz",
+            "volume": "+0%",
+            "voice": "en-AU-WilliamMultilingualNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "我还吃了三颗。我再去找，补给你。",
+          "start_s": 9.4166,
+          "end_s": 13.3361,
+          "source": "audio/source/jay_dialogue.mp3",
+          "trim_start_s": 0.07641666666666666,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+2Hz",
+            "volume": "+0%",
+            "voice": "en-AU-WilliamMultilingualNeural"
+          }
+        }
+      ],
+      "peak": 0.5620816946029663,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    },
+    "trout_mother": {
+      "id": "trout_mother",
+      "name": "鳟鱼妈妈",
+      "audio": "audio/roles/17_trout_mother.mp3",
+      "duration_s": 17.4259,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "水流不一样，游过去和游回来，也会不一样。",
+          "start_s": 0.15,
+          "end_s": 4.7202,
+          "source": "audio/source/trout_mother_neutral.mp3",
+          "trim_start_s": 0.0344375,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "-2Hz",
+            "volume": "+0%",
+            "voice": "en-US-EmmaMultilingualNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "先别急着游。让我看看，你是不是已经累了。",
+          "start_s": 5.3202,
+          "end_s": 10.2104,
+          "source": "audio/source/trout_mother_emotion.mp3",
+          "trim_start_s": 0.036125,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "-2Hz",
+            "volume": "+0%",
+            "voice": "en-US-EmmaMultilingualNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "先歇一会儿。回来时跟着我，走石头后面这条水缓的路。",
+          "start_s": 10.8104,
+          "end_s": 16.8259,
+          "source": "audio/source/trout_mother_dialogue.mp3",
+          "trim_start_s": 0.0289375,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "-2Hz",
+            "volume": "+0%",
+            "voice": "en-US-EmmaMultilingualNeural"
+          }
+        }
+      ],
+      "peak": 0.4141310751438141,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    },
+    "young_turtle": {
+      "id": "young_turtle",
+      "name": "小乌龟",
+      "audio": "audio/roles/18_young_turtle.mp3",
+      "duration_s": 14.7736,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "我走得慢一点，不过会沿着这条路，一直往前走。",
+          "start_s": 0.15,
+          "end_s": 4.0751,
+          "source": "audio/source/young_turtle_neutral.mp3",
+          "trim_start_s": 0.03795833333333333,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+8Hz",
+            "volume": "+0%",
+            "voice": "zh-TW-YunJheNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪通用试句",
+          "text": "你别着急，我看见你了！先在那里等，我去叫你妈妈！",
+          "start_s": 4.6751,
+          "end_s": 10.0362,
+          "source": "audio/source/young_turtle_emotion.mp3",
+          "trim_start_s": 0.03666666666666667,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+10Hz",
+            "volume": "+0%",
+            "voice": "zh-TW-YunJheNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "我看见你了。你在玩那片叶子。",
+          "start_s": 10.6362,
+          "end_s": 14.1736,
+          "source": "audio/source/young_turtle_dialogue.mp3",
+          "trim_start_s": 0.0366875,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+10Hz",
+            "volume": "+0%",
+            "voice": "zh-TW-YunJheNeural"
+          }
+        }
+      ],
+      "peak": 0.5347399115562439,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    },
+    "huihui": {
+      "id": "huihui",
+      "name": "灰灰",
+      "audio": "audio/roles/19_huihui.mp3",
+      "duration_s": 14.1046,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "我从小路上过来，刚好看见大家都在这里。",
+          "start_s": 0.15,
+          "end_s": 4.5936,
+          "source": "audio/source/huihui_neutral.mp3",
+          "trim_start_s": 0.07291666666666667,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "it-IT-GiuseppeMultilingualNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "先停一停。他已经醒了，我们听听他怎么说。",
+          "start_s": 5.1936,
+          "end_s": 9.93,
+          "source": "audio/source/huihui_emotion.mp3",
+          "trim_start_s": 0.06402083333333333,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "it-IT-GiuseppeMultilingualNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "先问问，他现在想要什么。",
+          "start_s": 10.53,
+          "end_s": 13.5046,
+          "source": "audio/source/huihui_dialogue.mp3",
+          "trim_start_s": 0.0615625,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "it-IT-GiuseppeMultilingualNeural"
+          }
+        }
+      ],
+      "peak": 0.665227472782135,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    },
+    "pipi_B": {
+      "id": "pipi_B",
+      "name": "皮皮B候选",
+      "audio": "audio/roles/20_pipi_B.mp3",
+      "duration_s": 8.958,
+      "units": [
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "你别着急，我看见你了！先在那里等，我去叫你妈妈！",
+          "start_s": 0.15,
+          "end_s": 5.5111,
+          "source": "audio/source/pipi_B_emotion.mp3",
+          "trim_start_s": 0.03666666666666667,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+10Hz",
+            "volume": "+0%",
+            "voice": "zh-TW-YunJheNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "轻轻拿，也不能拿回家。",
+          "start_s": 6.1111,
+          "end_s": 8.358,
+          "source": "audio/source/pipi_B_dialogue.mp3",
+          "trim_start_s": 0.0366875,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+10Hz",
+            "volume": "+0%",
+            "voice": "zh-TW-YunJheNeural"
+          }
+        }
+      ],
+      "peak": 0.53244549036026,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    }
+  },
+  "all_roles_timeline": [
+    {
+      "role": "皮皮妈妈／旁白",
+      "id": "narrator",
+      "start_s": 0.15,
+      "end_s": 12.5586
+    },
+    {
+      "role": "皮皮",
+      "id": "pipi",
+      "start_s": 13.3586,
+      "end_s": 26.8274
+    },
+    {
+      "role": "栗栗",
+      "id": "lili",
+      "start_s": 27.6274,
+      "end_s": 39.5658
+    },
+    {
+      "role": "小狐狸",
+      "id": "young_fox",
+      "start_s": 40.3658,
+      "end_s": 50.9821
+    },
+    {
+      "role": "红翼鸟妈妈",
+      "id": "redwing_mother",
+      "start_s": 51.7821,
+      "end_s": 62.602
+    },
+    {
+      "role": "青蛙爷爷",
+      "id": "grandfather_frog",
+      "start_s": 63.402,
+      "end_s": 78.0685
+    },
+    {
+      "role": "小蝌蚪",
+      "id": "tadpole",
+      "start_s": 78.8685,
+      "end_s": 91.761
+    },
+    {
+      "role": "小臭鼬",
+      "id": "young_skunk",
+      "start_s": 92.561,
+      "end_s": 108.2073
+    },
+    {
+      "role": "山羊老师",
+      "id": "goat_teacher",
+      "start_s": 109.0073,
+      "end_s": 120.2697
+    },
+    {
+      "role": "小鳟鱼",
+      "id": "young_trout",
+      "start_s": 121.0697,
+      "end_s": 135.3723
+    },
+    {
+      "role": "点点",
+      "id": "diandian",
+      "start_s": 136.1723,
+      "end_s": 149.8863
+    },
+    {
+      "role": "团团",
+      "id": "tuantuan",
+      "start_s": 150.6863,
+      "end_s": 165.1565
+    },
+    {
+      "role": "米米",
+      "id": "mimi",
+      "start_s": 165.9565,
+      "end_s": 176.2436
+    },
+    {
+      "role": "小水獭",
+      "id": "young_otter",
+      "start_s": 177.0436,
+      "end_s": 193.5777
+    },
+    {
+      "role": "绒绒",
+      "id": "rongrong",
+      "start_s": 194.3777,
+      "end_s": 207.3503
+    },
+    {
+      "role": "松鸦",
+      "id": "jay",
+      "start_s": 208.1503,
+      "end_s": 222.0864
+    },
+    {
+      "role": "鳟鱼妈妈",
+      "id": "trout_mother",
+      "start_s": 222.8864,
+      "end_s": 240.3122
+    },
+    {
+      "role": "小乌龟",
+      "id": "young_turtle",
+      "start_s": 241.1122,
+      "end_s": 255.8858
+    },
+    {
+      "role": "灰灰",
+      "id": "huihui",
+      "start_s": 256.6858,
+      "end_s": 270.7905
+    },
+    {
+      "role": "皮皮B候选",
+      "id": "pipi_B",
+      "start_s": 271.5905,
+      "end_s": 280.5485
+    }
+  ],
+  "note": "无配乐、同一响度整理；每个角色依次为中性、情绪、剧情对白，间隔0.6秒。皮皮A与B使用相同文本。未认证完整人工听审。"
+}
