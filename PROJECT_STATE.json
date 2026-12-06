@@ -884,7 +884,8 @@
       "normal_speed": true,
       "other_roles": "individual_fixed_voices_after_script_review",
       "audio_generation": "auditions_generated_not_full_episode_audio",
-      "voice_parameter_source": "downloads/westwind-cast-v001/cast_manifest.json"
+      "voice_parameter_source": "downloads/westwind-cast-v001/cast_manifest.json",
+      "runtime_note": "YunJhe（皮皮B和小乌龟候选）的部分新句请求曾返回空音频；本包已交付可解码试听，但正式选定前需复测批量合成稳定性。"
     },
     "character_design": "8_existing_reused_10_new_candidates_ready_pending_user_review",
     "voice_auditions": "19_roles_plus_pipi_B_synthesized_pending_user_review",
@@ -903,6 +904,11 @@
       "first_line": "鸟蛋能拿吗？",
       "first_audio_opening_with_pause_s": 1.738,
       "status": "trial_not_final_video_approval"
+    },
+    "cast_github_sync": {
+      "status": "synced_remote_zip_and_key_audio_verified",
+      "content_commit": "d08fc3293499b18ff01ac745fb75d2a776a1e0e3",
+      "record": "docs/story-development/mother-west-wind/cast_trial_v001_remote_verification.json"
     }
   }
 }
