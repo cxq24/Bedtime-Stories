@@ -863,7 +863,7 @@
   "active_story_development": {
     "id": "old_mother_west_wind_book1",
     "version": "v001",
-    "status": "baseline_fix_trial_v004_pending_user_review",
+    "status": "production_standard_archived_layout_fix_accepted_other_auditions_pending",
     "draft_count": 16,
     "reviewed_positive_drafts": [
       1,
@@ -892,7 +892,7 @@
     "voice_auditions": "19_roles_plus_pipi_B_synthesized_pending_user_review",
     "storyboards": "trial_3_scene_states_locked_full_episode_not_started",
     "video_production": "27_88_second_baseline_fixed_trial_ready_full_episode_not_started",
-    "next_step": "user_reviews_baseline_fix; emotional_voice_review_and_full_episode_production_remain_pending",
+    "next_step": "follow_written_production_standard_for_next_user_specified_video; retain_pending_voice_emotion_and_cast_confirmations",
     "script_feedback": "用户认为初稿基本无问题并授权角色与声音试样；开场继续约2秒短引子试行。",
     "voice_audition_count": 20,
     "cast_review_entry": "downloads/westwind-cast-v001/README.md",
@@ -912,7 +912,7 @@
       "record": "docs/story-development/mother-west-wind/cast_trial_v001_remote_verification.json"
     },
     "layout_trial": {
-      "status": "technical_passed_user_review_pending",
+      "status": "technical_passed_baseline_fix_accepted",
       "duration_s": 27.88,
       "frames": 697,
       "fps": 25,
@@ -935,7 +935,7 @@
       "cue_count": 13,
       "mobile_frames_checked": 11,
       "human_full_listening": "not_certified",
-      "user_acceptance": "pending",
+      "user_acceptance": "baseline_layout_fix_accepted_2026_12_07",
       "video_bytes": 2396928,
       "video_sha256": "3f9212f6da953d6087301914c8c2786c785b0a6692a1076d8ac772dfe632913b",
       "id": "wmw001-bubble-trial-v004",
@@ -948,7 +948,8 @@
         "status": "synced_full_video_and_closeup_hash_verified",
         "content_commit": "d53ba66d73fba02fd9de471b2769b42a40de9686",
         "record": "episodes/wmw001/bubble_trial_v004/checks/github-sync-verification.json"
-      }
+      },
+      "visual_acceptance": "v004_baseline_correction_accepted"
     },
     "previous_layout_trial": {
       "id": "wmw001-bubble-trial-v003",
@@ -1076,6 +1077,19 @@
       }
     ],
     "bubble_layout_policy": "no_role_name_headers_or_name_pinyin; dialogue_tail_and_voice_identify_speaker; narration_fixed_panel; spoken_text_kept_with_ruby",
-    "subtitle_typographic_alignment": "shared_hanzi_and_pinyin_baselines_no_per_glyph_top_alignment"
+    "subtitle_typographic_alignment": "shared_hanzi_and_pinyin_baselines_no_per_glyph_top_alignment",
+    "production_standard": {
+      "path": "docs/production/WEST_WIND_VIDEO_STANDARD.md",
+      "version": "v1.0",
+      "status": "user_requested_authoritative_for_future_edits",
+      "asset_index": "docs/production/WEST_WIND_ASSET_INDEX.md",
+      "asset_verification": "docs/production/west-wind-assets-verification-v001.json"
+    },
+    "asset_archive": {
+      "scripts": "16_chapters_347_utterances_json_and_reading_view_present",
+      "role_auditions": 20,
+      "trial_audio": "v004_mixed_track_sentence_sources_phrase_sources_and_timeline_present",
+      "verification": "214_existing_remote_files_fully_read_and_hash_verified_before_documentation_refresh"
+    }
   }
 }
