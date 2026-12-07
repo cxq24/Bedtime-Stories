@@ -1,0 +1,86 @@
+{
+  "text": "放在床头呀。你看，上面还有小花纹。",
+  "voice": "zh-CN-YunxiNeural",
+  "boundaries": [
+    {
+      "type": "WordBoundary",
+      "offset": -742507,
+      "duration": 2678330,
+      "text": "放"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 1935833,
+      "duration": 1041660,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3126243,
+      "duration": 4166660,
+      "text": "床头"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7292913,
+      "duration": 5505830,
+      "text": "呀"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14562288,
+      "duration": 1846250,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16408538,
+      "duration": 3835410,
+      "text": "看"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24505208,
+      "duration": 3835410,
+      "text": "上面"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28482708,
+      "duration": 1846660,
+      "text": "还有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30471038,
+      "duration": 1562500,
+      "text": "小"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 32033538,
+      "duration": 4687500,
+      "text": "花纹"
+    }
+  ],
+  "parts": [
+    {
+      "source": "audio/phrases/u05_p01.mp3",
+      "synthesis_text": "放在床头呀。",
+      "rate": "-16%",
+      "pitch": "+2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.4
+    },
+    {
+      "source": "audio/phrases/u05_p02.mp3",
+      "synthesis_text": "你看，上面还有小花纹。",
+      "rate": "-12%",
+      "pitch": "+3Hz",
+      "gain_db": 0.1,
+      "pause_after_s": 0
+    }
+  ],
+  "performance_target": "想象床头摆蛋时有小小得意，后半句像主动展示发现",
+  "emotion_style_api": false
+}

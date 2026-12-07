@@ -863,7 +863,7 @@
   "active_story_development": {
     "id": "old_mother_west_wind_book1",
     "version": "v001",
-    "status": "performance_pacing_trial_v002_pending_user_review",
+    "status": "name_header_removal_trial_v003_pending_user_review",
     "draft_count": 16,
     "reviewed_positive_drafts": [
       1,
@@ -891,8 +891,8 @@
     "character_design": "8_existing_reused_10_new_candidates_ready_pending_user_review",
     "voice_auditions": "19_roles_plus_pipi_B_synthesized_pending_user_review",
     "storyboards": "trial_3_scene_states_locked_full_episode_not_started",
-    "video_production": "27_88_second_performance_comparison_ready_full_episode_not_started",
-    "next_step": "user_listens_for_natural_emotion_and_pace; if_still_mechanical_evaluate_emotional_TTS_before_full_episode",
+    "video_production": "27_88_second_name_header_free_trial_ready_full_episode_not_started",
+    "next_step": "user_reviews_cleaner_layout_and_speaker_identification; prior_emotional_voice_review_not_automatically_approved",
     "script_feedback": "用户认为初稿基本无问题并授权角色与声音试样；开场继续约2秒短引子试行。",
     "voice_audition_count": 20,
     "cast_review_entry": "downloads/westwind-cast-v001/README.md",
@@ -912,6 +912,29 @@
       "record": "docs/story-development/mother-west-wind/cast_trial_v001_remote_verification.json"
     },
     "layout_trial": {
+      "id": "wmw001-bubble-trial-v003",
+      "status": "technical_passed_user_review_pending",
+      "duration_s": 27.88,
+      "frames": 697,
+      "fps": 25,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "record": "episodes/wmw001/bubble_trial_v003/RECORD.md",
+      "delivery": "Outputs/2026-12-07/wmw001-bubble-trial-v003/README.md",
+      "video": "Outputs/2026-12-07/wmw001-bubble-trial-v003/wmw001-bubble-trial-v003.mp4",
+      "video_bytes": 2396015,
+      "video_sha256": "c9d77f6a7052b46ba6056f374106c6d3d8bcbb437ea53501cd97910a233b535e",
+      "name_headers": false,
+      "bubble_header_height_reduction_px": 44,
+      "audio_pcm_identical_to_v002": true,
+      "artwork_and_body_text_unchanged": true,
+      "human_full_listening": "not_certified",
+      "user_acceptance": "pending",
+      "platform_publication": false
+    },
+    "previous_layout_trial": {
       "id": "wmw001-bubble-trial-v002",
       "status": "technical_passed_emotional_listening_pending",
       "duration_s": 27.88,
@@ -940,41 +963,73 @@
         "record": "episodes/wmw001/bubble_trial_v002/checks/github-sync-verification.json"
       }
     },
-    "previous_layout_trial": {
-      "id": "wmw001-bubble-trial-v001",
-      "status": "visual_accepted_audio_revision_requested",
-      "duration_s": 24,
-      "fps": 25,
-      "resolution": [
-        1080,
-        1920
-      ],
-      "scene_images": 3,
-      "thought_insets": 1,
-      "subtitle_cues": 13,
-      "hanzi": 89,
-      "speaker_identities": 5,
-      "record": "episodes/wmw001/bubble_trial_v001/RECORD.md",
-      "delivery": "Outputs/2026-12-07/wmw001-bubble-trial-v001/README.md",
-      "video": "Outputs/2026-12-07/wmw001-bubble-trial-v001/wmw001-bubble-trial-v001.mp4",
-      "video_bytes": 2322937,
-      "video_sha256": "7ad0e09e9fe30f426f8fce2ecc03c49fb8fb382b198ab230bb54e3d48f4203b4",
-      "features": [
-        "same_scene_multiple_dialogue_bubbles",
-        "named_offscreen_mother_narration_panel",
-        "word_ruby_pinyin",
-        "fox_thought_bubble"
-      ],
-      "human_full_listening": "not_certified",
-      "user_acceptance": "pending",
-      "platform_publication": false,
-      "github_sync": {
-        "status": "synced_and_full_video_hash_verified",
-        "content_commit": "f9e4f3a4aa6dd3ce1a6f6b9fc66b825bba51548e",
-        "record": "episodes/wmw001/bubble_trial_v001/checks/github-sync-verification.json"
+    "layout_trial_history": [
+      {
+        "id": "wmw001-bubble-trial-v001",
+        "status": "visual_accepted_audio_revision_requested",
+        "duration_s": 24,
+        "fps": 25,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "scene_images": 3,
+        "thought_insets": 1,
+        "subtitle_cues": 13,
+        "hanzi": 89,
+        "speaker_identities": 5,
+        "record": "episodes/wmw001/bubble_trial_v001/RECORD.md",
+        "delivery": "Outputs/2026-12-07/wmw001-bubble-trial-v001/README.md",
+        "video": "Outputs/2026-12-07/wmw001-bubble-trial-v001/wmw001-bubble-trial-v001.mp4",
+        "video_bytes": 2322937,
+        "video_sha256": "7ad0e09e9fe30f426f8fce2ecc03c49fb8fb382b198ab230bb54e3d48f4203b4",
+        "features": [
+          "same_scene_multiple_dialogue_bubbles",
+          "named_offscreen_mother_narration_panel",
+          "word_ruby_pinyin",
+          "fox_thought_bubble"
+        ],
+        "human_full_listening": "not_certified",
+        "user_acceptance": "pending",
+        "platform_publication": false,
+        "github_sync": {
+          "status": "synced_and_full_video_hash_verified",
+          "content_commit": "f9e4f3a4aa6dd3ce1a6f6b9fc66b825bba51548e",
+          "record": "episodes/wmw001/bubble_trial_v001/checks/github-sync-verification.json"
+        },
+        "visual_acceptance": "user_said_picture_is_fine",
+        "audio_feedback": "缺乏感情与代入感，感觉语速偏快，要求改善"
       },
-      "visual_acceptance": "user_said_picture_is_fine",
-      "audio_feedback": "缺乏感情与代入感，感觉语速偏快，要求改善"
-    }
+      {
+        "id": "wmw001-bubble-trial-v002",
+        "status": "technical_passed_emotional_listening_pending",
+        "duration_s": 27.88,
+        "frames": 697,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "fps": 25,
+        "record": "episodes/wmw001/bubble_trial_v002/RECORD.md",
+        "delivery": "Outputs/2026-12-07/wmw001-bubble-trial-v002/README.md",
+        "video": "Outputs/2026-12-07/wmw001-bubble-trial-v002/wmw001-bubble-trial-v002.mp4",
+        "video_bytes": 2419515,
+        "video_sha256": "fde3dc0531fe2ed43baed22fb01eb8832cb8a0df5757ac7e29aa36c3e2645ca3",
+        "artwork": "all_4_files_identical_to_user_accepted_v001",
+        "script_text": "all_89_hanzi_unchanged",
+        "audio_changes": "14_phrases_resynthesized_per_phrase_rate_pitch_and_response_pauses",
+        "time_stretch": false,
+        "dedicated_emotion_style_api": false,
+        "human_full_listening": "not_certified",
+        "user_acceptance": "pending",
+        "platform_publication": false,
+        "github_sync": {
+          "status": "synced_video_and_audio_hash_verified",
+          "content_commit": "ee963b6becbb91418a236e48161e0289c1e96296",
+          "record": "episodes/wmw001/bubble_trial_v002/checks/github-sync-verification.json"
+        }
+      }
+    ],
+    "bubble_layout_policy": "no_role_name_headers_or_name_pinyin; dialogue_tail_and_voice_identify_speaker; narration_fixed_panel; spoken_text_kept_with_ruby"
   }
 }

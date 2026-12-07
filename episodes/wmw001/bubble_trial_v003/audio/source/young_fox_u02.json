@@ -1,0 +1,80 @@
+{
+  "text": "我只拿一颗，又不全拿走。",
+  "voice": "zh-CN-YunxiNeural",
+  "boundaries": [
+    {
+      "type": "WordBoundary",
+      "offset": -797292,
+      "duration": 2035000,
+      "text": "我"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 1383118,
+      "duration": 1889580,
+      "text": "只"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3272708,
+      "duration": 2035000,
+      "text": "拿"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5452708,
+      "duration": 1308330,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6761038,
+      "duration": 3779160,
+      "text": "颗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13144372,
+      "duration": 2272910,
+      "text": "又"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15558952,
+      "duration": 1420410,
+      "text": "不"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16979372,
+      "duration": 1988750,
+      "text": "全"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19110202,
+      "duration": 5113750,
+      "text": "拿走"
+    }
+  ],
+  "parts": [
+    {
+      "source": "audio/phrases/u02_p01.mp3",
+      "synthesis_text": "我只拿一颗。",
+      "rate": "-14%",
+      "pitch": "+2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.24
+    },
+    {
+      "source": "audio/phrases/u02_p02.mp3",
+      "synthesis_text": "又不全拿走。",
+      "rate": "-12%",
+      "pitch": "+0Hz",
+      "gain_db": -0.2,
+      "pause_after_s": 0
+    }
+  ],
+  "performance_target": "先自信地强调只拿一颗，后半句带一点为自己辩解的口气",
+  "emotion_style_api": false
+}
