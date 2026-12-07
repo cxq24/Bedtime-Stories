@@ -892,7 +892,7 @@
     "voice_auditions": "19_roles_plus_pipi_B_synthesized_pending_user_review",
     "storyboards": "wmw001_full_10_scene_states_locked_to_actual_audio",
     "video_production": "first_full_episode_wmw001_v001_complete_for_review",
-    "next_step": "user_reviews_full_wmw001_pacing_dialogue_emotion_and_layout; do_not_automatically_produce_wmw002",
+    "next_step": "user_reviews_full_episode_and_ready_to_copy_platform_captions; no_automatic_social_posting_or_next_episode",
     "script_feedback": "用户认为初稿基本无问题并授权角色与声音试样；开场继续约2秒短引子试行。",
     "voice_audition_count": 20,
     "cast_review_entry": "downloads/westwind-cast-v001/README.md",
@@ -1080,11 +1080,14 @@
     "subtitle_typographic_alignment": "shared_hanzi_and_pinyin_baselines_no_per_glyph_top_alignment",
     "production_standard": {
       "path": "docs/production/WEST_WIND_VIDEO_STANDARD.md",
-      "version": "v1.1",
+      "version": "v1.2",
       "status": "user_requested_authoritative_for_future_edits",
       "asset_index": "docs/production/WEST_WIND_ASSET_INDEX.md",
       "asset_verification": "docs/production/west-wind-assets-verification-v001.json",
       "github_sync": {
+        "status": "prepared_for_publishing_rule_sync"
+      },
+      "previous_version_sync": {
         "status": "synced_all_270_files_fully_hash_verified",
         "content_commit": "4baebaa21fb5254db0fd8b66af821072a7576b20",
         "record": "episodes/wmw001/v001/checks/github-sync-verification.json"
@@ -1157,7 +1160,40 @@
         "status": "synced_all_270_files_fully_hash_verified",
         "content_commit": "4baebaa21fb5254db0fd8b66af821072a7576b20",
         "record": "episodes/wmw001/v001/checks/github-sync-verification.json"
+      },
+      "public_title": "皮皮为啥不让拿蛋",
+      "publish_assets": {
+        "version": "v002",
+        "status": "ready_for_user_review_not_posted",
+        "title": "皮皮为啥不让拿蛋",
+        "copy": "Outputs/2026-12-07/wmw001-v001/发布文案.md",
+        "structured_copy": "Outputs/2026-12-07/wmw001-v001/publish_copy_v002.json",
+        "cover": "Outputs/2026-12-07/wmw001-v001/封面_发布版v002.png",
+        "previous_cover": "Outputs/2026-12-07/wmw001-v001/封面.jpg",
+        "platforms": [
+          "抖音",
+          "B站",
+          "微信视频号"
+        ],
+        "github_sync": "prepared_for_sync",
+        "video_unchanged": true
       }
+    },
+    "publishing_policy": {
+      "platforms": [
+        "抖音",
+        "B站",
+        "微信视频号"
+      ],
+      "required": [
+        "title",
+        "first_person_story_viewpoint",
+        "body",
+        "3_to_5_related_tags",
+        "matching_cover"
+      ],
+      "entry": "docs/production/PUBLISH_COPY_SPEC.md",
+      "must_sync_with_video": true
     }
   }
 }

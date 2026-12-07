@@ -1,0 +1,11 @@
+{
+  "prompt": "Edit this existing vertical bedtime story cover. Keep the watercolor illustration, ALL characters, nest with three eggs, paper texture, colors and composition unchanged. Replace ONLY the typography in the empty upper area. Exact new Chinese title is eight characters: 皮皮为啥不让拿蛋. It MUST be laid out as TWO rows of exactly FOUR Chinese characters each: first row '皮皮为啥', second row '不让拿蛋'. Use large clear warm dark-brown Chinese sans-serif typography, centered with comfortable spacing, similar to original. Above EACH corresponding Chinese character include accurately accented pinyin in smaller warm brown text. First row pinyin, one syllable per character: 'pí pí wèi shá'. Second row pinyin: 'bú ràng ná dàn'. All Chinese glyphs in each row share normal baseline; pinyin shares its own baseline; no overlapping marks. Remove old title 那颗蛋不能带走 and ALL old pinyin completely. Do not add any subtitle, logo, slogan or other text. Keep full portrait 9:16 framing, ideally 1080x1920. This is a cover typography update only; retain the cute watercolor artwork below exactly.",
+  "source_cover": "Outputs/2026-12-07/wmw001-v001/封面.jpg",
+  "first_generated_path": "/workspace/generated_images/exec-2dbf3906-d4e6-4714-8a6e-fb98950fba13.png",
+  "correction_prompt": "Make ONLY this one typography correction in the attached cover: the pinyin directly ABOVE the Chinese character 不 (leftmost character of the SECOND Chinese row) must be 'bú' with an ACUTE accent on u: U+0062 U+00FA. It is currently wrongly printed 'bù' with a GRAVE accent. Replace that grave with acute, sloping upward right, so the syllable visibly reads bú. This context is 不让, pronounced bú ràng, because 让 is fourth tone. Do not change any other pinyin, any Chinese character, layout, colors, artwork, nest, characters or picture dimensions. Title remains exactly 皮皮为啥 / 不让拿蛋. A tiny one-accent correction only.",
+  "final_generated_path": "/workspace/generated_images/exec-a4b6b488-3b91-4721-88e3-637df3f53da3.png",
+  "normalization": "ffmpeg scale to 1080x1920 for platform cover export",
+  "title": "皮皮为啥不让拿蛋",
+  "pinyin": "pí pí wèi shá / bú ràng ná dàn",
+  "manual_visual_check": "eight title glyphs and tones checked; 3 eggs retained"
+}
