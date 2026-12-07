@@ -1,0 +1,86 @@
+{
+  "text": "现在是蛋，以后会有小鸟从里面出来。",
+  "voice": "zh-CN-XiaoyiNeural",
+  "boundaries": [
+    {
+      "type": "WordBoundary",
+      "offset": -340423,
+      "duration": 5654580,
+      "text": "现在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5462917,
+      "duration": 1785830,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7248747,
+      "duration": 3125000,
+      "text": "蛋"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14402917,
+      "duration": 5232500,
+      "text": "以后"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19780827,
+      "duration": 1598750,
+      "text": "会"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21379997,
+      "duration": 1017500,
+      "text": "有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22542497,
+      "duration": 5087080,
+      "text": "小鸟"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27774997,
+      "duration": 2035000,
+      "text": "从"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29955417,
+      "duration": 3052500,
+      "text": "里面"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33152917,
+      "duration": 4505830,
+      "text": "出来"
+    }
+  ],
+  "parts": [
+    {
+      "source": "audio/phrases/u09_p01.mp3",
+      "synthesis_text": "现在是蛋，",
+      "rate": "-16%",
+      "pitch": "+0Hz",
+      "gain_db": -0.2,
+      "pause_after_s": 0.32
+    },
+    {
+      "source": "audio/phrases/u09_p02.mp3",
+      "synthesis_text": "以后会有小鸟从里面出来。",
+      "rate": "-14%",
+      "pitch": "+3Hz",
+      "gain_db": 0.1,
+      "pause_after_s": 0
+    }
+  ],
+  "performance_target": "前半句平稳解释，后半句带一点期待，像分享小鸟会出生的发现",
+  "emotion_style_api": false
+}

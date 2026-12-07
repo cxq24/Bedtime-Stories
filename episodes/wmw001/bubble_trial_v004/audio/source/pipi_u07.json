@@ -1,0 +1,62 @@
+{
+  "text": "轻轻拿，也不能拿回家。",
+  "voice": "zh-CN-YunxiaNeural",
+  "boundaries": [
+    {
+      "type": "WordBoundary",
+      "offset": -323965,
+      "duration": 4444580,
+      "text": "轻轻"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4120625,
+      "duration": 3472080,
+      "text": "拿"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10644997,
+      "duration": 2205830,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12850827,
+      "duration": 3382500,
+      "text": "不能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16379997,
+      "duration": 2205830,
+      "text": "拿"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18586247,
+      "duration": 6176660,
+      "text": "回家"
+    }
+  ],
+  "parts": [
+    {
+      "source": "audio/phrases/u07_p01.mp3",
+      "synthesis_text": "轻轻拿，",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "gain_db": -0.1,
+      "pause_after_s": 0.22
+    },
+    {
+      "source": "audio/phrases/u07_p02.mp3",
+      "synthesis_text": "也不能拿回家。",
+      "rate": "-15%",
+      "pitch": "-2Hz",
+      "gain_db": -0.3,
+      "pause_after_s": 0
+    }
+  ],
+  "performance_target": "认真但温和，强调轻轻拿也不可以带回去，不念成训话",
+  "emotion_style_api": false
+}

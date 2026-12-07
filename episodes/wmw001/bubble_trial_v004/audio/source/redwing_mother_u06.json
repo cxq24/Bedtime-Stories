@@ -1,0 +1,62 @@
+{
+  "text": "请别碰，那是我的蛋。",
+  "voice": "en-US-AvaMultilingualNeural",
+  "boundaries": [
+    {
+      "type": "WordBoundary",
+      "offset": 227292,
+      "duration": 7625000,
+      "text": "请别碰"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12879167,
+      "duration": 1453330,
+      "text": "那"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14332497,
+      "duration": 1889580,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16367497,
+      "duration": 1889580,
+      "text": "我"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18257077,
+      "duration": 1453330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19710417,
+      "duration": 3779160,
+      "text": "蛋"
+    }
+  ],
+  "parts": [
+    {
+      "source": "audio/phrases/u06_p01.mp3",
+      "synthesis_text": "请别碰！",
+      "rate": "+0%",
+      "pitch": "+4Hz",
+      "gain_db": 0.3,
+      "pause_after_s": 0.4
+    },
+    {
+      "source": "audio/phrases/u06_p02.mp3",
+      "synthesis_text": "那是我的蛋。",
+      "rate": "-14%",
+      "pitch": "-2Hz",
+      "gain_db": -0.7,
+      "pause_after_s": 0
+    }
+  ],
+  "performance_target": "先短促制止，再带着担心解释；音量克制，不大喊",
+  "emotion_style_api": false
+}
