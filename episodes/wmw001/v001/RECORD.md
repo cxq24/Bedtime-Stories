@@ -29,3 +29,7 @@
 ## 复现
 
 在仓库配置好的Python环境中，工程原音和图片已齐全；字体沿用仓库`episodes/fable001/v001/fonts/`并保存哈希。先运行`tools/build_subtitles.py`，再运行`tools/render_episode.py --output 成片路径`；加`--clean`导出无字幕母版。`tools/synthesize.py`用于按当前固定配置重新合成，可能受服务连接与模型更新影响。先看[统一标准](../../../docs/production/WEST_WIND_VIDEO_STANDARD.md)，再执行修改。
+
+## GitHub同步核验
+
+完整内容提交`4baebaa21fb5254db0fd8b66af821072a7576b20`（素材提交`539bbc1d687289da3cf3cf98cf7293f4012a9f48`）。已从远端完整读取270个本次工程、交付和更新文档，合计61,873,650字节，HTTP状态、长度与SHA256逐项一致，包括两版MP4和106个工程MP3。详见[远端核验记录](checks/github-sync-verification.json)。GitHub同步与用户验收、平台发布分别记录。

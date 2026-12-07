@@ -1083,13 +1083,19 @@
       "version": "v1.1",
       "status": "user_requested_authoritative_for_future_edits",
       "asset_index": "docs/production/WEST_WIND_ASSET_INDEX.md",
-      "asset_verification": "docs/production/west-wind-assets-verification-v001.json"
+      "asset_verification": "docs/production/west-wind-assets-verification-v001.json",
+      "github_sync": {
+        "status": "synced_all_270_files_fully_hash_verified",
+        "content_commit": "4baebaa21fb5254db0fd8b66af821072a7576b20",
+        "record": "episodes/wmw001/v001/checks/github-sync-verification.json"
+      }
     },
     "asset_archive": {
       "scripts": "16_chapters_347_utterances_json_and_reading_view_present",
       "role_auditions": 20,
       "trial_audio": "v004_mixed_track_sentence_sources_phrase_sources_and_timeline_present",
-      "verification": "214_existing_remote_files_fully_read_and_hash_verified_before_documentation_refresh"
+      "verification": "214_existing_remote_files_fully_read_and_hash_verified_before_documentation_refresh",
+      "full_episode_audio": "wmw001_v001_106_engineering_mp3_files_decoded_and_remote_hash_verified"
     },
     "full_episode": {
       "status": "technical_passed_user_review_pending",
@@ -1148,8 +1154,9 @@
         }
       ],
       "github_sync": {
-        "status": "prepared_for_sync",
-        "asset_commit": "539bbc1d687289da3cf3cf98cf7293f4012a9f48"
+        "status": "synced_all_270_files_fully_hash_verified",
+        "content_commit": "4baebaa21fb5254db0fd8b66af821072a7576b20",
+        "record": "episodes/wmw001/v001/checks/github-sync-verification.json"
       }
     }
   }
