@@ -863,7 +863,7 @@
   "active_story_development": {
     "id": "old_mother_west_wind_book1",
     "version": "v001",
-    "status": "bubble_layout_trial_ready_pending_user_review",
+    "status": "performance_pacing_trial_v002_pending_user_review",
     "draft_count": 16,
     "reviewed_positive_drafts": [
       1,
@@ -885,13 +885,14 @@
       "other_roles": "individual_fixed_voices_after_script_review",
       "audio_generation": "auditions_generated_not_full_episode_audio",
       "voice_parameter_source": "downloads/westwind-cast-v001/cast_manifest.json",
-      "runtime_note": "YunJhe（皮皮B和小乌龟候选）的部分新句请求曾返回空音频；本包已交付可解码试听，但正式选定前需复测批量合成稳定性。"
+      "runtime_note": "YunJhe（皮皮B和小乌龟候选）的部分新句请求曾返回空音频；本包已交付可解码试听，但正式选定前需复测批量合成稳定性。",
+      "pacing_trial": "v002_per_phrase_synthesis_rate_0_to_minus16_percent_with_response_pauses_not_global_time_stretch_not_final_voice_policy"
     },
     "character_design": "8_existing_reused_10_new_candidates_ready_pending_user_review",
     "voice_auditions": "19_roles_plus_pipi_B_synthesized_pending_user_review",
     "storyboards": "trial_3_scene_states_locked_full_episode_not_started",
-    "video_production": "24_second_layout_trial_complete_full_episode_not_started",
-    "next_step": "user_reviews_layout_pacing_and_readability_before_full_first_episode",
+    "video_production": "27_88_second_performance_comparison_ready_full_episode_not_started",
+    "next_step": "user_listens_for_natural_emotion_and_pace; if_still_mechanical_evaluate_emotional_TTS_before_full_episode",
     "script_feedback": "用户认为初稿基本无问题并授权角色与声音试样；开场继续约2秒短引子试行。",
     "voice_audition_count": 20,
     "cast_review_entry": "downloads/westwind-cast-v001/README.md",
@@ -911,8 +912,32 @@
       "record": "docs/story-development/mother-west-wind/cast_trial_v001_remote_verification.json"
     },
     "layout_trial": {
+      "id": "wmw001-bubble-trial-v002",
+      "status": "technical_passed_emotional_listening_pending",
+      "duration_s": 27.88,
+      "frames": 697,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "fps": 25,
+      "record": "episodes/wmw001/bubble_trial_v002/RECORD.md",
+      "delivery": "Outputs/2026-12-07/wmw001-bubble-trial-v002/README.md",
+      "video": "Outputs/2026-12-07/wmw001-bubble-trial-v002/wmw001-bubble-trial-v002.mp4",
+      "video_bytes": 2419515,
+      "video_sha256": "fde3dc0531fe2ed43baed22fb01eb8832cb8a0df5757ac7e29aa36c3e2645ca3",
+      "artwork": "all_4_files_identical_to_user_accepted_v001",
+      "script_text": "all_89_hanzi_unchanged",
+      "audio_changes": "14_phrases_resynthesized_per_phrase_rate_pitch_and_response_pauses",
+      "time_stretch": false,
+      "dedicated_emotion_style_api": false,
+      "human_full_listening": "not_certified",
+      "user_acceptance": "pending",
+      "platform_publication": false
+    },
+    "previous_layout_trial": {
       "id": "wmw001-bubble-trial-v001",
-      "status": "technical_passed_user_review_pending",
+      "status": "visual_accepted_audio_revision_requested",
       "duration_s": 24,
       "fps": 25,
       "resolution": [
@@ -942,7 +967,9 @@
         "status": "synced_and_full_video_hash_verified",
         "content_commit": "f9e4f3a4aa6dd3ce1a6f6b9fc66b825bba51548e",
         "record": "episodes/wmw001/bubble_trial_v001/checks/github-sync-verification.json"
-      }
+      },
+      "visual_acceptance": "user_said_picture_is_fine",
+      "audio_feedback": "缺乏感情与代入感，感觉语速偏快，要求改善"
     }
   }
 }
