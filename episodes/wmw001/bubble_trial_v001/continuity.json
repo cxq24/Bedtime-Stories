@@ -1,0 +1,121 @@
+{
+  "status": "text_continuity_review_passed_before_images",
+  "scope": "第一篇约24秒对白气泡试片，不是完整故事",
+  "canvas": [
+    1080,
+    1920
+  ],
+  "duration_s": 24.0,
+  "fps": 25,
+  "assets": {
+    "nest01": {
+      "description": "同一只浅棕色圆编织鸟巢，藏在画面右侧芦苇间，开口朝上，三个奶油白小蛋带细棕斑点",
+      "position": "生成画面校准：x580,y1400，低位芦苇草丛支撑，三颗蛋全程可见且未被拿走",
+      "state": "三个蛋全程留在现实鸟巢，没有被拿走"
+    },
+    "hat01": {
+      "description": "小狐狸的圆顶浅金草帽、棕色细帽带，无装饰",
+      "position": "一直戴在狐狸头上",
+      "state": "本片段无风吹走帽子的情节"
+    },
+    "room01_imagined": {
+      "description": "暖色小卧室床头，木床头柜上一颗斑点蛋和温暖台灯；只在想象云朵里出现",
+      "reality": "仅小狐狸想象，现实鸟巢仍保留三个蛋"
+    },
+    "location01": {
+      "description": "午后平静的芦苇边草地，浅水在右后方，低草花小而柔和，不更换地点"
+    }
+  },
+  "shots": [
+    {
+      "id": "A",
+      "start_s": 0,
+      "end_s": 13.099,
+      "visible": [
+        "pipi",
+        "young_fox"
+      ],
+      "offscreen": [
+        "redwing_mother",
+        "lili"
+      ],
+      "layout": "校准后：皮皮脸约x280,y1130；狐狸脸约x750,y1100，草帽常在；鸟巢约x580,y1400。主要人物完整，字幕与气泡在上方空白区。",
+      "emotions": {
+        "pipi": "看着狐狸和鸟巢，好奇转为认真，耳朵自然下垂但清醒，不困倦",
+        "young_fox": "好奇想把蛋带回去，手掌摊开表示只拿一颗，不触碰鸟蛋，不露恶意"
+      },
+      "continuity_refs": [
+        "nest01",
+        "hat01",
+        "location01"
+      ],
+      "state_before": "狐狸在巢旁，皮皮刚走近；鸟妈妈暂在画外",
+      "state_after": "同位置对话，狐狸想象床头摆蛋；现实鸟蛋未移动",
+      "transition_from": null
+    },
+    {
+      "id": "B",
+      "start_s": 13.099,
+      "end_s": 17.879,
+      "visible": [
+        "pipi",
+        "young_fox",
+        "redwing_mother"
+      ],
+      "offscreen": [
+        "lili"
+      ],
+      "layout": "沿用A镜头与位置，鸟妈妈在鸟巢右侧芦苇枝上，脸约x690,y1310。",
+      "emotions": {
+        "pipi": "认真制止，平静明确",
+        "young_fox": "被打断，有些迟疑，手收回身体旁，不碰蛋",
+        "redwing_mother": "着急但不凶恶，身体朝鸟巢靠近，翅膀略张、眼睛关切"
+      },
+      "continuity_refs": [
+        "nest01",
+        "hat01",
+        "location01"
+      ],
+      "state_before": "鸟妈妈画外",
+      "state_after": "鸟妈妈在巢旁保护，三个蛋仍在巢内，狐狸手空",
+      "transition_from": "A，原场景内鸟妈妈出现",
+      "visible_start_s": 12.939
+    },
+    {
+      "id": "C",
+      "start_s": 17.879,
+      "end_s": 24,
+      "visible": [
+        "pipi",
+        "young_fox",
+        "redwing_mother",
+        "lili"
+      ],
+      "layout": "沿用B镜头，栗栗在皮皮与鸟巢之间略靠后，脸约x490,y1190，灰绿背心，鸟巢在前景且不被遮挡。",
+      "emotions": {
+        "pipi": "认真听栗栗补充",
+        "young_fox": "停下来听，神情由好奇变为思考",
+        "redwing_mother": "仍在巢旁关心地听",
+        "lili": "清醒温和，解释蛋会孵出小鸟，穿原来的灰绿背心"
+      },
+      "continuity_refs": [
+        "nest01",
+        "hat01",
+        "location01"
+      ],
+      "state_before": "栗栗画外",
+      "state_after": "栗栗已走近，开始解释，其他角色没有离场或移动道具",
+      "transition_from": "B，旁白说明栗栗走来",
+      "visible_start_s": 17.719
+    }
+  ],
+  "overlay_rules": {
+    "speech": "同一时间只显示一个角色气泡，尾巴指当前说话角色；不覆盖脸、鸟巢或主要手部",
+    "narrator": "仅旁白时显示上方固定皮皮妈妈讲述区，汉字76px/拼音48px；不新增妈妈出镜头像，不遮人物和鸟巢。",
+    "thought": "只在狐狸说床头摆蛋的句子出现，云朵加小圆点连接狐狸，不与现实混淆",
+    "pinyin": "所有口播汉字逐字带拼音，拼音与汉字同时更新；长句自然分段，不缩字",
+    "reuse": "身份/情绪状态不变时沿用底图，气泡切换独立于换图",
+    "transitions": "0.16秒短叠化，入场在对应口播前完成，让观众先看见说话者；不改变音频时长。"
+  },
+  "image_review": "assistant_reviewed_all_three_scenes_and_thought_inset; nest count and props consistent; bird tail narrowed to avoid face and paw occlusion"
+}

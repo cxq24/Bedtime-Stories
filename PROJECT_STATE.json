@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-06",
+  "updated_on": "2026-12-07",
   "repository": "https://github.com/cxq24/Bedtime-Stories",
   "branch": "main",
   "adopted_script_version": "v5",
@@ -863,7 +863,7 @@
   "active_story_development": {
     "id": "old_mother_west_wind_book1",
     "version": "v001",
-    "status": "cast_and_voice_auditions_ready_pending_user_review",
+    "status": "bubble_layout_trial_ready_pending_user_review",
     "draft_count": 16,
     "reviewed_positive_drafts": [
       1,
@@ -889,9 +889,9 @@
     },
     "character_design": "8_existing_reused_10_new_candidates_ready_pending_user_review",
     "voice_auditions": "19_roles_plus_pipi_B_synthesized_pending_user_review",
-    "storyboards": "not_started",
-    "video_production": "not_started",
-    "next_step": "user_reviews_images_and_voice_auditions_then_opening_storyboards_before_first_video",
+    "storyboards": "trial_3_scene_states_locked_full_episode_not_started",
+    "video_production": "24_second_layout_trial_complete_full_episode_not_started",
+    "next_step": "user_reviews_layout_pacing_and_readability_before_full_first_episode",
     "script_feedback": "用户认为初稿基本无问题并授权角色与声音试样；开场继续约2秒短引子试行。",
     "voice_audition_count": 20,
     "cast_review_entry": "downloads/westwind-cast-v001/README.md",
@@ -909,6 +909,35 @@
       "status": "synced_remote_zip_and_key_audio_verified",
       "content_commit": "d08fc3293499b18ff01ac745fb75d2a776a1e0e3",
       "record": "docs/story-development/mother-west-wind/cast_trial_v001_remote_verification.json"
+    },
+    "layout_trial": {
+      "id": "wmw001-bubble-trial-v001",
+      "status": "technical_passed_user_review_pending",
+      "duration_s": 24,
+      "fps": 25,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "scene_images": 3,
+      "thought_insets": 1,
+      "subtitle_cues": 13,
+      "hanzi": 89,
+      "speaker_identities": 5,
+      "record": "episodes/wmw001/bubble_trial_v001/RECORD.md",
+      "delivery": "Outputs/2026-12-07/wmw001-bubble-trial-v001/README.md",
+      "video": "Outputs/2026-12-07/wmw001-bubble-trial-v001/wmw001-bubble-trial-v001.mp4",
+      "video_bytes": 2322937,
+      "video_sha256": "7ad0e09e9fe30f426f8fce2ecc03c49fb8fb382b198ab230bb54e3d48f4203b4",
+      "features": [
+        "same_scene_multiple_dialogue_bubbles",
+        "named_offscreen_mother_narration_panel",
+        "word_ruby_pinyin",
+        "fox_thought_bubble"
+      ],
+      "human_full_listening": "not_certified",
+      "user_acceptance": "pending",
+      "platform_publication": false
     }
   }
 }

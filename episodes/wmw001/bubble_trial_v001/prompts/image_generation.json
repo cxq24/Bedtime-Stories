@@ -1,0 +1,33 @@
+{
+  "A": {
+    "prompt": "Create one portrait 9:16 children's picture-book scene, 1080x1920 composition, exceptionally cute gentle hand-painted watercolor on warm ivory paper, soft rounded forms, fresh pale sage grass, little butter-yellow flowers and a calm reed-side meadow in afternoon light. Use the supplied rabbit and fox identity reference sheets exactly for identity, not their default emotions. ONLY these two characters: Pipi the small warm gray-taupe floppy-eared rabbit on the LEFT at about x=245/1080, and the small russet fox on the RIGHT at about x=820/1080. They are clear-eyed and awake, expressive but gentle, not sleepy or sad. Pipi has no clothes and NO nightcap. The fox wears a plain pale straw hat with a slim brown band, and no clothes. Their full bodies occupy the LOWER middle of the portrait: tops of their heads around 55 percent of image height, feet around 81 percent; each character is about 30 percent of image height. Pipi looks curious and concerned toward the fox and the nest. Fox looks innocently curious, one small paw held open as if saying 'only one', NOT touching the eggs. Between them, near the FOX on the RIGHT, a low cluster of reeds supports ONE shallow woven tan nest at around x735/1080,y1170/1920, below fox face level; nest contains EXACTLY THREE cream-white little eggs with small brown speckles, all clearly sitting inside. NO bird mother yet, NO hedgehog, NO extra animals. Shallow water only in distant right background, characters stand on stable grass. Upper 47 percent is softly painted almost empty ivory-to-pale-sky atmosphere, clean enough for large speech bubbles to be composited later. Leave lower 15 percent quiet grass for narration captions. No text, no pinyin, no speech bubbles, no thought bubbles, no signs, no watermark. Do not add a frame. Full composition with the faces, paws and nest separated and readable. Keep backgrounds uncluttered and let the lovable round faces be the focus.",
+    "generated_path": "/workspace/generated_images/exec-67616348-7158-449e-b7dd-ea8a27c99127.png",
+    "reference_inputs": [
+      "pipi_identity_v001.png",
+      "young_fox_identity_v001.png"
+    ]
+  },
+  "B": {
+    "prompt": "Edit the supplied vertical meadow scene to make the NEXT moment of the SAME shot, preserving camera, background, grass, reed stems, nest position, exactly THREE speckled eggs, Pipi's size and position, fox's size and position, fox's straw hat and all colors. Keep the upper half quiet and blank for later speech overlays. Add ONLY the red-winged blackbird mother from the supplied female-bird identity sheet. She has soft brown streaked plumage and a pale streaked breast, NO red male shoulder patch. The mother has just arrived on a low reed branch immediately to the RIGHT of the nest, between nest and fox lower chest, about center x=0.70,y=0.69 of the frame; her face must not overlap fox's face or any eggs. She is small but readable, about 13 percent of image height, leaning protectively toward the eggs, wings slightly lifted, concerned open beak, not angry or scary. Fox now has paws drawn back toward his chest, slightly surprised and hesitant instead of broadly smiling. Pipi is attentive and serious, not sleepy, looking at the mother and fox. No hedgehog yet. Cute soft hand-painted watercolor, maintain the original lovable round faces and natural anatomy. No text, bubbles, lettering, pinyin or watermark. Do not change the eggs, nest or viewpoint.",
+    "generated_path": "/workspace/generated_images/exec-63996365-04e2-4813-9d6a-b12ee02b4f3e.png",
+    "reference_inputs": [
+      "scene_A.png",
+      "redwing_mother_identity_v001.png"
+    ]
+  },
+  "C": {
+    "prompt": "Edit this existing vertical watercolor scene into the next moment, keeping the EXACT same camera, two existing main characters, reed bank, nest with exactly THREE speckled eggs, little fox straw hat and concerned brown female bird mother. Keep Pipi LEFT and fox RIGHT at the exact positions, keep the bird at the RIGHT side of the nest. Add ONLY Lili, the little hedgehog from the second identity reference, wearing that same muted sage-gray green vest. Lili has just walked over from the left path and stands between Pipi and the nest, a little behind the foreground nest, approximately center x=0.45,y=0.68 of frame. Make Lili small and round, relative size about 0.75 of Pipi, with face clearly visible between the rabbit and fox faces but BELOW their eyes; do NOT cover any existing face, do NOT cover the nest opening or eggs, do NOT move the nest to make room. The foreground nest can naturally occlude a small part of Lili lower right side, but his face and vest remain visible. Lili is warm and earnest, speaking calmly, one paw slightly lifted. Pipi listens with attentive clear eyes, fox looks thoughtful and quieter rather than grinning, bird mother keeps a gently worried protective pose. All characters are cute and rounded, clean gentle watercolor, not sleepy. Preserve the upper blank space for later speech overlays and the empty bottom grass, no new scenery or props. No text, lettering, pinyin, no speech bubbles or frames, no watermark.",
+    "generated_path": "/workspace/generated_images/exec-a8b87ac3-9418-4cd4-b43f-7284bff1fc81.png",
+    "reference_inputs": [
+      "scene_B.png",
+      "lili_identity_v001.png"
+    ]
+  },
+  "T": {
+    "prompt": "Create a small square hand-painted watercolor inset depicting ONLY a simple child's bedside scene imagined by the fox from the reference scene: a warm little wooden bedside table beside the edge of a cozy small bed, one warm little bedside lamp, and EXACTLY ONE cream-white egg with little brown speckles standing safely in a small shallow cup on the table. Match the egg colors and gentle watercolor texture of the eggs in the supplied meadow image. The egg must not be cracked or hatching. This is a small image to go inside a thought bubble later, so simple large objects and uncluttered composition, warm cream and honey palette, extremely cute but no faces on objects. No characters, no fox, no speech bubble drawn, no words or lettering, no pinyin, no borders, no watermark. Keep the complete egg and tabletop clearly readable at small size.",
+    "generated_path": "/workspace/generated_images/exec-32db322b-6146-47f9-85a0-b35d83f0bb81.png",
+    "reference_inputs": [
+      "scene_A.png"
+    ]
+  }
+}
