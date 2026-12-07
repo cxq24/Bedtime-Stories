@@ -1,0 +1,143 @@
+{
+  "status": "text_and_final_scene_contact_review_passed",
+  "scope": "full_wmw001",
+  "assets": {
+    "hat01": "圆顶浅金草帽、棕细帽带；风吹离头→草地滚动→树枝拦下→帽檐微湿/2草叶→叶摘净→重新戴好",
+    "nest01": "同一浅棕圆编织巢、三颗奶油白棕斑蛋，全程不被拿走、不孵化",
+    "branch01": "栗栗拿的一根细长树枝，仅用于拦帽",
+    "location01": "草地芦苇边",
+    "location02": "附近小溪和草路",
+    "imagined_room01": "床头一颗蛋，只在狐狸想象气泡出现"
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "start_unit": 0,
+      "visible": [
+        "pipi",
+        "young_fox"
+      ],
+      "hat": "on_fox_head",
+      "nest": "3_eggs_unchanged",
+      "state": "狐狸好奇想带走蛋，皮皮刚到，鸟妈妈画外"
+    },
+    {
+      "id": "B",
+      "start_source": "wmw001_u005",
+      "visible": [
+        "pipi",
+        "young_fox",
+        "redwing_mother"
+      ],
+      "hat": "on_fox_head",
+      "nest": "3_eggs_unchanged",
+      "state": "鸟妈妈到场担心，狐狸迟疑，皮皮认真"
+    },
+    {
+      "id": "D",
+      "start_source": "wmw001_u009",
+      "visible": [
+        "pipi",
+        "young_fox",
+        "redwing_mother"
+      ],
+      "hat": "airborne_toward_stream",
+      "nest": "3_eggs_unchanged",
+      "state": "一阵风吹落草帽，狐狸惊讶张手，鸟妈妈护巢"
+    },
+    {
+      "id": "E",
+      "start_source": "wmw001_u011_p1",
+      "visible": [
+        "pipi",
+        "young_fox"
+      ],
+      "hat": "rolling_on_grass_toward_stream",
+      "nest": "offscreen_3_eggs",
+      "state": "草帽滚向溪边，皮皮先追，狐狸随后伸手；未踩入水中"
+    },
+    {
+      "id": "F",
+      "start_source": "wmw001_u011_p3",
+      "visible": [
+        "pipi",
+        "young_fox",
+        "lili"
+      ],
+      "hat": "stopped_by_branch_crown_up_interior_hidden",
+      "nest": "offscreen_3_eggs",
+      "state": "栗栗用树枝拦住帽子，帽口朝下，草叶数量暂不可见"
+    },
+    {
+      "id": "G",
+      "start_source": "wmw001_u011_p4",
+      "visible": [
+        "pipi",
+        "young_fox",
+        "lili"
+      ],
+      "hat": "fox_receiving_in_hands_damp_rim_2_grass_blades",
+      "nest": "offscreen_3_eggs",
+      "state": "狐狸松口气接过帽子，手中摘两片草叶"
+    },
+    {
+      "id": "H",
+      "start_source": "wmw001_u014",
+      "visible": [
+        "pipi",
+        "young_fox",
+        "lili"
+      ],
+      "hat": "fox_holding_no_leaves_damp_rim",
+      "nest": "offscreen_3_eggs",
+      "state": "皮皮温和解释，狐狸捏帽檐反思，栗栗认真说明小鸟会出生"
+    },
+    {
+      "id": "J",
+      "start_source": "wmw001_u021",
+      "visible": [
+        "pipi",
+        "young_fox",
+        "lili",
+        "redwing_mother"
+      ],
+      "hat": "fox_holding_no_leaves_damp_rim",
+      "nest": "3_eggs_unchanged",
+      "state": "三伙伴回巢边保持距离；狐狸不再挤近，妈妈较安心"
+    },
+    {
+      "id": "K",
+      "start_source": "wmw001_u024_p1",
+      "visible": [
+        "pipi",
+        "young_fox",
+        "lili",
+        "redwing_mother"
+      ],
+      "hat": "back_on_fox_head_damp_rim",
+      "nest": "3_eggs_unchanged",
+      "state": "答应远远看后狐狸戴紧草帽，妈妈放松"
+    },
+    {
+      "id": "L",
+      "start_source": "wmw001_u024_p2",
+      "visible": [
+        "pipi",
+        "young_fox",
+        "lili"
+      ],
+      "hat": "on_fox_head_damp_rim",
+      "nest": "offscreen_protected",
+      "state": "三伙伴沿小路离开，狐狸在前回头小声提醒；不回到巢旁"
+    }
+  ],
+  "generation_correction": "F初版帽内草叶误生为3片，最终F帽口朝下不显示内部，随后G明确显示2片；未使用错误计数的画面入片",
+  "duration_s": 133.44,
+  "review_notes": [
+    "已检查10场景角色、位置、帽子戴/飞/滚/拦/持/戴的顺序",
+    "F最终帽口朝下遮住内部，G显两片草叶，H帽内空",
+    "A/B/D/J/K现实巢内均为三颗蛋，未拿走、未孵化",
+    "G到H放下树枝；L离开溪边，不带树枝",
+    "只在想象气泡画床头单蛋，现实巢仍三蛋"
+  ]
+}

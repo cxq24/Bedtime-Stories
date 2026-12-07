@@ -33,9 +33,9 @@
     "pipi_delivery": "独立角色声线，符合年龄感与形象，随场景表达情绪",
     "other_roles": "剧本审核后各选独立固定音色，跨集沿用，逐句按说话人使用",
     "audition_required": "剧本统一审核后，提供皮皮及其他角色中性、情绪与对话试听，用户确认具体音色",
-    "audio_generation_status": "auditions_generated_not_full_episode_audio",
+    "audio_generation_status": "auditions_and_wmw001_full_audio_generated_other_full_episodes_not_generated",
     "supersedes": "previous_narrator_and_pipi_shared_voice_proposal",
-    "limitation": "已确认沿用旁白声源，不代表已生成本系列旁白或完成角色声音听审；情绪标注不代表TTS已实现表演。"
+    "limitation": "旁白声源已确认，WMW001完整配音和此前试听已生成；其他整篇音轨未生成，候选音色与情绪效果仍按实际听审确认。"
   },
   "adaptation_rules": [
     "按原书顺序保留16个对应位置，全篇供统一审核；篇数完整不表示每篇已获采用。",
@@ -2816,5 +2816,13 @@
     "entry": "downloads/westwind-cast-v001/README.md",
     "manifest": "downloads/westwind-cast-v001/cast_manifest.json",
     "status": "candidates_ready_pending_user_review"
+  },
+  "production_assets": {
+    "wmw001_v001": {
+      "status": "technical_passed_user_review_pending",
+      "record": "episodes/wmw001/v001/RECORD.md",
+      "delivery": "Outputs/2026-12-07/wmw001-v001/README.md",
+      "audio": "episodes/wmw001/v001/audio/dialogue.mp3"
+    }
   }
 }

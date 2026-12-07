@@ -2,12 +2,19 @@
 
 2026-12-07。仓库：`cxq24/Bedtime-Stories`，分支`main`。后续执行[制作与剪辑统一标准](WEST_WIND_VIDEO_STANDARD.md)。此索引引用已上传的真实文件，不另建一份相互独立的可编辑剧本。
 
+## 最新完整第一篇 WMW001 v001
+
+- [整集成片、无字幕母版、封面与阅读稿](../../Outputs/2026-12-07/wmw001-v001/README.md)
+- [完整133.44秒配音](../../episodes/wmw001/v001/audio/dialogue.mp3) · [33单元/72短语时间轴](../../episodes/wmw001/v001/audio/timeline.json)
+- [72段短语原音](../../episodes/wmw001/v001/audio/phrases) · [33段发言原音](../../episodes/wmw001/v001/audio/source) · [工程与技术检查](../../episodes/wmw001/v001/RECORD.md)
+- 五个声源沿用样片，用于本次已授权整集；技术通过、完整人工听审未认证、用户待审。尚未生成其他15篇完整音轨。
+
 ## 故事剧本
 
 - [16篇完整阅读稿](../story-development/mother-west-wind/全系列16篇改编审阅稿_v001.md)：按原书16章排列，含原作、改编说明、梗概、旁白与角色对白。
 - [唯一可编辑JSON](../story-development/mother-west-wind/结构化JSON/series_v001.json)：16篇、347条口播单元，保留说话人、台词和表演提示。
 - [导出程序](../story-development/mother-west-wind/export_review.py)：改JSON后导出Markdown，再运行`python docs/story-development/mother-west-wind/export_review.py --check`。
-- 本次只更新阅读稿的过时状态说明，16篇故事正文和JSON未改；不把已完成试听误写成未生成音频。
+- 16篇正文未改；JSON只同步第一篇制作与音轨状态，Markdown由JSON导出，不把已完成配音误写成未生成音频。
 
 ## 角色声音试听（20份）
 

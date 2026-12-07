@@ -863,7 +863,7 @@
   "active_story_development": {
     "id": "old_mother_west_wind_book1",
     "version": "v001",
-    "status": "production_standard_archived_layout_fix_accepted_other_auditions_pending",
+    "status": "wmw001_full_v001_technical_passed_user_review_pending",
     "draft_count": 16,
     "reviewed_positive_drafts": [
       1,
@@ -883,16 +883,16 @@
       "pipi_voice": "candidate_A_zh-CN-YunxiaNeural_B_zh-TW-YunJheNeural",
       "normal_speed": true,
       "other_roles": "individual_fixed_voices_after_script_review",
-      "audio_generation": "auditions_generated_not_full_episode_audio",
+      "audio_generation": "auditions_and_wmw001_full_audio_generated_other_full_episodes_not_generated",
       "voice_parameter_source": "downloads/westwind-cast-v001/cast_manifest.json",
       "runtime_note": "YunJhe（皮皮B和小乌龟候选）的部分新句请求曾返回空音频；本包已交付可解码试听，但正式选定前需复测批量合成稳定性。",
       "pacing_trial": "v002_per_phrase_synthesis_rate_0_to_minus16_percent_with_response_pauses_not_global_time_stretch_not_final_voice_policy"
     },
     "character_design": "8_existing_reused_10_new_candidates_ready_pending_user_review",
     "voice_auditions": "19_roles_plus_pipi_B_synthesized_pending_user_review",
-    "storyboards": "trial_3_scene_states_locked_full_episode_not_started",
-    "video_production": "27_88_second_baseline_fixed_trial_ready_full_episode_not_started",
-    "next_step": "follow_written_production_standard_for_next_user_specified_video; retain_pending_voice_emotion_and_cast_confirmations",
+    "storyboards": "wmw001_full_10_scene_states_locked_to_actual_audio",
+    "video_production": "first_full_episode_wmw001_v001_complete_for_review",
+    "next_step": "user_reviews_full_wmw001_pacing_dialogue_emotion_and_layout; do_not_automatically_produce_wmw002",
     "script_feedback": "用户认为初稿基本无问题并授权角色与声音试样；开场继续约2秒短引子试行。",
     "voice_audition_count": 20,
     "cast_review_entry": "downloads/westwind-cast-v001/README.md",
@@ -1080,21 +1080,77 @@
     "subtitle_typographic_alignment": "shared_hanzi_and_pinyin_baselines_no_per_glyph_top_alignment",
     "production_standard": {
       "path": "docs/production/WEST_WIND_VIDEO_STANDARD.md",
-      "version": "v1.0",
+      "version": "v1.1",
       "status": "user_requested_authoritative_for_future_edits",
       "asset_index": "docs/production/WEST_WIND_ASSET_INDEX.md",
-      "asset_verification": "docs/production/west-wind-assets-verification-v001.json",
-      "github_sync": {
-        "status": "synced_remote_documents_and_assets_verified",
-        "content_commit": "a45f522985e1c0172d2a22d581fd60539614f45a",
-        "record": "docs/production/west-wind-standard-sync-v001.json"
-      }
+      "asset_verification": "docs/production/west-wind-assets-verification-v001.json"
     },
     "asset_archive": {
       "scripts": "16_chapters_347_utterances_json_and_reading_view_present",
       "role_auditions": 20,
       "trial_audio": "v004_mixed_track_sentence_sources_phrase_sources_and_timeline_present",
       "verification": "214_existing_remote_files_fully_read_and_hash_verified_before_documentation_refresh"
+    },
+    "full_episode": {
+      "status": "technical_passed_user_review_pending",
+      "id": "wmw001",
+      "version": "v001",
+      "title": "那颗蛋不能带走",
+      "duration_s": 133.44,
+      "frames": 3336,
+      "fps": 25,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "source_body_hanzi": 444,
+      "opening_hanzi": 5,
+      "spoken_hanzi": 449,
+      "source_body_unchanged": true,
+      "spoken_text_subtitle_exact_match": true,
+      "speakers": 5,
+      "audio_units": 33,
+      "phrases": 72,
+      "ruby_cues": 72,
+      "pinyin_coverage": "100%",
+      "semantically_reviewed_line_breaks": true,
+      "baseline_raster_check": "passed",
+      "scene_states": 10,
+      "thought_insets": 1,
+      "all_scene_and_cover_contact_review": "passed",
+      "mp3_files_fully_decoded": 106,
+      "encoded_phone_samples": 14,
+      "clean_and_captioned_audio_pcm_identical": true,
+      "source_vs_encoded_audio_correlation": 0.9999907190387158,
+      "new_tts_emotion_style_api": false,
+      "human_full_listening": "not_certified",
+      "user_acceptance": "pending",
+      "platform_publication": false,
+      "record": "episodes/wmw001/v001/RECORD.md",
+      "delivery": "Outputs/2026-12-07/wmw001-v001/README.md",
+      "video": "Outputs/2026-12-07/wmw001-v001/wmw001-v001.mp4",
+      "clean_video": "Outputs/2026-12-07/wmw001-v001/wmw001-v001-clean.mp4",
+      "audio": "episodes/wmw001/v001/audio/dialogue.mp3",
+      "videos": [
+        {
+          "path": "wmw001-v001.mp4",
+          "bytes": 10527802,
+          "sha256": "08119173d3b4f8a3e354636c4c5c4e9188316dd5fd619ecc56e00145839f3af7",
+          "full_decode": "passed",
+          "frames": 3336
+        },
+        {
+          "path": "wmw001-v001-clean.mp4",
+          "bytes": 9417783,
+          "sha256": "1ed292d5760bad7c9907bb8985870f3edcca0b62eb2df00668457d4cdead468e",
+          "full_decode": "passed",
+          "frames": 3336
+        }
+      ],
+      "github_sync": {
+        "status": "prepared_for_sync",
+        "asset_commit": "539bbc1d687289da3cf3cf98cf7293f4012a9f48"
+      }
     }
   }
 }
