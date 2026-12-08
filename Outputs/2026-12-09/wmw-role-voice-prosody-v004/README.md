@@ -15,8 +15,8 @@
 ## 文件
 
 - `audio/10_young_trout_v003.mp3`：修正版试听音频。
-- `10_小鳟鱼_连读修正版.html`：单角色试听播放器。
-- `10_小鳟鱼_试听包.zip`：MP3与播放器的下载包。
+- `10_young_trout_v003.html`：单角色试听播放器。
+- `10_young_trout_v003_download.zip`：MP3与播放器的下载包。
 
 ## 验收状态与后续
 
