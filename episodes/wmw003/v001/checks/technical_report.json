@@ -1,0 +1,69 @@
+{
+  "status": "render_complete_full_decode_passed_baseline_raster_passed_user_listening_pending",
+  "episode": "wmw003",
+  "duration_s": 149.68,
+  "fps": 25,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "video": {
+    "wmw003-v001.mp4": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "25/1"
+        },
+        {
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "149.680000",
+        "size": "12025329"
+      }
+    },
+    "wmw003-v001-clean.mp4": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "25/1"
+        },
+        {
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "149.680000",
+        "size": "10409289"
+      }
+    }
+  },
+  "subtitle_cues": 82,
+  "subtitle_rows_max": 2,
+  "audio_phrases": 81,
+  "active_speakers": [
+    "narrator",
+    "young_fox",
+    "lili",
+    "pipi"
+  ],
+  "raster_baseline_check": "passed",
+  "speech_text_review": "user listening pending",
+  "full_decode": "passed_both_mp4_files",
+  "render_frame_count": 3742,
+  "rendered_frames_match_duration": true,
+  "manual_audio_listening": "not_certified_user_listening_pending"
+}

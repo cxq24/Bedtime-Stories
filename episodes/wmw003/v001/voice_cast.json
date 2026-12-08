@@ -1,0 +1,32 @@
+{
+  "episode": "wmw003",
+  "narrator": {
+    "id": "narrator",
+    "name": "皮皮妈妈／旁白",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "pitch": "-2Hz"
+  },
+  "cast": [
+    {
+      "id": "pipi",
+      "name": "皮皮",
+      "voice": "zh-CN-YunxiaNeural",
+      "basis": "existing series voice"
+    },
+    {
+      "id": "lili",
+      "name": "栗栗",
+      "voice": "zh-CN-XiaoyiNeural",
+      "basis": "existing series voice"
+    },
+    {
+      "id": "young_fox",
+      "name": "小狐狸",
+      "voice": "zh-CN-YunxiNeural",
+      "basis": "existing WMW001 voice"
+    }
+  ],
+  "emotion_api": "No dedicated emotion-style API; performance directions are production intent only.",
+  "rate": "phrase-level rate/pitch and pause; no global time stretch",
+  "listening_status": "synthetic audio rendered; user listening pending"
+}
