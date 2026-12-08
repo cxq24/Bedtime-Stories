@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>西风妈妈｜角色音色与韵律审阅 v002</title>
+<style>
+:root{--ink:#243b35;--muted:#60756e;--line:#d8e3dc;--bg:#f4f7f2;--card:#fffefa;--green:#447b67;--gold:#b27a3e;--blue:#416b8c}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}.wrap{max-width:1120px;margin:auto;padding:24px}.hero{background:#e6efe7;border-radius:24px;padding:26px 30px;margin:10px 0 20px}.hero h1{font-size:clamp(25px,4vw,38px);margin:0 0 8px}.hero p{margin:7px 0}.warn{border-left:4px solid var(--gold);background:#fff7e8;padding:12px 16px;border-radius:8px;margin:14px 0}.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0}.controls input{flex:1;min-width:230px;padding:11px 14px;border:1px solid var(--line);border-radius:12px}.controls button,.export{border:1px solid var(--line);background:#fff;border-radius:12px;padding:10px 14px;color:var(--ink);cursor:pointer}.controls button.active{background:var(--green);border-color:var(--green);color:#fff}.qwen{background:#f0f3fc;border:1px solid #d8def2;padding:15px 18px;border-radius:16px;margin:15px 0 22px}.qwen audio{display:block;width:100%;margin:8px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:15px}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:17px;box-shadow:0 3px 12px #203b2f0a}.card[hidden]{display:none}.cardhead{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.card h2{margin:6px 0;font-size:21px}.tag{font-size:12px;padding:3px 9px;border-radius:20px;background:#e8edf7;color:#365578}.tag.new{background:#fbefdc;color:#8b5b22}.status{font-size:12px;color:#74867e;text-align:right}.voice{display:grid;grid-template-columns:1fr 1fr;gap:10px;background:#f5f8f3;border-radius:12px;padding:12px;margin:12px 0}.voice code{overflow-wrap:anywhere;color:#345c4d}.note{font-size:13px;color:var(--muted)}audio{width:100%;height:40px;margin-top:5px}.block{display:block;margin:10px 0}details{margin:9px 0;color:#425e53}summary{cursor:pointer;font-weight:600}ul{padding-left:18px}.direction{background:#f1f6f3;border-radius:12px;padding:12px 14px;margin:13px 0}.direction h3{font-size:15px;margin:0;color:#315f4c}.direction p{margin:7px 0}.direction small{color:var(--muted)}.review{display:grid;gap:10px}.review label{display:grid;gap:5px;font-size:13px;color:var(--muted)}select,textarea{width:100%;border:1px solid var(--line);border-radius:9px;background:white;color:var(--ink);padding:9px;font:inherit}textarea{min-height:62px}.alt{border-top:1px dashed var(--line);padding-top:7px;font-size:13px}.foot{color:var(--muted);font-size:13px;margin:22px 2px}.export{background:#2e6b55;color:white;border:0;margin:10px 0 20px}@media(max-width:500px){.wrap{padding:13px}.hero{padding:20px}.grid{grid-template-columns:1fr}.cardhead{display:block}.status{text-align:left}}
+</style></head><body><main class="wrap">
+<header class="hero"><h1>《西风妈妈》角色音色与说话方式审阅</h1><p>v002｜16篇系列角色｜19个主声线候选｜逐角色确认</p>
+<p>本页保留上一版每个角色的声源候选和试听片段，并为每个角色加入按 Qwen B 式情绪表达整理的个性化说话方向。你可以逐条听，逐个标记意见。</p>
+<div class="warn"><b>音色与表达分开看：</b>每个角色的现有候选音色ID和试听都保持 v001 不变；B式表达方向是本轮草案，尚未用这些旧音色重新合成。上方 Qwen B 样音使用 Dylan 预设声线，只示范表达方式，不是小狐狸或其他角色的定稿音色。要将B式表演移植并同时保留旧音色，仍需逐角色试听验证。页面中的旁白声源为沿用，其余声音与新增角色身份图仍待审阅。</div>
+<p><b>共同表达标准：</b>正常语速、完整话轮、按语意自然停顿；一句话一个主要重心；随剧情变化表达，不给每句都加重音，不整体拖慢，不把角色说成同一种声音。</p></header>
+<section class="qwen"><b>Qwen B 式表达参考</b><p>这一段小狐狸从得意夸口、找理由，到窘迫承认。Dylan 是模型预设声线，仅作表达参考。</p><audio controls preload="none" src="https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-08/wmw006-qwen-instruction-ab-v001/B_%E6%83%85%E7%BB%AA%E6%8C%87%E4%BB%A4.mp3" ></audio><a href="https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-08/wmw006-qwen-instruction-ab-v001/B_%E6%83%85%E7%BB%AA%E6%8C%87%E4%BB%A4.mp3" download>下载这段参考样音</a></section>
+<div class="controls"><input id="search" placeholder="搜索角色名或音色ID"><button class="active" data-filter="all">全部</button><button data-filter="existing">沿用角色</button><button data-filter="new">新增候选</button></div>
+<button class="export" id="export">导出我的角色审阅意见 JSON</button>
+<section class="grid"><article class="card" data-group="existing" data-name="皮皮妈妈／旁白">
+<div class="cardhead"><div><span class="tag existing">沿用角色</span><h2>01｜皮皮妈妈／旁白</h2></div><span class="status">旁白声源沿用 · 待逐角色审阅</span></div>
+<p><b>出现篇号：</b>01、02、03、04、05、06、07、08、09、10、11、12、13、14、15、16</p>
+<div class="voice"><div><b>音色候选</b><br><code>zh-CN-XiaoxiaoNeural</code></div><div><b>听感定位</b><br>温暖的成年女性讲述</div><div><b>参数快照</b><br>语速 +0% · 音高 -2Hz</div></div>
+<p class="note">旁白声源沿用。目前保留上一版声源，不视为用户已批准。</p>
+<label class="block"><b>原候选音色试听（Edge TTS v001）</b><audio controls preload="none" src="https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-08/wmw-role-voice-prosody-v002/audio/01_narrator.mp3"></audio></label>
+
+<details><summary>展开本角色的试听台词</summary><ul><li><b>中性：</b>故事发生在芦苇边。皮皮走近时，听见有人在说话。</li><li><b>情绪：</b>他忽然停下脚步，有点担心，却没有急着往前走。</li><li><b>剧情对白：</b>鸟蛋能拿吗？</li></ul></details>
+<section class="direction"><h3>B式表达方向｜本角色草案</h3><p>像皮皮妈妈在孩子身边讲故事，温暖、口语化。叙述跟着画面顺下来；转折前留一点呼吸，重要细节稍强调，情绪过后自然收住，不要每句都用力表演。</p><small>按这一角色在当前剧情里的情绪变化使用；不套同一套情绪，不统一降速。</small></section>
+<div class="review"><label>审阅状态 <select data-field="decision" data-id="narrator"><option value="未确认">未确认</option><option value="保留音色候选">保留音色候选</option><option value="需要调整说法">需要调整说法</option><option value="需要调整音色">需要调整音色</option><option value="重新试听">重新试听</option></select></label><label>你的修改意见 <textarea data-field="note" data-id="narrator" placeholder="可写音色、年龄感、口音、语气或具体台词意见"></textarea></label></div>
+</article><article class="card" data-group="existing" data-name="皮皮">
+<div class="cardhead"><div><span class="tag existing">沿用角色</span><h2>02｜皮皮</h2></div><span class="status">现有角色声线候选 · 待逐角色审阅</span></div>
+<p><b>出现篇号：</b>01、02、03、04、05、06、07、08、09、10、11、12、13、14、15、16</p>
+<div class="voice"><div><b>音色候选</b><br><code>zh-CN-YunxiaNeural</code></div><div><b>听感定位</b><br>清亮、好奇的男孩感</div><div><b>参数快照</b><br>语速 +0% · 音高 +0Hz</div></div>
+<p class="note">大陆中文优先候选。目前保留上一版声源，不视为用户已批准。</p>
+<label class="block"><b>原候选音色试听（Edge TTS v001）</b><audio controls preload="none" src="https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-08/wmw-role-voice-prosody-v002/audio/02_pipi.mp3"></audio></label>
+<p class="alt">皮皮旧备选B声线试听（与主候选不同，仍待确认）：<audio controls preload="none" src="https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-08/wmw-role-voice-prosody-v002/audio/20_pipi_B.mp3"></audio></p>
+<details><summary>展开本角色的试听台词</summary><ul><li><b>中性：</b>我们先在这里休息一会儿，等朋友来了，再一起回家。</li><li><b>情绪：</b>你别着急，我看见你了！先在那里等，我去叫你妈妈！</li><li><b>剧情对白：</b>轻轻拿，也不能拿回家。</li></ul></details>
+<section class="direction"><h3>B式表达方向｜本角色草案</h3><p>好奇、真诚、反应快。提问自然上扬；担心时稍急，确认安全后放柔；安慰伙伴时稳下来。避免过度奶声奶气或句句兴奋。</p><small>按这一角色在当前剧情里的情绪变化使用；不套同一套情绪，不统一降速。</small></section>
+<div class="review"><label>审阅状态 <select data-field="decision" data-id="pipi"><option value="未确认">未确认</option><option value="保留音色候选">保留音色候选</option><option value="需要调整说法">需要调整说法</option><option value="需要调整音色">需要调整音色</option><option value="重新试听">重新试听</option></select></label><label>你的修改意见 <textarea data-field="note" data-id="pipi" placeholder="可写音色、年龄感、口音、语气或具体台词意见"></textarea></label></div>
+</article><article class="card" data-group="existing" data-name="栗栗">
+<div class="cardhead"><div><span class="tag existing">沿用角色</span><h2>03｜栗栗</h2></div><span class="status">现有角色声线候选 · 待逐角色审阅</span></div>
+<p><b>出现篇号：</b>01、02、03、04、05、08、11、13、14</p>
+<div class="voice"><div><b>音色候选</b><br><code>zh-CN-XiaoyiNeural</code></div><div><b>听感定位</b><br>清楚、认真、略柔和的女孩感</div><div><b>参数快照</b><br>语速 +0% · 音高 +0Hz</div></div>
+<p class="note">大陆中文优先候选。目前保留上一版声源，不视为用户已批准。</p>
+<label class="block"><b>原候选音色试听（Edge TTS v001）</b><audio controls preload="none" src="https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-08/wmw-role-voice-prosody-v002/audio/03_lili.mp3"></audio></label>
+
+<details><summary>展开本角色的试听台词</summary><ul><li><b>中性：</b>我把篮子放在这里，等大家回来，就可以一起吃。</li><li><b>情绪：</b>你别过来！我刚才真的被吓到了。</li><li><b>剧情对白：</b>现在是蛋，以后会有小鸟从里面出来。</li></ul></details>
+<section class="direction"><h3>B式表达方向｜本角色草案</h3><p>亲切而利落，像会照看朋友的伙伴。提醒时坚定但不训人；担心时语速稍快，放心后松下来。</p><small>按这一角色在当前剧情里的情绪变化使用；不套同一套情绪，不统一降速。</small></section>
+<div class="review"><label>审阅状态 <select data-field="decision" data-id="lili"><option value="未确认">未确认</option><option value="保留音色候选">保留音色候选</option><option value="需要调整说法">需要调整说法</option><option value="需要调整音色">需要调整音色</option><option value="重新试听">重新试听</option></select></label><label>你的修改意见 <textarea data-field="note" data-id="lili" placeholder="可写音色、年龄感、口音、语气或具体台词意见"></textarea></label></div>
+</article><article class="card" data-group="new" data-name="小狐狸">
+<div class="cardhead"><div><span class="tag new">新增候选角色</span><h2>04｜小狐狸</h2></div><span class="status">新增角色声线候选 · 待逐角色审阅</span></div>
+<p><b>出现篇号：</b>01、03、06、09、16</p>
+<div class="voice"><div><b>音色候选</b><br><code>zh-CN-YunxiNeural</code></div><div><b>听感定位</b><br>灵活、爱逞能的少年男声</div><div><b>参数快照</b><br>语速 +0% · 音高 +0Hz</div></div>
+<p class="note">大陆中文优先候选。目前保留上一版声源，不视为用户已批准。</p>
+<label class="block"><b>原候选音色试听（Edge TTS v001）</b><audio controls preload="none" src="https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-08/wmw-role-voice-prosody-v002/audio/04_young_fox.mp3"></audio></label>
+
+<details><summary>展开本角色的试听台词</summary><ul><li><b>中性：</b>我刚才从那边走过，可以带你们去看看。</li><li><b>情绪：</b>哎！我的帽子！别掉进水里呀！</li><li><b>剧情对白：</b>我只拿一颗，又不全拿走。</li></ul></details>
+<section class="direction"><h3>B式表达方向｜本角色草案</h3><p>按刚才的B样音方向：开头有点得意但不喊；失败时先急着找理由；承认不会时略停、放轻，带一点不好意思，最后的解释自然收尾。</p><small>按这一角色在当前剧情里的情绪变化使用；不套同一套情绪，不统一降速。</small></section>
+<div class="review"><label>审阅状态 <select data-field="decision" data-id="young_fox"><option value="未确认">未确认</option><option value="保留音色候选">保留音色候选</option><option value="需要调整说法">需要调整说法</option><option value="需要调整音色">需要调整音色</option><option value="重新试听">重新试听</option></select></label><label>你的修改意见 <textarea data-field="note" data-id="young_fox" placeholder="可写音色、年龄感、口音、语气或具体台词意见"></textarea></label></div>
+</article><article class="card" data-group="new" data-name="红翼鸟妈妈">
+<div class="cardhead"><div><span class="tag new">新增候选角色</span><h2>05｜红翼鸟妈妈</h2></div><span class="status">新增角色声线候选 · 待逐角色审阅</span></div>
+<p><b>出现篇号：</b>01、04、05</p>
+<div class="voice"><div><b>音色候选</b><br><code>en-US-AvaMultilingualNeural</code></div><div><b>听感定位</b><br>温和但会着急的成年女声</div><div><b>参数快照</b><br>语速 +0% · 音高 +0Hz</div></div>
+<p class="note">多语种中文试样，须听审口音。目前保留上一版声源，不视为用户已批准。</p>
+<label class="block"><b>原候选音色试听（Edge TTS v001）</b><audio controls preload="none" src="https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-08/wmw-role-voice-prosody-v002/audio/05_redwing_mother.mp3"></audio></label>
+
+<details><summary>展开本角色的试听台词</summary><ul><li><b>中性：</b>这里的芦苇很密，我的小巢就藏在里面。</li><li><b>情绪：</b>请别碰，那是我的蛋！</li><li><b>剧情对白：</b>可以。不过，你们要站远一点。</li></ul></details>
+<section class="direction"><h3>B式表达方向｜本角色草案</h3><p>温和、细心，巢受影响时短暂着急但不惊慌；得到帮助后明显放松，感谢说得真诚轻柔。</p><small>按这一角色在当前剧情里的情绪变化使用；不套同一套情绪，不统一降速。</small></section>
+<div class="review"><label>审阅状态 <select data-field="decision" data-id="redwing_mother"><option value="未确认">未确认</option><option value="保留音色候选">保留音色候选</option><option value="需要调整说法">需要调整说法</option><option value="需要调整音色">需要调整音色</option><option value="重新试听">重新试听</option></select></label><label>你的修改意见 <textarea data-field="note" data-id="redwing_mother" placeholder="可写音色、年龄感、口音、语气或具体台词意见"></textarea></label></div>
+</article><article class="card" data-group="new" data-name="青蛙爷爷">
+<div class="cardhead"><div><span class="tag new">新增候选角色</span><h2>06｜青蛙爷爷</h2></div><span class="status">新增角色声线候选 · 待逐角色审阅</span></div>
+<p><b>出现篇号：</b>02、06、08</p>
+<div class="voice"><div><b>音色候选</b><br><code>zh-CN-YunyangNeural</code></div><div><b>听感定位</b><br>沉稳、耐心的长者男声</div><div><b>参数快照</b><br>语速 +0% · 音高 -12Hz</div></div>
+<p class="note">大陆中文，长者感待听审，不强装沙哑。目前保留上一版声源，不视为用户已批准。</p>
+<label class="block"><b>原候选音色试听（Edge TTS v001）</b><audio controls preload="none" src="https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-08/wmw-role-voice-prosody-v002/audio/06_grandfather_frog.mp3"></audio></label>
+
+<details><summary>展开本角色的试听台词</summary><ul><li><b>中性：</b>我小时候，也拖着一条长尾巴。后来，身体慢慢长大了。</li><li><b>情绪：</b>哎哟！我的座位翻啦！让我先坐稳。</li><li><b>剧情对白：</b>别急，身体还在长。先试着轻轻蹬一下。</li></ul></details>
+<section class="direction"><h3>B式表达方向｜本角色草案</h3><p>沉稳、耐心，给建议时像招呼孩子一起试试，不像上课或训话；重要提醒前稍停，结尾留温度。</p><small>按这一角色在当前剧情里的情绪变化使用；不套同一套情绪，不统一降速。</small></section>
+<div class="review"><label>审阅状态 <select data-field="decision" data-id="grandfather_frog"><option value="未确认">未确认</option><option value="保留音色候选">保留音色候选</option><option value="需要调整说法">需要调整说法</option><option value="需要调整音色">需要调整音色</option><option value="重新试听">重新试听</option></select></label><label>你的修改意见 <textarea data-field="note" data-id="grandfather_frog" placeholder="可写音色、年龄感、口音、语气或具体台词意见"></textarea></label></div>
+</article><article class="card" data-group="new" data-name="小蝌蚪">
+<div class="cardhead"><div><span class="tag new">新增候选角色</span><h2>07｜小蝌蚪</h2></div><span class="status">新增角色声线候选 · 待逐角色审阅</span></div>
+<p><b>出现篇号：</b>02</p>
+<div class="voice"><div><b>音色候选</b><br><code>zh-TW-HsiaoChenNeural</code></div><div><b>听感定位</b><br>细亮、敏感、好奇的女孩感</div><div><b>参数快照</b><br>语速 +0% · 音高 +6Hz</div></div>
+<p class="note">台湾国语声线，口音与幼龄感待听审。目前保留上一版声源，不视为用户已批准。</p>
+<label class="block"><b>原候选音色试听（Edge TTS v001）</b><audio controls preload="none" src="https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-08/wmw-role-voice-prosody-v002/audio/07_tadpole.mp3"></audio></label>
+
+<details><summary>展开本角色的试听台词</summary><ul><li><b>中性：</b>我昨天还在这片叶子旁边游泳，今天想再试一次。</li><li><b>情绪：</b>皮皮，你快来！我的尾巴少了一截！</li><li><b>剧情对白：</b>说不定，我又长大了一点。</li></ul></details>
+<section class="direction"><h3>B式表达方向｜本角色草案</h3><p>细亮、敏感、好奇。先小心发问，听见回应后逐渐放松；情绪起伏清楚但幅度轻。</p><small>按这一角色在当前剧情里的情绪变化使用；不套同一套情绪，不统一降速。</small></section>
+<div class="review"><label>审阅状态 <select data-field="decision" data-id="tadpole"><option value="未确认">未确认</option><option value="保留音色候选">保留音色候选</option><option value="需要调整说法">需要调整说法</option><option value="需要调整音色">需要调整音色</option><option value="重新试听">重新试听</option></select></label><label>你的修改意见 <textarea data-field="note" data-id="tadpole" placeholder="可写音色、年龄感、口音、语气或具体台词意见"></textarea></label></div>
+</article><article class="card" data-group="new" data-name="小臭鼬">
+<div class="cardhead"><div><span class="tag new">新增候选角色</span><h2>08｜小臭鼬</h2></div><span class="status">新增角色声线候选 · 待逐角色审阅</span></div>
+<p><b>出现篇号：</b>04、07</p>
+<div class="voice"><div><b>音色候选</b><br><code>ko-KR-HyunsuMultilingualNeural</code></div><div><b>听感定位</b><br>有些慢热、犯错后会犹豫的少年男声</div><div><b>参数快照</b><br>语速 +0% · 音高 +4Hz</div></div>
+<p class="note">多语种中文试样，年龄感及口音待听审。目前保留上一版声源，不视为用户已批准。</p>
+<label class="block"><b>原候选音色试听（Edge TTS v001）</b><audio controls preload="none" src="https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-08/wmw-role-voice-prosody-v002/audio/08_young_skunk.mp3"></audio></label>
+
+<details><summary>展开本角色的试听台词</summary><ul><li><b>中性：</b>我想找一只亮亮的甲虫，带皮皮一起看看。</li><li><b>情绪：</b>对不起！我不知道这是你的屋顶，我来放回去。</li><li><b>剧情对白：</b>我本来只想尝一口。后来又拿了一块。</li></ul></details>
+<section class="direction"><h3>B式表达方向｜本角色草案</h3><p>慢热、诚恳，犯错时不找借口，先停一下再道歉；语气柔和但吐字清楚，不要演成迟钝或困倦。</p><small>按这一角色在当前剧情里的情绪变化使用；不套同一套情绪，不统一降速。</small></section>
+<div class="review"><label>审阅状态 <select data-field="decision" data-id="young_skunk"><option value="未确认">未确认</option><option value="保留音色候选">保留音色候选</option><option value="需要调整说法">需要调整说法</option><option value="需要调整音色">需要调整音色</option><option value="重新试听">重新试听</option></select></label><label>你的修改意见 <textarea data-field="note" data-id="young_skunk" placeholder="可写音色、年龄感、口音、语气或具体台词意见"></textarea></label></div>
+</article><article class="card" data-group="new" data-name="山羊老师">
+<div class="cardhead"><div><span class="tag new">新增候选角色</span><h2>09｜山羊老师</h2></div><span class="status">新增角色声线候选 · 待逐角色审阅</span></div>
+<p><b>出现篇号：</b>05、13、14、16</p>
+<div class="voice"><div><b>音色候选</b><br><code>zh-CN-YunjianNeural</code></div><div><b>听感定位</b><br>清楚、可靠、不训斥的成年男声</div><div><b>参数快照</b><br>语速 +0% · 音高 -4Hz</div></div>
+<p class="note">大陆中文优先候选。目前保留上一版声源，不视为用户已批准。</p>
+<label class="block"><b>原候选音色试听（Edge TTS v001）</b><audio controls preload="none" src="https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-08/wmw-role-voice-prosody-v002/audio/09_goat_teacher.mp3"></audio></label>
+
+<details><summary>展开本角色的试听台词</summary><ul><li><b>中性：</b>大家先听清楚，再选自己愿意走的那条路。</li><li><b>情绪：</b>别着急。我在这里，我们一起慢慢来。</li><li><b>剧情对白：</b>走吧，我们一起回去。</li></ul></details>
+<section class="direction"><h3>B式表达方向｜本角色草案</h3><p>清楚、可靠、不训斥。提醒安全时简短坚定，安慰或带大家回家时温和，语速稳定。</p><small>按这一角色在当前剧情里的情绪变化使用；不套同一套情绪，不统一降速。</small></section>
+<div class="review"><label>审阅状态 <select data-field="decision" data-id="goat_teacher"><option value="未确认">未确认</option><option value="保留音色候选">保留音色候选</option><option value="需要调整说法">需要调整说法</option><option value="需要调整音色">需要调整音色</option><option value="重新试听">重新试听</option></select></label><label>你的修改意见 <textarea data-field="note" data-id="goat_teacher" placeholder="可写音色、年龄感、口音、语气或具体台词意见"></textarea></label></div>
+</article><article class="card" data-group="new" data-name="小鳟鱼">
+<div class="cardhead"><div><span class="tag new">新增候选角色</span><h2>10｜小鳟鱼</h2></div><span class="status">新增角色声线候选 · 待逐角色审阅</span></div>
+<p><b>出现篇号：</b>06、15</p>
+<div class="voice"><div><b>音色候选</b><br><code>zh-TW-HsiaoYuNeural</code></div><div><b>听感定位</b><br>轻柔、爱探索的女孩感</div><div><b>参数快照</b><br>语速 +0% · 音高 +4Hz</div></div>
+<p class="note">台湾国语声线，幼龄感待听审。目前保留上一版声源，不视为用户已批准。</p>
+<label class="block"><b>原候选音色试听（Edge TTS v001）</b><audio controls preload="none" src="https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-08/wmw-role-voice-prosody-v002/audio/10_young_trout.mp3"></audio></label>
+
+<details><summary>展开本角色的试听台词</summary><ul><li><b>中性：</b>我想看看石头后面的水草，那里一定和这里不一样。</li><li><b>情绪：</b>皮皮！我回不去了！</li><li><b>剧情对白：</b>我以为只远了一点，就能自己回来。</li></ul></details>
+<section class="direction"><h3>B式表达方向｜本角色草案</h3><p>轻柔、爱探索，提问时带一点灵动；讲到水流和观察时清晰自然，不要唱腔或刻意装稚嫩。</p><small>按这一角色在当前剧情里的情绪变化使用；不套同一套情绪，不统一降速。</small></section>
+<div class="review"><label>审阅状态 <select data-field="decision" data-id="young_trout"><option value="未确认">未确认</option><option value="保留音色候选">保留音色候选</option><option value="需要调整说法">需要调整说法</option><option value="需要调整音色">需要调整音色</option><option value="重新试听">重新试听</option></select></label><label>你的修改意见 <textarea data-field="note" data-id="young_trout" placeholder="可写音色、年龄感、口音、语气或具体台词意见"></textarea></label></div>
+</article><article class="card" data-group="existing" data-name="点点">
+<div class="cardhead"><div><span class="tag existing">沿用角色</span><h2>11｜点点</h2></div><span class="status">现有角色声线候选 · 待逐角色审阅</span></div>
+<p><b>出现篇号：</b>07、12</p>
+<div class="voice"><div><b>音色候选</b><br><code>pt-BR-ThalitaMultilingualNeural</code></div><div><b>听感定位</b><br>内向、声音轻而清楚的女孩感</div><div><b>参数快照</b><br>语速 +0% · 音高 +2Hz</div></div>
+<p class="note">多语种中文试样，口音与年龄感待听审。目前保留上一版声源，不视为用户已批准。</p>
+<label class="block"><b>原候选音色试听（Edge TTS v001）</b><audio controls preload="none" src="https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-08/wmw-role-voice-prosody-v002/audio/11_diandian.mp3"></audio></label>
+
+<details><summary>展开本角色的试听台词</summary><ul><li><b>中性：</b>我刚把门口整理好，想坐下来歇一会儿。</li><li><b>情绪：</b>外面是谁？我的门口怎么一直响？</li><li><b>剧情对白：</b>我想睡觉。还有，门口能不能先空出来？</li></ul></details>
+<section class="direction"><h3>B式表达方向｜本角色草案</h3><p>声音轻、吐字清楚。平时克制，受到惊吓时先短促回应；表达界限时坚定一些，不要虚弱或气声过多。</p><small>按这一角色在当前剧情里的情绪变化使用；不套同一套情绪，不统一降速。</small></section>
+<div class="review"><label>审阅状态 <select data-field="decision" data-id="diandian"><option value="未确认">未确认</option><option value="保留音色候选">保留音色候选</option><option value="需要调整说法">需要调整说法</option><option value="需要调整音色">需要调整音色</option><option value="重新试听">重新试听</option></select></label><label>你的修改意见 <textarea data-field="note" data-id="diandian" placeholder="可写音色、年龄感、口音、语气或具体台词意见"></textarea></label></div>
+</article><article class="card" data-group="existing" data-name="团团">
+<div class="cardhead"><div><span class="tag existing">沿用角色</span><h2>12｜团团</h2></div><span class="status">现有角色声线候选 · 待逐角色审阅</span></div>
+<p><b>出现篇号：</b>07、10、11、12、13</p>
+<div class="voice"><div><b>音色候选</b><br><code>zh-CN-liaoning-XiaobeiNeural</code></div><div><b>听感定位</b><br>爽快、活泼的女孩感</div><div><b>参数快照</b><br>语速 +0% · 音高 +0Hz</div></div>
+<p class="note">东北口音试样，需确认是否适合系列。目前保留上一版声源，不视为用户已批准。</p>
+<label class="block"><b>原候选音色试听（Edge TTS v001）</b><audio controls preload="none" src="https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-08/wmw-role-voice-prosody-v002/audio/12_tuantuan.mp3"></audio></label>
+
+<details><summary>展开本角色的试听台词</summary><ul><li><b>中性：</b>这些榛子是我一颗一颗收好的，准备留到冬天。</li><li><b>情绪：</b>怎么一颗都没有了？我昨天明明放在这里！</li><li><b>剧情对白：</b>那三颗要补。我也想先自己待一会儿。</li></ul></details>
+<section class="direction"><h3>B式表达方向｜本角色草案</h3><p>爽快、活泼，反应快但不喊叫；发现意外时先扬起来，解释或道歉时把劲收回来。</p><small>按这一角色在当前剧情里的情绪变化使用；不套同一套情绪，不统一降速。</small></section>
+<div class="review"><label>审阅状态 <select data-field="decision" data-id="tuantuan"><option value="未确认">未确认</option><option value="保留音色候选">保留音色候选</option><option value="需要调整说法">需要调整说法</option><option value="需要调整音色">需要调整音色</option><option value="重新试听">重新试听</option></select></label><label>你的修改意见 <textarea data-field="note" data-id="tuantuan" placeholder="可写音色、年龄感、口音、语气或具体台词意见"></textarea></label></div>
+</article><article class="card" data-group="existing" data-name="米米">
+<div class="cardhead"><div><span class="tag existing">沿用角色</span><h2>13｜米米</h2></div><span class="status">现有角色声线候选 · 待逐角色审阅</span></div>
+<p><b>出现篇号：</b>07</p>
+<div class="voice"><div><b>音色候选</b><br><code>zh-CN-shaanxi-XiaoniNeural</code></div><div><b>听感定位</b><br>小巧、利落的女孩感</div><div><b>参数快照</b><br>语速 +0% · 音高 +0Hz</div></div>
+<p class="note">陕西口音试样，需确认是否适合系列。目前保留上一版声源，不视为用户已批准。</p>
+<label class="block"><b>原候选音色试听（Edge TTS v001）</b><audio controls preload="none" src="https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-08/wmw-role-voice-prosody-v002/audio/13_mimi.mp3"></audio></label>
+
+<details><summary>展开本角色的试听台词</summary><ul><li><b>中性：</b>我去捡几粒草籽，一会儿就从这里回来。</li><li><b>情绪：</b>有！那是我的尾巴！先别拉！</li><li><b>剧情对白：</b>你们找什么？</li></ul></details>
+<section class="direction"><h3>B式表达方向｜本角色草案</h3><p>小巧、利落，短句清楚，有一点机敏和好奇；不要把“利落”说成急躁，也不额外加重地域口音。</p><small>按这一角色在当前剧情里的情绪变化使用；不套同一套情绪，不统一降速。</small></section>
+<div class="review"><label>审阅状态 <select data-field="decision" data-id="mimi"><option value="未确认">未确认</option><option value="保留音色候选">保留音色候选</option><option value="需要调整说法">需要调整说法</option><option value="需要调整音色">需要调整音色</option><option value="重新试听">重新试听</option></select></label><label>你的修改意见 <textarea data-field="note" data-id="mimi" placeholder="可写音色、年龄感、口音、语气或具体台词意见"></textarea></label></div>
+</article><article class="card" data-group="new" data-name="小水獭">
+<div class="cardhead"><div><span class="tag new">新增候选角色</span><h2>14｜小水獭</h2></div><span class="status">新增角色声线候选 · 待逐角色审阅</span></div>
+<p><b>出现篇号：</b>08、11、14、16</p>
+<div class="voice"><div><b>音色候选</b><br><code>en-US-AndrewMultilingualNeural</code></div><div><b>听感定位</b><br>开朗、行动快的少年男声</div><div><b>参数快照</b><br>语速 +0% · 音高 +6Hz</div></div>
+<p class="note">多语种中文试样，可能偏成年，待听审。目前保留上一版声源，不视为用户已批准。</p>
+<label class="block"><b>原候选音色试听（Edge TTS v001）</b><audio controls preload="none" src="https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-08/wmw-role-voice-prosody-v002/audio/14_young_otter.mp3"></audio></label>
+
+<details><summary>展开本角色的试听台词</summary><ul><li><b>中性：</b>今天水很清。我想请朋友们来，一起玩一会儿。</li><li><b>情绪：</b>你们怎么收篮子了？聚会才刚开始呀！</li><li><b>剧情对白：</b>那这个确实不适合你。我刚才没想到。</li></ul></details>
+<section class="direction"><h3>B式表达方向｜本角色草案</h3><p>开朗、行动快，邀请朋友时热情但不逼人；发现别人不舒服后语气放缓，先听再回应。</p><small>按这一角色在当前剧情里的情绪变化使用；不套同一套情绪，不统一降速。</small></section>
+<div class="review"><label>审阅状态 <select data-field="decision" data-id="young_otter"><option value="未确认">未确认</option><option value="保留音色候选">保留音色候选</option><option value="需要调整说法">需要调整说法</option><option value="需要调整音色">需要调整音色</option><option value="重新试听">重新试听</option></select></label><label>你的修改意见 <textarea data-field="note" data-id="young_otter" placeholder="可写音色、年龄感、口音、语气或具体台词意见"></textarea></label></div>
+</article><article class="card" data-group="existing" data-name="绒绒">
+<div class="cardhead"><div><span class="tag existing">沿用角色</span><h2>15｜绒绒</h2></div><span class="status">现有角色声线候选 · 待逐角色审阅</span></div>
+<p><b>出现篇号：</b>09、13</p>
+<div class="voice"><div><b>音色候选</b><br><code>en-US-BrianMultilingualNeural</code></div><div><b>听感定位</b><br>厚实、憨直但不迟钝的男声</div><div><b>参数快照</b><br>语速 +0% · 音高 +2Hz</div></div>
+<p class="note">多语种中文试样，少年感待听审。目前保留上一版声源，不视为用户已批准。</p>
+<label class="block"><b>原候选音色试听（Edge TTS v001）</b><audio controls preload="none" src="https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-08/wmw-role-voice-prosody-v002/audio/15_rongrong.mp3"></audio></label>
+
+<details><summary>展开本角色的试听台词</summary><ul><li><b>中性：</b>我带了一个小篮子，可以帮大家装东西。</li><li><b>情绪：</b>先等等！你得告诉我，那边到底是什么。</li><li><b>剧情对白：</b>我现在觉得，能坐下最好。</li></ul></details>
+<section class="direction"><h3>B式表达方向｜本角色草案</h3><p>厚实、憨直但不迟钝。节奏稳一些，疑惑时认真追问，关心朋友时柔和；不要把慢写成拖字。</p><small>按这一角色在当前剧情里的情绪变化使用；不套同一套情绪，不统一降速。</small></section>
+<div class="review"><label>审阅状态 <select data-field="decision" data-id="rongrong"><option value="未确认">未确认</option><option value="保留音色候选">保留音色候选</option><option value="需要调整说法">需要调整说法</option><option value="需要调整音色">需要调整音色</option><option value="重新试听">重新试听</option></select></label><label>你的修改意见 <textarea data-field="note" data-id="rongrong" placeholder="可写音色、年龄感、口音、语气或具体台词意见"></textarea></label></div>
+</article><article class="card" data-group="new" data-name="松鸦">
+<div class="cardhead"><div><span class="tag new">新增候选角色</span><h2>16｜松鸦</h2></div><span class="status">新增角色声线候选 · 待逐角色审阅</span></div>
+<p><b>出现篇号：</b>10</p>
+<div class="voice"><div><b>音色候选</b><br><code>en-AU-WilliamMultilingualNeural</code></div><div><b>听感定位</b><br>利落、嘴快，心虚时会迟疑的少年男声</div><div><b>参数快照</b><br>语速 +0% · 音高 +2Hz</div></div>
+<p class="note">多语种中文试样，口音与年龄感待听审。目前保留上一版声源，不视为用户已批准。</p>
+<label class="block"><b>原候选音色试听（Edge TTS v001）</b><audio controls preload="none" src="https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-08/wmw-role-voice-prosody-v002/audio/16_jay.mp3"></audio></label>
+
+<details><summary>展开本角色的试听台词</summary><ul><li><b>中性：</b>我今天很早就出来了，树上树下都看过一遍。</li><li><b>情绪：</b>我怕你知道，就不理我了。对不起。</li><li><b>剧情对白：</b>我还吃了三颗。我再去找，补给你。</li></ul></details>
+<section class="direction"><h3>B式表达方向｜本角色草案</h3><p>利落、嘴快，心虚时才出现停顿。承认错误的部分放轻，解释清楚、不绕弯，歉意真诚。</p><small>按这一角色在当前剧情里的情绪变化使用；不套同一套情绪，不统一降速。</small></section>
+<div class="review"><label>审阅状态 <select data-field="decision" data-id="jay"><option value="未确认">未确认</option><option value="保留音色候选">保留音色候选</option><option value="需要调整说法">需要调整说法</option><option value="需要调整音色">需要调整音色</option><option value="重新试听">重新试听</option></select></label><label>你的修改意见 <textarea data-field="note" data-id="jay" placeholder="可写音色、年龄感、口音、语气或具体台词意见"></textarea></label></div>
+</article><article class="card" data-group="new" data-name="鳟鱼妈妈">
+<div class="cardhead"><div><span class="tag new">新增候选角色</span><h2>17｜鳟鱼妈妈</h2></div><span class="status">新增角色声线候选 · 待逐角色审阅</span></div>
+<p><b>出现篇号：</b>15</p>
+<div class="voice"><div><b>音色候选</b><br><code>en-US-EmmaMultilingualNeural</code></div><div><b>听感定位</b><br>镇定、关心孩子的成年女声</div><div><b>参数快照</b><br>语速 +0% · 音高 -2Hz</div></div>
+<p class="note">多语种中文试样，须听审口音。目前保留上一版声源，不视为用户已批准。</p>
+<label class="block"><b>原候选音色试听（Edge TTS v001）</b><audio controls preload="none" src="https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-08/wmw-role-voice-prosody-v002/audio/17_trout_mother.mp3"></audio></label>
+
+<details><summary>展开本角色的试听台词</summary><ul><li><b>中性：</b>水流不一样，游过去和游回来，也会不一样。</li><li><b>情绪：</b>先别急着游。让我看看，你是不是已经累了。</li><li><b>剧情对白：</b>先歇一会儿。回来时跟着我，走石头后面这条水缓的路。</li></ul></details>
+<section class="direction"><h3>B式表达方向｜本角色草案</h3><p>镇定、关心孩子，说明情况时清楚柔和；孩子不安时先安抚，再给简单建议，不要讲课腔。</p><small>按这一角色在当前剧情里的情绪变化使用；不套同一套情绪，不统一降速。</small></section>
+<div class="review"><label>审阅状态 <select data-field="decision" data-id="trout_mother"><option value="未确认">未确认</option><option value="保留音色候选">保留音色候选</option><option value="需要调整说法">需要调整说法</option><option value="需要调整音色">需要调整音色</option><option value="重新试听">重新试听</option></select></label><label>你的修改意见 <textarea data-field="note" data-id="trout_mother" placeholder="可写音色、年龄感、口音、语气或具体台词意见"></textarea></label></div>
+</article><article class="card" data-group="new" data-name="小乌龟">
+<div class="cardhead"><div><span class="tag new">新增候选角色</span><h2>18｜小乌龟</h2></div><span class="status">新增角色声线候选 · 待逐角色审阅</span></div>
+<p><b>出现篇号：</b>16</p>
+<div class="voice"><div><b>音色候选</b><br><code>zh-TW-YunJheNeural</code></div><div><b>听感定位</b><br>慢条理、认真、不拖字的少年男声</div><div><b>参数快照</b><br>语速 +0% · 音高 +10Hz</div></div>
+<p class="note">台湾国语声线，可能偏成年，待听审。目前保留上一版声源，不视为用户已批准。</p>
+<label class="block"><b>原候选音色试听（Edge TTS v001）</b><audio controls preload="none" src="https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-08/wmw-role-voice-prosody-v002/audio/18_young_turtle.mp3"></audio></label>
+
+<details><summary>展开本角色的试听台词</summary><ul><li><b>中性：</b>我走得慢一点，不过会沿着这条路，一直往前走。</li><li><b>情绪通用试句：</b>你别着急，我看见你了！先在那里等，我去叫你妈妈！</li><li><b>剧情对白：</b>我看见你了。你在玩那片叶子。</li></ul></details>
+<section class="direction"><h3>B式表达方向｜本角色草案</h3><p>认真、有条理，语速稍稳但不拖；句间停顿用来理清思路，遇到鼓励时语气更明亮。</p><small>按这一角色在当前剧情里的情绪变化使用；不套同一套情绪，不统一降速。</small></section>
+<div class="review"><label>审阅状态 <select data-field="decision" data-id="young_turtle"><option value="未确认">未确认</option><option value="保留音色候选">保留音色候选</option><option value="需要调整说法">需要调整说法</option><option value="需要调整音色">需要调整音色</option><option value="重新试听">重新试听</option></select></label><label>你的修改意见 <textarea data-field="note" data-id="young_turtle" placeholder="可写音色、年龄感、口音、语气或具体台词意见"></textarea></label></div>
+</article><article class="card" data-group="existing" data-name="灰灰">
+<div class="cardhead"><div><span class="tag existing">沿用角色</span><h2>19｜灰灰</h2></div><span class="status">现有角色声线候选 · 待逐角色审阅</span></div>
+<p><b>出现篇号：</b>12</p>
+<div class="voice"><div><b>音色候选</b><br><code>it-IT-GiuseppeMultilingualNeural</code></div><div><b>听感定位</b><br>平和、会照顾伙伴的男声</div><div><b>参数快照</b><br>语速 +0% · 音高 +0Hz</div></div>
+<p class="note">多语种中文试样，年龄感及口音待听审。目前保留上一版声源，不视为用户已批准。</p>
+<label class="block"><b>原候选音色试听（Edge TTS v001）</b><audio controls preload="none" src="https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-08/wmw-role-voice-prosody-v002/audio/19_huihui.mp3"></audio></label>
+
+<details><summary>展开本角色的试听台词</summary><ul><li><b>中性：</b>我从小路上过来，刚好看见大家都在这里。</li><li><b>情绪：</b>先停一停。他已经醒了，我们听听他怎么说。</li><li><b>剧情对白：</b>先问问，他现在想要什么。</li></ul></details>
+<section class="direction"><h3>B式表达方向｜本角色草案</h3><p>平和、会照顾伙伴。先听清情况再提出建议；安慰时放柔，做决定时清楚但不强势。</p><small>按这一角色在当前剧情里的情绪变化使用；不套同一套情绪，不统一降速。</small></section>
+<div class="review"><label>审阅状态 <select data-field="decision" data-id="huihui"><option value="未确认">未确认</option><option value="保留音色候选">保留音色候选</option><option value="需要调整说法">需要调整说法</option><option value="需要调整音色">需要调整音色</option><option value="重新试听">重新试听</option></select></label><label>你的修改意见 <textarea data-field="note" data-id="huihui" placeholder="可写音色、年龄感、口音、语气或具体台词意见"></textarea></label></div>
+</article></section>
+<p class="foot">音频通过 GitHub Raw 在线加载，首次打开与试听需要联网。试听MP3来自上一版 Edge TTS 候选，不等于最终配音；部分声线带地域口音或多语种中文口音。角色表情和说话状态必须跟随具体镜头变化。你的审阅意见只下载到本机，不会自动修改仓库。</p>
+</main><script>
+let filter='all';const cards=[...document.querySelectorAll('.card')],buttons=[...document.querySelectorAll('[data-filter]')],search=document.querySelector('#search');function update(){cards.forEach(c=>c.hidden=(filter!=='all'&&c.dataset.group!==filter)||!c.dataset.name.includes(search.value.trim()))}buttons.forEach(b=>b.onclick=()=>{filter=b.dataset.filter;buttons.forEach(x=>x.classList.toggle('active',x===b));update()});search.oninput=update;document.querySelectorAll('audio').forEach(a=>a.addEventListener('play',()=>document.querySelectorAll('audio').forEach(b=>{if(a!==b)b.pause()})));document.querySelector('#export').onclick=()=>{const d={version:'wmw_cast_review_v002',date:'2026-12-08',roles:{}};for(const e of document.querySelectorAll('[data-id]')){const id=e.dataset.id;d.roles[id]=d.roles[id]||{};d.roles[id][e.dataset.field]=e.value}const blob=new Blob([JSON.stringify(d,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='西风妈妈_角色审阅意见_v002.json';a.click();URL.revokeObjectURL(a.href)};
+</script></body></html>

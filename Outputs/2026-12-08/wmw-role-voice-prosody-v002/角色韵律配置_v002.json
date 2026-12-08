@@ -1,0 +1,354 @@
+{
+  "version": "wmw_cast_voice_prosody_v002",
+  "date": "2026-12-08",
+  "shared_delivery_standard": "natural rate, complete turns, meaning-based pauses, one main emphasis per sentence, role and scene specific emotional changes",
+  "important_scope": "Existing voice IDs and audition audio remain as v001 candidates. Qwen B style is a draft delivery direction, not yet synthesized in these existing timbres.",
+  "qwen_b_reference_voice": "Dylan preset; demonstration only, not a locked role voice.",
+  "roles": [
+    {
+      "id": "narrator",
+      "name": "皮皮妈妈／旁白",
+      "episodes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "voice_id": "zh-CN-XiaoxiaoNeural",
+      "provider": "edge-tts_v001_candidate",
+      "voice_trait": "温暖的成年女性讲述",
+      "rate": "+0%",
+      "pitch": "-2Hz",
+      "voice_status": "existing_source_confirmed",
+      "performance_direction_draft": "像皮皮妈妈在孩子身边讲故事，温暖、口语化。叙述跟着画面顺下来；转折前留一点呼吸，重要细节稍强调，情绪过后自然收住，不要每句都用力表演。",
+      "review_status": "pending_user_review"
+    },
+    {
+      "id": "pipi",
+      "name": "皮皮",
+      "episodes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "voice_id": "zh-CN-YunxiaNeural",
+      "provider": "edge-tts_v001_candidate",
+      "voice_trait": "清亮、好奇的男孩感",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "voice_status": "candidate_not_approved",
+      "performance_direction_draft": "好奇、真诚、反应快。提问自然上扬；担心时稍急，确认安全后放柔；安慰伙伴时稳下来。避免过度奶声奶气或句句兴奋。",
+      "review_status": "pending_user_review"
+    },
+    {
+      "id": "lili",
+      "name": "栗栗",
+      "episodes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        11,
+        13,
+        14
+      ],
+      "voice_id": "zh-CN-XiaoyiNeural",
+      "provider": "edge-tts_v001_candidate",
+      "voice_trait": "清楚、认真、略柔和的女孩感",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "voice_status": "candidate_not_approved",
+      "performance_direction_draft": "亲切而利落，像会照看朋友的伙伴。提醒时坚定但不训人；担心时语速稍快，放心后松下来。",
+      "review_status": "pending_user_review"
+    },
+    {
+      "id": "young_fox",
+      "name": "小狐狸",
+      "episodes": [
+        1,
+        3,
+        6,
+        9,
+        16
+      ],
+      "voice_id": "zh-CN-YunxiNeural",
+      "provider": "edge-tts_v001_candidate",
+      "voice_trait": "灵活、爱逞能的少年男声",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "voice_status": "candidate_not_approved",
+      "performance_direction_draft": "按刚才的B样音方向：开头有点得意但不喊；失败时先急着找理由；承认不会时略停、放轻，带一点不好意思，最后的解释自然收尾。",
+      "review_status": "pending_user_review"
+    },
+    {
+      "id": "redwing_mother",
+      "name": "红翼鸟妈妈",
+      "episodes": [
+        1,
+        4,
+        5
+      ],
+      "voice_id": "en-US-AvaMultilingualNeural",
+      "provider": "edge-tts_v001_candidate",
+      "voice_trait": "温和但会着急的成年女声",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "voice_status": "candidate_not_approved",
+      "performance_direction_draft": "温和、细心，巢受影响时短暂着急但不惊慌；得到帮助后明显放松，感谢说得真诚轻柔。",
+      "review_status": "pending_user_review"
+    },
+    {
+      "id": "grandfather_frog",
+      "name": "青蛙爷爷",
+      "episodes": [
+        2,
+        6,
+        8
+      ],
+      "voice_id": "zh-CN-YunyangNeural",
+      "provider": "edge-tts_v001_candidate",
+      "voice_trait": "沉稳、耐心的长者男声",
+      "rate": "+0%",
+      "pitch": "-12Hz",
+      "voice_status": "candidate_not_approved",
+      "performance_direction_draft": "沉稳、耐心，给建议时像招呼孩子一起试试，不像上课或训话；重要提醒前稍停，结尾留温度。",
+      "review_status": "pending_user_review"
+    },
+    {
+      "id": "tadpole",
+      "name": "小蝌蚪",
+      "episodes": [
+        2
+      ],
+      "voice_id": "zh-TW-HsiaoChenNeural",
+      "provider": "edge-tts_v001_candidate",
+      "voice_trait": "细亮、敏感、好奇的女孩感",
+      "rate": "+0%",
+      "pitch": "+6Hz",
+      "voice_status": "candidate_not_approved",
+      "performance_direction_draft": "细亮、敏感、好奇。先小心发问，听见回应后逐渐放松；情绪起伏清楚但幅度轻。",
+      "review_status": "pending_user_review"
+    },
+    {
+      "id": "young_skunk",
+      "name": "小臭鼬",
+      "episodes": [
+        4,
+        7
+      ],
+      "voice_id": "ko-KR-HyunsuMultilingualNeural",
+      "provider": "edge-tts_v001_candidate",
+      "voice_trait": "有些慢热、犯错后会犹豫的少年男声",
+      "rate": "+0%",
+      "pitch": "+4Hz",
+      "voice_status": "candidate_not_approved",
+      "performance_direction_draft": "慢热、诚恳，犯错时不找借口，先停一下再道歉；语气柔和但吐字清楚，不要演成迟钝或困倦。",
+      "review_status": "pending_user_review"
+    },
+    {
+      "id": "goat_teacher",
+      "name": "山羊老师",
+      "episodes": [
+        5,
+        13,
+        14,
+        16
+      ],
+      "voice_id": "zh-CN-YunjianNeural",
+      "provider": "edge-tts_v001_candidate",
+      "voice_trait": "清楚、可靠、不训斥的成年男声",
+      "rate": "+0%",
+      "pitch": "-4Hz",
+      "voice_status": "candidate_not_approved",
+      "performance_direction_draft": "清楚、可靠、不训斥。提醒安全时简短坚定，安慰或带大家回家时温和，语速稳定。",
+      "review_status": "pending_user_review"
+    },
+    {
+      "id": "young_trout",
+      "name": "小鳟鱼",
+      "episodes": [
+        6,
+        15
+      ],
+      "voice_id": "zh-TW-HsiaoYuNeural",
+      "provider": "edge-tts_v001_candidate",
+      "voice_trait": "轻柔、爱探索的女孩感",
+      "rate": "+0%",
+      "pitch": "+4Hz",
+      "voice_status": "candidate_not_approved",
+      "performance_direction_draft": "轻柔、爱探索，提问时带一点灵动；讲到水流和观察时清晰自然，不要唱腔或刻意装稚嫩。",
+      "review_status": "pending_user_review"
+    },
+    {
+      "id": "diandian",
+      "name": "点点",
+      "episodes": [
+        7,
+        12
+      ],
+      "voice_id": "pt-BR-ThalitaMultilingualNeural",
+      "provider": "edge-tts_v001_candidate",
+      "voice_trait": "内向、声音轻而清楚的女孩感",
+      "rate": "+0%",
+      "pitch": "+2Hz",
+      "voice_status": "candidate_not_approved",
+      "performance_direction_draft": "声音轻、吐字清楚。平时克制，受到惊吓时先短促回应；表达界限时坚定一些，不要虚弱或气声过多。",
+      "review_status": "pending_user_review"
+    },
+    {
+      "id": "tuantuan",
+      "name": "团团",
+      "episodes": [
+        7,
+        10,
+        11,
+        12,
+        13
+      ],
+      "voice_id": "zh-CN-liaoning-XiaobeiNeural",
+      "provider": "edge-tts_v001_candidate",
+      "voice_trait": "爽快、活泼的女孩感",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "voice_status": "candidate_not_approved",
+      "performance_direction_draft": "爽快、活泼，反应快但不喊叫；发现意外时先扬起来，解释或道歉时把劲收回来。",
+      "review_status": "pending_user_review"
+    },
+    {
+      "id": "mimi",
+      "name": "米米",
+      "episodes": [
+        7
+      ],
+      "voice_id": "zh-CN-shaanxi-XiaoniNeural",
+      "provider": "edge-tts_v001_candidate",
+      "voice_trait": "小巧、利落的女孩感",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "voice_status": "candidate_not_approved",
+      "performance_direction_draft": "小巧、利落，短句清楚，有一点机敏和好奇；不要把“利落”说成急躁，也不额外加重地域口音。",
+      "review_status": "pending_user_review"
+    },
+    {
+      "id": "young_otter",
+      "name": "小水獭",
+      "episodes": [
+        8,
+        11,
+        14,
+        16
+      ],
+      "voice_id": "en-US-AndrewMultilingualNeural",
+      "provider": "edge-tts_v001_candidate",
+      "voice_trait": "开朗、行动快的少年男声",
+      "rate": "+0%",
+      "pitch": "+6Hz",
+      "voice_status": "candidate_not_approved",
+      "performance_direction_draft": "开朗、行动快，邀请朋友时热情但不逼人；发现别人不舒服后语气放缓，先听再回应。",
+      "review_status": "pending_user_review"
+    },
+    {
+      "id": "rongrong",
+      "name": "绒绒",
+      "episodes": [
+        9,
+        13
+      ],
+      "voice_id": "en-US-BrianMultilingualNeural",
+      "provider": "edge-tts_v001_candidate",
+      "voice_trait": "厚实、憨直但不迟钝的男声",
+      "rate": "+0%",
+      "pitch": "+2Hz",
+      "voice_status": "candidate_not_approved",
+      "performance_direction_draft": "厚实、憨直但不迟钝。节奏稳一些，疑惑时认真追问，关心朋友时柔和；不要把慢写成拖字。",
+      "review_status": "pending_user_review"
+    },
+    {
+      "id": "jay",
+      "name": "松鸦",
+      "episodes": [
+        10
+      ],
+      "voice_id": "en-AU-WilliamMultilingualNeural",
+      "provider": "edge-tts_v001_candidate",
+      "voice_trait": "利落、嘴快，心虚时会迟疑的少年男声",
+      "rate": "+0%",
+      "pitch": "+2Hz",
+      "voice_status": "candidate_not_approved",
+      "performance_direction_draft": "利落、嘴快，心虚时才出现停顿。承认错误的部分放轻，解释清楚、不绕弯，歉意真诚。",
+      "review_status": "pending_user_review"
+    },
+    {
+      "id": "trout_mother",
+      "name": "鳟鱼妈妈",
+      "episodes": [
+        15
+      ],
+      "voice_id": "en-US-EmmaMultilingualNeural",
+      "provider": "edge-tts_v001_candidate",
+      "voice_trait": "镇定、关心孩子的成年女声",
+      "rate": "+0%",
+      "pitch": "-2Hz",
+      "voice_status": "candidate_not_approved",
+      "performance_direction_draft": "镇定、关心孩子，说明情况时清楚柔和；孩子不安时先安抚，再给简单建议，不要讲课腔。",
+      "review_status": "pending_user_review"
+    },
+    {
+      "id": "young_turtle",
+      "name": "小乌龟",
+      "episodes": [
+        16
+      ],
+      "voice_id": "zh-TW-YunJheNeural",
+      "provider": "edge-tts_v001_candidate",
+      "voice_trait": "慢条理、认真、不拖字的少年男声",
+      "rate": "+0%",
+      "pitch": "+10Hz",
+      "voice_status": "candidate_not_approved",
+      "performance_direction_draft": "认真、有条理，语速稍稳但不拖；句间停顿用来理清思路，遇到鼓励时语气更明亮。",
+      "review_status": "pending_user_review"
+    },
+    {
+      "id": "huihui",
+      "name": "灰灰",
+      "episodes": [
+        12
+      ],
+      "voice_id": "it-IT-GiuseppeMultilingualNeural",
+      "provider": "edge-tts_v001_candidate",
+      "voice_trait": "平和、会照顾伙伴的男声",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "voice_status": "candidate_not_approved",
+      "performance_direction_draft": "平和、会照顾伙伴。先听清情况再提出建议；安慰时放柔，做决定时清楚但不强势。",
+      "review_status": "pending_user_review"
+    }
+  ]
+}
