@@ -27,3 +27,7 @@
 取材 Thornton W. Burgess, Old Mother West Wind，第2章 Why Grandfather Frog Has No Tail。大幅改编，仅保留尾巴差异与向长辈提问的框架，去除原作惩罚与外貌羞辱、重写成长困惑和安抚，不冒称忠实复述。
 
 工程已保存稿件快照、实际原音、图片、提示、时间轴、分镜、拼音和检查记录。使用仓库既有Python依赖与`episodes/fable001/v001/fonts/`字体。先运行`tools/build_subtitles.py`，再运行`tools/render_episode.py --output 成片路径`，加`--clean`导出无字幕版；`tools/check_baselines.py`复核字体基线，`tools/synthesize.py`按当前声源参数重新合成。先读[统一制作规范](../../../docs/production/WEST_WIND_VIDEO_STANDARD.md)。本次只制作WMW002，不自动继续WMW003，也不改原主线063/064记录。
+
+## 仓库同步核验
+
+完整内容提交`6c84d409ec0815cd4a0c86f80612a985c2a02dcd`，素材提交`87abe1f3d8fd4911070a9ad156e2ecdf1ca37374`。已从远端完整读取本次279个工程、交付和更新文档，合计57,830,078字节；HTTP状态、长度及SHA256逐项一致，包含双MP4和111个工程MP3。详见[同步核验记录](checks/github-sync-verification.json)。Git传输接口认证异常后改用已授权的GitHub Git-data API完成成片同步，没有改变视频内容或平台发布状态。

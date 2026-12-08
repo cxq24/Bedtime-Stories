@@ -1088,6 +1088,11 @@
         "status": "synced_remote_copy_cover_and_documents_verified",
         "content_commit": "1633663554c00c61e95ea32aacc5c8249b6a357e",
         "record": "episodes/wmw001/v001/publish_v002/github-sync-verification.json"
+      },
+      "github_sync": {
+        "status": "synced_all_279_files_fully_hash_verified",
+        "content_commit": "6c84d409ec0815cd4a0c86f80612a985c2a02dcd",
+        "record": "episodes/wmw002/v001/checks/github-sync-verification.json"
       }
     },
     "asset_archive": {
@@ -1096,7 +1101,7 @@
       "trial_audio": "v004_mixed_track_sentence_sources_phrase_sources_and_timeline_present",
       "verification": "214_existing_remote_files_fully_read_and_hash_verified_before_documentation_refresh",
       "full_episode_audio": "wmw001_v001_106_engineering_mp3_files_decoded_and_remote_hash_verified",
-      "latest_full_episode_audio": "wmw002_v001_111_mp3_files_decoded"
+      "latest_full_episode_audio": "wmw002_v001_111_mp3_files_decoded_and_remote_hash_verified"
     },
     "full_episode": {
       "status": "technical_passed_user_review_pending",
@@ -1148,7 +1153,12 @@
           "抖音",
           "B站",
           "微信视频号"
-        ]
+        ],
+        "github_sync": {
+          "status": "synced_all_279_files_fully_hash_verified",
+          "content_commit": "6c84d409ec0815cd4a0c86f80612a985c2a02dcd",
+          "record": "episodes/wmw002/v001/checks/github-sync-verification.json"
+        }
       },
       "videos": [
         {
@@ -1167,8 +1177,9 @@
         }
       ],
       "github_sync": {
-        "status": "prepared_for_sync",
-        "asset_commit": "87abe1f3d8fd4911070a9ad156e2ecdf1ca37374"
+        "status": "synced_all_279_files_fully_hash_verified",
+        "content_commit": "6c84d409ec0815cd4a0c86f80612a985c2a02dcd",
+        "record": "episodes/wmw002/v001/checks/github-sync-verification.json"
       }
     },
     "publishing_policy": {
