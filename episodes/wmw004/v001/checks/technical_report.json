@@ -1,5 +1,5 @@
 {
-  "status": "main_blob_created_clean_full_decode_passed_raster_baseline_passed_user_review_pending",
+  "status": "remote_all_files_verified_both_videos_decode_raster_baseline_passed_user_review_pending",
   "episode": "wmw004",
   "duration_s": 126.56,
   "fps": 25,
@@ -49,7 +49,7 @@
   },
   "clean_video_sha256": "2d3c127ce6b05aefb1a3b093155f042449db3c82155ac0184eb0912157e495b9",
   "full_decode_clean": "passed",
-  "full_decode_main": "not_yet_stream_decoded_after_commit",
+  "full_decode_main": "passed_streaming_from_raw_github",
   "raster_baseline_check": "passed",
   "audio_full_human_listening": "not_certified_user_listening_pending",
   "story_text_match_to_source": "passed_exact_after_paragraph_split",
@@ -60,5 +60,11 @@
   "video_sha256": {
     "main": "2766892930cdcac6cfcdd21dfdca848d2811e79a29aec09f493eeca30d968c82",
     "clean": "2d3c127ce6b05aefb1a3b093155f042449db3c82155ac0184eb0912157e495b9"
+  },
+  "remote_file_verification": {
+    "status": "passed",
+    "commit": "f9b5a1baa41c70714566269daa082f42c7354026",
+    "changed_file_count": 234,
+    "total_bytes": 31166934
   }
 }
