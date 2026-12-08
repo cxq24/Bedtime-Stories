@@ -1,0 +1,150 @@
+{
+  "status": "text_and_final_scene_contact_review_passed",
+  "scope": "full_wmw002",
+  "assets": {
+    "tadpole01": "同一棕色圆头小蝌蚪，有完整渐细尾巴和两条后腿；从始至终尾长一致，后腿开头已存在但遮挡，转身才看见；无前肢，不在本片段完全变青蛙",
+    "frog01": "橄榄绿、奶油腹、粉颊大眼、无尾的青蛙爷爷，侧坐平石上",
+    "leaf01": "固定的一片宽绿水草叶，用来比较昨天能碰到的距离",
+    "leaf02": "一片单独的棕色落叶，原在前方→第一次轻碰→皮皮拨到左边→一直留在侧边",
+    "branch01": "皮皮用于拨叶的细树枝；拨完可放岸边，不带走",
+    "location01": "同一清浅池塘，兔左岸、刺猬左中岸、青蛙右岸平石，蝌蚪始终在透明浅水中",
+    "memory01": "仅在昨天对白中出现云朵回忆小图，昨天尾巴较长可碰绿叶；现实尾巴不随之变长"
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "start_unit": 0,
+      "start_source": null,
+      "visible": [
+        "pipi",
+        "tadpole"
+      ],
+      "state": "皮皮蹲在左侧岸边；小蝌蚪在清浅水里着急，后腿被身体和水草遮挡",
+      "image": "images/scene_A.png"
+    },
+    {
+      "id": "B",
+      "start_unit": null,
+      "start_source": "wmw002_u005",
+      "visible": [
+        "pipi",
+        "lili",
+        "tadpole"
+      ],
+      "state": "栗栗从岸边凑近，关切询问；蝌蚪仍在水中",
+      "image": "images/scene_B.png"
+    },
+    {
+      "id": "C",
+      "start_unit": null,
+      "start_source": "wmw002_u008_p1",
+      "visible": [
+        "pipi",
+        "lili",
+        "tadpole",
+        "grandfather_frog"
+      ],
+      "state": "青蛙爷爷在右岸平石上侧坐，无尾巴；温和回应",
+      "image": "images/scene_C.png"
+    },
+    {
+      "id": "D",
+      "start_unit": null,
+      "start_source": "wmw002_u016_p1",
+      "visible": [
+        "pipi",
+        "lili",
+        "tadpole",
+        "grandfather_frog"
+      ],
+      "state": "蝌蚪转身，两条后腿显露，皮皮惊喜；尾巴长度不变",
+      "image": "images/scene_D.png"
+    },
+    {
+      "id": "E",
+      "start_unit": null,
+      "start_source": "wmw002_u020",
+      "visible": [
+        "pipi",
+        "lili",
+        "tadpole",
+        "grandfather_frog"
+      ],
+      "state": "第一次试蹬歪了，轻碰前方一片棕落叶，没有伤害",
+      "image": "images/scene_E.png"
+    },
+    {
+      "id": "F",
+      "start_unit": null,
+      "start_source": "wmw002_u022",
+      "visible": [
+        "pipi",
+        "lili",
+        "tadpole",
+        "grandfather_frog"
+      ],
+      "state": "皮皮用细枝把棕落叶拨向左侧，前方游道清空",
+      "image": "images/scene_F.png"
+    },
+    {
+      "id": "G",
+      "start_unit": null,
+      "start_source": "wmw002_u024_p1",
+      "visible": [
+        "pipi",
+        "lili",
+        "tadpole",
+        "grandfather_frog"
+      ],
+      "state": "再试一次，蝌蚪向前游一小段；落叶停在左侧",
+      "image": "images/scene_G.png"
+    },
+    {
+      "id": "H",
+      "start_unit": null,
+      "start_source": "wmw002_u024_p2",
+      "visible": [
+        "pipi",
+        "lili",
+        "tadpole",
+        "grandfather_frog"
+      ],
+      "state": "蝌蚪回头看腿和尾巴，小心确认成功；爷爷点头鼓励",
+      "image": "images/scene_H.png"
+    },
+    {
+      "id": "I",
+      "start_unit": null,
+      "start_source": "wmw002_u027_p1",
+      "visible": [
+        "pipi",
+        "lili",
+        "tadpole",
+        "grandfather_frog"
+      ],
+      "state": "夕阳下皮皮栗栗站起准备回家；细枝留岸边",
+      "image": "images/scene_I.png"
+    },
+    {
+      "id": "J",
+      "start_unit": null,
+      "start_source": "wmw002_u027_p2",
+      "visible": [
+        "pipi",
+        "lili",
+        "tadpole"
+      ],
+      "state": "两位朋友沿岸慢慢走，蝌蚪在水中跟着游；爷爷留在原处画外",
+      "image": "images/scene_J.png"
+    }
+  ],
+  "duration_s": 138.4,
+  "review_notes": [
+    "A初版眼神过困已修为睁眼关切，未采用困倦版",
+    "小蝌蚪始终在水里；兔/刺猬/青蛙在岸上",
+    "D转身才显出两条原已存在的后腿，A至J现实尾巴保持完整，不在片内完全变青蛙",
+    "一片棕落叶E阻路、F拨左、G至J留在左侧；绿叶固定用于比较距离",
+    "回忆小图仅在昨天的那句出现，现实图不随其变成长尾",
+    "I夕阳告别、J沿岸走的视角跟随，爷爷留在原处画外"
+  ]
+}

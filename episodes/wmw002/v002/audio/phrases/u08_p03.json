@@ -1,0 +1,40 @@
+{
+  "text": "我睡了一觉，",
+  "tts_input_text": "我睡了一叫，",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-15%",
+  "pitch": "+3Hz",
+  "volume": "+0%",
+  "fingerprint": "aad62ad48b434565f45a7a99eec975902f3a5525fde8e75f7a2edc99ae487b44",
+  "boundaries": [
+    {
+      "type": "WordBoundary",
+      "offset": 1088330,
+      "duration": 1617500,
+      "text": "我"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3000000,
+      "duration": 2205830,
+      "text": "睡"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5352910,
+      "duration": 1323330,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6970410,
+      "duration": 5147080,
+      "text": "一叫"
+    }
+  ],
+  "pronunciation_override": {
+    "觉": "jiào",
+    "synthesis_only_homophone": "叫",
+    "reason": "User reported jué in 睡了一觉; force unambiguous jiào without changing canonical script or subtitles"
+  }
+}

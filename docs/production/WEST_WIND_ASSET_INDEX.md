@@ -2,11 +2,11 @@
 
 2026-12-07。仓库：`cxq24/Bedtime-Stories`，分支`main`。后续执行[制作与剪辑统一标准](WEST_WIND_VIDEO_STANDARD.md)。此索引引用已上传的真实文件，不另建一份相互独立的可编辑剧本。
 
-## 最新完整第2篇 WMW002 v001
+## 最新完整第2篇 WMW002 v002
 
-- [成片、配音、封面与三平台标题/正文/标签](../../Outputs/2026-12-08/wmw002-v001/README.md)
-- [完整138.40秒配音](../../episodes/wmw002/v001/audio/dialogue.mp3) · [37发言/73短语时间轴](../../episodes/wmw002/v001/audio/timeline.json)
-- [逐短语原音](../../episodes/wmw002/v001/audio/phrases) · [逐发言原音](../../episodes/wmw002/v001/audio/source) · [工程与检查](../../episodes/wmw002/v001/RECORD.md)
+- [成片、配音、封面与三平台标题/正文/标签](../../Outputs/2026-12-08/wmw002-v002/README.md)
+- [完整138.40秒配音](../../episodes/wmw002/v002/audio/dialogue.mp3) · [37发言/73短语时间轴](../../episodes/wmw002/v002/audio/timeline.json)
+- [逐短语原音](../../episodes/wmw002/v002/audio/phrases) · [逐发言原音](../../episodes/wmw002/v002/audio/source) · [工程与检查](../../episodes/wmw002/v002/RECORD.md)
 - 角色为妈妈旁白、皮皮、栗栗、青蛙爷爷、小蝌蚪，各自使用角色包既有声源。技术通过、完整人工听审未认证，用户待审，未发布。其他14篇完整音轨未生成。
 
 ## 已完成第一篇 WMW001 v001
@@ -71,3 +71,5 @@
 本次先从远端内容提交`ac2e1a20fe3674184ab77298b86058523dc23285`完整读取核对214个既有剧本、导出程序、音频及元数据文件，合计15,170,515字节；其中115个MP3包含试听、源句、短语和混音，不代表115个角色。全部HTTP 200，Git blob身份一致；有本地原件的声音文件逐字节一致。
 
 详细路径、大小及SHA256见[核验记录](west-wind-assets-verification-v001.json)。该记录对应文档状态刷新前的既有素材提交；本次更新后的规范、索引和阅读稿另在推送后核验。声音文件与唯一剧本JSON没有重新合成或改写。
+
+2026-12-08：第2篇已修正“睡了一觉”的jiào读音，默认链接转向v002；另见[修正句试听](../../Outputs/2026-12-08/wmw002-v002/修正句试听.mp3)。
