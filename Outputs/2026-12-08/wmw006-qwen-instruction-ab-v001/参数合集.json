@@ -1,0 +1,16 @@
+{
+  "A_neutral": {
+    "text": "你数到三，我就能捉到一条！这条不算，太快了！……不会。我以为伸手就行。我都说出来了，不好意思改口。",
+    "model": "Qwen3-TTS CustomVoice 1.7B, official Qwen Space",
+    "speaker": "Dylan",
+    "instruction": "请用自然、平稳、口语化的方式朗读这段中文，保持正常语速，不刻意表演或强调某个词，句间按标点自然停顿。",
+    "version": "neutral style control"
+  },
+  "B_emotional": {
+    "text": "你数到三，我就能捉到一条！这条不算，太快了！……不会。我以为伸手就行。我都说出来了，不好意思改口。",
+    "model": "Qwen3-TTS CustomVoice 1.7B; official Qwen/Qwen3-TTS Hugging Face Space",
+    "speaker": "Dylan",
+    "instruction": "请用小狐狸的口吻，像在给同伴讲眼前这件事。第一句有点自信和得意，但轻松自然，不喊叫；“这条不算，太快了”稍急一点，像在替自己找理由；说“……不会”前略停一下，随后声音放轻、略带窘迫地承认；最后一句带一点不好意思的解释。中文口语，正常语速，句子之间自然停顿，不要播音腔，也不要把整段拖慢。",
+    "duration_note": "The generated WAV is used directly; no speed or pitch shift."
+  }
+}
