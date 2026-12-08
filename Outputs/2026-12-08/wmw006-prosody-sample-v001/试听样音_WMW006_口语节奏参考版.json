@@ -1,0 +1,44 @@
+{
+  "sample": "WMW006 fox/Pipi dialogue",
+  "synthesis": "Edge TTS existing cloud voice baseline; not MOSS-TTS or Qwen3-TTS",
+  "voice_direction": "neutral natural conversational rate; no pitch/rate effects; full utterance per speaker; 0.30–0.45s between turns",
+  "duration_seconds": 15.54,
+  "segments": [
+    {
+      "role": "young_fox",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "你数到三，我就能捉到一条。",
+      "pause_after_s": 0.45,
+      "pcm_bytes": 301824
+    },
+    {
+      "role": "pipi",
+      "voice": "zh-CN-YunxiaNeural",
+      "text": "你刚才真会捉鱼吗？",
+      "pause_after_s": 0.35,
+      "pcm_bytes": 251136
+    },
+    {
+      "role": "young_fox",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "……不会。我以为伸手就行。",
+      "pause_after_s": 0.35,
+      "pcm_bytes": 315648
+    },
+    {
+      "role": "pipi",
+      "voice": "zh-CN-YunxiaNeural",
+      "text": "那你还让我数。",
+      "pause_after_s": 0.3,
+      "pcm_bytes": 200448
+    },
+    {
+      "role": "young_fox",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我都说出来了，不好意思改口。",
+      "pause_after_s": 0.0,
+      "pcm_bytes": 283392
+    }
+  ],
+  "human_listening": "not assessed by assistant"
+}
