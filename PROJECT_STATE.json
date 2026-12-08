@@ -863,7 +863,7 @@
   "active_story_development": {
     "id": "old_mother_west_wind_book1",
     "version": "v001",
-    "status": "wmw003_v001_render_complete_user_listening_and_story_review_pending",
+    "status": "wmw004_v001_render_complete_user_review_pending",
     "draft_count": 16,
     "reviewed_positive_drafts": [
       1,
@@ -883,16 +883,16 @@
       "pipi_voice": "candidate_A_zh-CN-YunxiaNeural_B_zh-TW-YunJheNeural",
       "normal_speed": true,
       "other_roles": "individual_fixed_voices_after_script_review",
-      "audio_generation": "auditions_and_wmw001_wmw002_wmw003_full_audio_generated_other_full_episodes_not_generated",
+      "audio_generation": "auditions_and_wmw001_wmw002_wmw003_wmw004_full_audio_generated_other_full_episodes_not_generated",
       "voice_parameter_source": "downloads/westwind-cast-v001/cast_manifest.json",
       "runtime_note": "YunJhe（皮皮B和小乌龟候选）的部分新句请求曾返回空音频；本包已交付可解码试听，但正式选定前需复测批量合成稳定性。",
       "pacing_trial": "v002_per_phrase_synthesis_rate_0_to_minus16_percent_with_response_pauses_not_global_time_stretch_not_final_voice_policy"
     },
     "character_design": "8_existing_reused_10_new_candidates_ready_pending_user_review",
     "voice_auditions": "19_roles_plus_pipi_B_synthesized_pending_user_review",
-    "storyboards": "wmw003_6_scene_states_locked_to_measured_audio",
-    "video_production": "three_full_episodes_complete_for_review",
-    "next_step": "user_reviews_wmw003_v001; do_not_auto_produce_wmw004",
+    "storyboards": "wmw004_7_scene_states_locked_to_measured_audio",
+    "video_production": "four_full_episodes_complete_for_review",
+    "next_step": "user_reviews_wmw004_v001; do_not_auto_produce_wmw005",
     "script_feedback": "用户认为初稿基本无问题并授权角色与声音试样；开场继续约2秒短引子试行。",
     "voice_audition_count": 20,
     "cast_review_entry": "downloads/westwind-cast-v001/README.md",
@@ -1450,12 +1450,12 @@
   "parallel_series": {
     "id": "old_mother_west_wind_book1",
     "label": "《西风妈妈》第一本，16章改编系列，独立编号WMW001–WMW016",
-    "latest_completed": "wmw003 v001",
+    "latest_completed": "wmw004 v001",
     "status": "render_complete_user_listening_and_story_review_pending",
-    "duration_s": 149.68,
-    "record": "episodes/wmw003/v001/RECORD.md",
-    "delivery": "Outputs/2026-12-08/wmw003-v001/README.md",
-    "next": "wmw004; produce only after user direction",
+    "duration_s": 126.56,
+    "record": "episodes/wmw004/v001/RECORD.md",
+    "delivery": "Outputs/2026-12-08/wmw004-v001/README.md",
+    "next": "wmw005; produce only after user direction",
     "original_ep063_ep064_track": "unchanged; no renumbering"
   }
 }

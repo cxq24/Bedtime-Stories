@@ -1,0 +1,37 @@
+{
+  "episode": "wmw004",
+  "narrator": {
+    "id": "narrator",
+    "name": "皮皮妈妈／旁白",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "pitch": "-2Hz"
+  },
+  "cast": [
+    {
+      "id": "pipi",
+      "name": "皮皮",
+      "voice": "zh-CN-YunxiaNeural",
+      "source": "existing series candidate"
+    },
+    {
+      "id": "lili",
+      "name": "栗栗",
+      "voice": "zh-CN-XiaoyiNeural",
+      "source": "existing series candidate"
+    },
+    {
+      "id": "redwing_mother",
+      "name": "红翼鸟妈妈",
+      "voice": "en-US-AvaMultilingualNeural",
+      "source": "existing series candidate"
+    },
+    {
+      "id": "young_skunk",
+      "name": "小臭鼬",
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "source": "existing cast-package candidate; Mandarin utterances were synthesized and decoded"
+    }
+  ],
+  "emotion_api": "No dedicated emotion style API; directions are production intent only.",
+  "listening_status": "synthetic audio generated; full human listening pending"
+}

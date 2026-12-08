@@ -1,0 +1,64 @@
+{
+  "status": "main_blob_created_clean_full_decode_passed_raster_baseline_passed_user_review_pending",
+  "episode": "wmw004",
+  "duration_s": 126.56,
+  "fps": 25,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "render_frame_count": 3164,
+  "body_hanzi": 390,
+  "intro_hanzi": 5,
+  "total_hanzi_with_intro": 395,
+  "scenes": 7,
+  "subtitle_cues": 62,
+  "max_ruby_rows": 2,
+  "speaker_tracks": [
+    "narrator",
+    "pipi",
+    "lili",
+    "young_skunk",
+    "redwing_mother"
+  ],
+  "main_video": {
+    "bytes": 9655277,
+    "sha256": "2766892930cdcac6cfcdd21dfdca848d2811e79a29aec09f493eeca30d968c82",
+    "sha1_git_blob": "879ff18454d1da5c7e3326f2364c49320ac36c45"
+  },
+  "clean_video_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "126.560000",
+      "size": "8343718"
+    }
+  },
+  "clean_video_sha256": "2d3c127ce6b05aefb1a3b093155f042449db3c82155ac0184eb0912157e495b9",
+  "full_decode_clean": "passed",
+  "full_decode_main": "not_yet_stream_decoded_after_commit",
+  "raster_baseline_check": "passed",
+  "audio_full_human_listening": "not_certified_user_listening_pending",
+  "story_text_match_to_source": "passed_exact_after_paragraph_split",
+  "video_sizes_bytes": {
+    "main": 9655277,
+    "clean": 8343718
+  },
+  "video_sha256": {
+    "main": "2766892930cdcac6cfcdd21dfdca848d2811e79a29aec09f493eeca30d968c82",
+    "clean": "2d3c127ce6b05aefb1a3b093155f042449db3c82155ac0184eb0912157e495b9"
+  }
+}

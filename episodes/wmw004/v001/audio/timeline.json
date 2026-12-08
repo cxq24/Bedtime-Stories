@@ -1,0 +1,4142 @@
+{
+  "version": "full_v001",
+  "status": "generated_for_user_review",
+  "duration_s": 126.56,
+  "fps": 25,
+  "voices": {
+    "narrator": "zh-CN-XiaoxiaoNeural",
+    "pipi": "zh-CN-YunxiaNeural",
+    "lili": "zh-CN-XiaoyiNeural",
+    "grandfather_frog": "zh-CN-YunyangNeural",
+    "tadpole": "zh-TW-HsiaoChenNeural",
+    "young_fox": "zh-CN-YunxiNeural",
+    "young_skunk": "ko-KR-HyunsuMultilingualNeural",
+    "redwing_mother": "en-US-AvaMultilingualNeural"
+  },
+  "emotion_style_api": false,
+  "time_stretch": false,
+  "units": [
+    {
+      "id": "wmw004_opening",
+      "speaker_id": "narrator",
+      "speaker": "皮皮妈妈／旁白",
+      "text": "少了三块饼？",
+      "delivery_hint": "轻轻抛出好奇，留出看清盘子的时间",
+      "source": "audio/source/u00_narrator.mp3",
+      "start_s": 0.15,
+      "end_s": 1.441208,
+      "performance_direction": "简短引出疑问，留时间看盘子",
+      "parts": [
+        {
+          "unit_id": "wmw004_opening",
+          "phrase_id": "u00_p01",
+          "speaker_id": "narrator",
+          "text": "少了三块饼？",
+          "start_s": 0.15,
+          "end_s": 1.441208,
+          "source": "audio/phrases/u00_p01.mp3",
+          "trim_start_s": 0.11164583333333333,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-8%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.38
+    },
+    {
+      "id": "wmw004_u001",
+      "speaker_id": "redwing_mother",
+      "speaker": "红翼鸟妈妈",
+      "text": "咦？我明明留了四块，怎么只剩一块了？",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u001",
+      "source": "audio/source/u01_redwing_mother.mp3",
+      "start_s": 1.821208,
+      "end_s": 5.926583,
+      "performance_direction": "发现少了点心，带一点惊讶和疑惑，不夸张",
+      "parts": [
+        {
+          "unit_id": "wmw004_u001",
+          "phrase_id": "u01_p01",
+          "speaker_id": "redwing_mother",
+          "text": "咦？",
+          "start_s": 1.821208,
+          "end_s": 2.2985,
+          "source": "audio/phrases/u01_p01.mp3",
+          "trim_start_s": 0.04025,
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-7%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.32
+        },
+        {
+          "unit_id": "wmw004_u001",
+          "phrase_id": "u01_p02",
+          "speaker_id": "redwing_mother",
+          "text": "我明明留了四块，",
+          "start_s": 2.6185,
+          "end_s": 4.320458,
+          "source": "audio/phrases/u01_p02.mp3",
+          "trim_start_s": 0.05610416666666666,
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-7%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.2
+        },
+        {
+          "unit_id": "wmw004_u001",
+          "phrase_id": "u01_p03",
+          "speaker_id": "redwing_mother",
+          "text": "怎么只剩一块了？",
+          "start_s": 4.520458,
+          "end_s": 5.926583,
+          "source": "audio/phrases/u01_p03.mp3",
+          "trim_start_s": 0.053,
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-7%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.55
+    },
+    {
+      "id": "wmw004_u002_p1",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "text": "桌上摆着一只小盘子。昨晚烤好的莓果饼，少了三块。",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u002",
+      "source": "audio/source/u02_narrator.mp3",
+      "start_s": 6.476583,
+      "end_s": 12.45725,
+      "performance_direction": "温暖自然讲述，带孩子走进故事，不赶语速",
+      "parts": [
+        {
+          "unit_id": "wmw004_u002_p1",
+          "phrase_id": "u02_p01",
+          "speaker_id": "narrator",
+          "text": "桌上摆着一只小盘子。",
+          "start_s": 6.476583,
+          "end_s": 8.877646,
+          "source": "audio/phrases/u02_p01.mp3",
+          "trim_start_s": 0.13129166666666667,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-12%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.32
+        },
+        {
+          "unit_id": "wmw004_u002_p1",
+          "phrase_id": "u02_p02",
+          "speaker_id": "narrator",
+          "text": "昨晚烤好的莓果饼，",
+          "start_s": 9.197646,
+          "end_s": 11.112708,
+          "source": "audio/phrases/u02_p02.mp3",
+          "trim_start_s": 0.11379166666666667,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-12%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.2
+        },
+        {
+          "unit_id": "wmw004_u002_p1",
+          "phrase_id": "u02_p03",
+          "speaker_id": "narrator",
+          "text": "少了三块。",
+          "start_s": 11.312708,
+          "end_s": 12.45725,
+          "source": "audio/phrases/u02_p03.mp3",
+          "trim_start_s": 0.1244375,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-12%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.38
+    },
+    {
+      "id": "wmw004_u002_p2",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "text": "皮皮弯下腰，发现桌脚边有些饼屑，一直掉到篱笆口。",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u002",
+      "source": "audio/source/u03_narrator.mp3",
+      "start_s": 12.83725,
+      "end_s": 18.553667,
+      "performance_direction": "温暖自然讲述，带孩子走进故事，不赶语速",
+      "parts": [
+        {
+          "unit_id": "wmw004_u002_p2",
+          "phrase_id": "u03_p01",
+          "speaker_id": "narrator",
+          "text": "皮皮弯下腰，",
+          "start_s": 12.83725,
+          "end_s": 14.222854,
+          "source": "audio/phrases/u03_p01.mp3",
+          "trim_start_s": 0.12727083333333333,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-12%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.2
+        },
+        {
+          "unit_id": "wmw004_u002_p2",
+          "phrase_id": "u03_p02",
+          "speaker_id": "narrator",
+          "text": "发现桌脚边有些饼屑，",
+          "start_s": 14.422854,
+          "end_s": 16.691125,
+          "source": "audio/phrases/u03_p02.mp3",
+          "trim_start_s": 0.125625,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-12%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.2
+        },
+        {
+          "unit_id": "wmw004_u002_p2",
+          "phrase_id": "u03_p03",
+          "speaker_id": "narrator",
+          "text": "一直掉到篱笆口。",
+          "start_s": 16.891125,
+          "end_s": 18.553667,
+          "source": "audio/phrases/u03_p03.mp3",
+          "trim_start_s": 0.114625,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-12%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.38
+    },
+    {
+      "id": "wmw004_u002_p3",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "text": "栗栗跟着走过去，碰见小臭鼬坐在树根旁，揉着肚子。",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u002",
+      "source": "audio/source/u04_narrator.mp3",
+      "start_s": 18.933667,
+      "end_s": 24.689333,
+      "performance_direction": "温暖自然讲述，带孩子走进故事，不赶语速",
+      "parts": [
+        {
+          "unit_id": "wmw004_u002_p3",
+          "phrase_id": "u04_p01",
+          "speaker_id": "narrator",
+          "text": "栗栗跟着走过去，",
+          "start_s": 18.933667,
+          "end_s": 20.512437,
+          "source": "audio/phrases/u04_p01.mp3",
+          "trim_start_s": 0.12689583333333335,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-12%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.2
+        },
+        {
+          "unit_id": "wmw004_u002_p3",
+          "phrase_id": "u04_p02",
+          "speaker_id": "narrator",
+          "text": "碰见小臭鼬坐在树根旁，",
+          "start_s": 20.712437,
+          "end_s": 23.406687,
+          "source": "audio/phrases/u04_p02.mp3",
+          "trim_start_s": 0.12835416666666666,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-12%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.2
+        },
+        {
+          "unit_id": "wmw004_u002_p3",
+          "phrase_id": "u04_p03",
+          "speaker_id": "narrator",
+          "text": "揉着肚子。",
+          "start_s": 23.606687,
+          "end_s": 24.689333,
+          "source": "audio/phrases/u04_p03.mp3",
+          "trim_start_s": 0.113375,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-12%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.38
+    },
+    {
+      "id": "wmw004_u003",
+      "speaker_id": "young_skunk",
+      "speaker": "小臭鼬",
+      "text": "找什么呢？我帮你们找。",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u003",
+      "source": "audio/source/u05_young_skunk.mp3",
+      "start_s": 25.069333,
+      "end_s": 27.793187,
+      "performance_direction": "友善但有些心虚；承认时压低声音，道歉真诚，数点心时认真",
+      "parts": [
+        {
+          "unit_id": "wmw004_u003",
+          "phrase_id": "u05_p01",
+          "speaker_id": "young_skunk",
+          "text": "找什么呢？",
+          "start_s": 25.069333,
+          "end_s": 26.192479,
+          "source": "audio/phrases/u05_p01.mp3",
+          "trim_start_s": 0.13004166666666667,
+          "voice": "ko-KR-HyunsuMultilingualNeural",
+          "rate": "-14%",
+          "pitch": "+3Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.32
+        },
+        {
+          "unit_id": "wmw004_u003",
+          "phrase_id": "u05_p02",
+          "speaker_id": "young_skunk",
+          "text": "我帮你们找。",
+          "start_s": 26.512479,
+          "end_s": 27.793187,
+          "source": "audio/phrases/u05_p02.mp3",
+          "trim_start_s": 0.13629166666666667,
+          "voice": "ko-KR-HyunsuMultilingualNeural",
+          "rate": "-14%",
+          "pitch": "+3Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.55
+    },
+    {
+      "id": "wmw004_u004",
+      "speaker_id": "lili",
+      "speaker": "栗栗",
+      "text": "鸟妈妈的饼少了。你早上来过吗？",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u004",
+      "source": "audio/source/u06_lili.mp3",
+      "start_s": 28.343187,
+      "end_s": 31.541646,
+      "performance_direction": "认真核对前后说法，平静清楚",
+      "parts": [
+        {
+          "unit_id": "wmw004_u004",
+          "phrase_id": "u06_p01",
+          "speaker_id": "lili",
+          "text": "鸟妈妈的饼少了。",
+          "start_s": 28.343187,
+          "end_s": 29.968625,
+          "source": "audio/phrases/u06_p01.mp3",
+          "trim_start_s": 0.11433333333333333,
+          "voice": "zh-CN-XiaoyiNeural",
+          "rate": "-14%",
+          "pitch": "+2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.32
+        },
+        {
+          "unit_id": "wmw004_u004",
+          "phrase_id": "u06_p02",
+          "speaker_id": "lili",
+          "text": "你早上来过吗？",
+          "start_s": 30.288625,
+          "end_s": 31.541646,
+          "source": "audio/phrases/u06_p02.mp3",
+          "trim_start_s": 0.1178125,
+          "voice": "zh-CN-XiaoyiNeural",
+          "rate": "-14%",
+          "pitch": "+2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.55
+    },
+    {
+      "id": "wmw004_u005",
+      "speaker_id": "young_skunk",
+      "speaker": "小臭鼬",
+      "text": "没有。我刚从家里出来。",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u005",
+      "source": "audio/source/u07_young_skunk.mp3",
+      "start_s": 32.091646,
+      "end_s": 35.145917,
+      "performance_direction": "友善但有些心虚；承认时压低声音，道歉真诚，数点心时认真",
+      "parts": [
+        {
+          "unit_id": "wmw004_u005",
+          "phrase_id": "u07_p01",
+          "speaker_id": "young_skunk",
+          "text": "没有。",
+          "start_s": 32.091646,
+          "end_s": 32.912271,
+          "source": "audio/phrases/u07_p01.mp3",
+          "trim_start_s": 0.137875,
+          "voice": "ko-KR-HyunsuMultilingualNeural",
+          "rate": "-14%",
+          "pitch": "+3Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.32
+        },
+        {
+          "unit_id": "wmw004_u005",
+          "phrase_id": "u07_p02",
+          "speaker_id": "young_skunk",
+          "text": "我刚从家里出来。",
+          "start_s": 33.232271,
+          "end_s": 35.145917,
+          "source": "audio/phrases/u07_p02.mp3",
+          "trim_start_s": 0.13335416666666666,
+          "voice": "ko-KR-HyunsuMultilingualNeural",
+          "rate": "-14%",
+          "pitch": "+3Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.55
+    },
+    {
+      "id": "wmw004_u006",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "text": "皮皮看见他的嘴角沾着一小块红色果酱。",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u006",
+      "source": "audio/source/u08_narrator.mp3",
+      "start_s": 35.695917,
+      "end_s": 39.645,
+      "performance_direction": "温暖自然讲述，带孩子走进故事，不赶语速",
+      "parts": [
+        {
+          "unit_id": "wmw004_u006",
+          "phrase_id": "u08_p01",
+          "speaker_id": "narrator",
+          "text": "皮皮看见他的嘴角沾着一小块红色果酱。",
+          "start_s": 35.695917,
+          "end_s": 39.645,
+          "source": "audio/phrases/u08_p01.mp3",
+          "trim_start_s": 0.1265625,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-12%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.38
+    },
+    {
+      "id": "wmw004_u007",
+      "speaker_id": "pipi",
+      "speaker": "皮皮",
+      "text": "你嘴边有果酱。早上吃的也是莓果饼吗？",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u007",
+      "source": "audio/source/u09_pipi.mp3",
+      "start_s": 40.025,
+      "end_s": 44.495104,
+      "performance_direction": "好奇观察线索，问题问得轻柔，不像审问",
+      "parts": [
+        {
+          "unit_id": "wmw004_u007",
+          "phrase_id": "u09_p01",
+          "speaker_id": "pipi",
+          "text": "你嘴边有果酱。",
+          "start_s": 40.025,
+          "end_s": 41.490646,
+          "source": "audio/phrases/u09_p01.mp3",
+          "trim_start_s": 0.15129166666666666,
+          "voice": "zh-CN-YunxiaNeural",
+          "rate": "-13%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.32
+        },
+        {
+          "unit_id": "wmw004_u007",
+          "phrase_id": "u09_p02",
+          "speaker_id": "pipi",
+          "text": "早上吃的也是莓果饼吗？",
+          "start_s": 41.810646,
+          "end_s": 44.495104,
+          "source": "audio/phrases/u09_p02.mp3",
+          "trim_start_s": 0.13297916666666668,
+          "voice": "zh-CN-YunxiaNeural",
+          "rate": "-13%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.55
+    },
+    {
+      "id": "wmw004_u008",
+      "speaker_id": "young_skunk",
+      "speaker": "小臭鼬",
+      "text": "嗯……我自己的。",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u008",
+      "source": "audio/source/u10_young_skunk.mp3",
+      "start_s": 45.045104,
+      "end_s": 47.170625,
+      "performance_direction": "犹豫、避开视线，短暂停顿",
+      "parts": [
+        {
+          "unit_id": "wmw004_u008",
+          "phrase_id": "u10_p01",
+          "speaker_id": "young_skunk",
+          "text": "嗯……",
+          "start_s": 45.045104,
+          "end_s": 45.527875,
+          "source": "audio/phrases/u10_p01.mp3",
+          "trim_start_s": 0.15525,
+          "voice": "ko-KR-HyunsuMultilingualNeural",
+          "rate": "-17%",
+          "pitch": "+3Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.34
+        },
+        {
+          "unit_id": "wmw004_u008",
+          "phrase_id": "u10_p02",
+          "speaker_id": "young_skunk",
+          "text": "我自己的。",
+          "start_s": 45.867875,
+          "end_s": 47.170625,
+          "source": "audio/phrases/u10_p02.mp3",
+          "trim_start_s": 0.1441875,
+          "voice": "ko-KR-HyunsuMultilingualNeural",
+          "rate": "-17%",
+          "pitch": "+3Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.55
+    },
+    {
+      "id": "wmw004_u009",
+      "speaker_id": "lili",
+      "speaker": "栗栗",
+      "text": "你不是昨天还说，家里的莓果都吃完了吗？",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u009",
+      "source": "audio/source/u11_lili.mp3",
+      "start_s": 47.720625,
+      "end_s": 51.573313,
+      "performance_direction": "认真核对前后说法，平静清楚",
+      "parts": [
+        {
+          "unit_id": "wmw004_u009",
+          "phrase_id": "u11_p01",
+          "speaker_id": "lili",
+          "text": "你不是昨天还说，",
+          "start_s": 47.720625,
+          "end_s": 49.3705,
+          "source": "audio/phrases/u11_p01.mp3",
+          "trim_start_s": 0.11460416666666666,
+          "voice": "zh-CN-XiaoyiNeural",
+          "rate": "-14%",
+          "pitch": "+2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.2
+        },
+        {
+          "unit_id": "wmw004_u009",
+          "phrase_id": "u11_p02",
+          "speaker_id": "lili",
+          "text": "家里的莓果都吃完了吗？",
+          "start_s": 49.5705,
+          "end_s": 51.573313,
+          "source": "audio/phrases/u11_p02.mp3",
+          "trim_start_s": 0.12314583333333333,
+          "voice": "zh-CN-XiaoyiNeural",
+          "rate": "-14%",
+          "pitch": "+2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.55
+    },
+    {
+      "id": "wmw004_u010_p1",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "text": "小臭鼬抬起爪子，想擦嘴，又停住了。",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u010",
+      "source": "audio/source/u12_narrator.mp3",
+      "start_s": 52.123312,
+      "end_s": 56.624938,
+      "performance_direction": "安静留白，给角色犹豫和回应空间",
+      "parts": [
+        {
+          "unit_id": "wmw004_u010_p1",
+          "phrase_id": "u12_p01",
+          "speaker_id": "narrator",
+          "text": "小臭鼬抬起爪子，",
+          "start_s": 52.123312,
+          "end_s": 54.042479,
+          "source": "audio/phrases/u12_p01.mp3",
+          "trim_start_s": 0.12175,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-13%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.2
+        },
+        {
+          "unit_id": "wmw004_u010_p1",
+          "phrase_id": "u12_p02",
+          "speaker_id": "narrator",
+          "text": "想擦嘴，",
+          "start_s": 54.242479,
+          "end_s": 55.316354,
+          "source": "audio/phrases/u12_p02.mp3",
+          "trim_start_s": 0.1158125,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-13%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.2
+        },
+        {
+          "unit_id": "wmw004_u010_p1",
+          "phrase_id": "u12_p03",
+          "speaker_id": "narrator",
+          "text": "又停住了。",
+          "start_s": 55.516354,
+          "end_s": 56.624938,
+          "source": "audio/phrases/u12_p03.mp3",
+          "trim_start_s": 0.11797916666666666,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-13%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.38
+    },
+    {
+      "id": "wmw004_u010_p2",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "text": "鸟妈妈也走了过来。她看了看盘子，没有催他回答。",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u010",
+      "source": "audio/source/u13_narrator.mp3",
+      "start_s": 57.004938,
+      "end_s": 62.190729,
+      "performance_direction": "安静留白，给角色犹豫和回应空间",
+      "parts": [
+        {
+          "unit_id": "wmw004_u010_p2",
+          "phrase_id": "u13_p01",
+          "speaker_id": "narrator",
+          "text": "鸟妈妈也走了过来。",
+          "start_s": 57.004938,
+          "end_s": 58.770271,
+          "source": "audio/phrases/u13_p01.mp3",
+          "trim_start_s": 0.11633333333333333,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-13%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.32
+        },
+        {
+          "unit_id": "wmw004_u010_p2",
+          "phrase_id": "u13_p02",
+          "speaker_id": "narrator",
+          "text": "她看了看盘子，",
+          "start_s": 59.090271,
+          "end_s": 60.5365,
+          "source": "audio/phrases/u13_p02.mp3",
+          "trim_start_s": 0.12735416666666666,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-13%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.2
+        },
+        {
+          "unit_id": "wmw004_u010_p2",
+          "phrase_id": "u13_p03",
+          "speaker_id": "narrator",
+          "text": "没有催他回答。",
+          "start_s": 60.7365,
+          "end_s": 62.190729,
+          "source": "audio/phrases/u13_p03.mp3",
+          "trim_start_s": 0.10475,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-13%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.38
+    },
+    {
+      "id": "wmw004_u011",
+      "speaker_id": "young_skunk",
+      "speaker": "小臭鼬",
+      "text": "是我吃的。",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u011",
+      "source": "audio/source/u14_young_skunk.mp3",
+      "start_s": 62.570729,
+      "end_s": 63.865313,
+      "performance_direction": "很轻地承认，真实有些不好意思",
+      "parts": [
+        {
+          "unit_id": "wmw004_u011",
+          "phrase_id": "u14_p01",
+          "speaker_id": "young_skunk",
+          "text": "是我吃的。",
+          "start_s": 62.570729,
+          "end_s": 63.865313,
+          "source": "audio/phrases/u14_p01.mp3",
+          "trim_start_s": 0.13770833333333332,
+          "voice": "ko-KR-HyunsuMultilingualNeural",
+          "rate": "-18%",
+          "pitch": "+1Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.55
+    },
+    {
+      "id": "wmw004_u012",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "text": "他说得很小声。",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u012",
+      "source": "audio/source/u15_narrator.mp3",
+      "start_s": 64.415313,
+      "end_s": 65.919833,
+      "performance_direction": "安静留白，给角色犹豫和回应空间",
+      "parts": [
+        {
+          "unit_id": "wmw004_u012",
+          "phrase_id": "u15_p01",
+          "speaker_id": "narrator",
+          "text": "他说得很小声。",
+          "start_s": 64.415313,
+          "end_s": 65.919833,
+          "source": "audio/phrases/u15_p01.mp3",
+          "trim_start_s": 0.12670833333333334,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-13%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.38
+    },
+    {
+      "id": "wmw004_u013",
+      "speaker_id": "young_skunk",
+      "speaker": "小臭鼬",
+      "text": "我本来只想尝一口。后来又拿了一块……我以为你不会发现。",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u013",
+      "source": "audio/source/u16_young_skunk.mp3",
+      "start_s": 66.299833,
+      "end_s": 73.8225,
+      "performance_direction": "友善但有些心虚；承认时压低声音，道歉真诚，数点心时认真",
+      "parts": [
+        {
+          "unit_id": "wmw004_u013",
+          "phrase_id": "u16_p01",
+          "speaker_id": "young_skunk",
+          "text": "我本来只想尝一口。",
+          "start_s": 66.299833,
+          "end_s": 68.756146,
+          "source": "audio/phrases/u16_p01.mp3",
+          "trim_start_s": 0.1238125,
+          "voice": "ko-KR-HyunsuMultilingualNeural",
+          "rate": "-14%",
+          "pitch": "+3Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.32
+        },
+        {
+          "unit_id": "wmw004_u013",
+          "phrase_id": "u16_p02",
+          "speaker_id": "young_skunk",
+          "text": "后来又拿了一块……",
+          "start_s": 69.076146,
+          "end_s": 71.223667,
+          "source": "audio/phrases/u16_p02.mp3",
+          "trim_start_s": 0.14104166666666668,
+          "voice": "ko-KR-HyunsuMultilingualNeural",
+          "rate": "-14%",
+          "pitch": "+3Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.34
+        },
+        {
+          "unit_id": "wmw004_u013",
+          "phrase_id": "u16_p03",
+          "speaker_id": "young_skunk",
+          "text": "我以为你不会发现。",
+          "start_s": 71.563667,
+          "end_s": 73.8225,
+          "source": "audio/phrases/u16_p03.mp3",
+          "trim_start_s": 0.1244375,
+          "voice": "ko-KR-HyunsuMultilingualNeural",
+          "rate": "-14%",
+          "pitch": "+3Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.55
+    },
+    {
+      "id": "wmw004_u014",
+      "speaker_id": "redwing_mother",
+      "speaker": "红翼鸟妈妈",
+      "text": "那是给客人留的。你吃了，他们就没有了。",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u014",
+      "source": "audio/source/u17_redwing_mother.mp3",
+      "start_s": 74.3725,
+      "end_s": 78.529271,
+      "performance_direction": "温和成年女性；开头疑惑，说明留给客人时不责骂，收尾温暖",
+      "parts": [
+        {
+          "unit_id": "wmw004_u014",
+          "phrase_id": "u17_p01",
+          "speaker_id": "redwing_mother",
+          "text": "那是给客人留的。",
+          "start_s": 74.3725,
+          "end_s": 75.94775,
+          "source": "audio/phrases/u17_p01.mp3",
+          "trim_start_s": 0.06470833333333334,
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-11%",
+          "pitch": "-1Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.32
+        },
+        {
+          "unit_id": "wmw004_u014",
+          "phrase_id": "u17_p02",
+          "speaker_id": "redwing_mother",
+          "text": "你吃了，",
+          "start_s": 76.26775,
+          "end_s": 77.181854,
+          "source": "audio/phrases/u17_p02.mp3",
+          "trim_start_s": 0.0553125,
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-11%",
+          "pitch": "-1Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.2
+        },
+        {
+          "unit_id": "wmw004_u014",
+          "phrase_id": "u17_p03",
+          "speaker_id": "redwing_mother",
+          "text": "他们就没有了。",
+          "start_s": 77.381854,
+          "end_s": 78.529271,
+          "source": "audio/phrases/u17_p03.mp3",
+          "trim_start_s": 0.0575,
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-11%",
+          "pitch": "-1Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.55
+    },
+    {
+      "id": "wmw004_u015",
+      "speaker_id": "young_skunk",
+      "speaker": "小臭鼬",
+      "text": "对不起。我帮你再做吧。",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u015",
+      "source": "audio/source/u18_young_skunk.mp3",
+      "start_s": 79.079271,
+      "end_s": 81.963292,
+      "performance_direction": "真诚道歉，愿意承担并补做",
+      "parts": [
+        {
+          "unit_id": "wmw004_u015",
+          "phrase_id": "u18_p01",
+          "speaker_id": "young_skunk",
+          "text": "对不起。",
+          "start_s": 79.079271,
+          "end_s": 80.040917,
+          "source": "audio/phrases/u18_p01.mp3",
+          "trim_start_s": 0.11883333333333333,
+          "voice": "ko-KR-HyunsuMultilingualNeural",
+          "rate": "-15%",
+          "pitch": "+2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.32
+        },
+        {
+          "unit_id": "wmw004_u015",
+          "phrase_id": "u18_p02",
+          "speaker_id": "young_skunk",
+          "text": "我帮你再做吧。",
+          "start_s": 80.360917,
+          "end_s": 81.963292,
+          "source": "audio/phrases/u18_p02.mp3",
+          "trim_start_s": 0.14529166666666668,
+          "voice": "ko-KR-HyunsuMultilingualNeural",
+          "rate": "-15%",
+          "pitch": "+2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.55
+    },
+    {
+      "id": "wmw004_u016",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "text": "鸟妈妈想了想，把桌上的小围裙递给他。",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u016",
+      "source": "audio/source/u19_narrator.mp3",
+      "start_s": 82.513292,
+      "end_s": 86.435833,
+      "performance_direction": "温暖自然讲述，带孩子走进故事，不赶语速",
+      "parts": [
+        {
+          "unit_id": "wmw004_u016",
+          "phrase_id": "u19_p01",
+          "speaker_id": "narrator",
+          "text": "鸟妈妈想了想，",
+          "start_s": 82.513292,
+          "end_s": 84.018375,
+          "source": "audio/phrases/u19_p01.mp3",
+          "trim_start_s": 0.10672916666666667,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-12%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.2
+        },
+        {
+          "unit_id": "wmw004_u016",
+          "phrase_id": "u19_p02",
+          "speaker_id": "narrator",
+          "text": "把桌上的小围裙递给他。",
+          "start_s": 84.218375,
+          "end_s": 86.435833,
+          "source": "audio/phrases/u19_p02.mp3",
+          "trim_start_s": 0.13585416666666666,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-12%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.38
+    },
+    {
+      "id": "wmw004_u017",
+      "speaker_id": "redwing_mother",
+      "speaker": "红翼鸟妈妈",
+      "text": "厨房里还有面粉。你先帮我把莓果洗干净。",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u017",
+      "source": "audio/source/u20_redwing_mother.mp3",
+      "start_s": 86.815833,
+      "end_s": 91.397104,
+      "performance_direction": "温和成年女性；开头疑惑，说明留给客人时不责骂，收尾温暖",
+      "parts": [
+        {
+          "unit_id": "wmw004_u017",
+          "phrase_id": "u20_p01",
+          "speaker_id": "redwing_mother",
+          "text": "厨房里还有面粉。",
+          "start_s": 86.815833,
+          "end_s": 88.828625,
+          "source": "audio/phrases/u20_p01.mp3",
+          "trim_start_s": 0.052625,
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-11%",
+          "pitch": "-1Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.32
+        },
+        {
+          "unit_id": "wmw004_u017",
+          "phrase_id": "u20_p02",
+          "speaker_id": "redwing_mother",
+          "text": "你先帮我把莓果洗干净。",
+          "start_s": 89.148625,
+          "end_s": 91.397104,
+          "source": "audio/phrases/u20_p02.mp3",
+          "trim_start_s": 0.0541875,
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-11%",
+          "pitch": "-1Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.55
+    },
+    {
+      "id": "wmw004_u018_p1",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "text": "小臭鼬洗莓果，皮皮端碗，栗栗把桌子擦干净。鸟妈妈重新烤了一盘饼。",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u018",
+      "source": "audio/source/u21_narrator.mp3",
+      "start_s": 91.947104,
+      "end_s": 99.623458,
+      "performance_direction": "温暖自然讲述，带孩子走进故事，不赶语速",
+      "parts": [
+        {
+          "unit_id": "wmw004_u018_p1",
+          "phrase_id": "u21_p01",
+          "speaker_id": "narrator",
+          "text": "小臭鼬洗莓果，",
+          "start_s": 91.947104,
+          "end_s": 93.537292,
+          "source": "audio/phrases/u21_p01.mp3",
+          "trim_start_s": 0.11375,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-12%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.2
+        },
+        {
+          "unit_id": "wmw004_u018_p1",
+          "phrase_id": "u21_p02",
+          "speaker_id": "narrator",
+          "text": "皮皮端碗，",
+          "start_s": 93.737292,
+          "end_s": 94.865396,
+          "source": "audio/phrases/u21_p02.mp3",
+          "trim_start_s": 0.1271875,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-12%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.2
+        },
+        {
+          "unit_id": "wmw004_u018_p1",
+          "phrase_id": "u21_p03",
+          "speaker_id": "narrator",
+          "text": "栗栗把桌子擦干净。",
+          "start_s": 95.065396,
+          "end_s": 96.968583,
+          "source": "audio/phrases/u21_p03.mp3",
+          "trim_start_s": 0.12539583333333335,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-12%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.32
+        },
+        {
+          "unit_id": "wmw004_u018_p1",
+          "phrase_id": "u21_p04",
+          "speaker_id": "narrator",
+          "text": "鸟妈妈重新烤了一盘饼。",
+          "start_s": 97.288583,
+          "end_s": 99.623458,
+          "source": "audio/phrases/u21_p04.mp3",
+          "trim_start_s": 0.1125,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-12%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.38
+    },
+    {
+      "id": "wmw004_u018_p2",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "text": "客人到的时候，小臭鼬正在往盘里数。",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u018",
+      "source": "audio/source/u22_narrator.mp3",
+      "start_s": 100.003458,
+      "end_s": 104.063687,
+      "performance_direction": "温暖自然讲述，带孩子走进故事，不赶语速",
+      "parts": [
+        {
+          "unit_id": "wmw004_u018_p2",
+          "phrase_id": "u22_p01",
+          "speaker_id": "narrator",
+          "text": "客人到的时候，",
+          "start_s": 100.003458,
+          "end_s": 101.373583,
+          "source": "audio/phrases/u22_p01.mp3",
+          "trim_start_s": 0.1273125,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-12%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.2
+        },
+        {
+          "unit_id": "wmw004_u018_p2",
+          "phrase_id": "u22_p02",
+          "speaker_id": "narrator",
+          "text": "小臭鼬正在往盘里数。",
+          "start_s": 101.573583,
+          "end_s": 104.063687,
+          "source": "audio/phrases/u22_p02.mp3",
+          "trim_start_s": 0.12625,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-12%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.38
+    },
+    {
+      "id": "wmw004_u019",
+      "speaker_id": "young_skunk",
+      "speaker": "小臭鼬",
+      "text": "一、二、三、四。这四块是客人的。",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u019",
+      "source": "audio/source/u23_young_skunk.mp3",
+      "start_s": 104.443687,
+      "end_s": 109.972833,
+      "performance_direction": "仔细数四块给客人的饼，节奏清楚",
+      "parts": [
+        {
+          "unit_id": "wmw004_u019",
+          "phrase_id": "u23_p01",
+          "speaker_id": "young_skunk",
+          "text": "一、二、三、四。",
+          "start_s": 104.443687,
+          "end_s": 107.526083,
+          "source": "audio/phrases/u23_p01.mp3",
+          "trim_start_s": 0.10954166666666666,
+          "voice": "ko-KR-HyunsuMultilingualNeural",
+          "rate": "-9%",
+          "pitch": "+3Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.32
+        },
+        {
+          "unit_id": "wmw004_u019",
+          "phrase_id": "u23_p02",
+          "speaker_id": "young_skunk",
+          "text": "这四块是客人的。",
+          "start_s": 107.846083,
+          "end_s": 109.972833,
+          "source": "audio/phrases/u23_p02.mp3",
+          "trim_start_s": 0.1131875,
+          "voice": "ko-KR-HyunsuMultilingualNeural",
+          "rate": "-9%",
+          "pitch": "+3Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.55
+    },
+    {
+      "id": "wmw004_u020_p1",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "text": "他把盘子推到桌子中间，往后收了收爪子。",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u020",
+      "source": "audio/source/u24_narrator.mp3",
+      "start_s": 110.522833,
+      "end_s": 114.842792,
+      "performance_direction": "温暖自然讲述，带孩子走进故事，不赶语速",
+      "parts": [
+        {
+          "unit_id": "wmw004_u020_p1",
+          "phrase_id": "u24_p01",
+          "speaker_id": "narrator",
+          "text": "他把盘子推到桌子中间，",
+          "start_s": 110.522833,
+          "end_s": 112.864917,
+          "source": "audio/phrases/u24_p01.mp3",
+          "trim_start_s": 0.12941666666666668,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-12%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.2
+        },
+        {
+          "unit_id": "wmw004_u020_p1",
+          "phrase_id": "u24_p02",
+          "speaker_id": "narrator",
+          "text": "往后收了收爪子。",
+          "start_s": 113.064917,
+          "end_s": 114.842792,
+          "source": "audio/phrases/u24_p02.mp3",
+          "trim_start_s": 0.128375,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-12%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.38
+    },
+    {
+      "id": "wmw004_u020_p2",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "text": "鸟妈妈拿起另一块小饼，递给他。",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u020",
+      "source": "audio/source/u25_narrator.mp3",
+      "start_s": 115.222792,
+      "end_s": 118.549625,
+      "performance_direction": "温暖自然讲述，带孩子走进故事，不赶语速",
+      "parts": [
+        {
+          "unit_id": "wmw004_u020_p2",
+          "phrase_id": "u25_p01",
+          "speaker_id": "narrator",
+          "text": "鸟妈妈拿起另一块小饼，",
+          "start_s": 115.222792,
+          "end_s": 117.466146,
+          "source": "audio/phrases/u25_p01.mp3",
+          "trim_start_s": 0.10675,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-12%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.2
+        },
+        {
+          "unit_id": "wmw004_u020_p2",
+          "phrase_id": "u25_p02",
+          "speaker_id": "narrator",
+          "text": "递给他。",
+          "start_s": 117.666146,
+          "end_s": 118.549625,
+          "source": "audio/phrases/u25_p02.mp3",
+          "trim_start_s": 0.1345,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-12%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.38
+    },
+    {
+      "id": "wmw004_u021",
+      "speaker_id": "redwing_mother",
+      "speaker": "红翼鸟妈妈",
+      "text": "这块是给你的。",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u021",
+      "source": "audio/source/u26_redwing_mother.mp3",
+      "start_s": 118.929625,
+      "end_s": 120.197854,
+      "performance_direction": "温和成年女性；开头疑惑，说明留给客人时不责骂，收尾温暖",
+      "parts": [
+        {
+          "unit_id": "wmw004_u021",
+          "phrase_id": "u26_p01",
+          "speaker_id": "redwing_mother",
+          "text": "这块是给你的。",
+          "start_s": 118.929625,
+          "end_s": 120.197854,
+          "source": "audio/phrases/u26_p01.mp3",
+          "trim_start_s": 0.042354166666666665,
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-11%",
+          "pitch": "-1Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.55
+    },
+    {
+      "id": "wmw004_u022",
+      "speaker_id": "young_skunk",
+      "speaker": "小臭鼬",
+      "text": "现在可以吃了？",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u022",
+      "source": "audio/source/u27_young_skunk.mp3",
+      "start_s": 120.747854,
+      "end_s": 122.833687,
+      "performance_direction": "确认规则，带一点小小期待",
+      "parts": [
+        {
+          "unit_id": "wmw004_u022",
+          "phrase_id": "u27_p01",
+          "speaker_id": "young_skunk",
+          "text": "现在可以吃了？",
+          "start_s": 120.747854,
+          "end_s": 122.833687,
+          "source": "audio/phrases/u27_p01.mp3",
+          "trim_start_s": 0.11279166666666667,
+          "voice": "ko-KR-HyunsuMultilingualNeural",
+          "rate": "-12%",
+          "pitch": "+2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.55
+    },
+    {
+      "id": "wmw004_u023",
+      "speaker_id": "redwing_mother",
+      "speaker": "红翼鸟妈妈",
+      "text": "现在可以了。",
+      "delivery_hint": null,
+      "source_utterance_id": "wmw004_u023",
+      "source": "audio/source/u28_redwing_mother.mp3",
+      "start_s": 123.383687,
+      "end_s": 124.674729,
+      "performance_direction": "温和成年女性；开头疑惑，说明留给客人时不责骂，收尾温暖",
+      "parts": [
+        {
+          "unit_id": "wmw004_u023",
+          "phrase_id": "u28_p01",
+          "speaker_id": "redwing_mother",
+          "text": "现在可以了。",
+          "start_s": 123.383687,
+          "end_s": 124.674729,
+          "source": "audio/phrases/u28_p01.mp3",
+          "trim_start_s": 0.0563125,
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-11%",
+          "pitch": "-1Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.55
+    }
+  ],
+  "phrases": [
+    {
+      "unit_id": "wmw004_opening",
+      "phrase_id": "u00_p01",
+      "speaker_id": "narrator",
+      "text": "少了三块饼？",
+      "start_s": 0.15,
+      "end_s": 1.441208,
+      "source": "audio/phrases/u00_p01.mp3",
+      "trim_start_s": 0.11164583333333333,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-8%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 3125000,
+          "text": "少"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4168330,
+          "duration": 815410,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5119580,
+          "duration": 2173750,
+          "text": "三"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7293330,
+          "duration": 2173750,
+          "text": "块"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9467500,
+          "duration": 3532500,
+          "text": "饼"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u001",
+      "phrase_id": "u01_p01",
+      "speaker_id": "redwing_mother",
+      "text": "咦？",
+      "start_s": 1.821208,
+      "end_s": 2.2985,
+      "source": "audio/phrases/u01_p01.mp3",
+      "trim_start_s": 0.04025,
+      "voice": "en-US-AvaMultilingualNeural",
+      "rate": "-7%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.32,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 806250,
+          "duration": 3494580,
+          "text": "咦"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u001",
+      "phrase_id": "u01_p02",
+      "speaker_id": "redwing_mother",
+      "text": "我明明留了四块，",
+      "start_s": 2.6185,
+      "end_s": 4.320458,
+      "source": "audio/phrases/u01_p02.mp3",
+      "trim_start_s": 0.05610416666666666,
+      "voice": "en-US-AvaMultilingualNeural",
+      "rate": "-7%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.2,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 940830,
+          "duration": 1209580,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2285000,
+          "duration": 4704160,
+          "text": "明明"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7392500,
+          "duration": 2016250,
+          "text": "留"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9408750,
+          "duration": 806250,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10349580,
+          "duration": 2419160,
+          "text": "四"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12768750,
+          "duration": 4032080,
+          "text": "块"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u001",
+      "phrase_id": "u01_p03",
+      "speaker_id": "redwing_mother",
+      "text": "怎么只剩一块了？",
+      "start_s": 4.520458,
+      "end_s": 5.926583,
+      "source": "audio/phrases/u01_p03.mp3",
+      "trim_start_s": 0.053,
+      "voice": "en-US-AvaMultilingualNeural",
+      "rate": "-7%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1075410,
+          "duration": 1881660,
+          "text": "怎么"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2957080,
+          "duration": 1747080,
+          "text": "只"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4704160,
+          "duration": 2016250,
+          "text": "剩"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6855000,
+          "duration": 4569580,
+          "text": "一块"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11424580,
+          "duration": 2285000,
+          "text": "了"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u002_p1",
+      "phrase_id": "u02_p01",
+      "speaker_id": "narrator",
+      "text": "桌上摆着一只小盘子。",
+      "start_s": 6.476583,
+      "end_s": 8.877646,
+      "source": "audio/phrases/u02_p01.mp3",
+      "trim_start_s": 0.13129166666666667,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-12%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.32,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1068330,
+          "duration": 4403330,
+          "text": "桌上"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5755830,
+          "duration": 2414580,
+          "text": "摆"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8170410,
+          "duration": 3409160,
+          "text": "着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12573750,
+          "duration": 1562500,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14136250,
+          "duration": 1420410,
+          "text": "只"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15840830,
+          "duration": 8238750,
+          "text": "小盘子"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u002_p1",
+      "phrase_id": "u02_p02",
+      "speaker_id": "narrator",
+      "text": "昨晚烤好的莓果饼，",
+      "start_s": 9.197646,
+      "end_s": 11.112708,
+      "source": "audio/phrases/u02_p02.mp3",
+      "trim_start_s": 0.11379166666666667,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-12%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.2,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1068330,
+          "duration": 4829580,
+          "text": "昨晚"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6181660,
+          "duration": 2414580,
+          "text": "烤"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8596660,
+          "duration": 2130410,
+          "text": "好"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10727080,
+          "duration": 852080,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11721660,
+          "duration": 1988750,
+          "text": "莓"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13710410,
+          "duration": 5539580,
+          "text": "果饼"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u002_p1",
+      "phrase_id": "u02_p03",
+      "speaker_id": "narrator",
+      "text": "少了三块。",
+      "start_s": 11.312708,
+      "end_s": 12.45725,
+      "source": "audio/phrases/u02_p03.mp3",
+      "trim_start_s": 0.1244375,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-12%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1068330,
+          "duration": 3267080,
+          "text": "少"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4335410,
+          "duration": 852080,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5329580,
+          "duration": 2840830,
+          "text": "三"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8170410,
+          "duration": 3551250,
+          "text": "块"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u002_p2",
+      "phrase_id": "u03_p01",
+      "speaker_id": "narrator",
+      "text": "皮皮弯下腰，",
+      "start_s": 12.83725,
+      "end_s": 14.222854,
+      "source": "audio/phrases/u03_p01.mp3",
+      "trim_start_s": 0.12727083333333333,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-12%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.2,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1068330,
+          "duration": 6392080,
+          "text": "皮皮弯"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7602080,
+          "duration": 6392080,
+          "text": "下腰"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u002_p2",
+      "phrase_id": "u03_p02",
+      "speaker_id": "narrator",
+      "text": "发现桌脚边有些饼屑，",
+      "start_s": 14.422854,
+      "end_s": 16.691125,
+      "source": "audio/phrases/u03_p02.mp3",
+      "trim_start_s": 0.125625,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-12%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.2,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1068330,
+          "duration": 4687500,
+          "text": "发现"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6039580,
+          "duration": 1704580,
+          "text": "桌"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7744160,
+          "duration": 4971660,
+          "text": "脚边"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13000000,
+          "duration": 3409160,
+          "text": "有些"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16551250,
+          "duration": 6250000,
+          "text": "饼屑"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u002_p2",
+      "phrase_id": "u03_p03",
+      "speaker_id": "narrator",
+      "text": "一直掉到篱笆口。",
+      "start_s": 16.891125,
+      "end_s": 18.553667,
+      "source": "audio/phrases/u03_p03.mp3",
+      "trim_start_s": 0.114625,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-12%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1068330,
+          "duration": 4119160,
+          "text": "一直"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5329580,
+          "duration": 3835410,
+          "text": "掉到"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9448750,
+          "duration": 3551250,
+          "text": "篱笆"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13000000,
+          "duration": 3835410,
+          "text": "口"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u002_p3",
+      "phrase_id": "u04_p01",
+      "speaker_id": "narrator",
+      "text": "栗栗跟着走过去，",
+      "start_s": 18.933667,
+      "end_s": 20.512437,
+      "source": "audio/phrases/u04_p01.mp3",
+      "trim_start_s": 0.12689583333333335,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-12%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.2,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1068330,
+          "duration": 4119160,
+          "text": "栗栗"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5471660,
+          "duration": 2840830,
+          "text": "跟着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8454580,
+          "duration": 2414580,
+          "text": "走"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10869160,
+          "duration": 5255830,
+          "text": "过去"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u002_p3",
+      "phrase_id": "u04_p02",
+      "speaker_id": "narrator",
+      "text": "碰见小臭鼬坐在树根旁，",
+      "start_s": 20.712437,
+      "end_s": 23.406687,
+      "source": "audio/phrases/u04_p02.mp3",
+      "trim_start_s": 0.12835416666666666,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-12%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.2,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1068330,
+          "duration": 4261250,
+          "text": "碰见"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5471660,
+          "duration": 2272500,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7744160,
+          "duration": 2414580,
+          "text": "臭"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10159160,
+          "duration": 3693330,
+          "text": "鼬"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14988750,
+          "duration": 1988330,
+          "text": "坐"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16977080,
+          "duration": 1704580,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18823750,
+          "duration": 4119160,
+          "text": "树根"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22943330,
+          "duration": 4119160,
+          "text": "旁"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u002_p3",
+      "phrase_id": "u04_p03",
+      "speaker_id": "narrator",
+      "text": "揉着肚子。",
+      "start_s": 23.606687,
+      "end_s": 24.689333,
+      "source": "audio/phrases/u04_p03.mp3",
+      "trim_start_s": 0.113375,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-12%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1068330,
+          "duration": 2556660,
+          "text": "揉"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3625000,
+          "duration": 1420410,
+          "text": "着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5187500,
+          "duration": 5681660,
+          "text": "肚子"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u003",
+      "phrase_id": "u05_p01",
+      "speaker_id": "young_skunk",
+      "text": "找什么呢？",
+      "start_s": 25.069333,
+      "end_s": 26.192479,
+      "source": "audio/phrases/u05_p01.mp3",
+      "trim_start_s": 0.13004166666666667,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "rate": "-14%",
+      "pitch": "+3Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.32,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 500000,
+          "duration": 4069580,
+          "text": "找"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4569580,
+          "duration": 4069580,
+          "text": "什么"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8639580,
+          "duration": 3052500,
+          "text": "呢"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u003",
+      "phrase_id": "u05_p02",
+      "speaker_id": "young_skunk",
+      "text": "我帮你们找。",
+      "start_s": 26.512479,
+      "end_s": 27.793187,
+      "source": "audio/phrases/u05_p02.mp3",
+      "trim_start_s": 0.13629166666666667,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "rate": "-14%",
+      "pitch": "+3Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 500000,
+          "duration": 3197500,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3697500,
+          "duration": 2325410,
+          "text": "帮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6023330,
+          "duration": 2761660,
+          "text": "你们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8785000,
+          "duration": 4651250,
+          "text": "找"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u004",
+      "phrase_id": "u06_p01",
+      "speaker_id": "lili",
+      "text": "鸟妈妈的饼少了。",
+      "start_s": 28.343187,
+      "end_s": 29.968625,
+      "source": "audio/phrases/u06_p01.mp3",
+      "trim_start_s": 0.11433333333333333,
+      "voice": "zh-CN-XiaoyiNeural",
+      "rate": "-14%",
+      "pitch": "+2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.32,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1081250,
+          "duration": 2616250,
+          "text": "鸟"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3697500,
+          "duration": 3197500,
+          "text": "妈妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6895410,
+          "duration": 1017500,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8058330,
+          "duration": 2325410,
+          "text": "饼"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10383750,
+          "duration": 2761660,
+          "text": "少"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13145410,
+          "duration": 2907080,
+          "text": "了"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u004",
+      "phrase_id": "u06_p02",
+      "speaker_id": "lili",
+      "text": "你早上来过吗？",
+      "start_s": 30.288625,
+      "end_s": 31.541646,
+      "source": "audio/phrases/u06_p02.mp3",
+      "trim_start_s": 0.1178125,
+      "voice": "zh-CN-XiaoyiNeural",
+      "rate": "-14%",
+      "pitch": "+2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1081250,
+          "duration": 1598750,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2680410,
+          "duration": 3488330,
+          "text": "早上"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6313750,
+          "duration": 1889580,
+          "text": "来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8203330,
+          "duration": 1889580,
+          "text": "过"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10092910,
+          "duration": 2470830,
+          "text": "吗"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u005",
+      "phrase_id": "u07_p01",
+      "speaker_id": "young_skunk",
+      "text": "没有。",
+      "start_s": 32.091646,
+      "end_s": 32.912271,
+      "source": "audio/phrases/u07_p01.mp3",
+      "trim_start_s": 0.137875,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "rate": "-14%",
+      "pitch": "+3Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.32,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 500000,
+          "duration": 8575410,
+          "text": "没有"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u005",
+      "phrase_id": "u07_p02",
+      "speaker_id": "young_skunk",
+      "text": "我刚从家里出来。",
+      "start_s": 33.232271,
+      "end_s": 35.145917,
+      "source": "audio/phrases/u07_p02.mp3",
+      "trim_start_s": 0.13335416666666666,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "rate": "-14%",
+      "pitch": "+3Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 500000,
+          "duration": 3197500,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3697500,
+          "duration": 2761660,
+          "text": "刚"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6459160,
+          "duration": 3052500,
+          "text": "从"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9511660,
+          "duration": 4360410,
+          "text": "家里"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13872080,
+          "duration": 5668750,
+          "text": "出来"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u006",
+      "phrase_id": "u08_p01",
+      "speaker_id": "narrator",
+      "text": "皮皮看见他的嘴角沾着一小块红色果酱。",
+      "start_s": 35.695917,
+      "end_s": 39.645,
+      "source": "audio/phrases/u08_p01.mp3",
+      "trim_start_s": 0.1265625,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-12%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1068330,
+          "duration": 3977080,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5187500,
+          "duration": 3977080,
+          "text": "看见"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9306660,
+          "duration": 1420410,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10727080,
+          "duration": 994160,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11863750,
+          "duration": 6250000,
+          "text": "嘴角"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19392080,
+          "duration": 2414580,
+          "text": "沾"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21806660,
+          "duration": 852080,
+          "text": "着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22801250,
+          "duration": 1420410,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24221660,
+          "duration": 2414580,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26636250,
+          "duration": 2414580,
+          "text": "块"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29335410,
+          "duration": 10511250,
+          "text": "红色果酱"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u007",
+      "phrase_id": "u09_p01",
+      "speaker_id": "pipi",
+      "text": "你嘴边有果酱。",
+      "start_s": 40.025,
+      "end_s": 41.490646,
+      "source": "audio/phrases/u09_p01.mp3",
+      "trim_start_s": 0.15129166666666666,
+      "voice": "zh-CN-YunxiaNeural",
+      "rate": "-13%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.32,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1074580,
+          "duration": 2155000,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3230000,
+          "duration": 4022910,
+          "text": "嘴边"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7396660,
+          "duration": 2011250,
+          "text": "有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9407910,
+          "duration": 5747080,
+          "text": "果酱"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u007",
+      "phrase_id": "u09_p02",
+      "speaker_id": "pipi",
+      "text": "早上吃的也是莓果饼吗？",
+      "start_s": 41.810646,
+      "end_s": 44.495104,
+      "source": "audio/phrases/u09_p02.mp3",
+      "trim_start_s": 0.13297916666666668,
+      "voice": "zh-CN-YunxiaNeural",
+      "rate": "-13%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1074580,
+          "duration": 5028750,
+          "text": "早上"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6247080,
+          "duration": 2730000,
+          "text": "吃"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8977080,
+          "duration": 3017080,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13000000,
+          "duration": 2442500,
+          "text": "也"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15442500,
+          "duration": 1867910,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17454160,
+          "duration": 2155000,
+          "text": "莓"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19609160,
+          "duration": 4597500,
+          "text": "果饼"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24207080,
+          "duration": 3017080,
+          "text": "吗"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u008",
+      "phrase_id": "u10_p01",
+      "speaker_id": "young_skunk",
+      "text": "嗯……",
+      "start_s": 45.045104,
+      "end_s": 45.527875,
+      "source": "audio/phrases/u10_p01.mp3",
+      "trim_start_s": 0.15525,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "rate": "-17%",
+      "pitch": "+3Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.34,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 500000,
+          "duration": 6024160,
+          "text": "嗯"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u008",
+      "phrase_id": "u10_p02",
+      "speaker_id": "young_skunk",
+      "text": "我自己的。",
+      "start_s": 45.867875,
+      "end_s": 47.170625,
+      "source": "audio/phrases/u10_p02.mp3",
+      "trim_start_s": 0.1441875,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "rate": "-17%",
+      "pitch": "+3Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 500000,
+          "duration": 3463750,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3963750,
+          "duration": 6024160,
+          "text": "自己"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9987910,
+          "duration": 3614580,
+          "text": "的"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u009",
+      "phrase_id": "u11_p01",
+      "speaker_id": "lili",
+      "text": "你不是昨天还说，",
+      "start_s": 47.720625,
+      "end_s": 49.3705,
+      "source": "audio/phrases/u11_p01.mp3",
+      "trim_start_s": 0.11460416666666666,
+      "voice": "zh-CN-XiaoyiNeural",
+      "rate": "-14%",
+      "pitch": "+2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.2,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1081250,
+          "duration": 1598750,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2825410,
+          "duration": 3052500,
+          "text": "不是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6023330,
+          "duration": 4069580,
+          "text": "昨天"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10238330,
+          "duration": 2035000,
+          "text": "还"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12273330,
+          "duration": 4069580,
+          "text": "说"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u009",
+      "phrase_id": "u11_p02",
+      "speaker_id": "lili",
+      "text": "家里的莓果都吃完了吗？",
+      "start_s": 49.5705,
+      "end_s": 51.573313,
+      "source": "audio/phrases/u11_p02.mp3",
+      "trim_start_s": 0.12314583333333333,
+      "voice": "zh-CN-XiaoyiNeural",
+      "rate": "-14%",
+      "pitch": "+2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1081250,
+          "duration": 4215000,
+          "text": "家里"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5296660,
+          "duration": 1017500,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6459160,
+          "duration": 4505830,
+          "text": "莓果"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11110410,
+          "duration": 1308330,
+          "text": "都"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12563750,
+          "duration": 3779160,
+          "text": "吃完"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16342910,
+          "duration": 1308330,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17651250,
+          "duration": 2325410,
+          "text": "吗"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u010_p1",
+      "phrase_id": "u12_p01",
+      "speaker_id": "narrator",
+      "text": "小臭鼬抬起爪子，",
+      "start_s": 52.123312,
+      "end_s": 54.042479,
+      "source": "audio/phrases/u12_p01.mp3",
+      "trim_start_s": 0.12175,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-13%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.2,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1074580,
+          "duration": 7758750,
+          "text": "小臭鼬"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9120830,
+          "duration": 2155000,
+          "text": "抬"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11275830,
+          "duration": 1580410,
+          "text": "起"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13000000,
+          "duration": 6178330,
+          "text": "爪子"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u010_p1",
+      "phrase_id": "u12_p02",
+      "speaker_id": "narrator",
+      "text": "想擦嘴，",
+      "start_s": 54.242479,
+      "end_s": 55.316354,
+      "source": "audio/phrases/u12_p02.mp3",
+      "trim_start_s": 0.1158125,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-13%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.2,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1074580,
+          "duration": 3160830,
+          "text": "想"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4235830,
+          "duration": 2442500,
+          "text": "擦"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6678330,
+          "duration": 4166660,
+          "text": "嘴"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u010_p1",
+      "phrase_id": "u12_p03",
+      "speaker_id": "narrator",
+      "text": "又停住了。",
+      "start_s": 55.516354,
+      "end_s": 56.624938,
+      "source": "audio/phrases/u12_p03.mp3",
+      "trim_start_s": 0.11797916666666666,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-13%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1074580,
+          "duration": 2442500,
+          "text": "又"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3660830,
+          "duration": 5316250,
+          "text": "停住"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8977080,
+          "duration": 2442500,
+          "text": "了"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u010_p2",
+      "phrase_id": "u13_p01",
+      "speaker_id": "narrator",
+      "text": "鸟妈妈也走了过来。",
+      "start_s": 57.004938,
+      "end_s": 58.770271,
+      "source": "audio/phrases/u13_p01.mp3",
+      "trim_start_s": 0.11633333333333333,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-13%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.32,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1074580,
+          "duration": 2442500,
+          "text": "鸟"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3517080,
+          "duration": 3735830,
+          "text": "妈妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7540410,
+          "duration": 1723750,
+          "text": "也"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9264160,
+          "duration": 2442500,
+          "text": "走"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11707080,
+          "duration": 862080,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12712500,
+          "duration": 5172500,
+          "text": "过来"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u010_p2",
+      "phrase_id": "u13_p02",
+      "speaker_id": "narrator",
+      "text": "她看了看盘子，",
+      "start_s": 59.090271,
+      "end_s": 60.5365,
+      "source": "audio/phrases/u13_p02.mp3",
+      "trim_start_s": 0.12735416666666666,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-13%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.2,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1074580,
+          "duration": 1724160,
+          "text": "她"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2798750,
+          "duration": 2155000,
+          "text": "看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4954160,
+          "duration": 1005410,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5959580,
+          "duration": 8620830,
+          "text": "看盘子"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u010_p2",
+      "phrase_id": "u13_p03",
+      "speaker_id": "narrator",
+      "text": "没有催他回答。",
+      "start_s": 60.7365,
+      "end_s": 62.190729,
+      "source": "audio/phrases/u13_p03.mp3",
+      "trim_start_s": 0.10475,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-13%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1074580,
+          "duration": 3879160,
+          "text": "没有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5097500,
+          "duration": 2011660,
+          "text": "催"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7109160,
+          "duration": 1292910,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8545830,
+          "duration": 5747080,
+          "text": "回答"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u011",
+      "phrase_id": "u14_p01",
+      "speaker_id": "young_skunk",
+      "text": "是我吃的。",
+      "start_s": 62.570729,
+      "end_s": 63.865313,
+      "source": "audio/phrases/u14_p01.mp3",
+      "trim_start_s": 0.13770833333333332,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "rate": "-18%",
+      "pitch": "+1Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 500000,
+          "duration": 3353750,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3853750,
+          "duration": 2134160,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5987910,
+          "duration": 3963330,
+          "text": "吃"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9951250,
+          "duration": 3658330,
+          "text": "的"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u012",
+      "phrase_id": "u15_p01",
+      "speaker_id": "narrator",
+      "text": "他说得很小声。",
+      "start_s": 64.415313,
+      "end_s": 65.919833,
+      "source": "audio/phrases/u15_p01.mp3",
+      "trim_start_s": 0.12670833333333334,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-13%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1074580,
+          "duration": 1867910,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2942500,
+          "duration": 2155000,
+          "text": "说"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5097500,
+          "duration": 1005830,
+          "text": "得"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6390830,
+          "duration": 2586250,
+          "text": "很"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8977080,
+          "duration": 6178330,
+          "text": "小声"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u013",
+      "phrase_id": "u16_p01",
+      "speaker_id": "young_skunk",
+      "text": "我本来只想尝一口。",
+      "start_s": 66.299833,
+      "end_s": 68.756146,
+      "source": "audio/phrases/u16_p01.mp3",
+      "trim_start_s": 0.1238125,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "rate": "-14%",
+      "pitch": "+3Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.32,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 500000,
+          "duration": 2616250,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3116250,
+          "duration": 7412910,
+          "text": "本来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11110410,
+          "duration": 2470830,
+          "text": "只"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13581250,
+          "duration": 2470830,
+          "text": "想"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16052500,
+          "duration": 3488330,
+          "text": "尝"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19540830,
+          "duration": 5523330,
+          "text": "一口"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u013",
+      "phrase_id": "u16_p02",
+      "speaker_id": "young_skunk",
+      "text": "后来又拿了一块……",
+      "start_s": 69.076146,
+      "end_s": 71.223667,
+      "source": "audio/phrases/u16_p02.mp3",
+      "trim_start_s": 0.14104166666666668,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "rate": "-14%",
+      "pitch": "+3Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.34,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 500000,
+          "duration": 8720830,
+          "text": "后来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9802500,
+          "duration": 2616250,
+          "text": "又"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12418750,
+          "duration": 2616250,
+          "text": "拿"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15035000,
+          "duration": 1017500,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16052500,
+          "duration": 6104580,
+          "text": "一块"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u013",
+      "phrase_id": "u16_p03",
+      "speaker_id": "young_skunk",
+      "text": "我以为你不会发现。",
+      "start_s": 71.563667,
+      "end_s": 73.8225,
+      "source": "audio/phrases/u16_p03.mp3",
+      "trim_start_s": 0.1244375,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "rate": "-14%",
+      "pitch": "+3Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 500000,
+          "duration": 2180410,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2680410,
+          "duration": 4069580,
+          "text": "以为"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6750000,
+          "duration": 4505830,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11837080,
+          "duration": 4651250,
+          "text": "不会"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16488330,
+          "duration": 6395410,
+          "text": "发现"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u014",
+      "phrase_id": "u17_p01",
+      "speaker_id": "redwing_mother",
+      "text": "那是给客人留的。",
+      "start_s": 74.3725,
+      "end_s": 75.94775,
+      "source": "audio/phrases/u17_p01.mp3",
+      "trim_start_s": 0.06470833333333334,
+      "voice": "en-US-AvaMultilingualNeural",
+      "rate": "-11%",
+      "pitch": "-1Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.32,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 983330,
+          "duration": 1263750,
+          "text": "那"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2247080,
+          "duration": 1264160,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3651660,
+          "duration": 2106660,
+          "text": "给"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5758330,
+          "duration": 4353750,
+          "text": "客人"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10112500,
+          "duration": 2808750,
+          "text": "留"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12921250,
+          "duration": 2809160,
+          "text": "的"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u014",
+      "phrase_id": "u17_p02",
+      "speaker_id": "redwing_mother",
+      "text": "你吃了，",
+      "start_s": 76.26775,
+      "end_s": 77.181854,
+      "source": "audio/phrases/u17_p02.mp3",
+      "trim_start_s": 0.0553125,
+      "voice": "en-US-AvaMultilingualNeural",
+      "rate": "-11%",
+      "pitch": "-1Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.2,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 842500,
+          "duration": 1825830,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2668330,
+          "duration": 2809160,
+          "text": "吃"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5477500,
+          "duration": 3370830,
+          "text": "了"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u014",
+      "phrase_id": "u17_p03",
+      "speaker_id": "redwing_mother",
+      "text": "他们就没有了。",
+      "start_s": 77.381854,
+      "end_s": 78.529271,
+      "source": "audio/phrases/u17_p03.mp3",
+      "trim_start_s": 0.0575,
+      "voice": "en-US-AvaMultilingualNeural",
+      "rate": "-11%",
+      "pitch": "-1Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 842500,
+          "duration": 2387500,
+          "text": "他们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3230410,
+          "duration": 1264160,
+          "text": "就"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4635000,
+          "duration": 3792080,
+          "text": "没有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8427080,
+          "duration": 3230410,
+          "text": "了"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u015",
+      "phrase_id": "u18_p01",
+      "speaker_id": "young_skunk",
+      "text": "对不起。",
+      "start_s": 79.079271,
+      "end_s": 80.040917,
+      "source": "audio/phrases/u18_p01.mp3",
+      "trim_start_s": 0.11883333333333333,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "rate": "-15%",
+      "pitch": "+2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.32,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 500000,
+          "duration": 9411660,
+          "text": "对不起"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u015",
+      "phrase_id": "u18_p02",
+      "speaker_id": "young_skunk",
+      "text": "我帮你再做吧。",
+      "start_s": 80.360917,
+      "end_s": 81.963292,
+      "source": "audio/phrases/u18_p02.mp3",
+      "trim_start_s": 0.14529166666666668,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "rate": "-15%",
+      "pitch": "+2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 500000,
+          "duration": 3088330,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3588330,
+          "duration": 2500000,
+          "text": "帮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6088330,
+          "duration": 1617500,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7705830,
+          "duration": 2205830,
+          "text": "再"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9911660,
+          "duration": 3235410,
+          "text": "做"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13147080,
+          "duration": 3676660,
+          "text": "吧"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u016",
+      "phrase_id": "u19_p01",
+      "speaker_id": "narrator",
+      "text": "鸟妈妈想了想，",
+      "start_s": 82.513292,
+      "end_s": 84.018375,
+      "source": "audio/phrases/u19_p01.mp3",
+      "trim_start_s": 0.10672916666666667,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-12%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.2,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1068330,
+          "duration": 2414580,
+          "text": "鸟"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3482910,
+          "duration": 3409160,
+          "text": "妈妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7034160,
+          "duration": 2840830,
+          "text": "想"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9875000,
+          "duration": 1278330,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11153330,
+          "duration": 4119160,
+          "text": "想"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u016",
+      "phrase_id": "u19_p02",
+      "speaker_id": "narrator",
+      "text": "把桌上的小围裙递给他。",
+      "start_s": 84.218375,
+      "end_s": 86.435833,
+      "source": "audio/phrases/u19_p02.mp3",
+      "trim_start_s": 0.13585416666666666,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-12%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1068330,
+          "duration": 2130410,
+          "text": "把"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3198750,
+          "duration": 2272910,
+          "text": "桌"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5471660,
+          "duration": 1988750,
+          "text": "上"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7460410,
+          "duration": 852080,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8454580,
+          "duration": 3977080,
+          "text": "小围"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12431660,
+          "duration": 4829580,
+          "text": "裙递"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17403330,
+          "duration": 1988750,
+          "text": "给"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19392080,
+          "duration": 3125000,
+          "text": "他"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u017",
+      "phrase_id": "u20_p01",
+      "speaker_id": "redwing_mother",
+      "text": "厨房里还有面粉。",
+      "start_s": 86.815833,
+      "end_s": 88.828625,
+      "source": "audio/phrases/u20_p01.mp3",
+      "trim_start_s": 0.052625,
+      "voice": "en-US-AvaMultilingualNeural",
+      "rate": "-11%",
+      "pitch": "-1Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.32,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 842500,
+          "duration": 5196660,
+          "text": "厨房"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6039160,
+          "duration": 3230410,
+          "text": "里"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9690830,
+          "duration": 6179580,
+          "text": "还有面"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15870830,
+          "duration": 4353750,
+          "text": "粉"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u017",
+      "phrase_id": "u20_p02",
+      "speaker_id": "redwing_mother",
+      "text": "你先帮我把莓果洗干净。",
+      "start_s": 89.148625,
+      "end_s": 91.397104,
+      "source": "audio/phrases/u20_p02.mp3",
+      "trim_start_s": 0.0541875,
+      "voice": "en-US-AvaMultilingualNeural",
+      "rate": "-11%",
+      "pitch": "-1Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 842500,
+          "duration": 1545000,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2527910,
+          "duration": 2247080,
+          "text": "先"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4775410,
+          "duration": 1825830,
+          "text": "帮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6601250,
+          "duration": 1685410,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8286660,
+          "duration": 1404580,
+          "text": "把"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9831660,
+          "duration": 1966250,
+          "text": "莓"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11797910,
+          "duration": 4072910,
+          "text": "果洗"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16011250,
+          "duration": 6460830,
+          "text": "干净"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u018_p1",
+      "phrase_id": "u21_p01",
+      "speaker_id": "narrator",
+      "text": "小臭鼬洗莓果，",
+      "start_s": 91.947104,
+      "end_s": 93.537292,
+      "source": "audio/phrases/u21_p01.mp3",
+      "trim_start_s": 0.11375,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-12%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.2,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1068330,
+          "duration": 2840830,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3909160,
+          "duration": 1988750,
+          "text": "臭"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6039580,
+          "duration": 1988750,
+          "text": "鼬"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8028330,
+          "duration": 7954580,
+          "text": "洗莓果"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u018_p1",
+      "phrase_id": "u21_p02",
+      "speaker_id": "narrator",
+      "text": "皮皮端碗，",
+      "start_s": 93.737292,
+      "end_s": 94.865396,
+      "source": "audio/phrases/u21_p02.mp3",
+      "trim_start_s": 0.1271875,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-12%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.2,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1068330,
+          "duration": 4119160,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5329580,
+          "duration": 2556660,
+          "text": "端"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7886250,
+          "duration": 3835410,
+          "text": "碗"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u018_p1",
+      "phrase_id": "u21_p03",
+      "speaker_id": "narrator",
+      "text": "栗栗把桌子擦干净。",
+      "start_s": 95.065396,
+      "end_s": 96.968583,
+      "source": "audio/phrases/u21_p03.mp3",
+      "trim_start_s": 0.12539583333333335,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-12%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.32,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1068330,
+          "duration": 4119160,
+          "text": "栗栗"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5471660,
+          "duration": 1704580,
+          "text": "把"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7318330,
+          "duration": 3693330,
+          "text": "桌子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11295410,
+          "duration": 2130830,
+          "text": "擦"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13426250,
+          "duration": 5681660,
+          "text": "干净"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u018_p1",
+      "phrase_id": "u21_p04",
+      "speaker_id": "narrator",
+      "text": "鸟妈妈重新烤了一盘饼。",
+      "start_s": 97.288583,
+      "end_s": 99.623458,
+      "source": "audio/phrases/u21_p04.mp3",
+      "trim_start_s": 0.1125,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-12%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1068330,
+          "duration": 2414580,
+          "text": "鸟"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3482910,
+          "duration": 4403330,
+          "text": "妈妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8170410,
+          "duration": 4829580,
+          "text": "重新"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13142080,
+          "duration": 2272500,
+          "text": "烤"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15414580,
+          "duration": 710410,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16267080,
+          "duration": 1278330,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17545410,
+          "duration": 2982910,
+          "text": "盘"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20528330,
+          "duration": 2982910,
+          "text": "饼"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u018_p2",
+      "phrase_id": "u22_p01",
+      "speaker_id": "narrator",
+      "text": "客人到的时候，",
+      "start_s": 100.003458,
+      "end_s": 101.373583,
+      "source": "audio/phrases/u22_p01.mp3",
+      "trim_start_s": 0.1273125,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-12%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.2,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1068330,
+          "duration": 4261250,
+          "text": "客人"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5329580,
+          "duration": 1846660,
+          "text": "到"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7176250,
+          "duration": 994160,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8312500,
+          "duration": 5681660,
+          "text": "时候"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u018_p2",
+      "phrase_id": "u22_p02",
+      "speaker_id": "narrator",
+      "text": "小臭鼬正在往盘里数。",
+      "start_s": 101.573583,
+      "end_s": 104.063687,
+      "source": "audio/phrases/u22_p02.mp3",
+      "trim_start_s": 0.12625,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-12%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1068330,
+          "duration": 4971660,
+          "text": "小臭"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6181660,
+          "duration": 5681660,
+          "text": "鼬正"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13000000,
+          "duration": 2130830,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15272910,
+          "duration": 4261250,
+          "text": "往盘"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19676250,
+          "duration": 5539580,
+          "text": "里数"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u019",
+      "phrase_id": "u23_p01",
+      "speaker_id": "young_skunk",
+      "text": "一、二、三、四。",
+      "start_s": 104.443687,
+      "end_s": 107.526083,
+      "source": "audio/phrases/u23_p01.mp3",
+      "trim_start_s": 0.10954166666666666,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "rate": "-9%",
+      "pitch": "+3Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.32,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 500000,
+          "duration": 4532910,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9565830,
+          "duration": 4670410,
+          "text": "二"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18082500,
+          "duration": 4807500,
+          "text": "三"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26324160,
+          "duration": 4670410,
+          "text": "四"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u019",
+      "phrase_id": "u23_p02",
+      "speaker_id": "young_skunk",
+      "text": "这四块是客人的。",
+      "start_s": 107.846083,
+      "end_s": 109.972833,
+      "source": "audio/phrases/u23_p02.mp3",
+      "trim_start_s": 0.1131875,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "rate": "-9%",
+      "pitch": "+3Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 500000,
+          "duration": 2472500,
+          "text": "这"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2972500,
+          "duration": 2335000,
+          "text": "四"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5307500,
+          "duration": 5631660,
+          "text": "块"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11489160,
+          "duration": 2197500,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13686660,
+          "duration": 5219580,
+          "text": "客人"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18906660,
+          "duration": 2610000,
+          "text": "的"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u020_p1",
+      "phrase_id": "u24_p01",
+      "speaker_id": "narrator",
+      "text": "他把盘子推到桌子中间，",
+      "start_s": 110.522833,
+      "end_s": 112.864917,
+      "source": "audio/phrases/u24_p01.mp3",
+      "trim_start_s": 0.12941666666666668,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-12%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.2,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1068330,
+          "duration": 1704580,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2772910,
+          "duration": 1420410,
+          "text": "把"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4335410,
+          "duration": 5965830,
+          "text": "盘子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10585410,
+          "duration": 1846250,
+          "text": "推"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12431660,
+          "duration": 1562500,
+          "text": "到"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14136250,
+          "duration": 3551250,
+          "text": "桌子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17829580,
+          "duration": 5823750,
+          "text": "中间"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u020_p1",
+      "phrase_id": "u24_p02",
+      "speaker_id": "narrator",
+      "text": "往后收了收爪子。",
+      "start_s": 113.064917,
+      "end_s": 114.842792,
+      "source": "audio/phrases/u24_p02.mp3",
+      "trim_start_s": 0.128375,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-12%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1068330,
+          "duration": 4971250,
+          "text": "往后"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6039580,
+          "duration": 2414580,
+          "text": "收"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8454580,
+          "duration": 852080,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9448750,
+          "duration": 2414580,
+          "text": "收"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11863750,
+          "duration": 6250000,
+          "text": "爪子"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u020_p2",
+      "phrase_id": "u25_p01",
+      "speaker_id": "narrator",
+      "text": "鸟妈妈拿起另一块小饼，",
+      "start_s": 115.222792,
+      "end_s": 117.466146,
+      "source": "audio/phrases/u25_p01.mp3",
+      "trim_start_s": 0.10675,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-12%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.2,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1068330,
+          "duration": 2414580,
+          "text": "鸟"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3482910,
+          "duration": 4403330,
+          "text": "妈妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8170410,
+          "duration": 3693330,
+          "text": "拿起"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12147910,
+          "duration": 1704160,
+          "text": "另"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13852080,
+          "duration": 2840830,
+          "text": "一块"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16835410,
+          "duration": 5397910,
+          "text": "小饼"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u020_p2",
+      "phrase_id": "u25_p02",
+      "speaker_id": "narrator",
+      "text": "递给他。",
+      "start_s": 117.666146,
+      "end_s": 118.549625,
+      "source": "audio/phrases/u25_p02.mp3",
+      "trim_start_s": 0.1345,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-12%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1068330,
+          "duration": 2414580,
+          "text": "递"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3482910,
+          "duration": 1988750,
+          "text": "给"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5471660,
+          "duration": 3551250,
+          "text": "他"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u021",
+      "phrase_id": "u26_p01",
+      "speaker_id": "redwing_mother",
+      "text": "这块是给你的。",
+      "start_s": 118.929625,
+      "end_s": 120.197854,
+      "source": "audio/phrases/u26_p01.mp3",
+      "trim_start_s": 0.042354166666666665,
+      "voice": "en-US-AvaMultilingualNeural",
+      "rate": "-11%",
+      "pitch": "-1Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 842500,
+          "duration": 1123750,
+          "text": "这"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 1966250,
+          "duration": 1966250,
+          "text": "块"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3932500,
+          "duration": 1404580,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5477500,
+          "duration": 2106660,
+          "text": "给"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7584160,
+          "duration": 1825830,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9410000,
+          "duration": 3230410,
+          "text": "的"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u022",
+      "phrase_id": "u27_p01",
+      "speaker_id": "young_skunk",
+      "text": "现在可以吃了？",
+      "start_s": 120.747854,
+      "end_s": 122.833687,
+      "source": "audio/phrases/u27_p01.mp3",
+      "trim_start_s": 0.11279166666666667,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "rate": "-12%",
+      "pitch": "+2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 500000,
+          "duration": 9801250,
+          "text": "现在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10869160,
+          "duration": 3977080,
+          "text": "可以"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14846660,
+          "duration": 3267080,
+          "text": "吃"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18113750,
+          "duration": 2982910,
+          "text": "了"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw004_u023",
+      "phrase_id": "u28_p01",
+      "speaker_id": "redwing_mother",
+      "text": "现在可以了。",
+      "start_s": 123.383687,
+      "end_s": 124.674729,
+      "source": "audio/phrases/u28_p01.mp3",
+      "trim_start_s": 0.0563125,
+      "voice": "en-US-AvaMultilingualNeural",
+      "rate": "-11%",
+      "pitch": "-1Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 983330,
+          "duration": 4213330,
+          "text": "现在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5337080,
+          "duration": 3932500,
+          "text": "可以"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9269580,
+          "duration": 3511250,
+          "text": "了"
+        }
+      ]
+    }
+  ]
+}
