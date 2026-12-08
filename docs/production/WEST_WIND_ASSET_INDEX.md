@@ -2,12 +2,19 @@
 
 2026-12-07。仓库：`cxq24/Bedtime-Stories`，分支`main`。后续执行[制作与剪辑统一标准](WEST_WIND_VIDEO_STANDARD.md)。此索引引用已上传的真实文件，不另建一份相互独立的可编辑剧本。
 
-## 最新完整第一篇 WMW001 v001
+## 最新完整第2篇 WMW002 v001
+
+- [成片、配音、封面与三平台标题/正文/标签](../../Outputs/2026-12-08/wmw002-v001/README.md)
+- [完整138.40秒配音](../../episodes/wmw002/v001/audio/dialogue.mp3) · [37发言/73短语时间轴](../../episodes/wmw002/v001/audio/timeline.json)
+- [逐短语原音](../../episodes/wmw002/v001/audio/phrases) · [逐发言原音](../../episodes/wmw002/v001/audio/source) · [工程与检查](../../episodes/wmw002/v001/RECORD.md)
+- 角色为妈妈旁白、皮皮、栗栗、青蛙爷爷、小蝌蚪，各自使用角色包既有声源。技术通过、完整人工听审未认证，用户待审，未发布。其他14篇完整音轨未生成。
+
+## 已完成第一篇 WMW001 v001
 
 - [整集成片、无字幕母版、封面与阅读稿](../../Outputs/2026-12-07/wmw001-v001/README.md)
 - [完整133.44秒配音](../../episodes/wmw001/v001/audio/dialogue.mp3) · [33单元/72短语时间轴](../../episodes/wmw001/v001/audio/timeline.json)
 - [72段短语原音](../../episodes/wmw001/v001/audio/phrases) · [33段发言原音](../../episodes/wmw001/v001/audio/source) · [工程与技术检查](../../episodes/wmw001/v001/RECORD.md)
-- 五个声源沿用样片，用于本次已授权整集；技术通过、完整人工听审未认证、用户待审。尚未生成其他15篇完整音轨。
+- 五个声源沿用样片，用于本次已授权整集；技术通过、完整人工听审未认证、用户待审。另有第2篇完整音轨见上方；其他14篇未生成。
 
 ## 故事剧本
 
