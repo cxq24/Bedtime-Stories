@@ -1,0 +1,160 @@
+{
+  "status": "v004_bipedal_character_pose_and_episode_wardrobe_corrected",
+  "scope": "full_wmw002",
+  "assets": {
+    "tadpole01": "同一棕色圆头小蝌蚪，有完整渐细尾巴和两条后腿；从始至终尾长一致，后腿开头已存在但遮挡，转身才看见；无前肢，不在本片段完全变青蛙",
+    "frog01": "橄榄绿、奶油腹、粉颊大眼、无尾的青蛙爷爷，侧坐平石上",
+    "leaf01": "固定的一片宽绿水草叶，用来比较昨天能碰到的距离",
+    "leaf02": "一片单独的棕色落叶，原在前方→第一次轻碰→皮皮拨到左边→一直留在侧边",
+    "branch01": "皮皮用于拨叶的细树枝；拨完可放岸边，不带走",
+    "location01": "同一清浅池塘，兔左岸、刺猬左中岸、青蛙右岸平石，蝌蚪始终在透明浅水中",
+    "memory01": "仅在昨天对白中出现云朵回忆小图，昨天尾巴较长可碰绿叶；现实尾巴不随之变长"
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "start_unit": 0,
+      "start_source": null,
+      "visible": [
+        "pipi",
+        "tadpole"
+      ],
+      "state": "皮皮穿浅蓝绿色小马甲，双足站在左岸，身体直立、低头关切观察蝌蚪；不能四足趴地。",
+      "image": "images/scene_A.png"
+    },
+    {
+      "id": "B",
+      "start_unit": null,
+      "start_source": "wmw002_u005",
+      "visible": [
+        "pipi",
+        "lili",
+        "tadpole"
+      ],
+      "state": "皮皮穿同款小马甲，双足直立站在左岸；栗栗保持鼠尾草绿马甲并直立。",
+      "image": "images/scene_B.png"
+    },
+    {
+      "id": "C",
+      "start_unit": null,
+      "start_source": "wmw002_u008_p1",
+      "visible": [
+        "pipi",
+        "lili",
+        "tadpole",
+        "grandfather_frog"
+      ],
+      "state": "皮皮穿同款小马甲，双足直立，抬爪轻微示意青蛙爷爷。",
+      "image": "images/scene_C.png"
+    },
+    {
+      "id": "D",
+      "start_unit": null,
+      "start_source": "wmw002_u016_p1",
+      "visible": [
+        "pipi",
+        "lili",
+        "tadpole",
+        "grandfather_frog"
+      ],
+      "state": "皮皮穿同款小马甲，双足直立，惊喜看向蝌蚪新露出的后腿。",
+      "image": "images/scene_D.png"
+    },
+    {
+      "id": "E",
+      "start_unit": null,
+      "start_source": "wmw002_u020",
+      "visible": [
+        "pipi",
+        "lili",
+        "tadpole",
+        "grandfather_frog"
+      ],
+      "state": "皮皮穿同款小马甲，双足直立关注蝌蚪与落叶，不趴地。",
+      "image": "images/scene_E.png"
+    },
+    {
+      "id": "F",
+      "start_unit": null,
+      "start_source": "wmw002_u022",
+      "visible": [
+        "pipi",
+        "lili",
+        "tadpole",
+        "grandfather_frog"
+      ],
+      "state": "皮皮穿同款小马甲，身体保持直立、双足站岸边，手持细枝轻轻拨叶；不以四肢支撑身体。",
+      "image": "images/scene_F.png"
+    },
+    {
+      "id": "G",
+      "start_unit": null,
+      "start_source": "wmw002_u024_p1",
+      "visible": [
+        "pipi",
+        "lili",
+        "tadpole",
+        "grandfather_frog"
+      ],
+      "state": "皮皮穿同款小马甲，双足直立，以轻柔手势鼓励蝌蚪。",
+      "image": "images/scene_G.png"
+    },
+    {
+      "id": "H",
+      "start_unit": null,
+      "start_source": "wmw002_u024_p2",
+      "visible": [
+        "pipi",
+        "lili",
+        "tadpole",
+        "grandfather_frog"
+      ],
+      "state": "皮皮穿同款小马甲，双足直立，低头关注蝌蚪尝试成功。",
+      "image": "images/scene_H.png"
+    },
+    {
+      "id": "I",
+      "start_unit": null,
+      "start_source": "wmw002_u027_p1",
+      "visible": [
+        "pipi",
+        "lili",
+        "tadpole",
+        "grandfather_frog"
+      ],
+      "state": "皮皮穿同款小马甲，双足直立准备回家；栗栗和青蛙爷爷的动作保持。",
+      "image": "images/scene_I.png"
+    },
+    {
+      "id": "J",
+      "start_unit": null,
+      "start_source": "wmw002_u027_p2",
+      "visible": [
+        "pipi",
+        "lili",
+        "tadpole"
+      ],
+      "state": "皮皮穿同款小马甲，双足直立行走；身体竖直，一只脚迈步，两只前爪自然摆动，严禁四足行走或爬行。",
+      "image": "images/scene_J.png"
+    }
+  ],
+  "duration_s": 138.4,
+  "review_notes": [
+    "A初版眼神过困已修为睁眼关切，未采用困倦版",
+    "小蝌蚪始终在水里；兔/刺猬/青蛙在岸上",
+    "D转身才显出两条原已存在的后腿，A至J现实尾巴保持完整，不在片内完全变青蛙",
+    "一片棕落叶E阻路、F拨左、G至J留在左侧；绿叶固定用于比较距离",
+    "回忆小图仅在昨天的那句出现，现实图不随其变成长尾",
+    "I夕阳告别、J沿岸走的视角跟随，爷爷留在原处画外",
+    "v004修正：皮皮身份沿用同一参考图；陆地镜头A-J及封面均改为双足姿态，J为直立行走。",
+    "本篇皮皮统一穿浅蓝绿色短款无袖马甲；衣服作为本篇造型，不改毛色、垂耳、脸型及身体比例。"
+  ],
+  "wardrobe": {
+    "pipi": {
+      "episode_design": "浅蓝绿色短款无袖马甲，两个浅色扣子；不戴帽、不穿鞋裤。仅是WMW002本篇可更换服装，不改变皮皮本体身份。",
+      "base_identity_unchanged": true,
+      "applies_to": "all ten scenes A-J and cover"
+    },
+    "lili": "preserve existing sage-green vest"
+  }
+}

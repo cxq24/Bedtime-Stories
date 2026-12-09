@@ -1,0 +1,130 @@
+{
+  "updated": "2026-12-09",
+  "source": "downloads/westwind-cast-v001/cast_manifest.json",
+  "status": "user_approved_voice_profiles_for_wmw002_v003",
+  "roles": [
+    {
+      "id": "narrator",
+      "name": "皮皮妈妈／旁白",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "existing_source_confirmed",
+        "user_approved": true
+      },
+      "visual": {
+        "status": "offscreen_not_required",
+        "note": "仅画外旁白，不为本系列新增妈妈出镜形象"
+      }
+    },
+    {
+      "id": "pipi",
+      "name": "皮皮",
+      "voice": {
+        "id": "zh-CN-YunxiaNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "清亮、好奇的男孩感",
+        "audition_note": "大陆中文优先候选",
+        "status": "user_approved_existing_edge_voice",
+        "user_approved": true
+      },
+      "visual": {
+        "status": "reused_existing",
+        "path": "images/pipi_identity_v001.png",
+        "source_path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+        "sha256": "6f754c72b9fa7281790bb1fce42bb18701ea055446fda2cdec7ae58b92232674",
+        "anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+        "dimensions": [
+          1216,
+          1293
+        ]
+      }
+    },
+    {
+      "id": "lili",
+      "name": "栗栗",
+      "voice": {
+        "id": "zh-CN-XiaoyiNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "清楚、认真、略柔和的女孩感",
+        "audition_note": "大陆中文优先候选",
+        "status": "user_approved_existing_edge_voice",
+        "user_approved": true
+      },
+      "visual": {
+        "status": "reused_existing",
+        "path": "images/lili_identity_v001.png",
+        "source_path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/lili_identity_v001.png",
+        "sha256": "41b97e6934d4ec71687b09c479370d029743a367d90cbe990ac51344ed0e54de",
+        "anchors": "浅棕圆脸、深棕短而圆润背刺、小黑鼻。",
+        "dimensions": [
+          1216,
+          1294
+        ]
+      }
+    },
+    {
+      "id": "grandfather_frog",
+      "name": "青蛙爷爷",
+      "voice": {
+        "id": "zh-CN-YunyangNeural",
+        "rate": "+0%",
+        "pitch": "-12Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "沉稳、耐心的长者男声",
+        "audition_note": "大陆中文，长者感待听审，不强装沙哑",
+        "status": "user_approved_existing_edge_voice",
+        "user_approved": true
+      },
+      "visual": {
+        "status": "new_candidate_assistant_visually_reviewed_not_user_approved",
+        "path": "images/grandfather_frog_identity_v001.png",
+        "anchors": "年长青蛙，浅橄榄绿皮肤、奶油色腹部、宽而圆的口部、温和微垂眼睑、粗短四肢；无尾巴、无毛发、不穿衣服，不复制兔耳或山羊胡须。",
+        "height_relative_to_pipi_proposed": 0.7,
+        "sha256": "ff3d6cc007c24d438099a654a1781a96c9bb04911dc13948e7b3846d0f6b4fc7",
+        "dimensions": [
+          1216,
+          1293
+        ]
+      }
+    },
+    {
+      "id": "tadpole",
+      "name": "小蝌蚪",
+      "voice": {
+        "id": "zh-TW-HsiaoChenNeural",
+        "rate": "+0%",
+        "pitch": "+6Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "细亮、敏感、好奇的女孩感",
+        "audition_note": "台湾国语声线，口音与幼龄感待听审",
+        "status": "user_approved_existing_edge_voice",
+        "user_approved": true
+      },
+      "visual": {
+        "status": "new_candidate_assistant_visually_reviewed_not_user_approved",
+        "path": "images/tadpole_identity_v001.png",
+        "anchors": "小蝌蚪，圆润深灰褐头身、单条渐细尾巴、小黑眼；生长阶段固定为两条小后腿刚长出的阶段，无前腿、无外鳃。",
+        "height_relative_to_pipi_proposed": 0.13,
+        "sha256": "3681e91c4c867ea4cdfeb53c3788c2265036a3076528b779de9456c6174f87d6",
+        "dimensions": [
+          1216,
+          1293
+        ]
+      }
+    }
+  ]
+}
