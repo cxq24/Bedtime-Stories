@@ -1,5 +1,10 @@
 # 项目交接入口
 
+## 当前权威决定：小鳟鱼声音已定（2026-12-09）
+
+小鳟鱼采用用户已选定的B方案：Edge-TTS zh-TW-HsiaoYuNeural，rate +5%、pitch +0Hz、volume +0%。**此声音已确认，不要在新会话再次询问是否定稿，也不要建议先重听v003。**v002/v003/v004均为历史试听记录；当前唯一有效设置见[v005交付](Outputs/2026-12-09/wmw-role-voice-prosody-v005/README.md)和[角色配置](downloads/westwind-cast-v001/cast_manifest.json)。其余角色沿用已认可的Edge-TTS声线。角色音色已定不代表后续每集实际台词音轨都已生成；逐句流程见[角色配音清单](docs/production/WEST_WIND_VOICE_CAST.md)。
+
+
 本文件只作兼容入口。新会话请按[云端接手说明](云端接手.md)操作，并优先读取[制作主控](CHANNEL_MASTER.md)、[机器状态](PROJECT_STATE.json)、[v5稿库索引](02_100集剧本/00_总目录.md)和[媒体台账](docs/production/EPISODE_STATUS.md)。
 
 第026集《水壶旁的小云》v001（v5）已产出：276.40秒、29镜，逐字拼音字幕130条；29幅插画和封面已完成，连续性联系表与技术检查通过。人工完整听看和用户验收待审，未发布、未同步GitHub。详见`episodes/ep026/v001/RECORD.md`及`Outputs/2026-11-16/ep026-v001/README.md`。

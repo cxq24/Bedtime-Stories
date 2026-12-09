@@ -2,7 +2,7 @@
 
 # 《西风妈妈》角色与声音试样 v001
 
-> 2026-12-06 · 8个角色复用原图，10个新角色候选，19个身份的配音试听（含皮皮妈妈旁白）＋皮皮B候选。所有新图与角色声音待用户确认。
+> 2026-12-06 · 8个角色复用原图，10个新角色候选，19个身份的配音试听（含皮皮妈妈旁白）＋皮皮B候选。角色主声线已于2026-12-09由用户听审认可；新增角色图仍按视觉审阅状态跟踪。
 
 ## 建议先看这几项
 
@@ -11,15 +11,14 @@
 3. 听 [第一篇多人对话试配](audio/第一篇多人对话试配.mp3)，判断旁白与角色切换；它只是约20多秒的声音试配，不是完整故事或第一条成片。
 4. 再看新增角色图及其配音。可只回复角色名和意见，例如“小狐狸图保留，声音再年轻一点”。
 
-## 声音安排与真实状态
+## 声音安排与当前状态
 
-- 皮皮妈妈／旁白继续使用已确认的 `zh-CN-XiaoxiaoNeural` 声源，正常语速；本包生成了新试听片段，没有更换旁白基础音色。
-- 皮皮A为 `zh-CN-YunxiaNeural`；B为 `zh-TW-YunJheNeural`。都是候选，尚未确认。B与小乌龟主候选使用同一基础声源，若选B给皮皮，需重新为小乌龟选声，不把变调当作两种独立基础音色。
-- 19个主候选使用19个不同基础音色，未用同一声音仅改音高冒充不同模型；角色的具体性别/年龄感只是本次选型提案，不改动已有角色身份。
-- 声库有限：部分候选为台湾国语、东北/陕西口音或多语种中文。其标准程度、角色年龄感和自然度均待你听审，不能因文件生成成功就认定合适。若不接受某个口音或成人感，需要换候选。
-- 19个主候选文件依次包含中性、情绪、剧情对白三段，间隔0.6秒；皮皮B提供情绪和对白两段；无配乐，做统一响度整理，不拉伸音轨。情绪样本使用相应台词和标点；当前工具没有专用情感风格控制，不承诺已经实现真人表演。
-- 已做全文件解码、非静音、文件完整性检查；没有认证完整人工听审或你的试听验收。
-
+- 19个主身份声线已由用户听审确认，均继续使用此角色包记录的Edge-TTS主声线。具体声线、speaker_id与参数以[当前cast_manifest.json](cast_manifest.json)和[角色配音清单](../../docs/production/WEST_WIND_VOICE_CAST.md)为准。
+- 旁白使用已确认的皮皮妈妈/晓晓声线；皮皮使用角色表中的主声线Yunxia。皮皮B是额外试听备选，不作为主声线。
+- 第10号小鳟鱼改用已选定的v005 B参数：zh-TW-HsiaoYuNeural，rate +5%、pitch +0Hz、volume +0%。本README中旧小鳟鱼试听音频是历史基准，最新试听请看[v005](../../Outputs/2026-12-09/wmw-role-voice-prosody-v005/README.md)。
+- 角色试听MP3是声线样本，不是每集完整口播。每篇按已确认稿件和speaker_id重新合成实际旁白/对白，再做发音、拼音和时间轴校对。
+- 本系列使用Edge-TTS；当前角色主声线流程没有调用Qwen/MOSS表达指令。Edge-TTS不接收自然语言情绪指令，表演意图需由台词、节奏和剪辑表达，并以实际音频听审。
+- 本次声音确认不自动确认角色新图或所有剧本终稿。
 ## 角色图总览
 
 ![已有8个角色](已有8个角色总览.jpg)
@@ -28,27 +27,27 @@
 
 ## 逐个角色审阅
 
-| 角色 | 形象 | 声音候选 | 试听与注意事项 | 出场篇号 |
+| 角色 | 形象 | 已确认主声线 | 试听与注意事项 | 出场篇号 |
 | --- | --- | --- | --- | --- |
 | 皮皮妈妈／旁白 | 画外旁白，无需新增图 | `zh-CN-XiaoxiaoNeural` | [播放/下载](audio/roles/01_narrator.mp3)；旁白声源沿用 | 01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16 |
-| 皮皮 | [沿用原图](images/pipi_identity_v001.png) | `zh-CN-YunxiaNeural` | [播放/下载](audio/roles/02_pipi.mp3)；大陆中文优先候选 | 01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16 |
-| 栗栗 | [沿用原图](images/lili_identity_v001.png) | `zh-CN-XiaoyiNeural` | [播放/下载](audio/roles/03_lili.mp3)；大陆中文优先候选 | 01, 02, 03, 04, 05, 08, 11, 13, 14 |
-| 小狐狸 | [新增候选图](images/young_fox_identity_v001.png) | `zh-CN-YunxiNeural` | [播放/下载](audio/roles/04_young_fox.mp3)；大陆中文优先候选 | 01, 03, 06, 09, 16 |
-| 红翼鸟妈妈 | [新增候选图](images/redwing_mother_identity_v001.png) | `en-US-AvaMultilingualNeural` | [播放/下载](audio/roles/05_redwing_mother.mp3)；多语种中文试样，须听审口音 | 01, 04, 05 |
-| 青蛙爷爷 | [新增候选图](images/grandfather_frog_identity_v001.png) | `zh-CN-YunyangNeural` | [播放/下载](audio/roles/06_grandfather_frog.mp3)；大陆中文，长者感待听审，不强装沙哑 | 02, 06, 08 |
-| 小蝌蚪 | [新增候选图](images/tadpole_identity_v001.png) | `zh-TW-HsiaoChenNeural` | [播放/下载](audio/roles/07_tadpole.mp3)；台湾国语声线，口音与幼龄感待听审 | 02 |
-| 小臭鼬 | [新增候选图](images/young_skunk_identity_v001.png) | `ko-KR-HyunsuMultilingualNeural` | [播放/下载](audio/roles/08_young_skunk.mp3)；多语种中文试样，年龄感及口音待听审 | 04, 07 |
-| 山羊老师 | [沿用原图](images/goat_teacher_identity_v001.png) | `zh-CN-YunjianNeural` | [播放/下载](audio/roles/09_goat_teacher.mp3)；大陆中文优先候选 | 05, 13, 14, 16 |
-| 小鳟鱼 | [新增候选图](images/young_trout_identity_v001.png) | `zh-TW-HsiaoYuNeural` | [播放/下载](audio/roles/10_young_trout.mp3)；台湾国语声线，幼龄感待听审 | 06, 15 |
-| 点点 | [沿用原图](images/diandian_identity_v001.png) | `pt-BR-ThalitaMultilingualNeural` | [播放/下载](audio/roles/11_diandian.mp3)；多语种中文试样，口音与年龄感待听审 | 07, 12 |
+| 皮皮 | [沿用原图](images/pipi_identity_v001.png) | `zh-CN-YunxiaNeural` | [播放/下载](audio/roles/02_pipi.mp3)；用户认可沿用的大陆中文声线 | 01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16 |
+| 栗栗 | [沿用原图](images/lili_identity_v001.png) | `zh-CN-XiaoyiNeural` | [播放/下载](audio/roles/03_lili.mp3)；用户认可沿用的大陆中文声线 | 01, 02, 03, 04, 05, 08, 11, 13, 14 |
+| 小狐狸 | [新增候选图](images/young_fox_identity_v001.png) | `zh-CN-YunxiNeural` | [播放/下载](audio/roles/04_young_fox.mp3)；用户认可沿用的大陆中文声线 | 01, 03, 06, 09, 16 |
+| 红翼鸟妈妈 | [新增候选图](images/redwing_mother_identity_v001.png) | `en-US-AvaMultilingualNeural` | [播放/下载](audio/roles/05_redwing_mother.mp3)；用户认可沿用的多语种中文声线 | 01, 04, 05 |
+| 青蛙爷爷 | [新增候选图](images/grandfather_frog_identity_v001.png) | `zh-CN-YunyangNeural` | [播放/下载](audio/roles/06_grandfather_frog.mp3)；用户认可沿用的大陆中文声线，不强装沙哑 | 02, 06, 08 |
+| 小蝌蚪 | [新增候选图](images/tadpole_identity_v001.png) | `zh-TW-HsiaoChenNeural` | [播放/下载](audio/roles/07_tadpole.mp3)；用户认可沿用的台湾国语声线 | 02 |
+| 小臭鼬 | [新增候选图](images/young_skunk_identity_v001.png) | `ko-KR-HyunsuMultilingualNeural` | [播放/下载](audio/roles/08_young_skunk.mp3)；用户认可沿用的多语种中文声线 | 04, 07 |
+| 山羊老师 | [沿用原图](images/goat_teacher_identity_v001.png) | `zh-CN-YunjianNeural` | [播放/下载](audio/roles/09_goat_teacher.mp3)；用户认可沿用的大陆中文声线 | 05, 13, 14, 16 |
+| 小鳟鱼 | [新增候选图](images/young_trout_identity_v001.png) | `zh-TW-HsiaoYuNeural` | [最新B方案试听](../../Outputs/2026-12-09/wmw-role-voice-prosody-v005/audio/10_young_trout_edge_B.mp3)；rate +5%、pitch +0Hz | 06, 15 |
+| 点点 | [沿用原图](images/diandian_identity_v001.png) | `pt-BR-ThalitaMultilingualNeural` | [播放/下载](audio/roles/11_diandian.mp3)；用户认可沿用的多语种中文声线 | 07, 12 |
 | 团团 | [沿用原图](images/tuantuan_identity_v001.png) | `zh-CN-liaoning-XiaobeiNeural` | [播放/下载](audio/roles/12_tuantuan.mp3)；东北口音试样，需确认是否适合系列 | 07, 10, 11, 12, 13 |
 | 米米 | [沿用原图](images/mimi_identity_v001.png) | `zh-CN-shaanxi-XiaoniNeural` | [播放/下载](audio/roles/13_mimi.mp3)；陕西口音试样，需确认是否适合系列 | 07 |
-| 小水獭 | [新增候选图](images/young_otter_identity_v001.png) | `en-US-AndrewMultilingualNeural` | [播放/下载](audio/roles/14_young_otter.mp3)；多语种中文试样，可能偏成年，待听审 | 08, 11, 14, 16 |
+| 小水獭 | [新增候选图](images/young_otter_identity_v001.png) | `en-US-AndrewMultilingualNeural` | [播放/下载](audio/roles/14_young_otter.mp3)；用户认可沿用的多语种中文声线 | 08, 11, 14, 16 |
 | 绒绒 | [沿用原图](images/rongrong_identity_v001.png) | `en-US-BrianMultilingualNeural` | [播放/下载](audio/roles/15_rongrong.mp3)；多语种中文试样，少年感待听审 | 09, 13 |
-| 松鸦 | [新增候选图](images/jay_identity_v001.png) | `en-AU-WilliamMultilingualNeural` | [播放/下载](audio/roles/16_jay.mp3)；多语种中文试样，口音与年龄感待听审 | 10 |
-| 鳟鱼妈妈 | [新增候选图](images/trout_mother_identity_v001.png) | `en-US-EmmaMultilingualNeural` | [播放/下载](audio/roles/17_trout_mother.mp3)；多语种中文试样，须听审口音 | 15 |
+| 松鸦 | [新增候选图](images/jay_identity_v001.png) | `en-AU-WilliamMultilingualNeural` | [播放/下载](audio/roles/16_jay.mp3)；用户认可沿用的多语种中文声线 | 10 |
+| 鳟鱼妈妈 | [新增候选图](images/trout_mother_identity_v001.png) | `en-US-EmmaMultilingualNeural` | [播放/下载](audio/roles/17_trout_mother.mp3)；用户认可沿用的多语种中文声线 | 15 |
 | 小乌龟 | [新增候选图](images/young_turtle_identity_v001.png) | `zh-TW-YunJheNeural` | [播放/下载](audio/roles/18_young_turtle.mp3)；台湾国语声线，可能偏成年，待听审 | 16 |
-| 灰灰 | [沿用原图](images/huihui_identity_v001.png) | `it-IT-GiuseppeMultilingualNeural` | [播放/下载](audio/roles/19_huihui.mp3)；多语种中文试样，年龄感及口音待听审 | 12 |
+| 灰灰 | [沿用原图](images/huihui_identity_v001.png) | `it-IT-GiuseppeMultilingualNeural` | [播放/下载](audio/roles/19_huihui.mp3)；用户认可沿用的多语种中文声线 | 12 |
 
 ## 使用方法与连续性
 
@@ -65,7 +64,7 @@
 
 ## 当前阶段与下一步
 
-用户已听审并认可主角色声线，当前按Edge-TTS固定使用；小鳟鱼改用v005 B方案。角色图片和每篇的分镜、情绪状态仍按各自审稿与制作记录管理。角色试听不是全剧台词录音，实际视频配音须按定稿逐句合成。
+主角色声线已确认；实际剧集音轨仍需在对应剧本逐句定稿后生成。新会话先读[项目交接](../../HANDOFF.md)、[制作主控](../../CHANNEL_MASTER.md)、[状态台账](../../docs/production/EPISODE_STATUS.md)、[配音清单](../../docs/production/WEST_WIND_VOICE_CAST.md)和[绘本视频统一标准](../../docs/production/WEST_WIND_VIDEO_STANDARD.md)。之后只按用户指定篇目执行，角色试听不当作整集配音，也不推断用户已批准自动制作下一篇。
 
 ## 文件说明
 
