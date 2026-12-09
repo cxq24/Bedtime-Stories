@@ -40,13 +40,13 @@
 | 山羊老师 | [沿用原图](images/goat_teacher_identity_v001.png) | `zh-CN-YunjianNeural` | [播放/下载](audio/roles/09_goat_teacher.mp3)；用户认可沿用的大陆中文声线 | 05, 13, 14, 16 |
 | 小鳟鱼 | [新增候选图](images/young_trout_identity_v001.png) | `zh-TW-HsiaoYuNeural` | [最新B方案试听](../../Outputs/2026-12-09/wmw-role-voice-prosody-v005/audio/10_young_trout_edge_B.mp3)；rate +5%、pitch +0Hz | 06, 15 |
 | 点点 | [沿用原图](images/diandian_identity_v001.png) | `pt-BR-ThalitaMultilingualNeural` | [播放/下载](audio/roles/11_diandian.mp3)；用户认可沿用的多语种中文声线 | 07, 12 |
-| 团团 | [沿用原图](images/tuantuan_identity_v001.png) | `zh-CN-liaoning-XiaobeiNeural` | [播放/下载](audio/roles/12_tuantuan.mp3)；东北口音试样，需确认是否适合系列 | 07, 10, 11, 12, 13 |
+| 团团 | [沿用原图](images/tuantuan_identity_v001.png) | `zh-CN-liaoning-XiaobeiNeural` | [播放/下载](audio/roles/12_tuantuan.mp3)；用户认可沿用的东北口音声线 | 07, 10, 11, 12, 13 |
 | 米米 | [沿用原图](images/mimi_identity_v001.png) | `zh-CN-shaanxi-XiaoniNeural` | [播放/下载](audio/roles/13_mimi.mp3)；陕西口音试样，需确认是否适合系列 | 07 |
 | 小水獭 | [新增候选图](images/young_otter_identity_v001.png) | `en-US-AndrewMultilingualNeural` | [播放/下载](audio/roles/14_young_otter.mp3)；用户认可沿用的多语种中文声线 | 08, 11, 14, 16 |
-| 绒绒 | [沿用原图](images/rongrong_identity_v001.png) | `en-US-BrianMultilingualNeural` | [播放/下载](audio/roles/15_rongrong.mp3)；多语种中文试样，少年感待听审 | 09, 13 |
+| 绒绒 | [沿用原图](images/rongrong_identity_v001.png) | `en-US-BrianMultilingualNeural` | [播放/下载](audio/roles/15_rongrong.mp3)；用户认可沿用的多语种中文声线 | 09, 13 |
 | 松鸦 | [新增候选图](images/jay_identity_v001.png) | `en-AU-WilliamMultilingualNeural` | [播放/下载](audio/roles/16_jay.mp3)；用户认可沿用的多语种中文声线 | 10 |
 | 鳟鱼妈妈 | [新增候选图](images/trout_mother_identity_v001.png) | `en-US-EmmaMultilingualNeural` | [播放/下载](audio/roles/17_trout_mother.mp3)；用户认可沿用的多语种中文声线 | 15 |
-| 小乌龟 | [新增候选图](images/young_turtle_identity_v001.png) | `zh-TW-YunJheNeural` | [播放/下载](audio/roles/18_young_turtle.mp3)；台湾国语声线，可能偏成年，待听审 | 16 |
+| 小乌龟 | [新增候选图](images/young_turtle_identity_v001.png) | `zh-TW-YunJheNeural` | [播放/下载](audio/roles/18_young_turtle.mp3)；用户认可沿用的台湾国语声线 | 16 |
 | 灰灰 | [沿用原图](images/huihui_identity_v001.png) | `it-IT-GiuseppeMultilingualNeural` | [播放/下载](audio/roles/19_huihui.mp3)；用户认可沿用的多语种中文声线 | 12 |
 
 ## 使用方法与连续性

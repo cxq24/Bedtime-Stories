@@ -36,7 +36,7 @@
 
 ## 每集配音与剪辑步骤
 
-1. 新会话先读[HANDOFF](../../HANDOFF.md)、[CHANNEL_MASTER](../../CHANNEL_MASTER.md)、[PROJECT_STATE](../../PROJECT_STATE.json)、[单集状态台账](EPISODE_STATUS.md)、[本系列入口](../story-development/mother-west-wind/README.md)、[视频制作标准](WEST_WIND_VIDEO_STANDARD.md)与当前唯一剧本JSON。WMW001–WMW016是绘本系列编号，与主线第063/064集分开。
+1. 新会话先读[HANDOFF](../../HANDOFF.md)、[CHANNEL_MASTER](../../CHANNEL_MASTER.md)、[PROJECT_STATE](../../PROJECT_STATE.json)、[单集状态台账](EPISODE_STATUS.md)、[本系列入口](../story-development/mother-west-wind/README.md)、[视频制作标准](WEST_WIND_VIDEO_STANDARD.md)与当前唯一剧本JSON。WMW001–WMW016是绘本系列编号，与主线第063/064集分开。WMW006脚本已有，但采用状态按系列稿库/用户审稿决定；小鳟鱼B音色已经锁定，不需要重听v003。
 2. 只按用户指定的篇目推进；剧本定稿后为每句建立speaker_id、文本、情绪意图、拼音、镜头和时间关系。旁白由皮皮妈妈配音；角色对白用说话者自己的声线。
 3. 按本表和cast_manifest的声线参数合成。未经用户同意不换声线、不改变其他角色参数；小鳟鱼采用B参数。Edge-TTS不支持自然语言情绪指令，不能把脚本里的情绪标签当成模型已演出来。
 4. 每句保存文本、实际声线、rate/pitch/volume、发音覆盖、多音字核对、原音文件和实际时间边界。试听片段不得充当整集新台词；正式对白从定稿文本重新合成。
