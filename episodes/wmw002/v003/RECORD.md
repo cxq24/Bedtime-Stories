@@ -15,4 +15,4 @@
 - 技术报告：`checks/technical_report.json`；编码后手机抽帧：`checks/encoded_phone_contact.jpg`；拼音覆盖：441个汉字；最终时长125.64秒、3141帧、1080×1920、25fps。
 - 两支MP4完整解码通过，112个MP3完整解码通过；两支视频的解码音轨逐样本一致；共抽取12帧做手机尺寸检查，字体基线检查通过。
 - 全片人工听审未认证；用户对 v003 的验收待定；未发布到社交平台。
-- GitHub同步状态待提交及远端核验。
+- GitHub同步完成：成片、无字幕母版、制作工程包与交付说明已同步至main；远端文件SHA256/大小核验记录见 `checks/github-sync-verification.json`。
