@@ -73,3 +73,9 @@
 详细路径、大小及SHA256见[核验记录](west-wind-assets-verification-v001.json)。该记录对应文档状态刷新前的既有素材提交；本次更新后的规范、索引和阅读稿另在推送后核验。声音文件与唯一剧本JSON没有重新合成或改写。
 
 2026-12-08：第2篇已修正“睡了一觉”的jiào读音，默认链接转向v002；另见[修正句试听](../../Outputs/2026-12-08/wmw002-v002/修正句试听.mp3)。
+
+
+## 小鳟鱼配音参数更新｜v005
+
+- 用户已选择B方案：Edge-TTS `zh-TW-HsiaoYuNeural`，rate `+5%`、pitch `+0Hz`、volume `+0%`。
+- [B方案试听与参数记录](../../Outputs/2026-12-09/wmw-role-voice-prosody-v005/README.md)。仅更新第10号小鳟鱼；其余18个角色声音不变。

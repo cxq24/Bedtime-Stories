@@ -388,7 +388,7 @@
         "status": "new_candidate_assistant_visually_reviewed_not_user_approved",
         "path": "images/young_fox_identity_v001.png",
         "anchors": "幼年小狐狸，暖赤褐毛，奶油口鼻和胸腹，小黑鼻，短而圆的狐狸口鼻，三角耳尖圆化，蓬松长尾白色尾尖；无衣服，草帽作为另置的可选道具，不固定戴着。",
-        "height_relative_to_pipi_proposed": 1.0,
+        "height_relative_to_pipi_proposed": 1,
         "sha256": "23ab73725ebe2da26fee8256297c2492fbdc02ec1c2dd9f36273e3cf25869c7b",
         "dimensions": [
           1216,
@@ -982,16 +982,16 @@
         6,
         15
       ],
-      "status": "candidate_pending_user_review",
+      "status": "approved_by_user_voice_settings",
       "voice": {
         "id": "zh-TW-HsiaoYuNeural",
-        "rate": "+0%",
-        "pitch": "+4Hz",
+        "rate": "+5%",
+        "pitch": "+0Hz",
         "volume": "+0%",
         "provider": "edge-tts",
         "trait": "轻柔、爱探索的女孩感",
-        "audition_note": "台湾国语声线，幼龄感待听审",
-        "status": "candidate_not_approved"
+        "audition_note": "用户选择B方案：同一声线rate +5%、pitch +0Hz，改善逐字拖读。",
+        "status": "user_selected_B"
       },
       "samples": [
         {
@@ -1076,6 +1076,17 @@
         ],
         "peak": 0.5777837634086609,
         "status": "synthesized_decoded_not_human_listen_certified"
+      },
+      "user_selected_sample": {
+        "version": "v005",
+        "audio": "Outputs/2026-12-09/wmw-role-voice-prosody-v005/audio/10_young_trout_edge_B.mp3",
+        "text": "我想看看石头后面的水草，那里一定和这里不一样。皮皮快来帮帮我，我被水流带远了，回不去了！我以为只游远了一点，很快就能自己回来。",
+        "provider": "edge-tts",
+        "voice": "zh-TW-HsiaoYuNeural",
+        "rate": "+5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "user_selected": true
       }
     },
     {
