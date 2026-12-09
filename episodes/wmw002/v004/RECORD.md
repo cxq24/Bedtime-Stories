@@ -17,4 +17,4 @@
 - 12个编码手机尺寸抽帧已复核；A-J场景姿态、服装连续性及字体基线通过。
 - 视频SHA256见 `checks/technical_report.json`；音频与v003保持一致。
 - 完整人工听审未认证；用户验收待定；未发布。
-- GitHub同步待提交及远端核验。
+- 交付包、两版视频、配音、封面、预览和文案已同步至GitHub main；9个交付文件远端SHA256逐一核验通过，内容提交见`checks/github-sync-verification.json`。
