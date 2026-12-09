@@ -26,3 +26,7 @@
 2026-12-09：用户选择了小鳟鱼吐字对照试听中的B方案。继续使用 Edge-TTS `zh-TW-HsiaoYuNeural`，rate `+5%`、pitch `+0Hz`、volume `+0%`。v002、v003仍作为失败的历史版本保留，不再使用。其他18个角色的音色和声音记录不变。所有角色声音已由用户听审认可；逐角色参数与逐句配音制作流程见[角色配音清单](docs/production/WEST_WIND_VOICE_CAST.md)。
 
 最新版试听与参数：[v005 交付包](Outputs/2026-12-09/wmw-role-voice-prosody-v005/README.md)。角色配置见[cast_manifest.json](downloads/westwind-cast-v001/cast_manifest.json)。本次只锁定小鳟鱼配音参数，不代表完整视频已制作或发布。
+
+## 《西风妈妈》WMW002 v003｜最新角色声线重制
+
+2026-12-09按用户指示，依最新批准声线重录第二篇全篇旁白和对白并重新渲染视频；正文保持原稿，保留“睡了一觉”读jiào的既有修正。125.64秒、3141帧、75条拼音气泡；双视频、112个MP3解码及12个编码手机样本通过。原10个场景插画沿用，未重绘。完整人工听审未认证、用户验收待定、未发布。见[交付](Outputs/2026-12-09/wmw002-v003/README.md)、[制作记录](episodes/wmw002/v003/RECORD.md)。同步远端状态：待提交。

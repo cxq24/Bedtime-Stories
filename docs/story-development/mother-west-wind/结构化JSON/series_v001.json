@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "old_mother_west_wind_book1",
   "version": "v001",
-  "date": "2026-12-06",
+  "date": "2026-12-09",
   "status": "script_content_basically_accepted_cast_auditions_pending_user_review",
   "scope": "Old Mother West Wind这一本的16章，一章对应一篇候选稿；不含后续册，不对应原ep064或原100集编号。",
   "source": {
@@ -15,7 +15,7 @@
     "note": "本稿自行改写英文原作，不使用现代中译本及其插画；Gutenberg的公版说明以美国为准，不据此声称所有地区及版本均无权利限制。"
   },
   "voice_policy": {
-    "status": "narrator_source_confirmed_actor_auditions_pending_user_review",
+    "status": "19_primary_role_voices_user_approved",
     "narrator_identity": "pipi_mother",
     "narrator_voice": "zh-CN-XiaoxiaoNeural",
     "reference_pitch": "-2Hz",
@@ -23,19 +23,18 @@
     "shared_voice": [],
     "separate_speaker_ids": true,
     "pipi_voice": {
-      "status": "candidate_pending_user_audition",
-      "candidate_A": "zh-CN-YunxiaNeural",
-      "candidate_B": "zh-TW-YunJheNeural",
-      "distinct_from_narrator": true,
-      "note": "B与小乌龟主候选同声源，若选B须给小乌龟重新选声。"
+      "status": "user_approved",
+      "voice": "zh-CN-YunxiaNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz"
     },
     "narrator_delivery": "温暖自然讲述，情绪随剧情变化；不增加固定自我介绍或强制妈妈出镜",
     "pipi_delivery": "独立角色声线，符合年龄感与形象，随场景表达情绪",
-    "other_roles": "剧本审核后各选独立固定音色，跨集沿用，逐句按说话人使用",
+    "other_roles": "Role voices and default settings are user-approved in docs/production/WEST_WIND_VOICE_CAST.md; the young trout uses selected B settings zh-TW-HsiaoYuNeural +5% / +0Hz.",
     "audition_required": "剧本统一审核后，提供皮皮及其他角色中性、情绪与对话试听，用户确认具体音色",
-    "audio_generation_status": "auditions_and_wmw001_wmw002_wmw003_wmw004_full_audio_generated_other_full_episodes_not_generated",
+    "audio_generation_status": "full_audio_generated_wmw001_to_wmw005; wmw002_v003_full_voice_remaster_complete; other_full_episodes_not_generated",
     "supersedes": "previous_narrator_and_pipi_shared_voice_proposal",
-    "limitation": "旁白声源已确认；WMW001–WMW004完整配音已生成，其他整篇音轨未生成。声音候选与情绪效果以用户听审为准。"
+    "limitation": "The 19 primary role identities and default voice settings were approved; user listening and acceptance of each finished episode remain separate."
   },
   "adaptation_rules": [
     "按原书顺序保留16个对应位置，全篇供统一审核；篇数完整不表示每篇已获采用。",
@@ -2831,7 +2830,7 @@
       "audio": "episodes/wmw002/v001/audio/dialogue.mp3"
     },
     "wmw002_v002": {
-      "status": "jiao_override_applied_user_listening_pending",
+      "status": "superseded_by_full_voice_remaster_v003_jiao_correction_retained",
       "record": "episodes/wmw002/v002/RECORD.md",
       "delivery": "Outputs/2026-12-08/wmw002-v002/README.md",
       "audio": "episodes/wmw002/v002/audio/dialogue.mp3"
@@ -2864,6 +2863,22 @@
         "redwing_mother"
       ],
       "published": false
+    },
+    "wmw002_v003": {
+      "status": "technical_passed_latest_cast_voice_remaster_user_review_pending",
+      "record": "episodes/wmw002/v003/RECORD.md",
+      "delivery": "Outputs/2026-12-09/wmw002-v003/README.md",
+      "audio": "episodes/wmw002/v003/audio/dialogue.mp3",
+      "duration_s": 125.64,
+      "voices": [
+        "narrator",
+        "pipi",
+        "lili",
+        "grandfather_frog",
+        "tadpole"
+      ],
+      "published": false,
+      "scene_art_reused_from": "wmw002_v002"
     }
   }
 }

@@ -1,0 +1,67 @@
+{
+  "id": "wmw002",
+  "version": "v003",
+  "status": "technical_checks_passed_user_review_pending",
+  "duration_s": 125.64,
+  "frames": 3141,
+  "fps": 25,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "spoken_hanzi": 441,
+  "phrases": 73,
+  "ruby_cues": 75,
+  "caption_text_matches_script": true,
+  "pronunciation_override": {
+    "canonical_text": "我睡了一觉，",
+    "tts_input_text": "我睡了一叫，",
+    "target": "jiào",
+    "voice": "zh-TW-HsiaoChenNeural",
+    "rate": "+0%",
+    "pitch": "+6Hz"
+  },
+  "approved_voices": {
+    "narrator": "zh-CN-XiaoxiaoNeural",
+    "pipi": "zh-CN-YunxiaNeural",
+    "lili": "zh-CN-XiaoyiNeural",
+    "grandfather_frog": "zh-CN-YunyangNeural",
+    "tadpole": "zh-TW-HsiaoChenNeural"
+  },
+  "mp3_files_decoded": 112,
+  "baseline_raster_check": "passed_actual_raster_checks",
+  "layout_boxes_checked": 75,
+  "encoded_phone_samples": 12,
+  "clean_and_captioned_audio_pcm_identical": true,
+  "human_full_listening": "not_certified",
+  "user_acceptance": "pending",
+  "platform_publication": false,
+  "videos": {
+    "wmw002-v003.mp4": {
+      "video_codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "fps": "25/1",
+      "frames": 3141,
+      "duration_s": 125.64,
+      "audio_codec": "aac",
+      "audio_sample_rate": "48000",
+      "audio_channels": 1,
+      "bytes": 9429220,
+      "sha256": "72a703cce36c53830bfc14c4a4a0d7f4e2872b3fe75dd4f5f2352a8022adddb0"
+    },
+    "wmw002-v003-clean.mp4": {
+      "video_codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "fps": "25/1",
+      "frames": 3141,
+      "duration_s": 125.64,
+      "audio_codec": "aac",
+      "audio_sample_rate": "48000",
+      "audio_channels": 1,
+      "bytes": 8359796,
+      "sha256": "b0cb6dc9142c1b39f48709d801341f2749fd789ca70c6bdeab767e4bd8780951"
+    }
+  }
+}

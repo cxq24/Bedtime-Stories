@@ -876,16 +876,16 @@
     "reading_document": "docs/story-development/mother-west-wind/全系列16篇改编审阅稿_v001.md",
     "entry": "docs/story-development/mother-west-wind/README.md",
     "voice_plan": {
-      "status": "role_voice_settings_user_approved_edge_tts_episode_tracks_pending",
+      "status": "role_voice_settings_user_approved; wmw002_v003_regenerated_with_current_cast",
       "narrator_identity": "pipi_mother",
       "narrator_voice": "zh-CN-XiaoxiaoNeural",
       "shared_voice_roles": [],
       "pipi_voice": "approved_primary_zh-CN-YunxiaNeural",
       "normal_speed": true,
       "other_roles": "user_approved_existing_edge_voice_settings_except_young_trout_B",
-      "audio_generation": "role_auditions_approved; wmw001_wmw002_wmw003_wmw004_wmw005_full_episode_audio_generated; remaining_episode_audio_generated_after_user_directs_and_scripts_confirmed",
+      "audio_generation": "role_auditions_approved; wmw001_wmw002_wmw003_wmw004_wmw005_full_episode_audio_generated; wmw002_v003_full_voice_remaster_complete; remaining_episode_audio_generated_after_user_directs_and_scripts_confirmed",
       "voice_parameter_source": "downloads/westwind-cast-v001/cast_manifest.json",
-      "runtime_note": "role auditions are references only; generate each final episode line from approved script using speaker_id, voice settings, text and performance notes",
+      "runtime_note": "For WMW002 v003, each role used the currently approved default voice settings; future episode lines are synthesized from approved script using speaker_id, voice settings, text and performance notes.",
       "pacing_trial": "v002_per_phrase_synthesis_rate_0_to_minus16_percent_with_response_pauses_not_global_time_stretch_not_final_voice_policy",
       "young_trout_voice": "zh-TW-HsiaoYuNeural",
       "young_trout_rate": "+5%",
@@ -1109,11 +1109,11 @@
     },
     "full_episode": {
       "id": "wmw002",
-      "version": "v002",
+      "version": "v003",
       "title": "青蛙爷爷的尾巴去哪儿了？",
-      "status": "technical_passed_pronunciation_override_applied_user_listening_pending",
-      "duration_s": 138.4,
-      "frames": 3460,
+      "status": "technical_passed_latest_cast_voice_remaster_user_review_pending",
+      "duration_s": 125.64,
+      "frames": 3141,
       "fps": 25,
       "resolution": [
         1080,
@@ -1133,61 +1133,85 @@
       "pronunciation_target": "觉 in 睡了一觉 = jiào",
       "canonical_caption_keeps_觉_jiào": true,
       "unambiguous_tts_input": "我睡了一叫，",
-      "changed_audio_files": [
-        "audio/dialogue.mp3",
-        "audio/corrections/睡了一觉_jiào.mp3",
-        "audio/source/u08_tadpole.mp3",
-        "audio/phrases/u08_p03.mp3"
-      ],
+      "changed_audio_files": "All 112 MP3 files regenerated for approved voices.",
       "unchanged_audio_files": 108,
       "unchanged_other_phrase_files": 72,
       "clean_and_captioned_audio_pcm_identical": true,
       "source_vs_encoded_audio_correlation": 0.9999845233967929,
       "surrounding_audio_correlation_before": 0.9999917951642936,
       "surrounding_audio_correlation_after": 0.999992921902865,
-      "encoded_phone_samples": 4,
+      "encoded_phone_samples": 12,
       "human_full_listening": "not_certified",
       "user_acceptance": "pending",
       "platform_publication": false,
       "videos": [
         {
-          "path": "wmw002-v002.mp4",
-          "bytes": 9932986,
-          "sha256": "f09ca731ec6ffdf615ec2216ac101f68a892ad43b3677bd48de2839e6297510c",
+          "path": "wmw002-v003.mp4",
+          "bytes": 9429220,
+          "sha256": "72a703cce36c53830bfc14c4a4a0d7f4e2872b3fe75dd4f5f2352a8022adddb0",
           "full_decode": "passed",
-          "frames": 3460
+          "frames": 3141
         },
         {
-          "path": "wmw002-v002-clean.mp4",
-          "bytes": 8928646,
-          "sha256": "4e9068ec208ce8b7847f2212cec5a0ec8ba2699ce7938a7dab09417070455e50",
+          "path": "wmw002-v003-clean.mp4",
+          "bytes": 8359796,
+          "sha256": "b0cb6dc9142c1b39f48709d801341f2749fd789ca70c6bdeab767e4bd8780951",
           "full_decode": "passed",
-          "frames": 3460
+          "frames": 3141
         }
       ],
       "public_title": "蝌蚪尾巴去哪了",
-      "record": "episodes/wmw002/v002/RECORD.md",
-      "delivery": "Outputs/2026-12-08/wmw002-v002/README.md",
-      "video": "Outputs/2026-12-08/wmw002-v002/wmw002-v002.mp4",
-      "clean_video": "Outputs/2026-12-08/wmw002-v002/wmw002-v002-clean.mp4",
-      "audio": "episodes/wmw002/v002/audio/dialogue.mp3",
+      "record": "episodes/wmw002/v003/RECORD.md",
+      "delivery": "Outputs/2026-12-09/wmw002-v003/README.md",
+      "video": "Outputs/2026-12-09/wmw002-v003/wmw002-v003.mp4",
+      "clean_video": "Outputs/2026-12-09/wmw002-v003/wmw002-v003-clean.mp4",
+      "audio": "episodes/wmw002/v003/audio/dialogue.mp3",
       "correction_sample": "Outputs/2026-12-08/wmw002-v002/修正句试听.mp3",
       "publish_assets": {
+        "status": "ready_for_user_review_not_posted",
         "title": "蝌蚪尾巴去哪了",
-        "copy": "Outputs/2026-12-08/wmw002-v002/发布文案.md",
-        "cover": "Outputs/2026-12-08/wmw002-v002/封面.jpg",
-        "status": "ready_not_posted",
+        "copy": "Outputs/2026-12-09/wmw002-v003/发布文案.md",
+        "cover": "Outputs/2026-12-09/wmw002-v003/封面.jpg",
+        "platforms": [
+          "抖音",
+          "B站",
+          "微信视频号"
+        ],
         "github_sync": {
-          "status": "synced_all_284_files_remote_hash_verified",
-          "content_commit": "219b2f0fb587357350c87e188fef54d1af0c8514",
-          "record": "episodes/wmw002/v002/checks/github-sync-verification.json"
+          "status": "pending_commit_and_remote_verification"
         }
       },
       "github_sync": {
-        "status": "synced_all_284_files_remote_hash_verified",
-        "content_commit": "219b2f0fb587357350c87e188fef54d1af0c8514",
-        "record": "episodes/wmw002/v002/checks/github-sync-verification.json"
-      }
+        "status": "pending_commit_and_remote_verification"
+      },
+      "approved_voices": {
+        "narrator": {
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "+0%",
+          "pitch": "-2Hz"
+        },
+        "pipi": {
+          "voice": "zh-CN-YunxiaNeural",
+          "rate": "+0%",
+          "pitch": "+0Hz"
+        },
+        "lili": {
+          "voice": "zh-CN-XiaoyiNeural",
+          "rate": "+0%",
+          "pitch": "+0Hz"
+        },
+        "grandfather_frog": {
+          "voice": "zh-CN-YunyangNeural",
+          "rate": "+0%",
+          "pitch": "-12Hz"
+        },
+        "tadpole": {
+          "voice": "zh-TW-HsiaoChenNeural",
+          "rate": "+0%",
+          "pitch": "+6Hz"
+        }
+      },
+      "reused_artwork": "10_scene_states_from_v002; no redraw"
     },
     "publishing_policy": {
       "platforms": [
@@ -1368,13 +1392,95 @@
           "record": "episodes/wmw002/v001/checks/github-sync-verification.json"
         },
         "user_feedback": "睡了一觉中的觉应读jiào，v001误读jué"
+      },
+      {
+        "id": "wmw002",
+        "version": "v002",
+        "title": "青蛙爷爷的尾巴去哪儿了？",
+        "status": "superseded_by_full_voice_remaster_v003",
+        "duration_s": 138.4,
+        "frames": 3460,
+        "fps": 25,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "source_body_hanzi": 436,
+        "opening_hanzi": 5,
+        "spoken_hanzi": 441,
+        "ruby_cues": 75,
+        "phrases": 73,
+        "audio_units": 37,
+        "speakers": 5,
+        "scene_states": 10,
+        "pinyin_coverage": "100%",
+        "source_body_and_production_script_unchanged": true,
+        "artwork_all_unchanged": true,
+        "pronunciation_target": "觉 in 睡了一觉 = jiào",
+        "canonical_caption_keeps_觉_jiào": true,
+        "unambiguous_tts_input": "我睡了一叫，",
+        "changed_audio_files": [
+          "audio/dialogue.mp3",
+          "audio/corrections/睡了一觉_jiào.mp3",
+          "audio/source/u08_tadpole.mp3",
+          "audio/phrases/u08_p03.mp3"
+        ],
+        "unchanged_audio_files": 108,
+        "unchanged_other_phrase_files": 72,
+        "clean_and_captioned_audio_pcm_identical": true,
+        "source_vs_encoded_audio_correlation": 0.9999845233967929,
+        "surrounding_audio_correlation_before": 0.9999917951642936,
+        "surrounding_audio_correlation_after": 0.999992921902865,
+        "encoded_phone_samples": 4,
+        "human_full_listening": "not_certified",
+        "user_acceptance": "pending",
+        "platform_publication": false,
+        "videos": [
+          {
+            "path": "wmw002-v002.mp4",
+            "bytes": 9932986,
+            "sha256": "f09ca731ec6ffdf615ec2216ac101f68a892ad43b3677bd48de2839e6297510c",
+            "full_decode": "passed",
+            "frames": 3460
+          },
+          {
+            "path": "wmw002-v002-clean.mp4",
+            "bytes": 8928646,
+            "sha256": "4e9068ec208ce8b7847f2212cec5a0ec8ba2699ce7938a7dab09417070455e50",
+            "full_decode": "passed",
+            "frames": 3460
+          }
+        ],
+        "public_title": "蝌蚪尾巴去哪了",
+        "record": "episodes/wmw002/v002/RECORD.md",
+        "delivery": "Outputs/2026-12-08/wmw002-v002/README.md",
+        "video": "Outputs/2026-12-08/wmw002-v002/wmw002-v002.mp4",
+        "clean_video": "Outputs/2026-12-08/wmw002-v002/wmw002-v002-clean.mp4",
+        "audio": "episodes/wmw002/v002/audio/dialogue.mp3",
+        "correction_sample": "Outputs/2026-12-08/wmw002-v002/修正句试听.mp3",
+        "publish_assets": {
+          "title": "蝌蚪尾巴去哪了",
+          "copy": "Outputs/2026-12-08/wmw002-v002/发布文案.md",
+          "cover": "Outputs/2026-12-08/wmw002-v002/封面.jpg",
+          "status": "ready_not_posted",
+          "github_sync": {
+            "status": "synced_all_284_files_remote_hash_verified",
+            "content_commit": "219b2f0fb587357350c87e188fef54d1af0c8514",
+            "record": "episodes/wmw002/v002/checks/github-sync-verification.json"
+          }
+        },
+        "github_sync": {
+          "status": "synced_all_284_files_remote_hash_verified",
+          "content_commit": "219b2f0fb587357350c87e188fef54d1af0c8514",
+          "record": "episodes/wmw002/v002/checks/github-sync-verification.json"
+        }
       }
     ],
     "previous_full_episode": {
-      "status": "superseded_user_reported_pronunciation_error",
       "id": "wmw002",
-      "version": "v001",
+      "version": "v002",
       "title": "青蛙爷爷的尾巴去哪儿了？",
+      "status": "superseded_by_full_voice_remaster_v003",
       "duration_s": 138.4,
       "frames": 3460,
       "fps": 25,
@@ -1385,72 +1491,102 @@
       "source_body_hanzi": 436,
       "opening_hanzi": 5,
       "spoken_hanzi": 441,
-      "source_body_unchanged": true,
-      "spoken_text_subtitle_exact_match": true,
-      "speakers": 5,
-      "audio_units": 37,
-      "phrases": 73,
       "ruby_cues": 75,
-      "pinyin_coverage": "100%",
-      "semantically_reviewed_line_breaks": true,
-      "baseline_raster_check": "passed",
+      "phrases": 73,
+      "audio_units": 37,
+      "speakers": 5,
       "scene_states": 10,
-      "thought_insets": 1,
-      "all_scene_and_cover_contact_review": "passed",
-      "mp3_files_fully_decoded": 111,
-      "encoded_phone_samples": 14,
+      "pinyin_coverage": "100%",
+      "source_body_and_production_script_unchanged": true,
+      "artwork_all_unchanged": true,
+      "pronunciation_target": "觉 in 睡了一觉 = jiào",
+      "canonical_caption_keeps_觉_jiào": true,
+      "unambiguous_tts_input": "我睡了一叫，",
+      "changed_audio_files": [
+        "audio/dialogue.mp3",
+        "audio/corrections/睡了一觉_jiào.mp3",
+        "audio/source/u08_tadpole.mp3",
+        "audio/phrases/u08_p03.mp3"
+      ],
+      "unchanged_audio_files": 108,
+      "unchanged_other_phrase_files": 72,
       "clean_and_captioned_audio_pcm_identical": true,
-      "source_vs_encoded_audio_correlation": 0.9999875137351403,
-      "new_tts_emotion_style_api": false,
+      "source_vs_encoded_audio_correlation": 0.9999845233967929,
+      "surrounding_audio_correlation_before": 0.9999917951642936,
+      "surrounding_audio_correlation_after": 0.999992921902865,
+      "encoded_phone_samples": 4,
       "human_full_listening": "not_certified",
       "user_acceptance": "pending",
       "platform_publication": false,
-      "public_title": "蝌蚪尾巴去哪了",
-      "record": "episodes/wmw002/v001/RECORD.md",
-      "delivery": "Outputs/2026-12-08/wmw002-v001/README.md",
-      "video": "Outputs/2026-12-08/wmw002-v001/wmw002-v001.mp4",
-      "clean_video": "Outputs/2026-12-08/wmw002-v001/wmw002-v001-clean.mp4",
-      "audio": "episodes/wmw002/v001/audio/dialogue.mp3",
-      "publish_assets": {
-        "status": "ready_for_user_review_not_posted",
-        "title": "蝌蚪尾巴去哪了",
-        "copy": "Outputs/2026-12-08/wmw002-v001/发布文案.md",
-        "cover": "Outputs/2026-12-08/wmw002-v001/封面.jpg",
-        "platforms": [
-          "抖音",
-          "B站",
-          "微信视频号"
-        ],
-        "github_sync": {
-          "status": "synced_all_279_files_fully_hash_verified",
-          "content_commit": "6c84d409ec0815cd4a0c86f80612a985c2a02dcd",
-          "record": "episodes/wmw002/v001/checks/github-sync-verification.json"
-        }
-      },
       "videos": [
         {
-          "path": "wmw002-v001.mp4",
-          "bytes": 10064165,
-          "sha256": "a6b24df88f804e2a9f7798b756c69fb27d089dfa90d94ed732920fe26da2abb6",
+          "path": "wmw002-v002.mp4",
+          "bytes": 9932986,
+          "sha256": "f09ca731ec6ffdf615ec2216ac101f68a892ad43b3677bd48de2839e6297510c",
           "full_decode": "passed",
           "frames": 3460
         },
         {
-          "path": "wmw002-v001-clean.mp4",
-          "bytes": 9038346,
-          "sha256": "52bbe03799ff4a9b77d092e5dd7111ce9d3c7da21832552132edefb7fe19710b",
+          "path": "wmw002-v002-clean.mp4",
+          "bytes": 8928646,
+          "sha256": "4e9068ec208ce8b7847f2212cec5a0ec8ba2699ce7938a7dab09417070455e50",
           "full_decode": "passed",
           "frames": 3460
         }
       ],
-      "github_sync": {
-        "status": "synced_all_279_files_fully_hash_verified",
-        "content_commit": "6c84d409ec0815cd4a0c86f80612a985c2a02dcd",
-        "record": "episodes/wmw002/v001/checks/github-sync-verification.json"
+      "public_title": "蝌蚪尾巴去哪了",
+      "record": "episodes/wmw002/v002/RECORD.md",
+      "delivery": "Outputs/2026-12-08/wmw002-v002/README.md",
+      "video": "Outputs/2026-12-08/wmw002-v002/wmw002-v002.mp4",
+      "clean_video": "Outputs/2026-12-08/wmw002-v002/wmw002-v002-clean.mp4",
+      "audio": "episodes/wmw002/v002/audio/dialogue.mp3",
+      "correction_sample": "Outputs/2026-12-08/wmw002-v002/修正句试听.mp3",
+      "publish_assets": {
+        "title": "蝌蚪尾巴去哪了",
+        "copy": "Outputs/2026-12-08/wmw002-v002/发布文案.md",
+        "cover": "Outputs/2026-12-08/wmw002-v002/封面.jpg",
+        "status": "ready_not_posted",
+        "github_sync": {
+          "status": "synced_all_284_files_remote_hash_verified",
+          "content_commit": "219b2f0fb587357350c87e188fef54d1af0c8514",
+          "record": "episodes/wmw002/v002/checks/github-sync-verification.json"
+        }
       },
-      "user_feedback": "睡了一觉中的觉应读jiào，v001误读jué"
+      "github_sync": {
+        "status": "synced_all_284_files_remote_hash_verified",
+        "content_commit": "219b2f0fb587357350c87e188fef54d1af0c8514",
+        "record": "episodes/wmw002/v002/checks/github-sync-verification.json"
+      }
     },
-    "voice_roster": "docs/production/WEST_WIND_VOICE_CAST.md"
+    "voice_roster": "docs/production/WEST_WIND_VOICE_CAST.md",
+    "production_assets": {
+      "wmw002_v001": {
+        "status": "superseded_user_reported_jiao_pronunciation_error",
+        "record": "episodes/wmw002/v001/RECORD.md",
+        "delivery": "Outputs/2026-12-08/wmw002-v001/README.md"
+      },
+      "wmw002_v002": {
+        "status": "superseded_by_full_voice_remaster_v003_jiao_correction_retained",
+        "record": "episodes/wmw002/v002/RECORD.md",
+        "delivery": "Outputs/2026-12-08/wmw002-v002/README.md"
+      },
+      "wmw002_v003": {
+        "status": "technical_passed_latest_cast_voice_remaster_user_review_pending",
+        "record": "episodes/wmw002/v003/RECORD.md",
+        "delivery": "Outputs/2026-12-09/wmw002-v003/README.md",
+        "audio": "episodes/wmw002/v003/audio/dialogue.mp3",
+        "duration_s": 125.64,
+        "voices": [
+          "narrator",
+          "pipi",
+          "lili",
+          "grandfather_frog",
+          "tadpole"
+        ],
+        "published": false,
+        "scene_art_reused_from": "wmw002_v002"
+      }
+    }
   },
   "parallel_series": {
     "id": "old_mother_west_wind_book1",
@@ -1461,7 +1597,14 @@
     "record": "episodes/wmw004/v001/RECORD.md",
     "delivery": "Outputs/2026-12-08/wmw004-v001/README.md",
     "next": "wmw005; produce only after user direction",
-    "original_ep063_ep064_track": "unchanged; no renumbering"
+    "original_ep063_ep064_track": "unchanged; no renumbering",
+    "latest_remaster": {
+      "id": "wmw002",
+      "version": "v003",
+      "delivery": "Outputs/2026-12-09/wmw002-v003/README.md",
+      "record": "episodes/wmw002/v003/RECORD.md",
+      "status": "technical_passed_user_review_pending"
+    }
   },
   "parallel_adaptation_series": {
     "id": "old_mother_west_wind",
