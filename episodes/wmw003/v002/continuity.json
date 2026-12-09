@@ -1,0 +1,71 @@
+{
+  "status": "planned_for_render",
+  "scope": "full_wmw003",
+  "assets": {
+    "basket": "one small woven basket of wild berries carried by Lili throughout",
+    "landmark": "one distinctive forked tree; path is hidden by tall grass, then found by following pressed grass",
+    "tone": "startled but gentle; no attack, injury, or mocking; fox apologizes; Lili states a clear boundary"
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "start_unit": 0,
+      "start_source": null,
+      "visible": [
+        "lili",
+        "young_fox"
+      ],
+      "state": "开篇接当前时刻：栗栗转身，刺竖起；小狐狸从草后探出头，表情由顽皮变成惊讶。"
+    },
+    {
+      "id": "B",
+      "start_unit": null,
+      "start_source": "wmw003_u004_p4",
+      "visible": [
+        "lili"
+      ],
+      "state": "回到午后，栗栗提着篮子一路找熟得更红的野莓，渐渐离开熟悉小路。"
+    },
+    {
+      "id": "C",
+      "start_unit": null,
+      "start_source": "wmw003_u005",
+      "visible": [
+        "lili"
+      ],
+      "state": "篮底铺满莓果，栗栗抬头发现小路被高草遮住，站住不再乱走。"
+    },
+    {
+      "id": "A2",
+      "start_unit": null,
+      "start_source": "wmw003_u006_p3",
+      "visible": [
+        "lili",
+        "young_fox"
+      ],
+      "state": "切回开篇同一时刻：小狐狸从草后探头，栗栗转身竖刺；不得表现成攻击或伤害。"
+    },
+    {
+      "id": "D",
+      "start_unit": null,
+      "start_source": "wmw003_u007",
+      "visible": [
+        "lili",
+        "young_fox"
+      ],
+      "state": "小狐狸坐在草地上，低头道歉；栗栗收起刺但认真表达不喜欢突然吓人。"
+    },
+    {
+      "id": "E",
+      "start_unit": null,
+      "start_source": "wmw003_u013",
+      "visible": [
+        "pipi",
+        "lili",
+        "young_fox"
+      ],
+      "state": "皮皮沿着压弯的草迹赶来，指向分叉树和熟悉小路；栗栗放松，三位朋友一起走回去。"
+    }
+  ],
+  "transition_s": 0.16
+}

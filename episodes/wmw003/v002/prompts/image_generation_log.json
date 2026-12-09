@@ -1,0 +1,53 @@
+{
+  "episode": "wmw003",
+  "source_art": [
+    {
+      "scene_A": "images/scene_A.jpg",
+      "generated_from": "exec-6c978495-7c47-4ed9-9620-0176f2292775.png"
+    },
+    {
+      "scene_B": "images/scene_B.jpg",
+      "generated_from": "exec-abc66894-79a2-4168-a4a3-76e2b052d3da.png"
+    },
+    {
+      "scene_C": "images/scene_C.jpg",
+      "generated_from": "exec-770b38c8-716d-4524-8801-3d61b531e669.png"
+    },
+    {
+      "scene_D": "images/scene_D.jpg",
+      "generated_from": "exec-20244bed-96ec-4da2-920f-5e80aff175c1.png"
+    },
+    {
+      "scene_E": "images/scene_E.jpg",
+      "generated_from": "exec-d3aa6a35-e980-4c0f-a35f-8b7c3f237bb9.png"
+    }
+  ],
+  "note": "B/C reused from v001. A, D, and E were regenerated for this revision using the canonical identity references; A2 is a byte-identical duplicate of A. Source PNGs are execution outputs; optimized JPEGs are in images/.",
+  "version": "v002",
+  "revision_assets": [
+    {
+      "scene": "A",
+      "file": "images/scene_A.jpg",
+      "source_png": "exec-0e5b49f1-7ce8-4bc6-909f-5dafd32ee127.png",
+      "prompt_summary": "Lili and young fox only; remove Pipi; preserve the startled reveal, match canonical fox triangle ears and watercolor style."
+    },
+    {
+      "scene": "A2",
+      "file": "images/scene_A2.jpg",
+      "source_png": "same bytes as scene A",
+      "prompt_summary": "Re-use A image exactly for the flashback to the same moment."
+    },
+    {
+      "scene": "D",
+      "file": "images/scene_D.jpg",
+      "source_png": "exec-0ce24957-825e-48d5-a841-60ebadad3ad1.png",
+      "prompt_summary": "Lili sets a gentle but clear boundary; fox apologizes, ears tilt slightly back while retaining canonical upright triangular shape."
+    },
+    {
+      "scene": "E",
+      "file": "images/scene_E.jpg",
+      "source_png": "exec-9f980f4e-f05e-4a6e-a184-652619c8d81c.png",
+      "prompt_summary": "Pipi joins Lili and fox on the way home; match all three canonical identities and preserve the forked-tree/path continuity."
+    }
+  ]
+}
