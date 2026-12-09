@@ -34,9 +34,9 @@
 - 用户认可v001画面，但反馈故事声音缺乏感情、代入感不足且语速偏快。2026-12-07完成v002对照版：27.88秒、697帧，全部画面文件及89个口播汉字不变，14段短语重新合成、调整分句语调和回应停顿，非整体拉慢。全片解码、音频一致性和手机抽帧通过，真实情绪听感与用户验收待审；现有Edge工具没有专用情绪风格控制，不能把参数标注当作表演已合格。见[新版视频与纯配音](Outputs/2026-12-07/wmw001-bubble-trial-v002/README.md)、[工程](episodes/wmw001/bubble_trial_v002/RECORD.md)。原24秒版本保留，不制作完整第一篇。
 - 2026-12-07按用户授权完成第一篇24.00秒对白气泡样片v001：3张连续水彩场景图＋1张床头想象插图，13条逐字拼音文字气泡，旁白独立讲述区、角色气泡指向和同图多轮对白。1080×1920、25fps、600帧；全片解码、音频一致性、拼音覆盖和11个手机尺寸抽帧通过。用户验收待审，完整人工听审未认证，未发布。见[下载与说明](Outputs/2026-12-07/wmw001-bubble-trial-v001/README.md)、[工程记录](episodes/wmw001/bubble_trial_v001/RECORD.md)。本次是版式样片，非完整第一篇，不自动制作整集。
 - 角色视觉资产审阅仍按角色记录办理；声音状态已更新为已确认：用户听审认可19个主身份的Edge-TTS声线。试听包是历史音色参考，不是每篇完整台词音轨。
-- [角色与声音审阅说明](downloads/westwind-cast-v001/README.md) · [完整ZIP](downloads/westwind-cast-v001/westwind-character-voice-audition-v001.zip) · [整季剧本](docs/story-development/mother-west-wind/全系列16篇改编审阅稿_v001.md) · [开发入口](docs/story-development/mother-west-wind/README.md)。包内HTML解压后可离线看图试听；ZIP已做完整性检查，音频全解码，已有8张图哈希一致。完整人工听审未认证，用户验收待审。
+- [角色与声音审阅说明](downloads/westwind-cast-v001/README.md) · [历史试听ZIP](downloads/westwind-cast-v001/westwind-character-voice-audition-v001.zip) · [角色配音清单](docs/production/WEST_WIND_VOICE_CAST.md) · [小鳟鱼B方案v005](Outputs/2026-12-09/wmw-role-voice-prosody-v005/README.md) · [整季剧本](docs/story-development/mother-west-wind/全系列16篇改编审阅稿_v001.md)。该ZIP保留角色原始试听；当前声音审批以角色配音清单和cast_manifest为准。
 - 旁白为皮皮妈妈，沿用晓晓；皮皮使用已认可的Yunxia主声线。其余角色按cast_manifest中的主声线逐句路由。小鳟鱼已确认v005 B参数（HsiaoYu，rate +5%、pitch +0Hz）。皮皮B是额外备选，不作为主声线。逐角色状态见[配音清单](docs/production/WEST_WIND_VOICE_CAST.md)。
-- 下一步由用户审阅气泡样片的版式、可读性及节奏，再确认完整第一篇的开场、分镜及情绪状态，之后按授权制作整集；原001–100集v5与第064集原稿不变。
+- 绘本系列最新制作是WMW005；按用户指定推进下一篇，先核对稿件审批状态，再逐句合成已确认声线。小鳟鱼B已定，不再等v003复审。WMW编号与主线001–100集（含第064集）分别维护。
 
 ## 寓言改编试片（独立于原100集）
 
