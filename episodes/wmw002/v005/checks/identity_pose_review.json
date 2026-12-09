@@ -1,0 +1,46 @@
+{
+  "id": "wmw002",
+  "version": "v005",
+  "status": "manual_scene_and_encoded_review_passed",
+  "canonical_identity_reference": "downloads/westwind-cast-v001/images/pipi_identity_v001.png",
+  "canonical_sha256": "6f754c72b9fa7281790bb1fce42bb18701ea055446fda2cdec7ae58b92232674",
+  "reviewed_scene_states": [
+    "A",
+    "A2",
+    "A3",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J"
+  ],
+  "fixed_traits_reviewed": [
+    "species lop-eared rabbit",
+    "cream fur and plush texture",
+    "round broad face and short muzzle",
+    "long wide drooping ears with pink inner ears",
+    "small pink nose",
+    "head-to-body and limb proportions",
+    "episode vest shape and two light buttons"
+  ],
+  "pose_is_story_variable": true,
+  "pose_cues": {
+    "11.545271": "A2: bipedal crouch during narration “皮皮蹲下身，仔细瞧了瞧。”",
+    "14.639646": "A3: upright again as Pipi begins the question “是不是藏在叶子后面了？”"
+  },
+  "final_scene_review": {
+    "scene": "J",
+    "encoded_sample_s": 118.3584,
+    "compared_against": [
+      "canonical identity reference",
+      "scene I",
+      "scene A"
+    ],
+    "result": "identity proportions and rendering style consistent; upright walking pose matches story"
+  },
+  "cover_review": "identity proportions and wardrobe reviewed; outfit remains a removable episode layer"
+}

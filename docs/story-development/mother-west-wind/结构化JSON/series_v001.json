@@ -2886,7 +2886,7 @@
       }
     },
     "wmw002_v004": {
-      "status": "technical_passed_visual_pose_correction_user_review_pending",
+      "status": "superseded_by_user_reported_identity_drift_and_action_pose_mismatch_v005",
       "record": "episodes/wmw002/v004/RECORD.md",
       "delivery": "Outputs/2026-12-09/wmw002-v004/README.md",
       "audio": "episodes/wmw002/v004/audio/dialogue.mp3",
@@ -2907,6 +2907,35 @@
         "content_commit": "f5a76504cd49cbf2884cc6707f78fb543bd6ef23",
         "record": "episodes/wmw002/v004/checks/github-sync-verification.json"
       }
+    },
+    "wmw002_v005": {
+      "status": "technical_passed_identity_and_action_remaster_user_review_pending",
+      "record": "episodes/wmw002/v005/RECORD.md",
+      "delivery": "Outputs/2026-12-09/wmw002-v005/README.md",
+      "audio": "episodes/wmw002/v005/audio/dialogue.mp3",
+      "audio_identical_to": "wmw002_v004",
+      "duration_s": 125.64,
+      "voices": [
+        "narrator",
+        "pipi",
+        "lili",
+        "grandfather_frog",
+        "tadpole"
+      ],
+      "scene_states": 12,
+      "pose_action_alignment": {
+        "crouch_start_s": 11.545271,
+        "upright_again_s": 14.639646
+      },
+      "final_frame_identity_review": "redrawn_against_official_pipi_reference_and_adjacent_scene",
+      "published": false,
+      "github_sync": {
+        "status": "pending_commit_and_remote_hash_verification"
+      },
+      "visual_identity_review": "manual_encoded_contact_sheet_compared_with_official_reference_and_adjacent_scenes_passed",
+      "user_visual_feedback": "固定身份不可漂移；口播说蹲下身时画面必须蹲下，后续根据动作起身；不能把固定身份误解成固定姿势。",
+      "identity_pose_review": "episodes/wmw002/v005/checks/identity_pose_review.json"
     }
-  }
+  },
+  "audio_generation_status": "full_audio_generated_wmw001_to_wmw005; wmw002_v003_full_voice_remaster_complete; wmw002_v005_visual_identity_action_alignment_remaster_audio_reused"
 }

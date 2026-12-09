@@ -1,0 +1,73 @@
+{
+  "id": "wmw002",
+  "version": "v005",
+  "status": "technical_checks_passed_identity_and_action_remaster_user_review_pending",
+  "duration_s": 125.64,
+  "frames": 3141,
+  "fps": 25,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "spoken_hanzi": 441,
+  "phrases": 73,
+  "ruby_cues": 75,
+  "caption_text_matches_script": true,
+  "pronunciation_override": {
+    "canonical_text": "我睡了一觉，",
+    "tts_input_text": "我睡了一叫，",
+    "target": "jiào",
+    "voice": "zh-TW-HsiaoChenNeural",
+    "rate": "+0%",
+    "pitch": "+6Hz"
+  },
+  "approved_voices": {
+    "narrator": "zh-CN-XiaoxiaoNeural",
+    "pipi": "zh-CN-YunxiaNeural",
+    "lili": "zh-CN-XiaoyiNeural",
+    "grandfather_frog": "zh-CN-YunyangNeural",
+    "tadpole": "zh-TW-HsiaoChenNeural"
+  },
+  "mp3_files_decoded": 112,
+  "baseline_raster_check": "passed_actual_raster_checks",
+  "layout_boxes_checked": 75,
+  "encoded_phone_samples": 14,
+  "scene_state_count": 12,
+  "spoken_pose_alignment": {
+    "bipedal_crouch_start_s": 11.545271,
+    "upright_again_s": 14.639646
+  },
+  "visual_identity_review": "manual_encoded_contact_sheet_compared_with_official_reference_and_adjacent_scenes_passed",
+  "clean_and_captioned_audio_pcm_identical": true,
+  "human_full_listening": "not_certified",
+  "user_acceptance": "pending",
+  "platform_publication": false,
+  "videos": {
+    "wmw002-v005.mp4": {
+      "video_codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "fps": "25/1",
+      "frames": 3141,
+      "duration_s": 125.64,
+      "audio_codec": "aac",
+      "audio_sample_rate": "48000",
+      "audio_channels": 1,
+      "bytes": 9658024,
+      "sha256": "46906e1cab43fedfcb180a72ef3092d2917fcdc53a9e9fc2a9930e26f6c43fcb"
+    },
+    "wmw002-v005-clean.mp4": {
+      "video_codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "fps": "25/1",
+      "frames": 3141,
+      "duration_s": 125.64,
+      "audio_codec": "aac",
+      "audio_sample_rate": "48000",
+      "audio_channels": 1,
+      "bytes": 8549410,
+      "sha256": "a8e5711ac78a030dea2387bccd44ccc873897ceafce5e5425e5fc1ae2ae66385"
+    }
+  }
+}
