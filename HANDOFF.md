@@ -18,6 +18,6 @@
 
 ## 《西风妈妈》小鳟鱼配音 B 方案 v005｜用户已选
 
-2026-12-09：用户选择了小鳟鱼吐字对照试听中的B方案。继续使用 Edge-TTS `zh-TW-HsiaoYuNeural`，rate `+5%`、pitch `+0Hz`、volume `+0%`。v002、v003仍作为失败的历史版本保留，不再使用。其他18个角色的音色和声音记录不变。
+2026-12-09：用户选择了小鳟鱼吐字对照试听中的B方案。继续使用 Edge-TTS `zh-TW-HsiaoYuNeural`，rate `+5%`、pitch `+0Hz`、volume `+0%`。v002、v003仍作为失败的历史版本保留，不再使用。其他18个角色的音色和声音记录不变。所有角色声音已由用户听审认可；逐角色参数与逐句配音制作流程见[角色配音清单](docs/production/WEST_WIND_VOICE_CAST.md)。
 
 最新版试听与参数：[v005 交付包](Outputs/2026-12-09/wmw-role-voice-prosody-v005/README.md)。角色配置见[cast_manifest.json](downloads/westwind-cast-v001/cast_manifest.json)。本次只锁定小鳟鱼配音参数，不代表完整视频已制作或发布。

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-08",
+  "updated_on": "2026-12-09",
   "repository": "https://github.com/cxq24/Bedtime-Stories",
   "branch": "main",
   "adopted_script_version": "v5",
@@ -863,7 +863,7 @@
   "active_story_development": {
     "id": "old_mother_west_wind_book1",
     "version": "v001",
-    "status": "wmw004_v001_render_complete_user_review_pending",
+    "status": "wmw005_v001_render_complete_user_review_pending",
     "draft_count": 16,
     "reviewed_positive_drafts": [
       1,
@@ -876,23 +876,27 @@
     "reading_document": "docs/story-development/mother-west-wind/全系列16篇改编审阅稿_v001.md",
     "entry": "docs/story-development/mother-west-wind/README.md",
     "voice_plan": {
-      "status": "narrator_source_confirmed_actor_auditions_pending_user_review",
+      "status": "role_voice_settings_user_approved_edge_tts_episode_tracks_pending",
       "narrator_identity": "pipi_mother",
       "narrator_voice": "zh-CN-XiaoxiaoNeural",
       "shared_voice_roles": [],
-      "pipi_voice": "candidate_A_zh-CN-YunxiaNeural_B_zh-TW-YunJheNeural",
+      "pipi_voice": "approved_primary_zh-CN-YunxiaNeural",
       "normal_speed": true,
-      "other_roles": "individual_fixed_voices_after_script_review",
-      "audio_generation": "auditions_and_wmw001_wmw002_wmw003_wmw004_full_audio_generated_other_full_episodes_not_generated",
+      "other_roles": "user_approved_existing_edge_voice_settings_except_young_trout_B",
+      "audio_generation": "role_auditions_approved; wmw001_wmw002_wmw003_wmw004_wmw005_full_episode_audio_generated; remaining_episode_audio_generated_after_user_directs_and_scripts_confirmed",
       "voice_parameter_source": "downloads/westwind-cast-v001/cast_manifest.json",
-      "runtime_note": "YunJhe（皮皮B和小乌龟候选）的部分新句请求曾返回空音频；本包已交付可解码试听，但正式选定前需复测批量合成稳定性。",
-      "pacing_trial": "v002_per_phrase_synthesis_rate_0_to_minus16_percent_with_response_pauses_not_global_time_stretch_not_final_voice_policy"
+      "runtime_note": "role auditions are references only; generate each final episode line from approved script using speaker_id, voice settings, text and performance notes",
+      "pacing_trial": "v002_per_phrase_synthesis_rate_0_to_minus16_percent_with_response_pauses_not_global_time_stretch_not_final_voice_policy",
+      "young_trout_voice": "zh-TW-HsiaoYuNeural",
+      "young_trout_rate": "+5%",
+      "young_trout_pitch": "+0Hz",
+      "voice_workflow": "docs/production/WEST_WIND_VOICE_CAST.md"
     },
     "character_design": "8_existing_reused_10_new_candidates_ready_pending_user_review",
-    "voice_auditions": "19_roles_plus_pipi_B_synthesized_pending_user_review",
+    "voice_auditions": "19 main role voice profiles user-approved for Edge-TTS; young_trout uses selected v005 B rate +5% pitch +0Hz; extra Pipi B remains non-primary",
     "storyboards": "wmw004_7_scene_states_locked_to_measured_audio",
     "video_production": "four_full_episodes_complete_for_review",
-    "next_step": "user_reviews_wmw004_v001; do_not_auto_produce_wmw005",
+    "next_step": "Use the latest script and production status; wait for the user to specify the next WMW episode, then generate per-line Edge-TTS audio using approved voice roster. Do not infer approval to produce another episode.",
     "script_feedback": "用户认为初稿基本无问题并授权角色与声音试样；开场继续约2秒短引子试行。",
     "voice_audition_count": 20,
     "cast_review_entry": "downloads/westwind-cast-v001/README.md",
@@ -1445,7 +1449,8 @@
         "record": "episodes/wmw002/v001/checks/github-sync-verification.json"
       },
       "user_feedback": "睡了一觉中的觉应读jiào，v001误读jué"
-    }
+    },
+    "voice_roster": "docs/production/WEST_WIND_VOICE_CAST.md"
   },
   "parallel_series": {
     "id": "old_mother_west_wind_book1",

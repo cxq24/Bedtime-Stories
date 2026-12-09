@@ -79,3 +79,8 @@
 
 - 用户已选择B方案：Edge-TTS `zh-TW-HsiaoYuNeural`，rate `+5%`、pitch `+0Hz`、volume `+0%`。
 - [B方案试听与参数记录](../../Outputs/2026-12-09/wmw-role-voice-prosody-v005/README.md)。仅更新第10号小鳟鱼；其余18个角色声音不变。
+
+
+## 全角色配音状态与新会话入口｜2026-12-09
+
+用户已认可角色包主声线，继续Edge-TTS；小鳟鱼改用B方案，其他角色声源和参数保持原样。[逐角色声线与剪辑推进清单](WEST_WIND_VOICE_CAST.md)是新会话的配音执行入口。试听MP3只是音色参考；每篇定稿后需为实际台词生成新的逐句音轨。

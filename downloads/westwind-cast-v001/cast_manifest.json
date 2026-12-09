@@ -1,10 +1,10 @@
 {
   "version": "v001",
-  "status": "image_and_voice_candidates_complete_pending_user_review",
+  "status": "voice_profiles_user_approved_visual_review_tracked_separately",
   "date": "2026-12-06",
   "story_source": "docs/story-development/mother-west-wind/结构化JSON/series_v001.json",
   "script_feedback": "用户认为初稿基本无问题并授权进入角色图和声音试样；故事开场待约2秒短引子试行，不等同视频最终批准。",
-  "voice_policy": "旁白沿用现有晓晓，身份皮皮妈妈；皮皮及其他角色各有独立音色候选，未获试听批准。",
+  "voice_policy": "用户已听审角色试听：除小鳟鱼改用v005 B参数外，其余18个身份（含皮皮妈妈旁白）沿用现有Edge-TTS声线与参数；各集实际对白仍须按已确认剧本逐句合成。",
   "emotion_limit": "通过文本、语调参数和停顿试样；当前edge-tts无专用情感风格控制，情绪表演待用户听审。",
   "age_gender_note": "未修改已有角色的身份与年龄；本次声音的年龄感/性别是选型提案，尚未定稿。",
   "cast": [
@@ -39,7 +39,8 @@
         "provider": "edge-tts",
         "trait": "温暖的成年女性讲述",
         "audition_note": "旁白声源沿用",
-        "status": "existing_source_confirmed"
+        "status": "existing_source_confirmed",
+        "user_approved": true
       },
       "samples": [
         {
@@ -149,7 +150,8 @@
         "provider": "edge-tts",
         "trait": "清亮、好奇的男孩感",
         "audition_note": "大陆中文优先候选",
-        "status": "candidate_not_approved"
+        "status": "user_approved_existing_edge_voice",
+        "user_approved": true
       },
       "samples": [
         {
@@ -259,7 +261,8 @@
         "provider": "edge-tts",
         "trait": "清楚、认真、略柔和的女孩感",
         "audition_note": "大陆中文优先候选",
-        "status": "candidate_not_approved"
+        "status": "user_approved_existing_edge_voice",
+        "user_approved": true
       },
       "samples": [
         {
@@ -365,7 +368,8 @@
         "provider": "edge-tts",
         "trait": "灵活、爱逞能的少年男声",
         "audition_note": "大陆中文优先候选",
-        "status": "candidate_not_approved"
+        "status": "user_approved_existing_edge_voice",
+        "user_approved": true
       },
       "samples": [
         {
@@ -470,7 +474,8 @@
         "provider": "edge-tts",
         "trait": "温和但会着急的成年女声",
         "audition_note": "多语种中文试样，须听审口音",
-        "status": "candidate_not_approved"
+        "status": "user_approved_existing_edge_voice",
+        "user_approved": true
       },
       "samples": [
         {
@@ -575,7 +580,8 @@
         "provider": "edge-tts",
         "trait": "沉稳、耐心的长者男声",
         "audition_note": "大陆中文，长者感待听审，不强装沙哑",
-        "status": "candidate_not_approved"
+        "status": "user_approved_existing_edge_voice",
+        "user_approved": true
       },
       "samples": [
         {
@@ -678,7 +684,8 @@
         "provider": "edge-tts",
         "trait": "细亮、敏感、好奇的女孩感",
         "audition_note": "台湾国语声线，口音与幼龄感待听审",
-        "status": "candidate_not_approved"
+        "status": "user_approved_existing_edge_voice",
+        "user_approved": true
       },
       "samples": [
         {
@@ -782,7 +789,8 @@
         "provider": "edge-tts",
         "trait": "有些慢热、犯错后会犹豫的少年男声",
         "audition_note": "多语种中文试样，年龄感及口音待听审",
-        "status": "candidate_not_approved"
+        "status": "user_approved_existing_edge_voice",
+        "user_approved": true
       },
       "samples": [
         {
@@ -888,7 +896,8 @@
         "provider": "edge-tts",
         "trait": "清楚、可靠、不训斥的成年男声",
         "audition_note": "大陆中文优先候选",
-        "status": "candidate_not_approved"
+        "status": "user_approved_existing_edge_voice",
+        "user_approved": true
       },
       "samples": [
         {
@@ -991,7 +1000,8 @@
         "provider": "edge-tts",
         "trait": "轻柔、爱探索的女孩感",
         "audition_note": "用户选择B方案：同一声线rate +5%、pitch +0Hz，改善逐字拖读。",
-        "status": "user_selected_B"
+        "status": "user_selected_B",
+        "user_approved": true
       },
       "samples": [
         {
@@ -1106,7 +1116,8 @@
         "provider": "edge-tts",
         "trait": "内向、声音轻而清楚的女孩感",
         "audition_note": "多语种中文试样，口音与年龄感待听审",
-        "status": "candidate_not_approved"
+        "status": "user_approved_existing_edge_voice",
+        "user_approved": true
       },
       "samples": [
         {
@@ -1212,7 +1223,8 @@
         "provider": "edge-tts",
         "trait": "爽快、活泼的女孩感",
         "audition_note": "东北口音试样，需确认是否适合系列",
-        "status": "candidate_not_approved"
+        "status": "user_approved_existing_edge_voice",
+        "user_approved": true
       },
       "samples": [
         {
@@ -1314,7 +1326,8 @@
         "provider": "edge-tts",
         "trait": "小巧、利落的女孩感",
         "audition_note": "陕西口音试样，需确认是否适合系列",
-        "status": "candidate_not_approved"
+        "status": "user_approved_existing_edge_voice",
+        "user_approved": true
       },
       "samples": [
         {
@@ -1419,7 +1432,8 @@
         "provider": "edge-tts",
         "trait": "开朗、行动快的少年男声",
         "audition_note": "多语种中文试样，可能偏成年，待听审",
-        "status": "candidate_not_approved"
+        "status": "user_approved_existing_edge_voice",
+        "user_approved": true
       },
       "samples": [
         {
@@ -1523,7 +1537,8 @@
         "provider": "edge-tts",
         "trait": "厚实、憨直但不迟钝的男声",
         "audition_note": "多语种中文试样，少年感待听审",
-        "status": "candidate_not_approved"
+        "status": "user_approved_existing_edge_voice",
+        "user_approved": true
       },
       "samples": [
         {
@@ -1625,7 +1640,8 @@
         "provider": "edge-tts",
         "trait": "利落、嘴快，心虚时会迟疑的少年男声",
         "audition_note": "多语种中文试样，口音与年龄感待听审",
-        "status": "candidate_not_approved"
+        "status": "user_approved_existing_edge_voice",
+        "user_approved": true
       },
       "samples": [
         {
@@ -1728,7 +1744,8 @@
         "provider": "edge-tts",
         "trait": "镇定、关心孩子的成年女声",
         "audition_note": "多语种中文试样，须听审口音",
-        "status": "candidate_not_approved"
+        "status": "user_approved_existing_edge_voice",
+        "user_approved": true
       },
       "samples": [
         {
@@ -1831,7 +1848,8 @@
         "provider": "edge-tts",
         "trait": "慢条理、认真、不拖字的少年男声",
         "audition_note": "台湾国语声线，可能偏成年，待听审",
-        "status": "candidate_not_approved"
+        "status": "user_approved_existing_edge_voice",
+        "user_approved": true
       },
       "samples": [
         {
@@ -1935,7 +1953,8 @@
         "provider": "edge-tts",
         "trait": "平和、会照顾伙伴的男声",
         "audition_note": "多语种中文试样，年龄感及口音待听审",
-        "status": "candidate_not_approved"
+        "status": "user_approved_existing_edge_voice",
+        "user_approved": true
       },
       "samples": [
         {
@@ -2066,6 +2085,8 @@
       ],
       "peak": 0.53244549036026,
       "status": "synthesized_decoded_not_human_listen_certified"
-    }
-  }
+    },
+    "selection_status": "not_selected_as_primary_voice"
+  },
+  "voice_audition_review": "2026-12-09: user approved existing Edge-TTS voice choices for all roles; young_trout uses user-selected B settings +5% rate, +0Hz pitch."
 }
