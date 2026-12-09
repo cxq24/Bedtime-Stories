@@ -19,4 +19,4 @@
 - 主视频：9658024字节，SHA256 `46906e1cab43fedfcb180a72ef3092d2917fcdc53a9e9fc2a9930e26f6c43fcb`。
 - 无字幕版：8549410字节，SHA256 `a8e5711ac78a030dea2387bccd44ccc873897ceafce5e5425e5fc1ae2ae66385`。
 - 完整人工听审未认证；用户验收待定；未发布。
-- 同步状态与远端文件摘要记录在 `checks/github-sync-verification.json`。
+- 两版视频、工程包、封面、预览、配音和文案9个交付文件均远端SHA256逐一核验通过；六份硬规则/入口Markdown远端与本地字节一致。内容提交`5e18334c45e13c6f33ba4a55b4765687ca1fb74b`，详见`checks/github-sync-verification.json`。
