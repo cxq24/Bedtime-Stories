@@ -1,0 +1,49 @@
+{
+  "status": "polyphone_context_checked_audio_pinyin_video_built_user_listening_pending",
+  "hard_rule": "For every polyphone, review lexical meaning, standard pinyin, actual Edge-TTS input/output, and on-screen ruby independently. Auto-pinyin alone is not approval.",
+  "items": [
+    {
+      "phrase_id": "u19_p01",
+      "canonical_text": "皮皮捡起脚边几根长草，",
+      "character": "长",
+      "meaning": "长草 means long blades/stalks of grass; 长=cháng",
+      "correct_pinyin": "cháng",
+      "previous_subtitle_pinyin": "zhǎng",
+      "tts_input_text": "皮皮捡起脚边几根常草，",
+      "visible_hanzi": "长",
+      "visible_pinyin": "cháng",
+      "audio_sample": "audio/corrections/长的读音_cháng.mp3",
+      "actual_audio_human_listening": "user_review_pending"
+    },
+    {
+      "phrase_id": "u21_p01",
+      "canonical_text": "不够长。",
+      "character": "长",
+      "meaning": "length is insufficient; 长=cháng",
+      "correct_pinyin": "cháng",
+      "previous_subtitle_pinyin": "zhǎng",
+      "tts_input_text": "不够常。",
+      "visible_hanzi": "长",
+      "visible_pinyin": "cháng",
+      "audio_sample": "audio/corrections/长的读音_cháng.mp3",
+      "actual_audio_human_listening": "user_review_pending"
+    },
+    {
+      "phrase_id": "u22_p01",
+      "canonical_text": "皮皮又选了一根更长的。",
+      "character": "长",
+      "meaning": "comparative length; 长=cháng",
+      "correct_pinyin": "cháng",
+      "previous_subtitle_pinyin": "zhǎng",
+      "tts_input_text": "皮皮又选了一根更常的。",
+      "visible_hanzi": "长",
+      "visible_pinyin": "cháng",
+      "audio_sample": "audio/corrections/长的读音_cháng.mp3",
+      "actual_audio_human_listening": "user_review_pending"
+    }
+  ],
+  "other_checked_polyphones": [
+    "还没回家/还漏风/还怕/还要：还读hái；觉得：觉读jué；看着/看见：看读kàn、着读轻声zhe；漂到：漂读piāo；叶角：角读jiǎo；一会儿：一读yí，儿化huìr；不了：了按此语境标liǎo。"
+  ],
+  "human_full_episode_listening": "not_certified_user_review_pending"
+}

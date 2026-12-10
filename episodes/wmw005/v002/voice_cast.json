@@ -1,0 +1,52 @@
+{
+  "episode": "wmw005",
+  "narrator": {
+    "id": "narrator",
+    "name": "皮皮妈妈／旁白",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "pitch": "-2Hz",
+    "status": "user_approved_series_voice; no voice change in v002",
+    "rate": "+0%"
+  },
+  "cast": [
+    {
+      "id": "pipi",
+      "name": "皮皮",
+      "voice": "zh-CN-YunxiaNeural",
+      "pitch": "+0Hz",
+      "source": "docs/production/WEST_WIND_VOICE_CAST.md",
+      "status": "user_approved_series_voice; no voice change in v002",
+      "rate": "+0%"
+    },
+    {
+      "id": "lili",
+      "name": "栗栗",
+      "voice": "zh-CN-XiaoyiNeural",
+      "pitch": "+0Hz",
+      "source": "docs/production/WEST_WIND_VOICE_CAST.md",
+      "status": "user_approved_series_voice; no voice change in v002",
+      "rate": "+0%"
+    },
+    {
+      "id": "redwing_mother",
+      "name": "红翼鸟妈妈",
+      "voice": "en-US-AvaMultilingualNeural",
+      "pitch": "+0Hz",
+      "source": "docs/production/WEST_WIND_VOICE_CAST.md",
+      "status": "user_approved_series_voice; no voice change in v002",
+      "rate": "+0%"
+    },
+    {
+      "id": "goat_teacher",
+      "name": "山羊老师",
+      "voice": "zh-CN-YunjianNeural",
+      "pitch": "-4Hz",
+      "source": "docs/production/WEST_WIND_VOICE_CAST.md",
+      "status": "user_approved_series_voice; no voice change in v002",
+      "rate": "+0%"
+    }
+  ],
+  "emotion_api": "Edge TTS has no dedicated emotion style API; direction is intent only.",
+  "listening_status": "targeted polyphone corrections synthesized; user listening pending",
+  "episode_performance_note": "Phrase-level expressive rate/pitch variations remain in performance_plan.json and audio/timeline.json; this snapshot records approved baseline voices."
+}

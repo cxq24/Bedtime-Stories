@@ -1,0 +1,56 @@
+{
+  "episode": "WMW005",
+  "version": "v002",
+  "status": "contexts_and_pinyin_checked_audio_generated_user_listening_pending",
+  "hard_rule_applied": "For each polyphone, verify lexical meaning, canonical pinyin, TTS input, actual audio and visible pinyin separately.",
+  "corrections": [
+    {
+      "text": "皮皮捡起脚边几根长草，",
+      "phrase_id": "u19_p01",
+      "character": "长",
+      "meaning": "long in physical length; adjective describing grass stems",
+      "correct_pinyin": "cháng",
+      "old_pinyin": "zhǎng",
+      "tts_input": "皮皮捡起脚边几根常草，",
+      "visible_hanzi": "长",
+      "visible_pinyin": "cháng",
+      "sample_offset_s": 67.3988
+    },
+    {
+      "text": "不够长。",
+      "phrase_id": "u21_p01",
+      "character": "长",
+      "meaning": "length is insufficient",
+      "correct_pinyin": "cháng",
+      "old_pinyin": "zhǎng",
+      "tts_input": "不够常。",
+      "visible_hanzi": "长",
+      "visible_pinyin": "cháng",
+      "sample_offset_s": 76.6589
+    },
+    {
+      "text": "皮皮又选了一根更长的。",
+      "phrase_id": "u22_p01",
+      "character": "长",
+      "meaning": "comparative physical length",
+      "correct_pinyin": "cháng",
+      "old_pinyin": "zhǎng",
+      "tts_input": "皮皮又选了一根更常的。",
+      "visible_hanzi": "长",
+      "visible_pinyin": "cháng",
+      "sample_offset_s": 78.4075
+    }
+  ],
+  "regression_contrasts": [
+    "长草/不够长/更长（长度）=cháng",
+    "生长/长大（growth）=zhǎng"
+  ],
+  "changed_phrase_files": [
+    "u19_p01.mp3",
+    "u21_p01.mp3",
+    "u22_p01.mp3"
+  ],
+  "unchanged_phrase_files": 59,
+  "full_episode_human_listening": "not_certified_user_review_pending",
+  "sample": "audio/corrections/长的读音_cháng.mp3"
+}

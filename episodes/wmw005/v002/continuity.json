@@ -1,0 +1,65 @@
+{
+  "status": "planned_for_render",
+  "scope": "full_wmw005",
+  "cast": [
+    "pipi",
+    "lili",
+    "redwing_mother",
+    "goat_teacher"
+  ],
+  "safety": "Pipi stays beside the agreed tree and is escorted home; no roaming alone or sleeping outdoors.",
+  "props": {
+    "leaf_boat": "single leaf boat starts by the water, is not lost and remains safely by the bank at night",
+    "nest_roof": "one broad leaf secured by grass after the breeze lifts it",
+    "lantern": "teacher carries a small warm lantern for the walk home"
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "start_source": null,
+      "visible": [
+        "pipi",
+        "lili"
+      ],
+      "state": "暖色傍晚，皮皮和栗栗蹲在浅水沟边放叶子船。"
+    },
+    {
+      "id": "B",
+      "start_source": "wmw005_u005",
+      "visible": [
+        "pipi",
+        "lili"
+      ],
+      "state": "栗栗去请老师，皮皮按约留在大树边；叶子船还卡在石头旁。"
+    },
+    {
+      "id": "C",
+      "start_source": "wmw005_u006_p1",
+      "visible": [
+        "pipi",
+        "redwing_mother"
+      ],
+      "state": "天色转蓝金，皮皮留在树旁；芦苇边红翼鸟妈妈按着被风掀起的巢顶叶。"
+    },
+    {
+      "id": "D",
+      "start_source": "wmw005_u009",
+      "visible": [
+        "pipi",
+        "redwing_mother"
+      ],
+      "state": "皮皮把长细草放在平石上，鸟妈妈用它固定遮雨叶。"
+    },
+    {
+      "id": "E",
+      "start_source": "wmw005_u014_p1",
+      "visible": [
+        "pipi",
+        "lili",
+        "goat_teacher"
+      ],
+      "state": "栗栗和提灯的山羊老师接回皮皮；三人走到水沟边，叶子船留在水边过夜。"
+    }
+  ],
+  "transition_s": 0.16
+}

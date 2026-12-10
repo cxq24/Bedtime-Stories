@@ -1,0 +1,141 @@
+{
+  "status": "locked_to_measured_audio",
+  "duration_s": 114.48,
+  "shots": [
+    {
+      "id": "A",
+      "start_source": null,
+      "visible": [
+        "pipi",
+        "lili"
+      ],
+      "state": "暖色傍晚，皮皮和栗栗蹲在浅水沟边放叶子船。",
+      "start_s": 0,
+      "image": "images/scene_A.jpg",
+      "end_s": 30.147313
+    },
+    {
+      "id": "B",
+      "start_source": "wmw005_u005",
+      "visible": [
+        "pipi",
+        "lili"
+      ],
+      "state": "栗栗去请老师，皮皮按约留在大树边；叶子船还卡在石头旁。",
+      "start_s": 30.147313,
+      "image": "images/scene_B.jpg",
+      "end_s": 31.224688
+    },
+    {
+      "id": "C",
+      "start_source": "wmw005_u006_p1",
+      "visible": [
+        "pipi",
+        "redwing_mother"
+      ],
+      "state": "天色转蓝金，皮皮留在树旁；芦苇边红翼鸟妈妈按着被风掀起的巢顶叶。",
+      "start_s": 31.224688,
+      "image": "images/scene_C.jpg",
+      "end_s": 60.295438
+    },
+    {
+      "id": "D",
+      "start_source": "wmw005_u009",
+      "visible": [
+        "pipi",
+        "redwing_mother"
+      ],
+      "state": "皮皮把长细草放在平石上，鸟妈妈用它固定遮雨叶。",
+      "start_s": 60.295438,
+      "image": "images/scene_D.jpg",
+      "end_s": 87.900479
+    },
+    {
+      "id": "E",
+      "start_source": "wmw005_u014_p1",
+      "visible": [
+        "pipi",
+        "lili",
+        "goat_teacher"
+      ],
+      "state": "栗栗和提灯的山羊老师接回皮皮；三人走到水沟边，叶子船留在水边过夜。",
+      "start_s": 87.900479,
+      "image": "images/scene_E.jpg",
+      "end_s": 114.48
+    }
+  ],
+  "speech_tips": {
+    "A": {
+      "pipi": [
+        270,
+        1320
+      ],
+      "lili": [
+        760,
+        850
+      ]
+    },
+    "B": {
+      "pipi": [
+        390,
+        1320
+      ],
+      "lili": [
+        820,
+        650
+      ]
+    },
+    "C": {
+      "pipi": [
+        350,
+        1320
+      ],
+      "redwing_mother": [
+        500,
+        650
+      ]
+    },
+    "D": {
+      "pipi": [
+        360,
+        1370
+      ],
+      "redwing_mother": [
+        650,
+        690
+      ]
+    },
+    "E": {
+      "pipi": [
+        280,
+        850
+      ],
+      "lili": [
+        770,
+        1000
+      ],
+      "goat_teacher": [
+        530,
+        820
+      ]
+    }
+  },
+  "upper_bubble_speakers_by_scene": {
+    "A": [
+      "lili"
+    ],
+    "C": [
+      "redwing_mother"
+    ],
+    "D": [
+      "redwing_mother"
+    ],
+    "E": [
+      "goat_teacher",
+      "lili",
+      "pipi"
+    ]
+  },
+  "transition_s": 0.16,
+  "fps": 25
+}

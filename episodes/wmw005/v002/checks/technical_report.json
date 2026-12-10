@@ -1,0 +1,30 @@
+{
+  "status": "both_videos_rendered_and_full_decode_passed_user_review_pending",
+  "episode": "WMW005",
+  "version": "v002",
+  "duration_s": 114.48,
+  "fps": 25,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "subtitle_cues": 64,
+  "corrected_polyphone": "长=cháng in length contexts; see checks/polyphone_check.json",
+  "full_decode_main": "passed",
+  "full_decode_clean": "passed",
+  "phone_size_correction_preview": "多音字手机预览.jpg",
+  "human_audio_review": "user_listening_pending",
+  "published": false,
+  "videos": {
+    "main": {
+      "path": "wmw005-v002.mp4",
+      "bytes": 9530200,
+      "sha256": "0ea5632cf17a78dd8a2b51b993e4e6bea36968f964863218a074c72f4cfe8cab"
+    },
+    "clean": {
+      "path": "wmw005-v002-clean.mp4",
+      "bytes": 7751621,
+      "sha256": "2db7278a23adf7290030edfc6b12554af20e4e3a891928eece3b5ebd760765c1"
+    }
+  }
+}
