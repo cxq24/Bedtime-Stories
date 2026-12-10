@@ -1,0 +1,93 @@
+{
+  "episode": "WMW004",
+  "version": "v002",
+  "supersedes": "v001 for reported pronunciation error",
+  "status": "technical_checks_passed_user_listening_pending_not_published",
+  "canonical_text": "小臭鼬正在往盘里数。",
+  "polyphone": {
+    "character": "数",
+    "meaning": "counting/count items (verb)",
+    "correct_pinyin": "shǔ",
+    "previous_wrong_pinyin": "shù",
+    "cue_id": "u22_p02_c1",
+    "start_s": 101.5536,
+    "end_s": 104.2037
+  },
+  "tts_override": {
+    "canonical_input": "小臭鼬正在往盘里数。",
+    "tts_input": "小臭鼬正在往盘里蜀。",
+    "scope": "TTS input only; canonical script and visible Hanzi remain 数"
+  },
+  "subtitle_tokens": [
+    {
+      "hanzi": "里",
+      "pinyin": "lǐ"
+    },
+    {
+      "hanzi": "数",
+      "pinyin": "shǔ"
+    }
+  ],
+  "visual_preview": "修正位置手机预览.jpg",
+  "audio_sample": "audio/corrections/往盘里数_shǔ.mp3",
+  "human_audio_listening": "not_certified_user_review_pending",
+  "unchanged_story_and_images": true,
+  "both_video_full_decode": "passed",
+  "main_video": {
+    "path": "wmw004-v002.mp4",
+    "sha256": "d2ff66ae0b6fbf69087d529931cfe60d9363859831055483d031a1bc147fe7e5",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "25/1"
+        },
+        {
+          "codec_type": "audio",
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "126.520000",
+        "size": "9654476"
+      }
+    }
+  },
+  "clean_video": {
+    "path": "wmw004-v002-clean.mp4",
+    "sha256": "7092695d4ca01b493c434a12349aafcb0f4a03d6d372f4ead2a7ad411f30df1d",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "25/1"
+        },
+        {
+          "codec_type": "audio",
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "126.520000",
+        "size": "8345182"
+      }
+    }
+  },
+  "source_audio_duration_s": 126.552,
+  "rendered_duration_s": 126.52,
+  "phrase_comparison": {
+    "unchanged_phrase_files": 60,
+    "changed_phrase_files": [
+      "audio/phrases/u22_p02.mp3"
+    ],
+    "other_phrase_audio": "byte_identical_to_v001"
+  }
+}

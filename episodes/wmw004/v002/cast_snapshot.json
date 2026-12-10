@@ -1,0 +1,548 @@
+{
+  "narrator": {
+    "id": "narrator",
+    "name": "皮皮妈妈／旁白",
+    "order": 1,
+    "episodes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "status": "candidate_pending_user_review",
+    "voice": {
+      "id": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "-2Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "温暖的成年女性讲述",
+      "audition_note": "旁白声源沿用",
+      "status": "existing_source_confirmed"
+    },
+    "samples": [
+      {
+        "kind": "neutral",
+        "label": "中性",
+        "text": "故事发生在芦苇边。皮皮走近时，听见有人在说话。"
+      },
+      {
+        "kind": "emotion",
+        "label": "情绪",
+        "text": "他忽然停下脚步，有点担心，却没有急着往前走。"
+      },
+      {
+        "kind": "dialogue",
+        "label": "剧情对白",
+        "text": "鸟蛋能拿吗？"
+      }
+    ],
+    "visual": {
+      "status": "offscreen_not_required",
+      "note": "仅画外旁白，不为本系列新增妈妈出镜形象"
+    },
+    "audition": {
+      "id": "narrator",
+      "name": "皮皮妈妈／旁白",
+      "audio": "audio/roles/01_narrator.mp3",
+      "duration_s": 12.4086,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "故事发生在芦苇边。皮皮走近时，听见有人在说话。",
+          "start_s": 0.15,
+          "end_s": 5.1523,
+          "source": "audio/source/narrator_neutral.mp3",
+          "trim_start_s": 0.080125,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "-2Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-XiaoxiaoNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "他忽然停下脚步，有点担心，却没有急着往前走。",
+          "start_s": 5.7523,
+          "end_s": 9.9653,
+          "source": "audio/source/narrator_emotion.mp3",
+          "trim_start_s": 0.07647916666666667,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "-2Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-XiaoxiaoNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "鸟蛋能拿吗？",
+          "start_s": 10.5653,
+          "end_s": 11.8086,
+          "source": "audio/source/narrator_dialogue.mp3",
+          "trim_start_s": 0.06016666666666667,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "-2Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-XiaoxiaoNeural"
+          }
+        }
+      ],
+      "peak": 0.4371020793914795,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    }
+  },
+  "pipi": {
+    "id": "pipi",
+    "name": "皮皮",
+    "order": 2,
+    "episodes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "status": "candidate_pending_user_review",
+    "voice": {
+      "id": "zh-CN-YunxiaNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "清亮、好奇的男孩感",
+      "audition_note": "大陆中文优先候选",
+      "status": "candidate_not_approved"
+    },
+    "samples": [
+      {
+        "kind": "neutral",
+        "label": "中性",
+        "text": "我们先在这里休息一会儿，等朋友来了，再一起回家。"
+      },
+      {
+        "kind": "emotion",
+        "label": "情绪",
+        "text": "你别着急，我看见你了！先在那里等，我去叫你妈妈！"
+      },
+      {
+        "kind": "dialogue",
+        "label": "剧情对白",
+        "text": "轻轻拿，也不能拿回家。"
+      }
+    ],
+    "visual": {
+      "status": "reused_existing",
+      "path": "images/pipi_identity_v001.png",
+      "source_path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_identity_v001.png",
+      "sha256": "6f754c72b9fa7281790bb1fce42bb18701ea055446fda2cdec7ae58b92232674",
+      "anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+      "dimensions": [
+        1216,
+        1293
+      ]
+    },
+    "audition": {
+      "id": "pipi",
+      "name": "皮皮",
+      "audio": "audio/roles/02_pipi.mp3",
+      "duration_s": 13.4688,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "我们先在这里休息一会儿，等朋友来了，再一起回家。",
+          "start_s": 0.15,
+          "end_s": 4.3504,
+          "source": "audio/source/pipi_neutral.mp3",
+          "trim_start_s": 0.10147916666666666,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-YunxiaNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "你别着急，我看见你了！先在那里等，我去叫你妈妈！",
+          "start_s": 4.9504,
+          "end_s": 10.0891,
+          "source": "audio/source/pipi_emotion.mp3",
+          "trim_start_s": 0.091,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-YunxiaNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "轻轻拿，也不能拿回家。",
+          "start_s": 10.6891,
+          "end_s": 12.8688,
+          "source": "audio/source/pipi_dialogue.mp3",
+          "trim_start_s": 0.07810416666666667,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-YunxiaNeural"
+          }
+        }
+      ],
+      "peak": 0.5609796643257141,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    }
+  },
+  "lili": {
+    "id": "lili",
+    "name": "栗栗",
+    "order": 3,
+    "episodes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      8,
+      11,
+      13,
+      14
+    ],
+    "status": "candidate_pending_user_review",
+    "voice": {
+      "id": "zh-CN-XiaoyiNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "清楚、认真、略柔和的女孩感",
+      "audition_note": "大陆中文优先候选",
+      "status": "candidate_not_approved"
+    },
+    "samples": [
+      {
+        "kind": "neutral",
+        "label": "中性",
+        "text": "我把篮子放在这里，等大家回来，就可以一起吃。"
+      },
+      {
+        "kind": "emotion",
+        "label": "情绪",
+        "text": "你别过来！我刚才真的被吓到了。"
+      },
+      {
+        "kind": "dialogue",
+        "label": "剧情对白",
+        "text": "现在是蛋，以后会有小鸟从里面出来。"
+      }
+    ],
+    "visual": {
+      "status": "reused_existing",
+      "path": "images/lili_identity_v001.png",
+      "source_path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/lili_identity_v001.png",
+      "sha256": "41b97e6934d4ec71687b09c479370d029743a367d90cbe990ac51344ed0e54de",
+      "anchors": "浅棕圆脸、深棕短而圆润背刺、小黑鼻。",
+      "dimensions": [
+        1216,
+        1294
+      ]
+    },
+    "audition": {
+      "id": "lili",
+      "name": "栗栗",
+      "audio": "audio/roles/03_lili.mp3",
+      "duration_s": 11.9385,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "我把篮子放在这里，等大家回来，就可以一起吃。",
+          "start_s": 0.15,
+          "end_s": 3.8499,
+          "source": "audio/source/lili_neutral.mp3",
+          "trim_start_s": 0.07975,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-XiaoyiNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "你别过来！我刚才真的被吓到了。",
+          "start_s": 4.4499,
+          "end_s": 7.5096,
+          "source": "audio/source/lili_emotion.mp3",
+          "trim_start_s": 0.060645833333333336,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-XiaoyiNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "现在是蛋，以后会有小鸟从里面出来。",
+          "start_s": 8.1096,
+          "end_s": 11.3385,
+          "source": "audio/source/lili_dialogue.mp3",
+          "trim_start_s": 0.11341666666666667,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "zh-CN-XiaoyiNeural"
+          }
+        }
+      ],
+      "peak": 0.509365975856781,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    }
+  },
+  "redwing_mother": {
+    "id": "redwing_mother",
+    "name": "红翼鸟妈妈",
+    "order": 5,
+    "episodes": [
+      1,
+      4,
+      5
+    ],
+    "status": "candidate_pending_user_review",
+    "voice": {
+      "id": "en-US-AvaMultilingualNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "温和但会着急的成年女声",
+      "audition_note": "多语种中文试样，须听审口音",
+      "status": "candidate_not_approved"
+    },
+    "samples": [
+      {
+        "kind": "neutral",
+        "label": "中性",
+        "text": "这里的芦苇很密，我的小巢就藏在里面。"
+      },
+      {
+        "kind": "emotion",
+        "label": "情绪",
+        "text": "请别碰，那是我的蛋！"
+      },
+      {
+        "kind": "dialogue",
+        "label": "剧情对白",
+        "text": "可以。不过，你们要站远一点。"
+      }
+    ],
+    "visual": {
+      "status": "new_candidate_assistant_visually_reviewed_not_user_approved",
+      "path": "images/redwing_mother_identity_v001.png",
+      "anchors": "成年雌性红翼黑鹂妈妈，温暖棕褐羽毛、浅奶油腹部细褐纵纹、柔和浅眉纹、小锥形深灰鸟喙、短鸟腿和鸟爪；翅膀保持羽翼，无人手，无鲜红肩章。",
+      "height_relative_to_pipi_proposed": 0.5,
+      "sha256": "f4de6ac31209c2cb194535206eab83b3ffdbaf0bb284330f10b281773b494e85",
+      "dimensions": [
+        1216,
+        1293
+      ]
+    },
+    "image_prompt": "Create ONE new character identity reference sheet, matching only the gentle hand-painted watercolor style, textured warm ivory paper, soft rounded design language and restrained colors of the supplied existing rabbit and hedgehog reference sheets. Do NOT alter or redraw those existing characters and do NOT include them in the output. The target character is: adult FEMALE red-winged blackbird mother, soft brown plumage with fine darker streaks, pale warm-cream streaked breast, a subtle light eyebrow stripe, small conical dark gray beak, small dark eyes, natural bird wings and feet, not a mammal. Female birds have no bright red shoulder epaulets. No clothes, no human hands, no nest or eggs. Layout: a polished spacious 2 by 2 sheet, front full-body top-left, three-quarter full-body top-right, side full-body bottom-left, large head/detail bottom-right, unless a fish-specific layout is stated above. All views must depict exactly the same identity, colors, anatomy, proportions, clothing and growth stage. Enough clean space between figures, no cropping of tails or feet. Neutral alert eyes and a relaxed small smile; do not copy the rabbits sleepy or sad face. This is identity artwork, not an expression sheet. No scenery, no decorative frame, no logos, no text, no watermarks. Childrens bedtime picture-book watercolor, not 3D, not photoreal, not plastic. Preserve species anatomy and the distinctions specified above.",
+    "audition": {
+      "id": "redwing_mother",
+      "name": "红翼鸟妈妈",
+      "audio": "audio/roles/05_redwing_mother.mp3",
+      "duration_s": 10.8199,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "这里的芦苇很密，我的小巢就藏在里面。",
+          "start_s": 0.15,
+          "end_s": 3.7898,
+          "source": "audio/source/redwing_mother_neutral.mp3",
+          "trim_start_s": 0.015333333333333332,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "en-US-AvaMultilingualNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "请别碰，那是我的蛋！",
+          "start_s": 4.3898,
+          "end_s": 6.5224,
+          "source": "audio/source/redwing_mother_emotion.mp3",
+          "trim_start_s": 0.005958333333333334,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "en-US-AvaMultilingualNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "可以。不过，你们要站远一点。",
+          "start_s": 7.1224,
+          "end_s": 10.2199,
+          "source": "audio/source/redwing_mother_dialogue.mp3",
+          "trim_start_s": 0.0160625,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+0Hz",
+            "volume": "+0%",
+            "voice": "en-US-AvaMultilingualNeural"
+          }
+        }
+      ],
+      "peak": 0.535143256187439,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    }
+  },
+  "young_skunk": {
+    "id": "young_skunk",
+    "name": "小臭鼬",
+    "order": 8,
+    "episodes": [
+      4,
+      7
+    ],
+    "status": "candidate_pending_user_review",
+    "voice": {
+      "id": "ko-KR-HyunsuMultilingualNeural",
+      "rate": "+0%",
+      "pitch": "+4Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "有些慢热、犯错后会犹豫的少年男声",
+      "audition_note": "多语种中文试样，年龄感及口音待听审",
+      "status": "candidate_not_approved"
+    },
+    "samples": [
+      {
+        "kind": "neutral",
+        "label": "中性",
+        "text": "我想找一只亮亮的甲虫，带皮皮一起看看。"
+      },
+      {
+        "kind": "emotion",
+        "label": "情绪",
+        "text": "对不起！我不知道这是你的屋顶，我来放回去。"
+      },
+      {
+        "kind": "dialogue",
+        "label": "剧情对白",
+        "text": "我本来只想尝一口。后来又拿了一块。"
+      }
+    ],
+    "visual": {
+      "status": "new_candidate_assistant_visually_reviewed_not_user_approved",
+      "path": "images/young_skunk_identity_v001.png",
+      "anchors": "幼年小臭鼬，柔和炭灰黑毛、奶油白额纹及两道宽背纹、白边大蓬尾、短圆耳；无衣服，与灰灰的面部中线、暗蓝背心及短体态区分。",
+      "height_relative_to_pipi_proposed": 0.85,
+      "sha256": "e7af28e287ff4370d1f49518c66361a450073430ff22fe27ba46001a54170da7",
+      "dimensions": [
+        1216,
+        1293
+      ]
+    },
+    "image_prompt": "Create ONE new character identity reference sheet, matching only the gentle hand-painted watercolor style, textured warm ivory paper, soft rounded design language and restrained colors of the supplied existing rabbit and hedgehog reference sheets. Do NOT alter or redraw those existing characters and do NOT include them in the output. The target character is: child striped skunk, muted charcoal-black fur, a small cream-white forehead stripe continuing into TWO broad cream dorsal stripes, large fluffy upward-curving tail with pale white edges, short rounded ears, small dark nose. No clothes. The stripes are normal species markings, not punishment. Visually distinct from a badger: do not copy gray facial cheek bands or a navy vest. Layout: a polished spacious 2 by 2 sheet, front full-body top-left, three-quarter full-body top-right, side full-body bottom-left, large head/detail bottom-right, unless a fish-specific layout is stated above. All views must depict exactly the same identity, colors, anatomy, proportions, clothing and growth stage. Enough clean space between figures, no cropping of tails or feet. Neutral alert eyes and a relaxed small smile; do not copy the rabbits sleepy or sad face. This is identity artwork, not an expression sheet. No scenery, no decorative frame, no logos, no text, no watermarks. Childrens bedtime picture-book watercolor, not 3D, not photoreal, not plastic. Preserve species anatomy and the distinctions specified above.",
+    "audition": {
+      "id": "young_skunk",
+      "name": "小臭鼬",
+      "audio": "audio/roles/08_young_skunk.mp3",
+      "duration_s": 15.6463,
+      "units": [
+        {
+          "kind": "neutral",
+          "label": "中性",
+          "text": "我想找一只亮亮的甲虫，带皮皮一起看看。",
+          "start_s": 0.15,
+          "end_s": 4.6756,
+          "source": "audio/source/young_skunk_neutral.mp3",
+          "trim_start_s": 0.07108333333333333,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+4Hz",
+            "volume": "+0%",
+            "voice": "ko-KR-HyunsuMultilingualNeural"
+          }
+        },
+        {
+          "kind": "emotion",
+          "label": "情绪",
+          "text": "对不起！我不知道这是你的屋顶，我来放回去。",
+          "start_s": 5.2756,
+          "end_s": 10.0581,
+          "source": "audio/source/young_skunk_emotion.mp3",
+          "trim_start_s": 0.0621875,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+4Hz",
+            "volume": "+0%",
+            "voice": "ko-KR-HyunsuMultilingualNeural"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "label": "剧情对白",
+          "text": "我本来只想尝一口。后来又拿了一块。",
+          "start_s": 10.6581,
+          "end_s": 15.0463,
+          "source": "audio/source/young_skunk_dialogue.mp3",
+          "trim_start_s": 0.07285416666666666,
+          "voice": {
+            "rate": "+0%",
+            "pitch": "+4Hz",
+            "volume": "+0%",
+            "voice": "ko-KR-HyunsuMultilingualNeural"
+          }
+        }
+      ],
+      "peak": 0.47701340913772583,
+      "status": "synthesized_decoded_not_human_listen_certified"
+    }
+  }
+}

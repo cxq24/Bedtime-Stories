@@ -1,0 +1,15 @@
+{
+  "version": "v001",
+  "entries": [
+    {
+      "speaker_id": "narrator",
+      "canonical_text": "小臭鼬正在往盘里数。",
+      "tts_input_text": "小臭鼬正在往盘里蜀。",
+      "pronunciation": {
+        "数": "shǔ"
+      },
+      "scope": "TTS input only; the script, spoken-caption Hanzi, and user-facing text retain 数.",
+      "reason": "User reported the v001 audio said shù. In this transitive counting context the verb 数 is shǔ; 蜀 is an unambiguous same-sound, same-tone homophone used only to lock the TTS input."
+    }
+  ]
+}

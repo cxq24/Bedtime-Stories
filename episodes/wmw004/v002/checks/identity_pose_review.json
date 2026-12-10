@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-10",
+  "episode": "WMW004",
+  "version": "v001",
+  "scope": "Current-rule review of the already-rendered fourth episode; no media changes made.",
+  "references": [
+    "downloads/westwind-cast-v001/images/pipi_identity_v001.png",
+    "downloads/westwind-cast-v001/images/lili_identity_v001.png",
+    "downloads/westwind-cast-v001/images/young_skunk_identity_v001.png",
+    "downloads/westwind-cast-v001/images/redwing_mother_identity_v001.png"
+  ],
+  "visual_review": "All seven scene stills were compared with the canonical character sheets and the phone contact sheet.",
+  "scenes": [
+    {
+      "id": "A",
+      "range_s": [
+        0,
+        12.83725
+      ],
+      "result": "Pipi, Lili, and redwing mother match canonical species, face, ear/feather markings, and proportions. Plate shows one berry pie."
+    },
+    {
+      "id": "B",
+      "range_s": [
+        12.83725,
+        25.069333
+      ],
+      "result": "Pipi and Lili follow the few crumbs toward the low fence; their outfits remain consistent with scene A."
+    },
+    {
+      "id": "C",
+      "range_s": [
+        25.069333,
+        35.695917
+      ],
+      "result": "Young skunk appears with Pipi and Lili; the skunk has the reference dark coat and white stripes; the encounter remains friendly."
+    },
+    {
+      "id": "D",
+      "range_s": [
+        35.695917,
+        57.004938
+      ],
+      "result": "The red jam spot is a small clue on the skunk muzzle; the frame does not visually label or shame the character."
+    },
+    {
+      "id": "E",
+      "range_s": [
+        57.004938,
+        91.947104
+      ],
+      "result": "Redwing mother joins; skunk’s lowered gaze and apology, and the offered apron, match the repair scene."
+    },
+    {
+      "id": "F",
+      "range_s": [
+        91.947104,
+        104.443687
+      ],
+      "result": "Skunk wears the same apron while washing berries; Pipi and Lili help; redwing mother stays by the baking table."
+    },
+    {
+      "id": "G",
+      "range_s": [
+        104.443687,
+        126.56
+      ],
+      "result": "Four guest cookies remain on the plate; a separate cookie is offered to the skunk, who waits to receive it."
+    }
+  ],
+  "layout": "Existing bubble_containment.json reports all 856 text boxes inside bubbles, minimum inner margin 28 px; cover_layout.json confirms the cover title is inside its panel.",
+  "technical": "Existing technical_report.json records 1080x1920/25fps, 126.56s, full decode of clean and main videos, and remote file verification.",
+  "human_full_watch": "not_certified",
+  "user_review": "pending",
+  "result": "No visible identity, props-continuity, or layout correction found in the existing WMW004 v001; reuse that render as the fourth-episode review copy."
+}

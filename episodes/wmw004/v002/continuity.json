@@ -1,0 +1,93 @@
+{
+  "status": "planned_for_render",
+  "scope": "full_wmw004",
+  "assets": {
+    "cookies": "original plate with exactly one left; later four cookies are reserved for guests; one additional separate cookie offered to skunk",
+    "crumbs": "few berry-cookie crumbs lead from table toward low fence",
+    "jam": "one tiny red jam spot at skunk muzzle; a clue, never a character label",
+    "apron": "bird mother gives one light apron after apology; skunk wears it while washing berries",
+    "tone": "inquiry before blame; no species/appearance-based judgment; admission, apology, repair, and food boundaries"
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "start_unit": 0,
+      "start_source": null,
+      "visible": [
+        "pipi",
+        "lili",
+        "redwing_mother"
+      ],
+      "state": "花园桌上有四个空位和一块莓果饼；红翼鸟妈妈疑惑，皮皮查看饼屑，栗栗走近。"
+    },
+    {
+      "id": "B",
+      "start_unit": null,
+      "start_source": "wmw004_u002_p2",
+      "visible": [
+        "pipi",
+        "lili"
+      ],
+      "state": "皮皮与栗栗循着几粒红色饼屑走向低篱笆，原桌上的点心仍留在远处。"
+    },
+    {
+      "id": "C",
+      "start_unit": null,
+      "start_source": "wmw004_u003",
+      "visible": [
+        "pipi",
+        "lili",
+        "young_skunk"
+      ],
+      "state": "篱笆外树根旁，小臭鼬揉肚子坐着，友善问能否帮忙；两位朋友平静询问。"
+    },
+    {
+      "id": "D",
+      "start_unit": null,
+      "start_source": "wmw004_u006",
+      "visible": [
+        "pipi",
+        "lili",
+        "young_skunk"
+      ],
+      "state": "皮皮注意到小臭鼬嘴边一点红色果酱；小臭鼬想擦嘴又停住，栗栗观察，不指责。"
+    },
+    {
+      "id": "E",
+      "start_unit": null,
+      "start_source": "wmw004_u010_p2",
+      "visible": [
+        "pipi",
+        "lili",
+        "young_skunk",
+        "redwing_mother"
+      ],
+      "state": "鸟妈妈走近静静听着；小臭鼬低声承认并道歉，鸟妈妈递来小围裙，接受补做点心。"
+    },
+    {
+      "id": "F",
+      "start_unit": null,
+      "start_source": "wmw004_u018_p1",
+      "visible": [
+        "pipi",
+        "lili",
+        "young_skunk",
+        "redwing_mother"
+      ],
+      "state": "小臭鼬穿着围裙洗莓果，皮皮端碗，栗栗擦桌，鸟妈妈在旁照看并烤饼。"
+    },
+    {
+      "id": "G",
+      "start_unit": null,
+      "start_source": "wmw004_u019",
+      "visible": [
+        "pipi",
+        "lili",
+        "young_skunk",
+        "redwing_mother"
+      ],
+      "state": "四块饼完整留给客人；鸟妈妈另递一块给小臭鼬，他等她递来才接。"
+    }
+  ],
+  "transition_s": 0.16
+}

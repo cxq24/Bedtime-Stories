@@ -1,0 +1,15 @@
+{
+  "status": "targeted_audio_resynthesized_user_listen_pending",
+  "issue": "WMW004 v001 narrator line at about 101.57s misread 数 as shù though context is counting.",
+  "corrected_item": {
+    "text": "小臭鼬正在往盘里数。",
+    "hanzi": "数",
+    "part_of_speech": "verb, count",
+    "correct_pinyin": "shǔ",
+    "tts_input": "小臭鼬正在往盘里蜀。",
+    "visible_caption": "小臭鼬正在往盘里数。",
+    "visible_pinyin": "xiǎo chòu yòu zhèng zài wǎng pán lǐ shǔ"
+  },
+  "policy": "TTS-only same-tone homophone override. Keep script/caption Hanzi intact; verify actual synthesized pronunciation and pinyin separately.",
+  "human_listening": "user review pending"
+}

@@ -1933,6 +1933,12 @@
         "verified_output_files": 9,
         "verified_rule_docs": 6
       }
+    },
+    "current_pronunciation_correction": {
+      "id": "wmw004",
+      "version": "v002",
+      "status": "user_review_pending",
+      "delivery": "Outputs/2026-12-10/wmw004-v002/README.md"
     }
   },
   "parallel_adaptation_series": {
@@ -1977,17 +1983,12 @@
     },
     "current_user_review_target": {
       "id": "wmw004",
-      "version": "v001",
+      "version": "v002",
       "title": "谁动了鸟妈妈的点心？",
-      "status": "rendered_user_review_pending",
-      "delivery": "Outputs/2026-12-08/wmw004-v001/README.md",
-      "record": "episodes/wmw004/v001/RECORD.md",
-      "note": "The complete v001 already existed in main. Reviewed all seven scenes against canonical identities and continuity; no visual changes needed.",
-      "github_sync": {
-        "status": "remote_commit_verified",
-        "branch": "main",
-        "commit": "c9d220a5f3a9a421fd9ad287bde820d0a56e2337"
-      }
+      "status": "pronunciation_corrected_rendered_user_review_pending",
+      "delivery": "Outputs/2026-12-10/wmw004-v002/README.md",
+      "record": "episodes/wmw004/v002/RECORD.md",
+      "note": "2026-12-10修正v001末段“往盘里数”误读shù；v002将动词数锁为shǔ并更正画面拼音。修正句试听待用户核听；全片未发布。"
     }
   }
 }
