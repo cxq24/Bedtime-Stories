@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "profiles": {
+    "west_wind": {
+      "label": "《西风妈妈》绘本系列",
+      "item_pattern": "^WMW[0-9]{3}$",
+      "episode_dir": "episodes/{item_lower}/{version}",
+      "delivery_dir": "Outputs/{date}/{item_lower}-{version}",
+      "source": "docs/story-development/mother-west-wind/结构化JSON/series_v001.json",
+      "required_reads": [
+        "docs/production/WEST_WIND_VIDEO_STANDARD.md",
+        "docs/production/WEST_WIND_VOICE_CAST.md",
+        "docs/story-development/mother-west-wind/README.md"
+      ]
+    },
+    "mainline_v5": {
+      "label": "原100集v5主线",
+      "item_pattern": "^ep[0-9]{3}$",
+      "episode_dir": "episodes/{item_lower}/{version}",
+      "delivery_dir": "Outputs/{date}/{item_lower}-{version}",
+      "source": "02_100集剧本/用户长稿v5/结构化JSON/{item_lower}.json",
+      "required_reads": [
+        "docs/production/EPISODE_WORKFLOW.md",
+        "docs/production/EPISODE_STATUS.md",
+        "AGENTS.md"
+      ]
+    },
+    "fable_pilot": {
+      "label": "独立寓言试行版",
+      "item_pattern": "^fable[0-9]{3}$",
+      "episode_dir": "episodes/{item_lower}/{version}",
+      "delivery_dir": "Outputs/{date}/{item_lower}-{version}",
+      "source": "02_100集剧本/寓言改编试行版/结构化JSON/{item_lower}.json",
+      "required_reads": [
+        "docs/production/FABLE_PILOT_SPEC.md",
+        "AGENTS.md"
+      ]
+    }
+  },
+  "states": [
+    "intake",
+    "script_review",
+    "ready",
+    "in_progress",
+    "technical_review",
+    "user_review",
+    "accepted",
+    "synced",
+    "published",
+    "blocked"
+  ]
+}

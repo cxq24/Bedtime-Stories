@@ -1,30 +1,11 @@
-# 生产规范与流程索引
+# 制作规范导航
 
-新会话首先读[制作总手册与AI接手入口](../../01_制作手册/制作总手册.md)，再读[制作主控](../../CHANNEL_MASTER.md)、[项目状态](../../PROJECT_STATE.json)和[单集台账](EPISODE_STATUS.md)。此页提供专项规范索引；镜头数、剧情图数均按对应v5剧本和实际口播确定，没有固定九镜或固定九张图。
+新会话先读[仓库内工作台](../../WORKBENCH.md)，确认当前任务和profile；本目录只存放具体制作规则。
 
-## 当前标准
+| 制作线 | 工作流程 | 核心规范 |
+| --- | --- | --- |
+| 原100集v5 | [单集流程](EPISODE_WORKFLOW.md) | [视频](VIDEO_SPEC.md)、[分镜](STORYBOARD_SPEC.md)、[拼音字幕](SUBTITLE_SPEC.md)、[角色](CHARACTER_LIBRARY_SPEC.md)、[声音](VOICE_PROFILE.md)、[封面](COVER_SPEC.md)、[发布文案](PUBLISH_COPY_SPEC.md) |
+| 《西风妈妈》 | [系列入口](../story-development/mother-west-wind/README.md) | [绘本统一标准](WEST_WIND_VIDEO_STANDARD.md)、[角色声音](WEST_WIND_VOICE_CAST.md)、[资产索引](WEST_WIND_ASSET_INDEX.md) |
+| 独立寓言试片 | [试行规范](FABLE_PILOT_SPEC.md) | 结合单集记录确认稿源和授权范围 |
 
-后续新制作和重制统一使用v5 JSON。每集p000必须纳入完整配音、字幕、时间轴，并与正文分开规划一镜或多镜，为每个片头镜头生成独立插画。一般每幅图约8–10秒，尽量不超过15秒；4–5分钟可按约24–38幅剧情图估算排期，实际数量依口播、语义和人物动作调整。封面另算。
-
-角色身份外形保持稳定，但每镜表情、视线、耳姿和姿态要符合当前剧情，不使用全片统一的忧郁/困倦默认脸；详见[视频规范](VIDEO_SPEC.md)和[分镜规范](STORYBOARD_SPEC.md)。声音为晓晓`-35%/-2Hz/+0%`、48kHz；完整口播，不限五分钟、不删文、不拉伸。画面使用静态水彩插画、25fps、0.96秒镜间叠化；发布字幕逐字对应带调拼音，汉字76px、拼音48px。封面只放主题短标题。每集交付发布版、无字幕母版、封面、三平台标题与含标签正文，以及可编辑工程和来源证据。
-
-## 专项规范
-
-- [单集制作工作流](EPISODE_WORKFLOW.md)
-- [分镜规范](STORYBOARD_SPEC.md)
-- [声音规范](VOICE_PROFILE.md)
-- [视频规范](VIDEO_SPEC.md)
-- [拼音字幕规范](SUBTITLE_SPEC.md)
-- [封面规范](COVER_SPEC.md)
-- [三平台文案规范](PUBLISH_COPY_SPEC.md)
-- [角色图库规范](CHARACTER_LIBRARY_SPEC.md)
-- [目录规范](DIRECTORY_SPEC.md)
-- [单集制作记录模板](templates/EPISODE_RECORD.md)
-
-## 当前进度
-
-第063集《圆纽扣的小位置》v001为最新完成：851字、320.04秒、36镜、149条逐字拼音字幕；封面、接触表与手机抽样及双视频全片解码通过，完整工程和交付按用户要求同步GitHub main（`3b9f91d`），远端视频大小已核验。第062集和第061集均已同步GitHub main。第060集《春风把窗合轻》v001已完成制作并通过技术检查：759字、279.44秒、33镜、131条字幕；人工完整听看未认证、用户验收待审、平台未发布，已依用户要求同步GitHub main（`1441275`），远端视频已核验。第058集也已同步并核验GitHub main。完整状态见[单集台账](EPISODE_STATUS.md)。
-
-## 环境与工具
-
-云端接手说明见[云端接手](../../云端接手.md)，AI执行边界见[AGENTS.md](../../AGENTS.md)。准备环境运行`bash local/setup_cloud.sh`，随后运行`.venv/bin/python local/cloud_preflight.py`。预检只检查依赖和仓库素材，不代表已完成TTS、插画生成、视频渲染、人工验收或平台发布。
+当前任务状态：[工作台任务队列](../../workbench/tasks.json)；简明索引：[单集状态索引](EPISODE_STATUS.md)。全量制作事实、素材路径和验收证据保存在单集`RECORD.md`及交付README中。
