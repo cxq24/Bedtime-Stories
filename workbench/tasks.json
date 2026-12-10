@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-10",
+  "updated_on": "2026-12-11",
   "tasks": [
     {
       "id": "WMW005-v002",
@@ -23,7 +23,9 @@
         "Outputs/2026-12-10/wmw005-v002/README.md",
         "episodes/wmw005/v002/RECORD.md"
       ],
-      "notes": ["多音字硬检查：长度义‘长’读cháng；剧本、音频与拼音修正记录见单集工程。"]
+      "notes": [
+        "多音字硬检查：长度义‘长’读cháng；剧本、音频与拼音修正记录见单集工程。"
+      ]
     },
     {
       "id": "WMW006-v001",
@@ -32,16 +34,18 @@
       "version": "v001",
       "title": "小狐狸说，他会捉鱼",
       "state": "intake",
-      "production_authorized": false,
-      "authorization_evidence": null,
+      "production_authorized": true,
+      "authorization_evidence": "用户于2026-12-10明确授权《西风妈妈》每日制作两集，按系列顺序从WMW006开始；仅限《西风妈妈》，不含原100集主线。",
       "publication_authorized": false,
       "publication_authorization_evidence": null,
       "created_on": "2026-12-10",
-      "updated_on": "2026-12-10",
+      "updated_on": "2026-12-11",
       "episode_dir": "episodes/wmw006/v001",
       "delivery_dir": "Outputs/YYYY-MM-DD/wmw006-v001",
       "source": "docs/story-development/mother-west-wind/结构化JSON/series_v001.json",
-      "evidence": ["下一候选；等待用户明确指示后制作。"],
+      "evidence": [
+        "下一候选；等待用户明确指示后制作。"
+      ],
       "notes": []
     },
     {
@@ -60,7 +64,9 @@
       "episode_dir": "episodes/ep063/v001",
       "delivery_dir": "Outputs/2026-12-05/ep063-v001",
       "source": "02_100集剧本/用户长稿v5/结构化JSON/ep063.json",
-      "evidence": ["技术通过并已同步GitHub main；人工完整听看未认证，用户验收待审。"],
+      "evidence": [
+        "技术通过并已同步GitHub main；人工完整听看未认证，用户验收待审。"
+      ],
       "notes": []
     },
     {
@@ -79,7 +85,9 @@
       "episode_dir": "episodes/ep064/v001",
       "delivery_dir": "Outputs/YYYY-MM-DD/ep064-v001",
       "source": "02_100集剧本/用户长稿v5/结构化JSON/ep064.json",
-      "evidence": ["候选状态；不得因原系列已排期而自动制作。"],
+      "evidence": [
+        "候选状态；不得因原系列已排期而自动制作。"
+      ],
       "notes": []
     },
     {
@@ -98,7 +106,28 @@
       "episode_dir": "episodes/fable001/v001",
       "delivery_dir": "Outputs/2026-12-06/fable001-v001",
       "source": "02_100集剧本/寓言改编试行版/结构化JSON/fable001.json",
-      "evidence": ["技术通过并已同步；用户审看待完成，未发布。"],
+      "evidence": [
+        "技术通过并已同步；用户审看待完成，未发布。"
+      ],
+      "notes": []
+    },
+    {
+      "id": "WMW007-v001",
+      "profile": "west_wind",
+      "item": "WMW007",
+      "version": "v001",
+      "title": "这块树皮是谁的屋顶？",
+      "state": "intake",
+      "production_authorized": true,
+      "authorization_evidence": "用户于2026-12-10明确授权《西风妈妈》每日制作两集，按系列顺序从WMW006开始；仅限《西风妈妈》，不含原100集主线。",
+      "publication_authorized": false,
+      "publication_authorization_evidence": null,
+      "created_on": "2026-12-11",
+      "updated_on": "2026-12-11",
+      "episode_dir": "episodes/wmw007/v001",
+      "delivery_dir": "Outputs/2026-12-11/wmw007-v001",
+      "source": "docs/story-development/mother-west-wind/结构化JSON/series_v001.json",
+      "evidence": [],
       "notes": []
     }
   ]

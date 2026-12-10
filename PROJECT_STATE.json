@@ -16,7 +16,9 @@
       "latest": "WMW005-v002",
       "status": "user_review_pending_not_published",
       "next_candidate": "WMW006-v001",
-      "next_authorized": false,
+      "next_authorized": true,
+      "recurring_scope": "2_WMW_episodes_per_day_starting_at_WMW006",
+      "queued_first_batch": ["WMW006-v001", "WMW007-v001"],
       "spec": "docs/production/WEST_WIND_VIDEO_STANDARD.md",
       "voice_roster": "docs/production/WEST_WIND_VOICE_CAST.md",
       "script_source": "docs/story-development/mother-west-wind/结构化JSON/series_v001.json"

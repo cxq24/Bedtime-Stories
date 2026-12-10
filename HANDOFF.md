@@ -9,7 +9,7 @@ python3 workbench/workbench.py check
 
 ## 当前需要记住的决定
 
-- 《西风妈妈》最新篇目：WMW005 v002《再玩一会儿就回家》，等待用户审片；下一候选WMW006尚未获制作授权。
+- 《西风妈妈》最新篇目：WMW005 v002《再玩一会儿就回家》，等待用户审片；用户已授权此系列每天制作两集，从WMW006开始，WMW007已排队。
 - 原100集v5主线最新完成ep063 v001；ep064只是候选，尚未获制作授权。
 - 寓言试片fable001 v001已完成，等待用户审看；它与前两条线独立编号。
 - 《西风妈妈》角色声音已确定。旁白是皮皮妈妈；角色音色见[角色配音清单](docs/production/WEST_WIND_VOICE_CAST.md)。小鳟鱼已确认B方案：Edge-TTS `zh-TW-HsiaoYuNeural`，rate `+5%`、pitch `+0Hz`；不要重新询问是否定稿。
