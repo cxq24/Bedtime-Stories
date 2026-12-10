@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-09",
+  "updated_on": "2026-12-10",
   "repository": "https://github.com/cxq24/Bedtime-Stories",
   "branch": "main",
   "adopted_script_version": "v5",
@@ -1959,7 +1959,7 @@
       "id": "wmw003",
       "version": "v002",
       "title": "这次，谁吓了谁？",
-      "status": "synced_to_main_user_review_pending",
+      "status": "user_accepted_not_published",
       "scope": "visual_revision_only; script_audio_voice_subtitles_and_timing_unchanged",
       "duration_s": 149.68,
       "delivery": "Outputs/2026-12-09/wmw003-v002/README.md",
@@ -1969,7 +1969,20 @@
         "commit": "0e807e02140958eea11a41be0d4f5cf1a61bd985",
         "branch": "main",
         "verification": "remote main ref equals uploaded commit"
+      },
+      "user_acceptance": {
+        "accepted_on": "2026-12-10",
+        "note": "用户表示“没问题这一期”，确认WMW003 v002。"
       }
+    },
+    "current_user_review_target": {
+      "id": "wmw004",
+      "version": "v001",
+      "title": "谁动了鸟妈妈的点心？",
+      "status": "rendered_user_review_pending",
+      "delivery": "Outputs/2026-12-08/wmw004-v001/README.md",
+      "record": "episodes/wmw004/v001/RECORD.md",
+      "note": "The complete v001 already existed in main. Reviewed all seven scenes against canonical identities and continuity; no visual changes needed."
     }
   }
 }

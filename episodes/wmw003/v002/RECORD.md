@@ -7,4 +7,4 @@
 - 角色：皮皮妈妈旁白、皮皮、栗栗、小狐狸。
 - 输出：1080×1920，25fps，149.68秒；带字幕版和无字幕版。
 - [画面身份核对](checks/identity_pose_review.json)；[技术报告](checks/technical_report.json)；[预览接触表](checks/phone_contact.jpg)。
-- 用户听审/发布：待用户审片；尚未发布。
+- 用户听审：用户于2026-12-10表示“没问题这一期”，WMW003 v002已通过；尚未发布。
