@@ -1,0 +1,82 @@
+{
+  "status": "planned_for_render",
+  "scope": "full_wmw015",
+  "cast": [
+    "皮皮",
+    "小鳟鱼",
+    "鳟鱼妈妈"
+  ],
+  "safety": "小鳟鱼停止硬顶急流，在石后避流并呼救；皮皮留在岸上；妈妈接应并走有遮挡的缓流路线回到熟悉水潭。",
+  "props": {
+    "rock01": "大石头标记熟悉水域边界",
+    "rock02": "急流旁的避流石后停靠处",
+    "leaf01": "引发追逐的落叶",
+    "weed01": "石头后的细长水草"
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "start_source": null,
+      "visible": [
+        "pipi",
+        "young_trout"
+      ],
+      "state": "小鳟鱼追着落叶游向大石头，皮皮坐在岸上看见。",
+      "panel": 0
+    },
+    {
+      "id": "B",
+      "start_source": "wmw015_u005_p1",
+      "visible": [
+        "pipi",
+        "young_trout"
+      ],
+      "state": "小鳟鱼游过石头看见更高的水草，落叶漂远，水流变急。",
+      "panel": 1
+    },
+    {
+      "id": "C",
+      "start_source": "wmw015_u006_p1",
+      "visible": [
+        "pipi",
+        "young_trout"
+      ],
+      "state": "小鳟鱼在第二块石头后较缓的水里停住，皮皮留在岸边回应。",
+      "panel": 2
+    },
+    {
+      "id": "D",
+      "start_source": "wmw015_u009_p1",
+      "visible": [
+        "pipi",
+        "young_trout",
+        "trout_mother"
+      ],
+      "state": "皮皮从岸上指位置，鱼妈妈沿岸游到小鳟鱼身旁。",
+      "panel": 3
+    },
+    {
+      "id": "E",
+      "start_source": "wmw015_u013_p1",
+      "visible": [
+        "pipi",
+        "young_trout",
+        "trout_mother"
+      ],
+      "state": "母子沿有石头遮挡的缓流回游，皮皮沿岸同行。",
+      "panel": 4
+    },
+    {
+      "id": "F",
+      "start_source": "wmw015_u014_p1",
+      "visible": [
+        "pipi",
+        "young_trout",
+        "trout_mother"
+      ],
+      "state": "大家回到熟悉的小水潭，小鳟鱼休息后继续表达探索好奇。",
+      "panel": 5
+    }
+  ],
+  "transition_s": 0.16
+}
