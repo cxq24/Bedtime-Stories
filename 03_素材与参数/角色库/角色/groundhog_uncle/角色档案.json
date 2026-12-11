@@ -1,0 +1,507 @@
+{
+  "generated_from": "03_素材与参数/角色库/manifest.json",
+  "role": {
+    "id": "groundhog_uncle",
+    "name": "土拨鼠伯伯",
+    "aliases": [],
+    "series_usage": {
+      "forest_residents": [
+        14,
+        17
+      ]
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/groundhog_uncle/身份图/v001.png",
+        "sha256": "b21d58d305d19163e65cdc8be9b6484ea67741459303ba13f57bee52193f648e",
+        "bytes": 2965214
+      },
+      "anchors": "土拨鼠伯伯，暖赤棕粗壮身形、小圆耳、宽钝奶油口鼻、深棕鼻、浅下巴、短有力四肢与短毛尾；不是獾、熊或长尾松鼠。",
+      "version": "v001",
+      "status": "assistant_visually_reviewed_default_user_review_pending",
+      "height_relative_to_pipi": 0.95,
+      "scale_note": "本轮绘本构图的建议比例，不是原作尺寸或生物学数值；透视和特写另算。",
+      "review": "已逐张查看物种、关键特征、四视角与轮廓；用户尚未逐项验收。",
+      "generation": {
+        "prompt": "A professional children's bedtime watercolor picture-book character identity sheet on lightly textured warm ivory paper, matching the project's existing soft rounded plush-animal illustrations: delicate hand-painted fur or feather texture, muted warm earth colors, clean gentle contours, small dark expressive eyes, neutral alert relaxed expression (not permanently sad or sleepy), soft minimal grounding shadow, no scenery. Four consistent views of ONE character only: upper left front full body, upper right three-quarter full body, lower left full side body, lower right a large face detail. Same identity, palette, anatomy and proportions in all views. Do not crop ears, tail, feet or wings. No text, typography, watermark, logo, frames or other animals. Animal anatomy, not a human in an animal costume. Identity only, not a fixed emotion. Adult groundhog uncle, squat warm russet-brown furry body, small round ears, broad blunt cream-tan muzzle and a little dark brown nose, soft expressive brown eyes, subtle pale chin patch, short strong forelegs and hind legs, SHORT fuzzy dark-brown tail. Groundhog, not beaver (no flat tail), badger (no face stripes) or squirrel (no bushy long tail). Relaxed confident mature expression, natural unclothed identity, no spectacles.",
+        "source_file": "/workspace/generated_images/exec-964fb6e1-8ef6-4895-ab45-91adb7b99c06.png",
+        "reference_inputs": [],
+        "correction": null
+      }
+    },
+    "wardrobe": {
+      "policy": "身份固定，服装可按故事、季节和活动更换；同一篇及连续场景保持一致；身份参考和服装参考须同时加载。",
+      "default_id": "natural_v001",
+      "variants": [
+        {
+          "id": "natural_v001",
+          "description": "自然身体与羽毛/绒毛，无衣服；身份基准。",
+          "status": "rendered_natural_identity",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/groundhog_uncle/身份图/v001.png",
+              "sha256": "b21d58d305d19163e65cdc8be9b6484ea67741459303ba13f57bee52193f648e",
+              "bytes": 2965214
+            }
+          ]
+        },
+        {
+          "id": "day_v001",
+          "description": "灰蓝色双扣短背心，四肢与短尾不被改变。",
+          "status": "rendered_assistant_reviewed_user_review_pending",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/groundhog_uncle/服装/日常与冬日_v001.png",
+              "sha256": "e285b32f1cf77c8045a1405601bfe6c28d2c018049041b091d0bfce3c8d031c0",
+              "bytes": 2686977
+            }
+          ],
+          "panel": "上排两图：日常款，正面/四分之三。",
+          "generation": {
+            "prompt": "Create a WARDROBE DERIVATIVE sheet from the supplied exact identity reference, preserving the same watercolor technique and warm ivory blank paper background. This is the SAME individual in two optional clothing versions, NOT a redesign or new family. Four spacious full-body figures, 2x2 layout. The exact adult short-tailed groundhog uncle in the supplied image. Upper row: simple muted slate-blue short waistcoat, front full body left and three-quarter right. Lower row: soft plain olive winter vest with small cream scarf, front full body left and three-quarter right. Preserve russet fur, broad blunt cream muzzle, small round ears, stout adult body and SHORT tail in EVERY view. Do not turn him into a squirrel, beaver, or bear. Clothes must not change body shape, face, fur markings, ear lengths or limb proportions. All feet, ears and tail remain visible. No text, labels, accessories beyond described clothes, scenery or decorative border.",
+            "reference_inputs": [
+              "/workspace/generated_images/exec-964fb6e1-8ef6-4895-ab45-91adb7b99c06.png"
+            ]
+          }
+        },
+        {
+          "id": "rain_v001",
+          "description": "雨天款：轻便低饱和雨具；不遮挡耳型、翅膀、尾巴或物种特征，不影响飞行。",
+          "status": "design_spec_not_rendered",
+          "references": []
+        },
+        {
+          "id": "winter_v001",
+          "description": "橄榄绿背心、奶油色短围巾，保持宽口鼻和成年粗壮轮廓。",
+          "status": "rendered_assistant_reviewed_user_review_pending",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/groundhog_uncle/服装/日常与冬日_v001.png",
+              "sha256": "e285b32f1cf77c8045a1405601bfe6c28d2c018049041b091d0bfce3c8d031c0",
+              "bytes": 2686977
+            }
+          ],
+          "panel": "下排两图：冬日款，正面/四分之三。",
+          "generation": {
+            "prompt": "Create a WARDROBE DERIVATIVE sheet from the supplied exact identity reference, preserving the same watercolor technique and warm ivory blank paper background. This is the SAME individual in two optional clothing versions, NOT a redesign or new family. Four spacious full-body figures, 2x2 layout. The exact adult short-tailed groundhog uncle in the supplied image. Upper row: simple muted slate-blue short waistcoat, front full body left and three-quarter right. Lower row: soft plain olive winter vest with small cream scarf, front full body left and three-quarter right. Preserve russet fur, broad blunt cream muzzle, small round ears, stout adult body and SHORT tail in EVERY view. Do not turn him into a squirrel, beaver, or bear. Clothes must not change body shape, face, fur markings, ear lengths or limb proportions. All feet, ears and tail remain visible. No text, labels, accessories beyond described clothes, scenery or decorative border.",
+            "reference_inputs": [
+              "/workspace/generated_images/exec-964fb6e1-8ef6-4895-ab45-91adb7b99c06.png"
+            ]
+          }
+        }
+      ],
+      "use_rule": "衣服可以跨篇变化；只有生成实际服装参考并登记哈希后，才将该服装标为有图可用。无衣服设定的自然鸟虫不强行套人类上衣。"
+    },
+    "voice": {
+      "id": "zh-CN-YunyangNeural",
+      "provider": "edge-tts",
+      "rate": "-12%",
+      "pitch": "-8Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "厚实成年声，谈传说时有兴致，认错坦然；不靠怪声制造笨重。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+    },
+    "prosody": {
+      "baseline": "正常自然口语，不整体拉伸，不套用旧主线-35%。",
+      "emotion_style_api": false,
+      "phrase_policy": "按语义和呼吸断句，不逐字或固定字数切分；问句、犹豫、回应分别留白。",
+      "within_phrase_pause_s": [
+        0.18,
+        0.32
+      ],
+      "between_sentences_pause_s": [
+        0.3,
+        0.5
+      ],
+      "response_pause_s": [
+        0.45,
+        0.7
+      ],
+      "hesitation_pause_s": [
+        0.35,
+        0.65
+      ],
+      "sentence_timing": "以实际原音及词边界校准，停顿参数是起点。",
+      "listen_status": "未认证完整人工听审",
+      "direction": "厚实成年声，谈传说时有兴致，认错坦然；不靠怪声制造笨重。"
+    },
+    "auditions": [
+      {
+        "kind": "音色基准",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/groundhog_uncle/声音/音色基准.mp3",
+          "sha256": "adaac56a8d0628f88a3bf8e3d4d4e4a380137c6a49c243ec43c34a322c508a4c",
+          "bytes": 73388
+        },
+        "duration_s": 4.56,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/groundhog_uncle/声音/原音/0_01.mp3",
+              "sha256": "4345e1f0c013e3b0acbd2b0c8908721f1a5bd228975c7c183c5cf690cba08103",
+              "bytes": 13248
+            },
+            "text": "我先在这里等一会儿。",
+            "tts_text": "我先在这里等一会儿。",
+            "voice": {
+              "voice": "zh-CN-YunyangNeural",
+              "rate": "-12%",
+              "pitch": "-8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.199625,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1068330,
+                "duration": 1988330,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3056660,
+                "duration": 1988750,
+                "text": "先"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5187500,
+                "duration": 1562500,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6892080,
+                "duration": 2698750,
+                "text": "这里"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9590830,
+                "duration": 1704580,
+                "text": "等"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 11437500,
+                "duration": 3977080,
+                "text": "一会儿"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 1.565729
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/groundhog_uncle/声音/原音/0_02.mp3",
+              "sha256": "52342a834db3d1c4f02dc59aacc0386c2ebf0046e13fa810613a9b3af93f79f9",
+              "bytes": 16992
+            },
+            "text": "你准备好了，我们再一起走。",
+            "tts_text": "你准备好了，我们再一起走。",
+            "voice": {
+              "voice": "zh-CN-YunyangNeural",
+              "rate": "-12%",
+              "pitch": "-8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.172229,
+            "pause_after_s": 0.5,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1068330,
+                "duration": 1846660,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3056660,
+                "duration": 2272910,
+                "text": "准备"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5471660,
+                "duration": 2414580,
+                "text": "好"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7886250,
+                "duration": 1988750,
+                "text": "了"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 10869160,
+                "duration": 2414580,
+                "text": "我们"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 13426250,
+                "duration": 1562500,
+                "text": "再"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 15130830,
+                "duration": 3550830,
+                "text": "一起"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 18681660,
+                "duration": 3125000,
+                "text": "走"
+              }
+            ],
+            "start_s": 1.945729,
+            "end_s": 4.026333
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.6699283123016357,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      },
+      {
+        "kind": "断句与语气",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/groundhog_uncle/声音/断句与语气.mp3",
+          "sha256": "311fa18aa5676bba26104aec1d0c61e4b8444d7a9d04d6485f72340fe53b0780",
+          "bytes": 105260
+        },
+        "duration_s": 6.552,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/groundhog_uncle/声音/原音/1_01.mp3",
+              "sha256": "54615f612b1b3e39e32c67fb2bd1613f3252a4b745895dfa5e0eaea1872978c7",
+              "bytes": 20160
+            },
+            "text": "我爷爷讲过一个看影子的故事。",
+            "tts_text": "我爷爷讲过一个看影子的故事。",
+            "voice": {
+              "voice": "zh-CN-YunyangNeural",
+              "rate": "-16%",
+              "pitch": "-8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.206083,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1095410,
+                "duration": 1785410,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 2880830,
+                "duration": 4315410,
+                "text": "爷爷"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7494160,
+                "duration": 2232080,
+                "text": "讲"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9726250,
+                "duration": 1041660,
+                "text": "过"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 10916660,
+                "duration": 2976250,
+                "text": "一个"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 14190410,
+                "duration": 2976250,
+                "text": "看"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 17166660,
+                "duration": 3869160,
+                "text": "影子"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 21035830,
+                "duration": 1190410,
+                "text": "的"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 22375000,
+                "duration": 4166660,
+                "text": "故事"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 2.720187
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/groundhog_uncle/声音/原音/1_02.mp3",
+              "sha256": "6b6f31f8369ca4188d336a7d614b34b92360a4b9b86f57f687a7b369cde20609",
+              "bytes": 11232
+            },
+            "text": "我很爱听。",
+            "tts_text": "我很爱听。",
+            "voice": {
+              "voice": "zh-CN-YunyangNeural",
+              "rate": "-16%",
+              "pitch": "-8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.190438,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1095410,
+                "duration": 1934160,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3029580,
+                "duration": 1339160,
+                "text": "很"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4517910,
+                "duration": 5803750,
+                "text": "爱听"
+              }
+            ],
+            "start_s": 3.100187,
+            "end_s": 4.004208
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/groundhog_uncle/声音/原音/1_03.mp3",
+              "sha256": "7b16b520fca347093c2ed9e9d3542f77df78c1b2b6a56dc929634770b8bc0f65",
+              "bytes": 13968
+            },
+            "text": "原来是我说大了。",
+            "tts_text": "原来是我说大了。",
+            "voice": {
+              "voice": "zh-CN-YunyangNeural",
+              "rate": "-16%",
+              "pitch": "-8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.213438,
+            "pause_after_s": 0.65,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1095410,
+                "duration": 4762080,
+                "text": "原来"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6154580,
+                "duration": 1637080,
+                "text": "是"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7791660,
+                "duration": 1785830,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9726250,
+                "duration": 2380830,
+                "text": "说"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 12107080,
+                "duration": 2529580,
+                "text": "大"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 14637080,
+                "duration": 1934580,
+                "text": "了"
+              }
+            ],
+            "start_s": 4.384208,
+            "end_s": 5.877
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.6202954649925232,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      }
+    ],
+    "origin": "森林居民新增角色",
+    "sample_plan": [
+      {
+        "kind": "音色基准",
+        "segments": [
+          {
+            "text": "我先在这里等一会儿。",
+            "rate": "-12%",
+            "pitch": "-8Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "你准备好了，我们再一起走。",
+            "rate": "-12%",
+            "pitch": "-8Hz",
+            "pause_after_s": 0.5
+          }
+        ]
+      },
+      {
+        "kind": "断句与语气",
+        "segments": [
+          {
+            "text": "我爷爷讲过一个看影子的故事。",
+            "rate": "-16%",
+            "pitch": "-8Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "我很爱听。",
+            "rate": "-16%",
+            "pitch": "-8Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "原来是我说大了。",
+            "rate": "-16%",
+            "pitch": "-8Hz",
+            "pause_after_s": 0.65
+          }
+        ],
+        "note": "剧情短句或同风格试听文字，供音色、回应间隔和表演方向比较；不自动改动剧本。"
+      }
+    ],
+    "asset_root": "03_素材与参数/角色库/角色/groundhog_uncle"
+  }
+}

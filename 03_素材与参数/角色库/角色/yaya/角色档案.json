@@ -1,0 +1,439 @@
+{
+  "generated_from": "03_素材与参数/角色库/manifest.json",
+  "role": {
+    "id": "yaya",
+    "name": "芽芽",
+    "aliases": [],
+    "series_usage": {},
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/yaya/身份图/v001.png",
+        "sha256": "1d1fb19b6e8353b9cc8478600a5dce0fa01edf53948da6760ea870ebd904ea07",
+        "bytes": 2251053,
+        "source_path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/yaya_identity_v001.png"
+      },
+      "anchors": "柔浅赭色、奶油色小斑点、圆润口鼻、细长但圆润的腿。",
+      "version": "v001",
+      "status": "existing_identity_preserved"
+    },
+    "wardrobe": {
+      "policy": "身份固定，服装可按故事、季节和活动更换；同一篇及连续场景保持一致；身份参考和服装参考须同时加载。",
+      "default_id": "default_v001",
+      "variants": [
+        {
+          "id": "default_v001",
+          "description": "柔暗绿色围巾",
+          "status": "existing_preserved",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/yaya/身份图/v001.png",
+              "sha256": "1d1fb19b6e8353b9cc8478600a5dce0fa01edf53948da6760ea870ebd904ea07",
+              "bytes": 2251053,
+              "source_path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/yaya_identity_v001.png"
+            }
+          ]
+        },
+        {
+          "id": "rain_v001",
+          "description": "雨天款：轻便低饱和雨具；不遮挡耳型、翅膀、尾巴或物种特征，不影响飞行。",
+          "status": "design_spec_not_rendered",
+          "references": []
+        },
+        {
+          "id": "winter_v001",
+          "description": "冬日款：素色小围巾或短披肩，翅根和动作关节保持可用；同一集颜色与系法固定。",
+          "status": "design_spec_not_rendered",
+          "references": []
+        }
+      ],
+      "use_rule": "衣服可以跨篇变化；只有生成实际服装参考并登记哈希后，才将该服装标为有图可用。无衣服设定的自然鸟虫不强行套人类上衣。"
+    },
+    "voice": {
+      "id": "zh-CN-XiaoyiNeural",
+      "provider": "edge-tts",
+      "rate": "-8%",
+      "pitch": "+3Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "轻柔明亮、友善，短句收尾干净，不拖长每个字。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+    },
+    "prosody": {
+      "baseline": "正常自然口语，不整体拉伸，不套用旧主线-35%。",
+      "emotion_style_api": false,
+      "phrase_policy": "按语义和呼吸断句，不逐字或固定字数切分；问句、犹豫、回应分别留白。",
+      "within_phrase_pause_s": [
+        0.18,
+        0.32
+      ],
+      "between_sentences_pause_s": [
+        0.3,
+        0.5
+      ],
+      "response_pause_s": [
+        0.45,
+        0.7
+      ],
+      "hesitation_pause_s": [
+        0.35,
+        0.65
+      ],
+      "sentence_timing": "以实际原音及词边界校准，停顿参数是起点。",
+      "listen_status": "未认证完整人工听审",
+      "direction": "轻柔明亮、友善，短句收尾干净，不拖长每个字。"
+    },
+    "auditions": [
+      {
+        "kind": "音色基准",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/yaya/声音/音色基准.mp3",
+          "sha256": "75117a45d6cde5a917b569e1f6ae391b3adde91a0ae143034c4802599f0220cf",
+          "bytes": 75692
+        },
+        "duration_s": 4.704,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/yaya/声音/原音/0_01.mp3",
+              "sha256": "22d9128e1a1fac7689a7787f797ab126f843bd14bfd60391d9540a1437abc7be",
+              "bytes": 14112
+            },
+            "text": "我先在这里等一会儿。",
+            "tts_text": "我先在这里等一会儿。",
+            "voice": {
+              "voice": "zh-CN-XiaoyiNeural",
+              "rate": "-8%",
+              "pitch": "+3Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.124667,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1043330,
+                "duration": 1222910,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 2266250,
+                "duration": 2173750,
+                "text": "先"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4576250,
+                "duration": 1087080,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5798750,
+                "duration": 2581660,
+                "text": "这里"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8380410,
+                "duration": 1494580,
+                "text": "等"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 10010830,
+                "duration": 3940410,
+                "text": "一会儿"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 1.544917
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/yaya/声音/原音/0_02.mp3",
+              "sha256": "1f424d83236fe3fc28fb5cf67b3e4d74f3d7aa09ac9cf4b1dacc2ab20bdb9f20",
+              "bytes": 19152
+            },
+            "text": "你准备好了，我们再一起走。",
+            "tts_text": "你准备好了，我们再一起走。",
+            "voice": {
+              "voice": "zh-CN-XiaoyiNeural",
+              "rate": "-8%",
+              "pitch": "+3Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.116958,
+            "pause_after_s": 0.5,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1043330,
+                "duration": 1358750,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 2537910,
+                "duration": 2853330,
+                "text": "准备"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5527080,
+                "duration": 2581660,
+                "text": "好"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8108750,
+                "duration": 2445830,
+                "text": "了"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 13679160,
+                "duration": 2037910,
+                "text": "我们"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 15853330,
+                "duration": 1358750,
+                "text": "再"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 17347910,
+                "duration": 2853330,
+                "text": "一起"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 20201250,
+                "duration": 2309580,
+                "text": "走"
+              }
+            ],
+            "start_s": 1.924917,
+            "end_s": 4.16575
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.326493501663208,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      },
+      {
+        "kind": "断句与语气",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/yaya/声音/断句与语气.mp3",
+          "sha256": "8b2443719aae054616183ad75e846b93aa017cdc3c49a1b313d61a14336c9532",
+          "bytes": 98348
+        },
+        "duration_s": 6.12,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/yaya/声音/原音/1_01.mp3",
+              "sha256": "43a6bf2b0524093de17a102fc71bcb674c046fdc5f48f05ef213e687f82c908b",
+              "bytes": 14112
+            },
+            "text": "先在这里等一会儿。",
+            "tts_text": "先在这里等一会儿。",
+            "voice": {
+              "voice": "zh-CN-XiaoyiNeural",
+              "rate": "-12%",
+              "pitch": "+3Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.127875,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1068330,
+                "duration": 2982910,
+                "text": "先"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4051250,
+                "duration": 1278330,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5471660,
+                "duration": 2698750,
+                "text": "这里"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8170410,
+                "duration": 1278330,
+                "text": "等"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9590830,
+                "duration": 4119160,
+                "text": "一会儿"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 1.520396
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/yaya/声音/原音/1_02.mp3",
+              "sha256": "cf4b3f1098fb7d626d5b17fc8ad7694350fabb0df0c159ad16fb3b3b43b12fe0",
+              "bytes": 14544
+            },
+            "text": "你想从哪边走？",
+            "tts_text": "你想从哪边走？",
+            "voice": {
+              "voice": "zh-CN-XiaoyiNeural",
+              "rate": "-12%",
+              "pitch": "+3Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.116771,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1068330,
+                "duration": 1846250,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 2914580,
+                "duration": 1846660,
+                "text": "想"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4903330,
+                "duration": 1988750,
+                "text": "从"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7034160,
+                "duration": 4261250,
+                "text": "哪边"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 11295410,
+                "duration": 2982910,
+                "text": "走"
+              }
+            ],
+            "start_s": 1.900396,
+            "end_s": 3.380354
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/yaya/声音/原音/1_03.mp3",
+              "sha256": "85e084ff42d1aaa81fdfa49494cc4537e345aec3f7d2d925a6f25ece0f4c0e6e",
+              "bytes": 15552
+            },
+            "text": "好，我们一起去。",
+            "tts_text": "好，我们一起去。",
+            "voice": {
+              "voice": "zh-CN-XiaoyiNeural",
+              "rate": "-12%",
+              "pitch": "+3Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.125438,
+            "pause_after_s": 0.65,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1068330,
+                "duration": 4261250,
+                "text": "好"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7886250,
+                "duration": 2272910,
+                "text": "我们"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 10301250,
+                "duration": 2982910,
+                "text": "一起"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 13284160,
+                "duration": 2698750,
+                "text": "去"
+              }
+            ],
+            "start_s": 3.760354,
+            "end_s": 5.423708
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.34783419966697693,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      }
+    ],
+    "origin": "既有形象，补齐独立声音",
+    "sample_plan": [
+      {
+        "kind": "音色基准",
+        "segments": [
+          {
+            "text": "我先在这里等一会儿。",
+            "rate": "-8%",
+            "pitch": "+3Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "你准备好了，我们再一起走。",
+            "rate": "-8%",
+            "pitch": "+3Hz",
+            "pause_after_s": 0.5
+          }
+        ]
+      },
+      {
+        "kind": "断句与语气",
+        "segments": [
+          {
+            "text": "先在这里等一会儿。",
+            "rate": "-12%",
+            "pitch": "+3Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "你想从哪边走？",
+            "rate": "-12%",
+            "pitch": "+3Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "好，我们一起去。",
+            "rate": "-12%",
+            "pitch": "+3Hz",
+            "pause_after_s": 0.65
+          }
+        ],
+        "note": "剧情短句或同风格试听文字，供音色、回应间隔和表演方向比较；不自动改动剧本。"
+      }
+    ],
+    "asset_root": "03_素材与参数/角色库/角色/yaya"
+  }
+}

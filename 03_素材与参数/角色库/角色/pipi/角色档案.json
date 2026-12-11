@@ -1,0 +1,170 @@
+{
+  "generated_from": "03_素材与参数/角色库/manifest.json",
+  "role": {
+    "id": "pipi",
+    "name": "皮皮",
+    "aliases": [],
+    "series_usage": {
+      "west_wind": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "forest_residents": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/pipi/身份图/v001.png",
+        "sha256": "6f754c72b9fa7281790bb1fce42bb18701ea055446fda2cdec7ae58b92232674",
+        "bytes": 2534286,
+        "source_path": "downloads/westwind-cast-v001/images/pipi_identity_v001.png"
+      },
+      "anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+      "version": "v001",
+      "status": "existing_identity_preserved"
+    },
+    "wardrobe": {
+      "policy": "身份固定，服装可按故事、季节和活动更换；同一篇及连续场景保持一致；身份参考和服装参考须同时加载。",
+      "default_id": "default_v001",
+      "variants": [
+        {
+          "id": "default_v001",
+          "description": "深蓝淡黄星星睡帽与黄色帽球为常用夜间配饰，活动时可不佩戴。",
+          "status": "existing_preserved",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/pipi/身份图/v001.png",
+              "sha256": "6f754c72b9fa7281790bb1fce42bb18701ea055446fda2cdec7ae58b92232674",
+              "bytes": 2534286,
+              "source_path": "downloads/westwind-cast-v001/images/pipi_identity_v001.png"
+            }
+          ]
+        },
+        {
+          "id": "day_v001",
+          "description": "换装表左：灰蓝短背带裤、米色上衣、蓝布鞋、小黄书包，无帽；仅画这套服装，不复制表中其他兔子。",
+          "status": "existing_preserved",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/pipi/服装/pipi_wardrobe_v001.png",
+              "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+              "bytes": 2550398,
+              "source_path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+            }
+          ]
+        },
+        {
+          "id": "rain_v001",
+          "description": "换装表中：浅黄雨衣与黄雨靴，垂耳留在帽兜外；仅在雨天情境使用。",
+          "status": "existing_preserved",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/pipi/服装/pipi_wardrobe_v001.png",
+              "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+              "bytes": 2550398,
+              "source_path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+            }
+          ]
+        },
+        {
+          "id": "sleep_v001",
+          "description": "换装表右：原深蓝星星睡帽和黄色帽球，保留原兔体型；玩偶和毛毯是另行配置的场景道具。",
+          "status": "existing_preserved",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/pipi/服装/pipi_wardrobe_v001.png",
+              "sha256": "30cb3e6f07e625bbe629ac7ff37d2fa0819de8c3aff1e0305d01447cefd85897",
+              "bytes": 2550398,
+              "source_path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png"
+            }
+          ]
+        },
+        {
+          "id": "winter_v001",
+          "description": "冬日款：素色小围巾或短披肩，翅根和动作关节保持可用；同一集颜色与系法固定。",
+          "status": "design_spec_not_rendered",
+          "references": []
+        }
+      ],
+      "use_rule": "衣服可以跨篇变化；只有生成实际服装参考并登记哈希后，才将该服装标为有图可用。无衣服设定的自然鸟虫不强行套人类上衣。"
+    },
+    "voice": {
+      "id": "zh-CN-YunxiaNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "清亮、好奇的男孩感",
+      "audition_note": "大陆中文优先候选",
+      "status": "user_approved_preserved",
+      "user_approved": true
+    },
+    "prosody": {
+      "baseline": "正常自然口语，不整体拉伸，不套用旧主线-35%。",
+      "emotion_style_api": false,
+      "phrase_policy": "按语义和呼吸断句，不逐字或固定字数切分；问句、犹豫、回应分别留白。",
+      "within_phrase_pause_s": [
+        0.18,
+        0.32
+      ],
+      "between_sentences_pause_s": [
+        0.3,
+        0.5
+      ],
+      "response_pause_s": [
+        0.45,
+        0.7
+      ],
+      "hesitation_pause_s": [
+        0.35,
+        0.65
+      ],
+      "sentence_timing": "以实际原音及词边界校准，停顿参数是起点。",
+      "listen_status": "未认证完整人工听审"
+    },
+    "auditions": [
+      {
+        "kind": "已确认声音参考",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/pipi/声音/既有已确认试听.mp3",
+          "sha256": "475650b84e6768bb86030ed8d9fe6011c3639ae9a4d0de25215cfb3db5a43222",
+          "bytes": 270764,
+          "source_path": "downloads/westwind-cast-v001/audio/roles/02_pipi.mp3"
+        },
+        "duration_s": 13.512,
+        "note": "原始声音参考；小鳟鱼使用用户已选B方案。"
+      }
+    ],
+    "origin": "既有角色",
+    "asset_root": "03_素材与参数/角色库/角色/pipi"
+  }
+}

@@ -1,0 +1,458 @@
+{
+  "generated_from": "03_素材与参数/角色库/manifest.json",
+  "role": {
+    "id": "night_moth",
+    "name": "小夜蛾",
+    "aliases": [],
+    "series_usage": {
+      "forest_residents": [
+        5
+      ]
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/night_moth/身份图/v001.png",
+        "sha256": "1ddc4ad709c88f905d8947ee4223efbea7803d85068c27158a022a8abb95e38a",
+        "bytes": 2467380
+      },
+      "anchors": "小夜蛾，灰棕绒毛、奶油色波纹翼缘与浅月牙斑；角色自己的右触角上段向外下弯成钩，左触角直，所有视角按同一侧保持；六足。",
+      "version": "v001",
+      "status": "assistant_visually_reviewed_default_user_review_pending",
+      "height_relative_to_pipi": 0.09,
+      "scale_note": "本轮绘本构图的建议比例，不是原作尺寸或生物学数值；透视和特写另算。",
+      "review": "已逐张查看物种、关键特征、四视角与轮廓；用户尚未逐项验收。",
+      "generation": {
+        "prompt": "Edit this exact night-moth character reference sheet, preserving its watercolor style, warm ivory background, grey-brown fuzzy identity, wing patterns, proportions, and the same four-panel layout. Critical corrections in ALL four views: this individual has ONE visibly crooked antenna, a stable asymmetry. The character's RIGHT antenna (on the viewer's LEFT in the front view) must have a pronounced soft hook bending outward and down at its upper third, like a gentle inverted J. The LEFT antenna remains straight and feathery. Make this bend unmistakable in front, three-quarter, side and face detail views; do not mirror the bent side between views. It is not a broken or missing antenna. Also give the full-body moth exactly SIX slender insect legs, three on each side of the thorax, no human arms or extra limbs. Keep the expression gentle. No text or labels. Everything else unchanged.",
+        "source_file": "/workspace/generated_images/exec-0ebb8f26-1d57-48a5-8d73-4aa12e41d0eb.png",
+        "reference_inputs": [
+          "/workspace/generated_images/exec-e9c1df59-9a57-4189-9d03-51d9f2a7acd9.png"
+        ],
+        "correction": "fixed_right_antenna_asymmetry_and_six_legs"
+      }
+    },
+    "wardrobe": {
+      "policy": "身份固定，服装可按故事、季节和活动更换；同一篇及连续场景保持一致；身份参考和服装参考须同时加载。",
+      "default_id": "natural_v001",
+      "variants": [
+        {
+          "id": "natural_v001",
+          "description": "自然身体与羽毛/绒毛，无衣服；身份基准。",
+          "status": "rendered_natural_identity",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/night_moth/身份图/v001.png",
+              "sha256": "1ddc4ad709c88f905d8947ee4223efbea7803d85068c27158a022a8abb95e38a",
+              "bytes": 2467380
+            }
+          ]
+        }
+      ],
+      "use_rule": "衣服可以跨篇变化；只有生成实际服装参考并登记哈希后，才将该服装标为有图可用。无衣服设定的自然鸟虫不强行套人类上衣。"
+    },
+    "voice": {
+      "id": "zh-TW-HsiaoYuNeural",
+      "provider": "edge-tts",
+      "rate": "-10%",
+      "pitch": "-1Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "温和但边界清楚，拒绝短而稳，不把触角差异演成自卑。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+    },
+    "prosody": {
+      "baseline": "正常自然口语，不整体拉伸，不套用旧主线-35%。",
+      "emotion_style_api": false,
+      "phrase_policy": "按语义和呼吸断句，不逐字或固定字数切分；问句、犹豫、回应分别留白。",
+      "within_phrase_pause_s": [
+        0.18,
+        0.32
+      ],
+      "between_sentences_pause_s": [
+        0.3,
+        0.5
+      ],
+      "response_pause_s": [
+        0.45,
+        0.7
+      ],
+      "hesitation_pause_s": [
+        0.35,
+        0.65
+      ],
+      "sentence_timing": "以实际原音及词边界校准，停顿参数是起点。",
+      "listen_status": "未认证完整人工听审",
+      "direction": "温和但边界清楚，拒绝短而稳，不把触角差异演成自卑。"
+    },
+    "auditions": [
+      {
+        "kind": "音色基准",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/night_moth/声音/音色基准.mp3",
+          "sha256": "2da085898184321ace1be884344537199d370f728f2e382b104e8bc366c684ac",
+          "bytes": 111788
+        },
+        "duration_s": 6.96,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/night_moth/声音/原音/0_01.mp3",
+              "sha256": "6d949579afa116b9216440c7f622ae691c56779a5b7ad4fa0b119f53cdb4b148",
+              "bytes": 21888
+            },
+            "text": "我先在这里等一会儿。",
+            "tts_text": "我先在这里等一会儿。",
+            "voice": {
+              "voice": "zh-TW-HsiaoYuNeural",
+              "rate": "-10%",
+              "pitch": "-1Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.221021,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1055410,
+                "duration": 2222080,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3833330,
+                "duration": 2500000,
+                "text": "先"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6472080,
+                "duration": 2361250,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9666660,
+                "duration": 2361250,
+                "text": "这"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 12166660,
+                "duration": 1666660,
+                "text": "里"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 14944580,
+                "duration": 1388750,
+                "text": "等"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 16750000,
+                "duration": 4166660,
+                "text": "一会"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 22583330,
+                "duration": 1388750,
+                "text": "儿"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 2.763083
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/night_moth/声音/原音/0_02.mp3",
+              "sha256": "fd303dab428f7b9c2a8472d7a7e55604833980b44ceef40c183e5984f4cdb9f2",
+              "bytes": 25488
+            },
+            "text": "你准备好了，我们再一起走。",
+            "tts_text": "你准备好了，我们再一起走。",
+            "voice": {
+              "voice": "zh-TW-HsiaoYuNeural",
+              "rate": "-10%",
+              "pitch": "-1Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.13675,
+            "pause_after_s": 0.5,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1055410,
+                "duration": 1805410,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3277910,
+                "duration": 2083330,
+                "text": "准"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6055410,
+                "duration": 1527910,
+                "text": "备"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8555410,
+                "duration": 1388750,
+                "text": "好"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 11472080,
+                "duration": 1527910,
+                "text": "了"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 16194580,
+                "duration": 2500000,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 19111250,
+                "duration": 1388750,
+                "text": "们"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 20777910,
+                "duration": 6944580,
+                "text": "再一起"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 28416660,
+                "duration": 2638750,
+                "text": "走"
+              }
+            ],
+            "start_s": 3.143083,
+            "end_s": 6.417229
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.45693647861480713,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      },
+      {
+        "kind": "断句与语气",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/night_moth/声音/断句与语气.mp3",
+          "sha256": "cf5078116cd91ecdb1dd9edacd2881d334f98bbcc28a944b8e1e2b43f53ab237",
+          "bytes": 119084
+        },
+        "duration_s": 7.416,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/night_moth/声音/原音/1_01.mp3",
+              "sha256": "c7416384267b51213e6b2faa9df88afdedfb56c661d9c1299e9c6f2fcbb1eb7f",
+              "bytes": 11232
+            },
+            "text": "别掰。",
+            "tts_text": "别掰。",
+            "voice": {
+              "voice": "zh-TW-HsiaoYuNeural",
+              "rate": "-14%",
+              "pitch": "-1Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.136917,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1081250,
+                "duration": 1744160,
+                "text": "别"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3842910,
+                "duration": 2616250,
+                "text": "掰"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 1.004604
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/night_moth/声音/原音/1_02.mp3",
+              "sha256": "991dd1e9861e3946fdcc757a0494c875dac21c591461191fcc69406a1c242a29",
+              "bytes": 16416
+            },
+            "text": "它不是树枝。",
+            "tts_text": "它不是树枝。",
+            "voice": {
+              "voice": "zh-TW-HsiaoYuNeural",
+              "rate": "-14%",
+              "pitch": "-1Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.138271,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1081250,
+                "duration": 1162910,
+                "text": "它"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3842910,
+                "duration": 4651250,
+                "text": "不是"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8930410,
+                "duration": 2470830,
+                "text": "树"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 12418750,
+                "duration": 2325410,
+                "text": "枝"
+              }
+            ],
+            "start_s": 1.384604,
+            "end_s": 3.10525
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/night_moth/声音/原音/1_03.mp3",
+              "sha256": "bfd437b6c1b68a8d57f05ad6dac74d55de965f725f61d77e1cf0eea062f68532",
+              "bytes": 26496
+            },
+            "text": "我想站这里，能看见花。",
+            "tts_text": "我想站这里，能看见花。",
+            "voice": {
+              "voice": "zh-TW-HsiaoYuNeural",
+              "rate": "-14%",
+              "pitch": "-1Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.278875,
+            "pause_after_s": 0.65,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1081250,
+                "duration": 3052500,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4860410,
+                "duration": 2180410,
+                "text": "想"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7622080,
+                "duration": 2616250,
+                "text": "站"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 10674580,
+                "duration": 2907080,
+                "text": "这"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 13726660,
+                "duration": 2325410,
+                "text": "里"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 18813750,
+                "duration": 2470830,
+                "text": "能"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 21866250,
+                "duration": 2616250,
+                "text": "看"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 25209160,
+                "duration": 5668750,
+                "text": "见花"
+              }
+            ],
+            "start_s": 3.48525,
+            "end_s": 6.734208
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.47347864508628845,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      }
+    ],
+    "origin": "森林居民新增角色",
+    "sample_plan": [
+      {
+        "kind": "音色基准",
+        "segments": [
+          {
+            "text": "我先在这里等一会儿。",
+            "rate": "-10%",
+            "pitch": "-1Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "你准备好了，我们再一起走。",
+            "rate": "-10%",
+            "pitch": "-1Hz",
+            "pause_after_s": 0.5
+          }
+        ]
+      },
+      {
+        "kind": "断句与语气",
+        "segments": [
+          {
+            "text": "别掰。",
+            "rate": "-14%",
+            "pitch": "-1Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "它不是树枝。",
+            "rate": "-14%",
+            "pitch": "-1Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "我想站这里，能看见花。",
+            "rate": "-14%",
+            "pitch": "-1Hz",
+            "pause_after_s": 0.65
+          }
+        ],
+        "note": "剧情短句或同风格试听文字，供音色、回应间隔和表演方向比较；不自动改动剧本。"
+      }
+    ],
+    "asset_root": "03_素材与参数/角色库/角色/night_moth"
+  }
+}

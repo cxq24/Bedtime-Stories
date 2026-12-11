@@ -1,0 +1,494 @@
+{
+  "generated_from": "03_素材与参数/角色库/manifest.json",
+  "role": {
+    "id": "rabbit_mother",
+    "name": "兔妈妈",
+    "aliases": [],
+    "series_usage": {
+      "forest_residents": [
+        11
+      ]
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/rabbit_mother/身份图/v001.png",
+        "sha256": "638f23cecbdddbb5c2ad14e6ea9b864ac48576273937e318d0a870797c4f1120",
+        "bytes": 2640236
+      },
+      "anchors": "兔妈妈，小兔弟弟和妹妹的母亲；灰褐绒毛、宽奶油口鼻及胸部、长直立圆耳、粉鼻、成年圆润比例；与画外皮皮妈妈分开。",
+      "version": "v001",
+      "status": "assistant_visually_reviewed_default_user_review_pending",
+      "height_relative_to_pipi": 1.4,
+      "scale_note": "本轮绘本构图的建议比例，不是原作尺寸或生物学数值；透视和特写另算。",
+      "review": "已逐张查看物种、关键特征、四视角与轮廓；用户尚未逐项验收。",
+      "generation": {
+        "prompt": "A professional children's bedtime watercolor picture-book character identity sheet on lightly textured warm ivory paper, matching the project's existing soft rounded plush-animal illustrations: delicate hand-painted fur or feather texture, muted warm earth colors, clean gentle contours, small dark expressive eyes, neutral alert relaxed expression (not permanently sad or sleepy), soft minimal grounding shadow, no scenery. Four consistent views of ONE character only: upper left front full body, upper right three-quarter full body, lower left full side body, lower right a large face detail. Same identity, palette, anatomy and proportions in all views. Do not crop ears, tail, feet or wings. No text, typography, watermark, logo, frames or other animals. Animal anatomy, not a human in an animal costume. Identity only, not a fixed emotion. Adult rabbit mother belonging to the young rabbit kit's separate family, NOT the offscreen narrator/Pipi's mother. Warm greige-brown fluffy fur, broad cream muzzle, small dusty pink nose, long upright softly rounded ears, almond-shaped warm brown eyes, rounded mature body about one-and-a-half times a child rabbit. Cream chest, tiny fluffy white tail, short soft feet. NO star hat, no Pipi drooping ears. Natural unclothed baseline identity, no accessories.",
+        "source_file": "/workspace/generated_images/exec-a55beafb-db80-4b64-8f94-8aa4a87f2f53.png",
+        "reference_inputs": [],
+        "correction": null
+      }
+    },
+    "wardrobe": {
+      "policy": "身份固定，服装可按故事、季节和活动更换；同一篇及连续场景保持一致；身份参考和服装参考须同时加载。",
+      "default_id": "natural_v001",
+      "variants": [
+        {
+          "id": "natural_v001",
+          "description": "自然身体与羽毛/绒毛，无衣服；身份基准。",
+          "status": "rendered_natural_identity",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/rabbit_mother/身份图/v001.png",
+              "sha256": "638f23cecbdddbb5c2ad14e6ea9b864ac48576273937e318d0a870797c4f1120",
+              "bytes": 2640236
+            }
+          ]
+        },
+        {
+          "id": "day_v001",
+          "description": "鼠尾草绿短背心、奶油色围裙；保留直立耳与本体比例。",
+          "status": "rendered_assistant_reviewed_user_review_pending",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/rabbit_mother/服装/日常与冬日_v001.png",
+              "sha256": "5ec2c7daf9c0500fb9b3c26e19b382f83a55aa3287f46997596567ac3cb68453",
+              "bytes": 2427501
+            }
+          ],
+          "panel": "上排两图：日常款，正面/四分之三。",
+          "generation": {
+            "prompt": "Create a WARDROBE DERIVATIVE sheet from the supplied exact identity reference, preserving the same watercolor technique and warm ivory blank paper background. This is the SAME individual in two optional clothing versions, NOT a redesign or new family. Four spacious full-body figures, 2x2 layout. The exact adult upright-eared rabbit mother in the supplied image. Upper row: simple sage-green waistcoat over an ivory apron, front full body left and three-quarter right. Lower row: muted dusty-rose short winter shawl over a plain oatmeal apron, front full body left and three-quarter right. Preserve greige fur, cream muzzle/chest, upright ears, mature proportions, eyes and nose in EVERY view. No star hat, no head covering. Clothes must not change body shape, face, fur markings, ear lengths or limb proportions. All feet, ears and tail remain visible. No text, labels, accessories beyond described clothes, scenery or decorative border.",
+            "reference_inputs": [
+              "/workspace/generated_images/exec-a55beafb-db80-4b64-8f94-8aa4a87f2f53.png"
+            ]
+          }
+        },
+        {
+          "id": "rain_v001",
+          "description": "雨天款：轻便低饱和雨具；不遮挡耳型、翅膀、尾巴或物种特征，不影响飞行。",
+          "status": "design_spec_not_rendered",
+          "references": []
+        },
+        {
+          "id": "winter_v001",
+          "description": "低饱和灰玫瑰短披肩、燕麦色围裙；不遮住面部和耳根。",
+          "status": "rendered_assistant_reviewed_user_review_pending",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/rabbit_mother/服装/日常与冬日_v001.png",
+              "sha256": "5ec2c7daf9c0500fb9b3c26e19b382f83a55aa3287f46997596567ac3cb68453",
+              "bytes": 2427501
+            }
+          ],
+          "panel": "下排两图：冬日款，正面/四分之三。",
+          "generation": {
+            "prompt": "Create a WARDROBE DERIVATIVE sheet from the supplied exact identity reference, preserving the same watercolor technique and warm ivory blank paper background. This is the SAME individual in two optional clothing versions, NOT a redesign or new family. Four spacious full-body figures, 2x2 layout. The exact adult upright-eared rabbit mother in the supplied image. Upper row: simple sage-green waistcoat over an ivory apron, front full body left and three-quarter right. Lower row: muted dusty-rose short winter shawl over a plain oatmeal apron, front full body left and three-quarter right. Preserve greige fur, cream muzzle/chest, upright ears, mature proportions, eyes and nose in EVERY view. No star hat, no head covering. Clothes must not change body shape, face, fur markings, ear lengths or limb proportions. All feet, ears and tail remain visible. No text, labels, accessories beyond described clothes, scenery or decorative border.",
+            "reference_inputs": [
+              "/workspace/generated_images/exec-a55beafb-db80-4b64-8f94-8aa4a87f2f53.png"
+            ]
+          }
+        }
+      ],
+      "use_rule": "衣服可以跨篇变化；只有生成实际服装参考并登记哈希后，才将该服装标为有图可用。无衣服设定的自然鸟虫不强行套人类上衣。"
+    },
+    "voice": {
+      "id": "zh-TW-HsiaoChenNeural",
+      "provider": "edge-tts",
+      "rate": "-8%",
+      "pitch": "-6Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "成年亲和，顺着孩子的问题回答；独立于皮皮妈妈旁白。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+    },
+    "prosody": {
+      "baseline": "正常自然口语，不整体拉伸，不套用旧主线-35%。",
+      "emotion_style_api": false,
+      "phrase_policy": "按语义和呼吸断句，不逐字或固定字数切分；问句、犹豫、回应分别留白。",
+      "within_phrase_pause_s": [
+        0.18,
+        0.32
+      ],
+      "between_sentences_pause_s": [
+        0.3,
+        0.5
+      ],
+      "response_pause_s": [
+        0.45,
+        0.7
+      ],
+      "hesitation_pause_s": [
+        0.35,
+        0.65
+      ],
+      "sentence_timing": "以实际原音及词边界校准，停顿参数是起点。",
+      "listen_status": "未认证完整人工听审",
+      "direction": "成年亲和，顺着孩子的问题回答；独立于皮皮妈妈旁白。"
+    },
+    "auditions": [
+      {
+        "kind": "音色基准",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/rabbit_mother/声音/音色基准.mp3",
+          "sha256": "26dc14b57fecf3c66680fca75cd2d30374ac4e7944c6e51202c5b97d576b1148",
+          "bytes": 92972
+        },
+        "duration_s": 5.784,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/rabbit_mother/声音/原音/0_01.mp3",
+              "sha256": "a59390b1daa6670a72d8b1f62f1a5fcfcb152ec3fe2f7e481cff72b5bc8f5c52",
+              "bytes": 17712
+            },
+            "text": "我先在这里等一会儿。",
+            "tts_text": "我先在这里等一会儿。",
+            "voice": {
+              "voice": "zh-TW-HsiaoChenNeural",
+              "rate": "-8%",
+              "pitch": "-6Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.147813,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1043330,
+                "duration": 1630410,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 2945830,
+                "duration": 1902080,
+                "text": "先"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5527080,
+                "duration": 1494580,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7429160,
+                "duration": 1766250,
+                "text": "这"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9195830,
+                "duration": 1494580,
+                "text": "里"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 11233750,
+                "duration": 1358750,
+                "text": "等"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 12864160,
+                "duration": 3668330,
+                "text": "一会"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 16804160,
+                "duration": 2989160,
+                "text": "儿"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 2.194
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/rabbit_mother/声音/原音/0_02.mp3",
+              "sha256": "b7d882fa6bc680ce2e8e89898d7066a96e331f7edcd11387569b4bb7364935e3",
+              "bytes": 21456
+            },
+            "text": "你准备好了，我们再一起走。",
+            "tts_text": "你准备好了，我们再一起走。",
+            "voice": {
+              "voice": "zh-TW-HsiaoChenNeural",
+              "rate": "-8%",
+              "pitch": "-6Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.162667,
+            "pause_after_s": 0.5,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1043330,
+                "duration": 1902080,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3217500,
+                "duration": 1766250,
+                "text": "准"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5119580,
+                "duration": 1494580,
+                "text": "备"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7021660,
+                "duration": 2173750,
+                "text": "好"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9739160,
+                "duration": 2717500,
+                "text": "了"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 14766250,
+                "duration": 1494580,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 16396660,
+                "duration": 1358750,
+                "text": "们"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 18298750,
+                "duration": 4619580,
+                "text": "再一起"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 23597910,
+                "duration": 2853330,
+                "text": "走"
+              }
+            ],
+            "start_s": 2.574,
+            "end_s": 5.253625
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.36257728934288025,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      },
+      {
+        "kind": "断句与语气",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/rabbit_mother/声音/断句与语气.mp3",
+          "sha256": "6d67a4e216f5537c371c7e9a78e028fcc4424b7d710cca8db69a312cb4fc7d9f",
+          "bytes": 92972
+        },
+        "duration_s": 5.784,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/rabbit_mother/声音/原音/1_01.mp3",
+              "sha256": "100cecbcc2c3970ae307e4c2434ccfebf39fdc90e89c93f2b154b0ff9993883c",
+              "bytes": 16416
+            },
+            "text": "你看见的是我呀。",
+            "tts_text": "你看见的是我呀。",
+            "voice": {
+              "voice": "zh-TW-HsiaoChenNeural",
+              "rate": "-12%",
+              "pitch": "-6Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.169167,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1068330,
+                "duration": 1704580,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3482910,
+                "duration": 1988750,
+                "text": "看"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6039580,
+                "duration": 3125000,
+                "text": "见的"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9306660,
+                "duration": 1562500,
+                "text": "是"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 11579580,
+                "duration": 1704580,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 13710410,
+                "duration": 3551250,
+                "text": "呀"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 1.8555
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/rabbit_mother/声音/原音/1_02.mp3",
+              "sha256": "eaf55bdcd78952bf4180398dac91cdf7cac12c464e3e3724087dfe191490d8cc",
+              "bytes": 15984
+            },
+            "text": "你靠过来摸一摸。",
+            "tts_text": "你靠过来摸一摸。",
+            "voice": {
+              "voice": "zh-TW-HsiaoChenNeural",
+              "rate": "-12%",
+              "pitch": "-6Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.1695,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1068330,
+                "duration": 1704580,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3482910,
+                "duration": 1988750,
+                "text": "靠"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5755830,
+                "duration": 5539580,
+                "text": "过来摸"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 11579580,
+                "duration": 5113750,
+                "text": "一摸"
+              }
+            ],
+            "start_s": 2.2355,
+            "end_s": 3.893333
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/rabbit_mother/声音/原音/1_03.mp3",
+              "sha256": "0749f4c4c6634e19b37bdef32226cb3f3027f8cd224fb5bed40b99549630c3b6",
+              "bytes": 11232
+            },
+            "text": "你也有。",
+            "tts_text": "你也有。",
+            "voice": {
+              "voice": "zh-TW-HsiaoChenNeural",
+              "rate": "-12%",
+              "pitch": "-6Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.180729,
+            "pause_after_s": 0.65,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1068330,
+                "duration": 2556660,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3767080,
+                "duration": 1420410,
+                "text": "也"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5471660,
+                "duration": 2556660,
+                "text": "有"
+              }
+            ],
+            "start_s": 4.273333,
+            "end_s": 5.096104
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.3423094153404236,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      }
+    ],
+    "origin": "森林居民新增角色",
+    "sample_plan": [
+      {
+        "kind": "音色基准",
+        "segments": [
+          {
+            "text": "我先在这里等一会儿。",
+            "rate": "-8%",
+            "pitch": "-6Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "你准备好了，我们再一起走。",
+            "rate": "-8%",
+            "pitch": "-6Hz",
+            "pause_after_s": 0.5
+          }
+        ]
+      },
+      {
+        "kind": "断句与语气",
+        "segments": [
+          {
+            "text": "你看见的是我呀。",
+            "rate": "-12%",
+            "pitch": "-6Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "你靠过来摸一摸。",
+            "rate": "-12%",
+            "pitch": "-6Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "你也有。",
+            "rate": "-12%",
+            "pitch": "-6Hz",
+            "pause_after_s": 0.65
+          }
+        ],
+        "note": "剧情短句或同风格试听文字，供音色、回应间隔和表演方向比较；不自动改动剧本。"
+      }
+    ],
+    "asset_root": "03_素材与参数/角色库/角色/rabbit_mother"
+  }
+}

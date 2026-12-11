@@ -1,0 +1,460 @@
+{
+  "generated_from": "03_素材与参数/角色库/manifest.json",
+  "role": {
+    "id": "rabbit_boy",
+    "name": "小兔弟弟",
+    "aliases": [],
+    "series_usage": {
+      "forest_residents": [
+        11
+      ]
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/rabbit_boy/身份图/v001.png",
+        "sha256": "b2936d5d80ee766e555d2a85a518f9e6b103a0516bca3cd5d491e561c521e354",
+        "bytes": 2691252
+      },
+      "anchors": "小兔弟弟，独立兔家庭的幼兔；灰褐绒毛、小奶油色胸斑、短四肢、短圆直立软耳、小粉鼻与小白尾；不是皮皮，不戴星帽。",
+      "version": "v001",
+      "status": "assistant_visually_reviewed_default_user_review_pending",
+      "height_relative_to_pipi": 0.32,
+      "scale_note": "本轮绘本构图的建议比例，不是原作尺寸或生物学数值；透视和特写另算。",
+      "review": "已逐张查看物种、关键特征、四视角与轮廓；用户尚未逐项验收。",
+      "generation": {
+        "prompt": "A professional children's bedtime watercolor picture-book character identity sheet on lightly textured warm ivory paper, matching the project's existing soft rounded plush-animal illustrations: delicate hand-painted fur or feather texture, muted warm earth colors, clean gentle contours, small dark expressive eyes, neutral alert relaxed expression (not permanently sad or sleepy), soft minimal grounding shadow, no scenery. Four consistent views of ONE character only: upper left front full body, upper right three-quarter full body, lower left full side body, lower right a large face detail. Same identity, palette, anatomy and proportions in all views. Do not crop ears, tail, feet or wings. No text, typography, watermark, logo, frames or other animals. Animal anatomy, not a human in an animal costume. Identity only, not a fixed emotion. Very young male rabbit kit for a separate rabbit family (NOT Pipi and not Pipi's sibling). Tiny rounded warm-grey fuzzy body, short limbs, plump cheeks, tiny dusty pink nose, short soft upright rounded ears, small dark newly open eyes. No long drooping Pipi ears, no star hat or clothes. Warm cream chest patch shaped as a small oval, tiny white cotton tail. Identity views in a comfortable curled/seated baby pose; no adult standing humanoid proportions. No blanket obscuring the body.",
+        "source_file": "/workspace/generated_images/exec-60847b90-1be0-42d4-a04e-8847c23fd38b.png",
+        "reference_inputs": [],
+        "correction": null
+      }
+    },
+    "wardrobe": {
+      "policy": "身份固定，服装可按故事、季节和活动更换；同一篇及连续场景保持一致；身份参考和服装参考须同时加载。",
+      "default_id": "natural_v001",
+      "variants": [
+        {
+          "id": "natural_v001",
+          "description": "自然身体与羽毛/绒毛，无衣服；身份基准。",
+          "status": "rendered_natural_identity",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/rabbit_boy/身份图/v001.png",
+              "sha256": "b2936d5d80ee766e555d2a85a518f9e6b103a0516bca3cd5d491e561c521e354",
+              "bytes": 2691252
+            }
+          ]
+        }
+      ],
+      "use_rule": "衣服可以跨篇变化；只有生成实际服装参考并登记哈希后，才将该服装标为有图可用。无衣服设定的自然鸟虫不强行套人类上衣。"
+    },
+    "voice": {
+      "id": "zh-CN-YunxiNeural",
+      "provider": "edge-tts",
+      "rate": "-8%",
+      "pitch": "+12Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "幼小、好奇，问题慢一点；不用婴儿含糊音，保持普通话清楚。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。",
+      "rejected_candidate": {
+        "id": "zh-TW-YunJheNeural",
+        "reason": "2026-12-11 新试听短句多次返回NoAudioReceived；旧已确认小乌龟声线保持不变。"
+      }
+    },
+    "prosody": {
+      "baseline": "正常自然口语，不整体拉伸，不套用旧主线-35%。",
+      "emotion_style_api": false,
+      "phrase_policy": "按语义和呼吸断句，不逐字或固定字数切分；问句、犹豫、回应分别留白。",
+      "within_phrase_pause_s": [
+        0.18,
+        0.32
+      ],
+      "between_sentences_pause_s": [
+        0.3,
+        0.5
+      ],
+      "response_pause_s": [
+        0.45,
+        0.7
+      ],
+      "hesitation_pause_s": [
+        0.35,
+        0.65
+      ],
+      "sentence_timing": "以实际原音及词边界校准，停顿参数是起点。",
+      "listen_status": "未认证完整人工听审",
+      "direction": "幼小、好奇，问题慢一点；不用婴儿含糊音，保持普通话清楚。"
+    },
+    "auditions": [
+      {
+        "kind": "音色基准",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/rabbit_boy/声音/音色基准.mp3",
+          "sha256": "74aed8cccf0edcb3b168d624ff8950749c421f9ce61135e0eed3f280d51f6fb1",
+          "bytes": 70700
+        },
+        "duration_s": 4.392,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/rabbit_boy/声音/原音/0_01.mp3",
+              "sha256": "d8e465b6251e18bac3808b94d3157148d2135055a9ae3a84d8b2636cc193b400",
+              "bytes": 14832
+            },
+            "text": "我先在这里等一会儿。",
+            "tts_text": "我先在这里等一会儿。",
+            "voice": {
+              "voice": "zh-CN-YunxiNeural",
+              "rate": "-8%",
+              "pitch": "+12Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.245875,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1043330,
+                "duration": 2445830,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3489160,
+                "duration": 1494580,
+                "text": "先"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5119580,
+                "duration": 815410,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6070830,
+                "duration": 2037910,
+                "text": "这里"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8108750,
+                "duration": 1358750,
+                "text": "等"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9603330,
+                "duration": 5570830,
+                "text": "一会儿"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 1.357146
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/rabbit_boy/声音/原音/0_02.mp3",
+              "sha256": "44bec475cdec341bc42d78f96b77c04405cd605433879ee74c0393a007de99ca",
+              "bytes": 19152
+            },
+            "text": "你准备好了，我们再一起走。",
+            "tts_text": "你准备好了，我们再一起走。",
+            "voice": {
+              "voice": "zh-CN-YunxiNeural",
+              "rate": "-8%",
+              "pitch": "+12Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.229396,
+            "pause_after_s": 0.5,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1043330,
+                "duration": 2309580,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3489160,
+                "duration": 1902080,
+                "text": "准备"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5527080,
+                "duration": 1766250,
+                "text": "好"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7293330,
+                "duration": 2173750,
+                "text": "了"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 13815410,
+                "duration": 2173750,
+                "text": "我们"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 16125000,
+                "duration": 815410,
+                "text": "再"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 17076250,
+                "duration": 2445410,
+                "text": "一起"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 19521660,
+                "duration": 2989160,
+                "text": "走"
+              }
+            ],
+            "start_s": 1.737146,
+            "end_s": 3.859542
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.4513075351715088,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      },
+      {
+        "kind": "断句与语气",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/rabbit_boy/声音/断句与语气.mp3",
+          "sha256": "1fc6e4c4e8fc4373cd92a9b63466144266f074e6ce6cd8c64c02a62028db31ac",
+          "bytes": 110252
+        },
+        "duration_s": 6.864,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/rabbit_boy/声音/原音/1_01.mp3",
+              "sha256": "1776b84b7be3aa7cdf8d37cdda6aae182c4c1cb5a0e70c26a1d696b4c134afeb",
+              "bytes": 22320
+            },
+            "text": "妈妈，那个大大的东西在动。",
+            "tts_text": "妈妈，那个大大的东西在动。",
+            "voice": {
+              "voice": "zh-CN-YunxiNeural",
+              "rate": "-12%",
+              "pitch": "+12Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.163229,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1068330,
+                "duration": 7812500,
+                "text": "妈妈"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 13284160,
+                "duration": 2556660,
+                "text": "那个"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 15982910,
+                "duration": 3267080,
+                "text": "大大"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 19250000,
+                "duration": 710410,
+                "text": "的"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 20102080,
+                "duration": 2840830,
+                "text": "东西"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 23085410,
+                "duration": 1846250,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 24931660,
+                "duration": 2272910,
+                "text": "动"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 2.774646
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/rabbit_boy/声音/原音/1_02.mp3",
+              "sha256": "c0ad35082cee7418690e0760b4a7b2e138285ddfc40f18978a67161999123154",
+              "bytes": 15696
+            },
+            "text": "可妈妈是软软的。",
+            "tts_text": "可妈妈是软软的。",
+            "voice": {
+              "voice": "zh-CN-YunxiNeural",
+              "rate": "-12%",
+              "pitch": "+12Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.164417,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1068330,
+                "duration": 2840830,
+                "text": "可"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3909160,
+                "duration": 3125000,
+                "text": "妈妈"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7318330,
+                "duration": 1278330,
+                "text": "是"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8738750,
+                "duration": 4687500,
+                "text": "软软"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 13426250,
+                "duration": 2840830,
+                "text": "的"
+              }
+            ],
+            "start_s": 3.154646,
+            "end_s": 4.6905
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/rabbit_boy/声音/原音/1_03.mp3",
+              "sha256": "ff24ff089627f72e57e7e6957b5d657468af23e756efc8ccf36a540fe3314822",
+              "bytes": 14400
+            },
+            "text": "我的藏在哪里？",
+            "tts_text": "我的藏在哪里？",
+            "voice": {
+              "voice": "zh-CN-YunxiNeural",
+              "rate": "-12%",
+              "pitch": "+12Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.307667,
+            "pause_after_s": 0.65,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1068330,
+                "duration": 3408750,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4477080,
+                "duration": 852080,
+                "text": "的"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5471660,
+                "duration": 1988750,
+                "text": "藏"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7460410,
+                "duration": 1136250,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8738750,
+                "duration": 5113750,
+                "text": "哪里"
+              }
+            ],
+            "start_s": 5.0705,
+            "end_s": 6.185083
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.47763028740882874,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      }
+    ],
+    "origin": "森林居民新增角色",
+    "sample_plan": [
+      {
+        "kind": "音色基准",
+        "segments": [
+          {
+            "text": "我先在这里等一会儿。",
+            "rate": "-8%",
+            "pitch": "+12Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "你准备好了，我们再一起走。",
+            "rate": "-8%",
+            "pitch": "+12Hz",
+            "pause_after_s": 0.5
+          }
+        ]
+      },
+      {
+        "kind": "断句与语气",
+        "segments": [
+          {
+            "text": "妈妈，那个大大的东西在动。",
+            "rate": "-12%",
+            "pitch": "+12Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "可妈妈是软软的。",
+            "rate": "-12%",
+            "pitch": "+12Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "我的藏在哪里？",
+            "rate": "-12%",
+            "pitch": "+12Hz",
+            "pause_after_s": 0.65
+          }
+        ],
+        "note": "剧情短句或同风格试听文字，供音色、回应间隔和表演方向比较；不自动改动剧本。"
+      }
+    ],
+    "asset_root": "03_素材与参数/角色库/角色/rabbit_boy"
+  }
+}

@@ -1,0 +1,454 @@
+{
+  "generated_from": "03_素材与参数/角色库/manifest.json",
+  "role": {
+    "id": "young_bat",
+    "name": "小蝙蝠",
+    "aliases": [],
+    "series_usage": {
+      "forest_residents": [
+        12
+      ]
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/young_bat/身份图/v001.png",
+        "sha256": "95de578e330f1bc992d06c22f0c372c01749531538210472c2d1aea1d7638895",
+        "bytes": 2761227
+      },
+      "anchors": "小蝙蝠，较小圆润浅暖棕身形、奶油色口鼻及两侧浅颊斑、大圆耳、肉桂棕膜翼与两后足；不画獠牙或羽翼。",
+      "version": "v001",
+      "status": "assistant_visually_reviewed_default_user_review_pending",
+      "height_relative_to_pipi": 0.16,
+      "scale_note": "本轮绘本构图的建议比例，不是原作尺寸或生物学数值；透视和特写另算。",
+      "review": "已逐张查看物种、关键特征、四视角与轮廓；用户尚未逐项验收。",
+      "generation": {
+        "prompt": "A professional children's bedtime watercolor picture-book character identity sheet on lightly textured warm ivory paper, matching the project's existing soft rounded plush-animal illustrations: delicate hand-painted fur or feather texture, muted warm earth colors, clean gentle contours, small dark expressive eyes, neutral alert relaxed expression (not permanently sad or sleepy), soft minimal grounding shadow, no scenery. Four consistent views of ONE character only: upper left front full body, upper right three-quarter full body, lower left full side body, lower right a large face detail. Same identity, palette, anatomy and proportions in all views. Do not crop ears, tail, feet or wings. No text, typography, watermark, logo, frames or other animals. Animal anatomy, not a human in an animal costume. Identity only, not a fixed emotion. Small child bat, plump light warm-brown furry body, cream muzzle with two light round cheek spots, large softly rounded ears, tiny dark eyes, short rounded muzzle with no fangs. Two dark cinnamon membranous wings attached to forearms and torso, two little hind feet with rounded claws; FOUR total limbs, no extra hands or feather wings. Smaller rounder than adult bat. One open-wing three-quarter view to reveal anatomy. No clothing.",
+        "source_file": "/workspace/generated_images/exec-52ddc8eb-6b85-434a-9d18-9a799e45fdbb.png",
+        "reference_inputs": [],
+        "correction": null
+      }
+    },
+    "wardrobe": {
+      "policy": "身份固定，服装可按故事、季节和活动更换；同一篇及连续场景保持一致；身份参考和服装参考须同时加载。",
+      "default_id": "natural_v001",
+      "variants": [
+        {
+          "id": "natural_v001",
+          "description": "自然身体与羽毛/绒毛，无衣服；身份基准。",
+          "status": "rendered_natural_identity",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/young_bat/身份图/v001.png",
+              "sha256": "95de578e330f1bc992d06c22f0c372c01749531538210472c2d1aea1d7638895",
+              "bytes": 2761227
+            }
+          ]
+        },
+        {
+          "id": "rain_v001",
+          "description": "雨天款：轻便低饱和雨具；不遮挡耳型、翅膀、尾巴或物种特征，不影响飞行。",
+          "status": "design_spec_not_rendered",
+          "references": []
+        },
+        {
+          "id": "winter_v001",
+          "description": "冬日款：素色小围巾或短披肩，翅根和动作关节保持可用；同一集颜色与系法固定。",
+          "status": "design_spec_not_rendered",
+          "references": []
+        }
+      ],
+      "use_rule": "衣服可以跨篇变化；只有生成实际服装参考并登记哈希后，才将该服装标为有图可用。无衣服设定的自然鸟虫不强行套人类上衣。"
+    },
+    "voice": {
+      "id": "zh-CN-YunxiNeural",
+      "provider": "edge-tts",
+      "rate": "+0%",
+      "pitch": "+14Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "年轻、好奇，困时句间留空；不用含字哈欠影响吐字。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。",
+      "rejected_candidate": {
+        "id": "zh-TW-YunJheNeural",
+        "reason": "2026-12-11 新试听短句多次返回NoAudioReceived；旧已确认小乌龟声线保持不变。"
+      }
+    },
+    "prosody": {
+      "baseline": "正常自然口语，不整体拉伸，不套用旧主线-35%。",
+      "emotion_style_api": false,
+      "phrase_policy": "按语义和呼吸断句，不逐字或固定字数切分；问句、犹豫、回应分别留白。",
+      "within_phrase_pause_s": [
+        0.18,
+        0.32
+      ],
+      "between_sentences_pause_s": [
+        0.3,
+        0.5
+      ],
+      "response_pause_s": [
+        0.45,
+        0.7
+      ],
+      "hesitation_pause_s": [
+        0.35,
+        0.65
+      ],
+      "sentence_timing": "以实际原音及词边界校准，停顿参数是起点。",
+      "listen_status": "未认证完整人工听审",
+      "direction": "年轻、好奇，困时句间留空；不用含字哈欠影响吐字。"
+    },
+    "auditions": [
+      {
+        "kind": "音色基准",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/young_bat/声音/音色基准.mp3",
+          "sha256": "58ce866e66ea59ed2c3f9787277c7eac358b438c8ca4db01daa9b16b522648d5",
+          "bytes": 67244
+        },
+        "duration_s": 4.176,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/young_bat/声音/原音/0_01.mp3",
+              "sha256": "ec8343b314ddfc907ef012d77c68ab45df0f991083f1f94a4cef05468031d000",
+              "bytes": 13680
+            },
+            "text": "我先在这里等一会儿。",
+            "tts_text": "我先在这里等一会儿。",
+            "voice": {
+              "voice": "zh-CN-YunxiNeural",
+              "rate": "+0%",
+              "pitch": "+14Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.222542,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1000000,
+                "duration": 2250000,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3250000,
+                "duration": 1375000,
+                "text": "先"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4750000,
+                "duration": 750000,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5625000,
+                "duration": 1875000,
+                "text": "这里"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7500000,
+                "duration": 1250000,
+                "text": "等"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8875000,
+                "duration": 5125000,
+                "text": "一会儿"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 1.283
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/young_bat/声音/原音/0_02.mp3",
+              "sha256": "40745a7604f32288966ba60bee51605de5fb895b8c80c4abb603fd69867df57f",
+              "bytes": 17712
+            },
+            "text": "你准备好了，我们再一起走。",
+            "tts_text": "你准备好了，我们再一起走。",
+            "voice": {
+              "voice": "zh-CN-YunxiNeural",
+              "rate": "+0%",
+              "pitch": "+14Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.208875,
+            "pause_after_s": 0.5,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1000000,
+                "duration": 2125000,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3250000,
+                "duration": 1750000,
+                "text": "准备"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5125000,
+                "duration": 1625000,
+                "text": "好"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6750000,
+                "duration": 2000000,
+                "text": "了"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 12750000,
+                "duration": 2000000,
+                "text": "我们"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 14875000,
+                "duration": 750000,
+                "text": "再"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 15750000,
+                "duration": 2250000,
+                "text": "一起"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 18000000,
+                "duration": 2750000,
+                "text": "走"
+              }
+            ],
+            "start_s": 1.663,
+            "end_s": 3.632021
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.4362024664878845,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      },
+      {
+        "kind": "断句与语气",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/young_bat/声音/断句与语气.mp3",
+          "sha256": "68a8bf4c0aca9bc57ac86a6ef92bee0d179377e3ba3af267e43687d9337c123d",
+          "bytes": 86828
+        },
+        "duration_s": 5.4,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/young_bat/声音/原音/1_01.mp3",
+              "sha256": "7d9f1f85aff00c151d070e0bfc062f2daa92c0ae81a1f8d865423961524bc7ef",
+              "bytes": 11520
+            },
+            "text": "我想等。",
+            "tts_text": "我想等。",
+            "voice": {
+              "voice": "zh-CN-YunxiNeural",
+              "rate": "-4%",
+              "pitch": "+14Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.345521,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1020830,
+                "duration": 3515830,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4536660,
+                "duration": 2083330,
+                "text": "想"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6620000,
+                "duration": 3515830,
+                "text": "等"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 0.842771
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/young_bat/声音/原音/1_02.mp3",
+              "sha256": "8f4803bb9c2416d2589975018316a743d572fa5069a06ed415091e7ee0ea317b",
+              "bytes": 15552
+            },
+            "text": "可是眼皮总往下掉。",
+            "tts_text": "可是眼皮总往下掉。",
+            "voice": {
+              "voice": "zh-CN-YunxiNeural",
+              "rate": "-4%",
+              "pitch": "+14Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.139771,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1020830,
+                "duration": 3125000,
+                "text": "可是"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4276250,
+                "duration": 3906250,
+                "text": "眼皮"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8442910,
+                "duration": 1952910,
+                "text": "总"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 10395830,
+                "duration": 3515830,
+                "text": "往下"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 13911660,
+                "duration": 2864580,
+                "text": "掉"
+              }
+            ],
+            "start_s": 1.222771,
+            "end_s": 2.839687
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/young_bat/声音/原音/1_03.mp3",
+              "sha256": "507ecd191ca3f9618c8514290cc67c89e7406e5f0054dbe357a682b21559685c",
+              "bytes": 16128
+            },
+            "text": "不用谁一直等到很困？",
+            "tts_text": "不用谁一直等到很困？",
+            "voice": {
+              "voice": "zh-CN-YunxiNeural",
+              "rate": "-4%",
+              "pitch": "+14Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.207187,
+            "pause_after_s": 0.65,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1020830,
+                "duration": 3645830,
+                "text": "不用"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4666660,
+                "duration": 1953330,
+                "text": "谁"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6880410,
+                "duration": 1822910,
+                "text": "一直"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8833330,
+                "duration": 2083330,
+                "text": "等到"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 11047080,
+                "duration": 1822910,
+                "text": "很"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 12870000,
+                "duration": 4817910,
+                "text": "困"
+              }
+            ],
+            "start_s": 3.219687,
+            "end_s": 4.712083
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.4459545910358429,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      }
+    ],
+    "origin": "森林居民新增角色",
+    "sample_plan": [
+      {
+        "kind": "音色基准",
+        "segments": [
+          {
+            "text": "我先在这里等一会儿。",
+            "rate": "+0%",
+            "pitch": "+14Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "你准备好了，我们再一起走。",
+            "rate": "+0%",
+            "pitch": "+14Hz",
+            "pause_after_s": 0.5
+          }
+        ]
+      },
+      {
+        "kind": "断句与语气",
+        "segments": [
+          {
+            "text": "我想等。",
+            "rate": "-4%",
+            "pitch": "+14Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "可是眼皮总往下掉。",
+            "rate": "-4%",
+            "pitch": "+14Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "不用谁一直等到很困？",
+            "rate": "-4%",
+            "pitch": "+14Hz",
+            "pause_after_s": 0.65
+          }
+        ],
+        "note": "剧情短句或同风格试听文字，供音色、回应间隔和表演方向比较；不自动改动剧本。"
+      }
+    ],
+    "asset_root": "03_素材与参数/角色库/角色/young_bat"
+  }
+}

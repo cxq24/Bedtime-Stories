@@ -1,0 +1,462 @@
+{
+  "generated_from": "03_素材与参数/角色库/manifest.json",
+  "role": {
+    "id": "grouse_mother",
+    "name": "松鸡妈妈",
+    "aliases": [],
+    "series_usage": {
+      "forest_residents": [
+        19
+      ]
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/grouse_mother/身份图/v001.png",
+        "sha256": "30c7f1d067bd8b7a64494de19e78c56566e77454c7b0f5f7f2890b0b1caa2983",
+        "bytes": 2905192
+      },
+      "anchors": "松鸡妈妈，肉桂灰棕圆身、细扇贝状羽纹、奶油喉与淡颈羽、小羽冠、圆尾带暗色端带；无火鸡垂肉。",
+      "version": "v001",
+      "status": "assistant_visually_reviewed_default_user_review_pending",
+      "height_relative_to_pipi": 0.6,
+      "scale_note": "本轮绘本构图的建议比例，不是原作尺寸或生物学数值；透视和特写另算。",
+      "review": "已逐张查看物种、关键特征、四视角与轮廓；用户尚未逐项验收。",
+      "generation": {
+        "prompt": "A professional children's bedtime watercolor picture-book character identity sheet on lightly textured warm ivory paper, matching the project's existing soft rounded plush-animal illustrations: delicate hand-painted fur or feather texture, muted warm earth colors, clean gentle contours, small dark expressive eyes, neutral alert relaxed expression (not permanently sad or sleepy), soft minimal grounding shadow, no scenery. Four consistent views of ONE character only: upper left front full body, upper right three-quarter full body, lower left full side body, lower right a large face detail. Same identity, palette, anatomy and proportions in all views. Do not crop ears, tail, feet or wings. No text, typography, watermark, logo, frames or other animals. Animal anatomy, not a human in an animal costume. Identity only, not a fixed emotion. Adult ruffed grouse mother, softly rounded cinnamon-grey body with fine warm-brown scalloped mottling, cream throat and faint dark neck ruff, short modest crown crest, small grey beak and warm dark eyes, folded wings and broad rounded tail with a muted dark terminal band, small feathered tan feet. Quiet mature gentle expression. No turkey wattles, no clothes.",
+        "source_file": "/workspace/generated_images/exec-7343bd94-adcc-4a18-8a81-e9d8e77072de.png",
+        "reference_inputs": [],
+        "correction": null
+      }
+    },
+    "wardrobe": {
+      "policy": "身份固定，服装可按故事、季节和活动更换；同一篇及连续场景保持一致；身份参考和服装参考须同时加载。",
+      "default_id": "natural_v001",
+      "variants": [
+        {
+          "id": "natural_v001",
+          "description": "自然身体与羽毛/绒毛，无衣服；身份基准。",
+          "status": "rendered_natural_identity",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/grouse_mother/身份图/v001.png",
+              "sha256": "30c7f1d067bd8b7a64494de19e78c56566e77454c7b0f5f7f2890b0b1caa2983",
+              "bytes": 2905192
+            }
+          ]
+        },
+        {
+          "id": "rain_v001",
+          "description": "雨天款：轻便低饱和雨具；不遮挡耳型、翅膀、尾巴或物种特征，不影响飞行。",
+          "status": "design_spec_not_rendered",
+          "references": []
+        },
+        {
+          "id": "winter_v001",
+          "description": "冬日款：素色小围巾或短披肩，翅根和动作关节保持可用；同一集颜色与系法固定。",
+          "status": "design_spec_not_rendered",
+          "references": []
+        }
+      ],
+      "use_rule": "衣服可以跨篇变化；只有生成实际服装参考并登记哈希后，才将该服装标为有图可用。无衣服设定的自然鸟虫不强行套人类上衣。"
+    },
+    "voice": {
+      "id": "en-US-AvaMultilingualNeural",
+      "provider": "edge-tts",
+      "rate": "-8%",
+      "pitch": "-2Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "柔和有条理，先解释眼前，再给行动提示，睡前收尾轻。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+    },
+    "prosody": {
+      "baseline": "正常自然口语，不整体拉伸，不套用旧主线-35%。",
+      "emotion_style_api": false,
+      "phrase_policy": "按语义和呼吸断句，不逐字或固定字数切分；问句、犹豫、回应分别留白。",
+      "within_phrase_pause_s": [
+        0.18,
+        0.32
+      ],
+      "between_sentences_pause_s": [
+        0.3,
+        0.5
+      ],
+      "response_pause_s": [
+        0.45,
+        0.7
+      ],
+      "hesitation_pause_s": [
+        0.35,
+        0.65
+      ],
+      "sentence_timing": "以实际原音及词边界校准，停顿参数是起点。",
+      "listen_status": "未认证完整人工听审",
+      "direction": "柔和有条理，先解释眼前，再给行动提示，睡前收尾轻。"
+    },
+    "auditions": [
+      {
+        "kind": "音色基准",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/grouse_mother/声音/音色基准.mp3",
+          "sha256": "f85dcf39c0425c3867b9841f0802198df64eb24cf69738b4ae4b33840b819063",
+          "bytes": 86060
+        },
+        "duration_s": 5.352,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/grouse_mother/声音/原音/0_01.mp3",
+              "sha256": "607b894153ed19145a7a37bc19ae7417d83c271522d5f8539899090e01f9bc33",
+              "bytes": 11808
+            },
+            "text": "我先在这里等一会儿。",
+            "tts_text": "我先在这里等一会儿。",
+            "voice": {
+              "voice": "en-US-AvaMultilingualNeural",
+              "rate": "-8%",
+              "pitch": "-2Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.07725,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 951250,
+                "duration": 1358330,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 2309580,
+                "duration": 2173750,
+                "text": "先"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4619580,
+                "duration": 1358750,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5978330,
+                "duration": 2581250,
+                "text": "这里"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8559580,
+                "duration": 1494580,
+                "text": "等"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 10054160,
+                "duration": 5706660,
+                "text": "一会儿"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 1.724812
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/grouse_mother/声音/原音/0_02.mp3",
+              "sha256": "777cd6df00a971382b5e45cb1d444dcfcf95f0f6ec0eb0bd40d324f3ebe248cd",
+              "bytes": 18720
+            },
+            "text": "你准备好了，我们再一起走。",
+            "tts_text": "你准备好了，我们再一起走。",
+            "voice": {
+              "voice": "en-US-AvaMultilingualNeural",
+              "rate": "-8%",
+              "pitch": "-2Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.065271,
+            "pause_after_s": 0.5,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 815410,
+                "duration": 1222500,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 2037910,
+                "duration": 3668330,
+                "text": "准备"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5842500,
+                "duration": 3396660,
+                "text": "好"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9239160,
+                "duration": 2853330,
+                "text": "了"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 15625000,
+                "duration": 2445830,
+                "text": "我们"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 18206660,
+                "duration": 1358750,
+                "text": "再"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 19701250,
+                "duration": 3668330,
+                "text": "一起"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 23369580,
+                "duration": 3940410,
+                "text": "走"
+              }
+            ],
+            "start_s": 2.104812,
+            "end_s": 4.820813
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.41819608211517334,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      },
+      {
+        "kind": "断句与语气",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/grouse_mother/声音/断句与语气.mp3",
+          "sha256": "01bd655c17eccda1a86199ad9ef2a6cf9bd20c57d097b0feedf5c3aae6f76f22",
+          "bytes": 101036
+        },
+        "duration_s": 6.288,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/grouse_mother/声音/原音/1_01.mp3",
+              "sha256": "56e629f5386b93c455146a69c932eb7b870ab645ce98e64250b57bfc55c32dcd",
+              "bytes": 11232
+            },
+            "text": "是雪。",
+            "tts_text": "是雪。",
+            "voice": {
+              "voice": "en-US-AvaMultilingualNeural",
+              "rate": "-12%",
+              "pitch": "-2Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.065958,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1136250,
+                "duration": 2272910,
+                "text": "是"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3409160,
+                "duration": 4545410,
+                "text": "雪"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 0.964083
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/grouse_mother/声音/原音/1_02.mp3",
+              "sha256": "35185fa7aaa47b6b654c75c6326abfa6f7f57ee5ff304c474e42e221bac8a36c",
+              "bytes": 11232
+            },
+            "text": "你还没见过呢。",
+            "tts_text": "你还没见过呢。",
+            "voice": {
+              "voice": "en-US-AvaMultilingualNeural",
+              "rate": "-12%",
+              "pitch": "-2Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.072875,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 994160,
+                "duration": 994160,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 2130830,
+                "duration": 1704580,
+                "text": "还"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3835410,
+                "duration": 1420410,
+                "text": "没"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5397910,
+                "duration": 3125000,
+                "text": "见"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8522910,
+                "duration": 2130410,
+                "text": "过"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 10653330,
+                "duration": 2556660,
+                "text": "呢"
+              }
+            ],
+            "start_s": 1.344083,
+            "end_s": 2.665875
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/grouse_mother/声音/原音/1_03.mp3",
+              "sha256": "2f1beccb7fb6d1fb5787211f0ab36e08352271161f61d43a11e70e747ebc19f6",
+              "bytes": 17712
+            },
+            "text": "走自己的就好，我在后面。",
+            "tts_text": "走自己的就好，我在后面。",
+            "voice": {
+              "voice": "en-US-AvaMultilingualNeural",
+              "rate": "-12%",
+              "pitch": "-2Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.056104,
+            "pause_after_s": 0.65,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 994160,
+                "duration": 1704580,
+                "text": "走"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 2840830,
+                "duration": 3125000,
+                "text": "自己"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5965830,
+                "duration": 852080,
+                "text": "的"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6960410,
+                "duration": 1846250,
+                "text": "就"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8806660,
+                "duration": 3977080,
+                "text": "好"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 15625000,
+                "duration": 1704580,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 17329580,
+                "duration": 1562500,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 18892080,
+                "duration": 6534160,
+                "text": "后面"
+              }
+            ],
+            "start_s": 3.045875,
+            "end_s": 5.601354
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.44202983379364014,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      }
+    ],
+    "origin": "森林居民新增角色",
+    "sample_plan": [
+      {
+        "kind": "音色基准",
+        "segments": [
+          {
+            "text": "我先在这里等一会儿。",
+            "rate": "-8%",
+            "pitch": "-2Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "你准备好了，我们再一起走。",
+            "rate": "-8%",
+            "pitch": "-2Hz",
+            "pause_after_s": 0.5
+          }
+        ]
+      },
+      {
+        "kind": "断句与语气",
+        "segments": [
+          {
+            "text": "是雪。",
+            "rate": "-12%",
+            "pitch": "-2Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "你还没见过呢。",
+            "rate": "-12%",
+            "pitch": "-2Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "走自己的就好，我在后面。",
+            "rate": "-12%",
+            "pitch": "-2Hz",
+            "pause_after_s": 0.65
+          }
+        ],
+        "note": "剧情短句或同风格试听文字，供音色、回应间隔和表演方向比较；不自动改动剧本。"
+      }
+    ],
+    "asset_root": "03_素材与参数/角色库/角色/grouse_mother"
+  }
+}

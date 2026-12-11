@@ -1,0 +1,83 @@
+{
+  "generated_from": "03_素材与参数/角色库/manifest.json",
+  "role": {
+    "id": "young_turkey_group",
+    "name": "幼火鸡群",
+    "aliases": [],
+    "series_usage": {
+      "forest_residents": [
+        17
+      ]
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/young_turkey_group/身份图/v001.png",
+        "sha256": "e5d0e4893701377644b24f46c248ecaad8ce3d5eeece63d53aba40d12b973690",
+        "bytes": 2861621
+      },
+      "anchors": "幼火鸡群固定三只，暖棕肉桂绒羽、短喙、短尾、合拢细纹小翅；用素额、奶油眉斑、深额三个轻微固定差异区分，不换物种。",
+      "version": "v001",
+      "status": "assistant_visually_reviewed_default_user_review_pending",
+      "height_relative_to_pipi": 0.4,
+      "scale_note": "本轮绘本构图的建议比例，不是原作尺寸或生物学数值；透视和特写另算。",
+      "review": "已逐张查看物种、关键特征、四视角与轮廓；用户尚未逐项验收。",
+      "generation": {
+        "prompt": "A professional children's bedtime watercolor picture-book character identity sheet on lightly textured warm ivory paper, matching the project's existing soft rounded plush-animal illustrations: delicate hand-painted fur or feather texture, muted warm earth colors, clean gentle contours, small dark expressive eyes, neutral alert relaxed expression (not permanently sad or sleepy), soft minimal grounding shadow, no scenery. Four consistent views of ONE character only: upper left front full body, upper right three-quarter full body, lower left full side body, lower right a large face detail. Same identity, palette, anatomy and proportions in all views. Do not crop ears, tail, feet or wings. No text, typography, watermark, logo, frames or other animals. Animal anatomy, not a human in an animal costume. Identity only, not a fixed emotion. A single identity reference sheet for a GROUP of THREE young wild turkeys (silent background siblings). Each is the same juvenile species with soft brown and cinnamon down, tiny pale beaks, short grey-rose heads, compact folded barred wings and short folded tails, no big male tail display and no clothing. Upper-left view: all three full bodies standing together, upper-right: all three at three-quarter angle, lower-left: all three side view in a row, lower-right: three face details. Subtle stable distinguishing crown markings: one plain crown, one small cream brow patch, one slightly darker crown. All three should appear in all panels, not adult turkeys.",
+        "source_file": "/workspace/generated_images/exec-924209a9-c769-45bd-accd-111d220caea5.png",
+        "reference_inputs": [],
+        "correction": null
+      }
+    },
+    "wardrobe": {
+      "policy": "身份固定，服装可按故事、季节和活动更换；同一篇及连续场景保持一致；身份参考和服装参考须同时加载。",
+      "default_id": "natural_v001",
+      "variants": [
+        {
+          "id": "natural_v001",
+          "description": "自然身体与羽毛/绒毛，无衣服；身份基准。",
+          "status": "rendered_natural_identity",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/young_turkey_group/身份图/v001.png",
+              "sha256": "e5d0e4893701377644b24f46c248ecaad8ce3d5eeece63d53aba40d12b973690",
+              "bytes": 2861621
+            }
+          ]
+        }
+      ],
+      "use_rule": "衣服可以跨篇变化；只有生成实际服装参考并登记哈希后，才将该服装标为有图可用。无衣服设定的自然鸟虫不强行套人类上衣。"
+    },
+    "voice": {
+      "id": null,
+      "status": "not_required_no_dialogue",
+      "note": "本稿只有画面出场，无独立台词；不把旁白当成其角色音色，新增对白时再分配具体成员声音。"
+    },
+    "prosody": {
+      "baseline": "正常自然口语，不整体拉伸，不套用旧主线-35%。",
+      "emotion_style_api": false,
+      "phrase_policy": "按语义和呼吸断句，不逐字或固定字数切分；问句、犹豫、回应分别留白。",
+      "within_phrase_pause_s": [
+        0.18,
+        0.32
+      ],
+      "between_sentences_pause_s": [
+        0.3,
+        0.5
+      ],
+      "response_pause_s": [
+        0.45,
+        0.7
+      ],
+      "hesitation_pause_s": [
+        0.35,
+        0.65
+      ],
+      "sentence_timing": "以实际原音及词边界校准，停顿参数是起点。",
+      "listen_status": "未认证完整人工听审"
+    },
+    "auditions": [],
+    "origin": "森林居民无对白群体",
+    "asset_root": "03_素材与参数/角色库/角色/young_turkey_group"
+  }
+}

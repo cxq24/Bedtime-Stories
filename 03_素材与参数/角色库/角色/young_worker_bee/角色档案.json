@@ -1,0 +1,469 @@
+{
+  "generated_from": "03_素材与参数/角色库/manifest.json",
+  "role": {
+    "id": "young_worker_bee",
+    "name": "小工蜂",
+    "aliases": [],
+    "series_usage": {
+      "forest_residents": [
+        6,
+        13
+      ]
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/young_worker_bee/身份图/v001.png",
+        "sha256": "691c0080bdd20dcb1d78c9251f3476e9f3acfb27b070f6f17091ccb51b887daf",
+        "bytes": 2723043
+      },
+      "anchors": "小工蜂，金黄圆头胸、深棕横带腹部、两根短弯触角、两对浅透明翅、六足；幼小圆润体型，保持各视角参考中的横带位置。",
+      "version": "v001",
+      "status": "assistant_visually_reviewed_default_user_review_pending",
+      "height_relative_to_pipi": 0.06,
+      "scale_note": "本轮绘本构图的建议比例，不是原作尺寸或生物学数值；透视和特写另算。",
+      "review": "已逐张查看物种、关键特征、四视角与轮廓；用户尚未逐项验收。",
+      "generation": {
+        "prompt": "A professional children's bedtime watercolor picture-book character identity sheet on lightly textured warm ivory paper, matching the project's existing soft rounded plush-animal illustrations: delicate hand-painted fur or feather texture, muted warm earth colors, clean gentle contours, small dark expressive eyes, neutral alert relaxed expression (not permanently sad or sleepy), soft minimal grounding shadow, no scenery. Four consistent views of ONE character only: upper left front full body, upper right three-quarter full body, lower left full side body, lower right a large face detail. Same identity, palette, anatomy and proportions in all views. Do not crop ears, tail, feet or wings. No text, typography, watermark, logo, frames or other animals. Animal anatomy, not a human in an animal costume. Identity only, not a fixed emotion. Young female worker honeybee, fuzzy ochre gold round head and chest, petite golden abdomen with exactly three soft dark-brown bands, two short bent antennae, small dark eyes, two pairs of translucent pale wings, SIX gently curved insect legs. Childlike small soft proportions, attentive expression. Natural bee anatomy: no clothes, no lips, no human arms, no crown. Friendly rather than realistic scary.",
+        "source_file": "/workspace/generated_images/exec-8dbdefef-5d71-49c9-a55d-52c6c62ccc9d.png",
+        "reference_inputs": [],
+        "correction": null
+      }
+    },
+    "wardrobe": {
+      "policy": "身份固定，服装可按故事、季节和活动更换；同一篇及连续场景保持一致；身份参考和服装参考须同时加载。",
+      "default_id": "natural_v001",
+      "variants": [
+        {
+          "id": "natural_v001",
+          "description": "自然身体与羽毛/绒毛，无衣服；身份基准。",
+          "status": "rendered_natural_identity",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/young_worker_bee/身份图/v001.png",
+              "sha256": "691c0080bdd20dcb1d78c9251f3476e9f3acfb27b070f6f17091ccb51b887daf",
+              "bytes": 2723043
+            }
+          ]
+        }
+      ],
+      "use_rule": "衣服可以跨篇变化；只有生成实际服装参考并登记哈希后，才将该服装标为有图可用。无衣服设定的自然鸟虫不强行套人类上衣。"
+    },
+    "voice": {
+      "id": "zh-CN-XiaoyiNeural",
+      "provider": "edge-tts",
+      "rate": "-5%",
+      "pitch": "+8Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "年轻，兴奋时短句略快；害怕或疲倦时放低语气，允许说累。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+    },
+    "prosody": {
+      "baseline": "正常自然口语，不整体拉伸，不套用旧主线-35%。",
+      "emotion_style_api": false,
+      "phrase_policy": "按语义和呼吸断句，不逐字或固定字数切分；问句、犹豫、回应分别留白。",
+      "within_phrase_pause_s": [
+        0.18,
+        0.32
+      ],
+      "between_sentences_pause_s": [
+        0.3,
+        0.5
+      ],
+      "response_pause_s": [
+        0.45,
+        0.7
+      ],
+      "hesitation_pause_s": [
+        0.35,
+        0.65
+      ],
+      "sentence_timing": "以实际原音及词边界校准，停顿参数是起点。",
+      "listen_status": "未认证完整人工听审",
+      "direction": "年轻，兴奋时短句略快；害怕或疲倦时放低语气，允许说累。"
+    },
+    "auditions": [
+      {
+        "kind": "音色基准",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/young_worker_bee/声音/音色基准.mp3",
+          "sha256": "73ed97ca688437a1a761ac7225bcf2ecfe76c6429af7c658a16f9ea0709fbba4",
+          "bytes": 73772
+        },
+        "duration_s": 4.584,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/young_worker_bee/声音/原音/0_01.mp3",
+              "sha256": "1d1533b2ee25259808fb14f5521e37960625a00bb8f894b896ed2bc61d92285c",
+              "bytes": 13680
+            },
+            "text": "我先在这里等一会儿。",
+            "tts_text": "我先在这里等一会儿。",
+            "voice": {
+              "voice": "zh-CN-XiaoyiNeural",
+              "rate": "-5%",
+              "pitch": "+8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.119896,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1026250,
+                "duration": 1184160,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 2210410,
+                "duration": 2105410,
+                "text": "先"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4447500,
+                "duration": 1052500,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5631660,
+                "duration": 2500000,
+                "text": "这里"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8131660,
+                "duration": 1447500,
+                "text": "等"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9710410,
+                "duration": 3815830,
+                "text": "一会儿"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 1.499542
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/young_worker_bee/声音/原音/0_02.mp3",
+              "sha256": "c901bb93cc9e91281e9f5b0e53cecd2ed8e595504d909eb5c91b3037b633bdaa",
+              "bytes": 18576
+            },
+            "text": "你准备好了，我们再一起走。",
+            "tts_text": "你准备好了，我们再一起走。",
+            "voice": {
+              "voice": "zh-CN-XiaoyiNeural",
+              "rate": "-5%",
+              "pitch": "+8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.112667,
+            "pause_after_s": 0.5,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1026250,
+                "duration": 1315830,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 2473750,
+                "duration": 2763330,
+                "text": "准备"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5368330,
+                "duration": 2500000,
+                "text": "好"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7868330,
+                "duration": 2368330,
+                "text": "了"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 13263330,
+                "duration": 1973750,
+                "text": "我们"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 15368330,
+                "duration": 1315830,
+                "text": "再"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 16815830,
+                "duration": 2762910,
+                "text": "一起"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 19578750,
+                "duration": 2236660,
+                "text": "走"
+              }
+            ],
+            "start_s": 1.879542,
+            "end_s": 4.053937
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.32768547534942627,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      },
+      {
+        "kind": "断句与语气",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/young_worker_bee/声音/断句与语气.mp3",
+          "sha256": "d542f4bacf671373f7b9d5b80dbe0e9557c74eafbb1fdefe8b255ed15b71aae8",
+          "bytes": 127916
+        },
+        "duration_s": 7.968,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/young_worker_bee/声音/原音/1_01.mp3",
+              "sha256": "6936161e8488418201c6872f0011c95e3bc73e523552e6ebef5ffc6299d30975",
+              "bytes": 19008
+            },
+            "text": "新家什么时候才算搬好？",
+            "tts_text": "新家什么时候才算搬好？",
+            "voice": {
+              "voice": "zh-CN-XiaoyiNeural",
+              "rate": "-9%",
+              "pitch": "+8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.132688,
+            "pause_after_s": 0.6,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1049580,
+                "duration": 3845830,
+                "text": "新"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4895410,
+                "duration": 2197910,
+                "text": "家"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7230830,
+                "duration": 5906660,
+                "text": "什么时候"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 13274580,
+                "duration": 1648330,
+                "text": "才"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 14922910,
+                "duration": 1785830,
+                "text": "算"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 16846250,
+                "duration": 5357080,
+                "text": "搬好"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 2.359042
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/young_worker_bee/声音/原音/1_02.mp3",
+              "sha256": "4736196aabe3b29fb0c69e3afd5c75a7d3e9631abe67190a65c114e7dab6f289",
+              "bytes": 20160
+            },
+            "text": "我还以为，只有我嫌事情多。",
+            "tts_text": "我还以为，只有我嫌事情多。",
+            "voice": {
+              "voice": "zh-CN-XiaoyiNeural",
+              "rate": "-9%",
+              "pitch": "+8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.123313,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1049580,
+                "duration": 1236250,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 2285830,
+                "duration": 2060410,
+                "text": "还"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4483330,
+                "duration": 4395410,
+                "text": "以为"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 11214160,
+                "duration": 2884580,
+                "text": "只有"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 14236250,
+                "duration": 1373750,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 15610000,
+                "duration": 2335000,
+                "text": "嫌"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 18082500,
+                "duration": 3434160,
+                "text": "事情"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 21516660,
+                "duration": 2610000,
+                "text": "多"
+              }
+            ],
+            "start_s": 2.959042,
+            "end_s": 5.356312
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/young_worker_bee/声音/原音/1_03.mp3",
+              "sha256": "902e2265ca03c4deaf7dc7187a7b3d085235b3201efe80dfac83991adcafd9d5",
+              "bytes": 15120
+            },
+            "text": "现在可以歇一会儿吗？",
+            "tts_text": "现在可以歇一会儿吗？",
+            "voice": {
+              "voice": "zh-CN-XiaoyiNeural",
+              "rate": "-9%",
+              "pitch": "+8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.126958,
+            "pause_after_s": 0.65,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1049580,
+                "duration": 4807500,
+                "text": "现在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5994580,
+                "duration": 2335000,
+                "text": "可以"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8467080,
+                "duration": 1648330,
+                "text": "歇"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 10115410,
+                "duration": 3434160,
+                "text": "一会儿"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 13549580,
+                "duration": 2060410,
+                "text": "吗"
+              }
+            ],
+            "start_s": 5.736313,
+            "end_s": 7.280688
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.3694950342178345,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      }
+    ],
+    "origin": "森林居民新增角色",
+    "sample_plan": [
+      {
+        "kind": "音色基准",
+        "segments": [
+          {
+            "text": "我先在这里等一会儿。",
+            "rate": "-5%",
+            "pitch": "+8Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "你准备好了，我们再一起走。",
+            "rate": "-5%",
+            "pitch": "+8Hz",
+            "pause_after_s": 0.5
+          }
+        ]
+      },
+      {
+        "kind": "断句与语气",
+        "segments": [
+          {
+            "text": "新家什么时候才算搬好？",
+            "rate": "-9%",
+            "pitch": "+8Hz",
+            "pause_after_s": 0.6
+          },
+          {
+            "text": "我还以为，只有我嫌事情多。",
+            "rate": "-9%",
+            "pitch": "+8Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "现在可以歇一会儿吗？",
+            "rate": "-9%",
+            "pitch": "+8Hz",
+            "pause_after_s": 0.65
+          }
+        ],
+        "note": "剧情短句或同风格试听文字，供音色、回应间隔和表演方向比较；不自动改动剧本。"
+      }
+    ],
+    "asset_root": "03_素材与参数/角色库/角色/young_worker_bee"
+  }
+}

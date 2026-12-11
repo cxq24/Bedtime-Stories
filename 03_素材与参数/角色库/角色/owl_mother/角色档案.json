@@ -1,0 +1,462 @@
+{
+  "generated_from": "03_素材与参数/角色库/manifest.json",
+  "role": {
+    "id": "owl_mother",
+    "name": "猫头鹰妈妈",
+    "aliases": [],
+    "series_usage": {
+      "forest_residents": [
+        2
+      ]
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/owl_mother/身份图/v001.png",
+        "sha256": "f103ac4857664679d1993cfd21d5678cb8f3858a91e35f9aeb173296f72a8493",
+        "bytes": 2915245
+      },
+      "anchors": "成年猫头鹰，较丰满的栗棕身形、宽奶油色面盘、短圆耳簇、琥珀色眼；胸前细碎棕色纹，与爸爸及小猫头鹰圆圆分别保持身份。",
+      "version": "v001",
+      "status": "assistant_visually_reviewed_default_user_review_pending",
+      "height_relative_to_pipi": 1.2,
+      "scale_note": "本轮绘本构图的建议比例，不是原作尺寸或生物学数值；透视和特写另算。",
+      "review": "已逐张查看物种、关键特征、四视角与轮廓；用户尚未逐项验收。",
+      "generation": {
+        "prompt": "A professional children's bedtime watercolor picture-book character identity sheet on lightly textured warm ivory paper, matching the project's existing soft rounded plush-animal illustrations: delicate hand-painted fur or feather texture, muted warm earth colors, clean gentle contours, small dark expressive eyes, neutral alert relaxed expression (not permanently sad or sleepy), soft minimal grounding shadow, no scenery. Four consistent views of ONE character only: upper left front full body, upper right three-quarter full body, lower left full side body, lower right a large face detail. Same identity, palette, anatomy and proportions in all views. Do not crop ears, tail, feet or wings. No text, typography, watermark, logo, frames or other animals. Animal anatomy, not a human in an animal costume. Identity only, not a fixed emotion. Adult female owl mother, slightly fuller and taller owl silhouette than father, warm chestnut upper feathers, broad cream face disk with two small rounded ear tufts, amber brown eyes, small charcoal hooked beak, cream breast with finer chestnut vertical mottling, folded rounded wings, feathered feet. Calm capable face, no lashes caricature, no clothing, no glasses. Distinct from a tiny child owl.",
+        "source_file": "/workspace/generated_images/exec-fc19ccb5-3d44-4edc-91ec-e74462826758.png",
+        "reference_inputs": [],
+        "correction": null
+      }
+    },
+    "wardrobe": {
+      "policy": "身份固定，服装可按故事、季节和活动更换；同一篇及连续场景保持一致；身份参考和服装参考须同时加载。",
+      "default_id": "natural_v001",
+      "variants": [
+        {
+          "id": "natural_v001",
+          "description": "自然身体与羽毛/绒毛，无衣服；身份基准。",
+          "status": "rendered_natural_identity",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/owl_mother/身份图/v001.png",
+              "sha256": "f103ac4857664679d1993cfd21d5678cb8f3858a91e35f9aeb173296f72a8493",
+              "bytes": 2915245
+            }
+          ]
+        },
+        {
+          "id": "rain_v001",
+          "description": "雨天款：轻便低饱和雨具；不遮挡耳型、翅膀、尾巴或物种特征，不影响飞行。",
+          "status": "design_spec_not_rendered",
+          "references": []
+        },
+        {
+          "id": "winter_v001",
+          "description": "冬日款：素色小围巾或短披肩，翅根和动作关节保持可用；同一集颜色与系法固定。",
+          "status": "design_spec_not_rendered",
+          "references": []
+        }
+      ],
+      "use_rule": "衣服可以跨篇变化；只有生成实际服装参考并登记哈希后，才将该服装标为有图可用。无衣服设定的自然鸟虫不强行套人类上衣。"
+    },
+    "voice": {
+      "id": "en-US-EmmaMultilingualNeural",
+      "provider": "edge-tts",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "稳妥温暖，询问简短，交接清晰，不用训斥腔。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+    },
+    "prosody": {
+      "baseline": "正常自然口语，不整体拉伸，不套用旧主线-35%。",
+      "emotion_style_api": false,
+      "phrase_policy": "按语义和呼吸断句，不逐字或固定字数切分；问句、犹豫、回应分别留白。",
+      "within_phrase_pause_s": [
+        0.18,
+        0.32
+      ],
+      "between_sentences_pause_s": [
+        0.3,
+        0.5
+      ],
+      "response_pause_s": [
+        0.45,
+        0.7
+      ],
+      "hesitation_pause_s": [
+        0.35,
+        0.65
+      ],
+      "sentence_timing": "以实际原音及词边界校准，停顿参数是起点。",
+      "listen_status": "未认证完整人工听审",
+      "direction": "稳妥温暖，询问简短，交接清晰，不用训斥腔。"
+    },
+    "auditions": [
+      {
+        "kind": "音色基准",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/owl_mother/声音/音色基准.mp3",
+          "sha256": "c1699935f6bf4faeeff481767a322104b157ccef9d71aee879bdedaddc291033",
+          "bytes": 96428
+        },
+        "duration_s": 6.0,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/owl_mother/声音/原音/0_01.mp3",
+              "sha256": "fc79bd799a48204af38077db045966e552a4aff264add087404c7320061ce86e",
+              "bytes": 13968
+            },
+            "text": "我先在这里等一会儿。",
+            "tts_text": "我先在这里等一会儿。",
+            "voice": {
+              "voice": "en-US-EmmaMultilingualNeural",
+              "rate": "-10%",
+              "pitch": "+0Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.091563,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 972080,
+                "duration": 1527910,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 2500000,
+                "duration": 2638750,
+                "text": "先"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5277910,
+                "duration": 1527910,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6944580,
+                "duration": 3888750,
+                "text": "这里"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 10833330,
+                "duration": 1944580,
+                "text": "等"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 12916660,
+                "duration": 6388750,
+                "text": "一会儿"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 2.075771
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/owl_mother/声音/原音/0_02.mp3",
+              "sha256": "f9d4c9e98a54be4df3a310cc038ef83c69d675872ab64128ab1500829f3eb503",
+              "bytes": 20592
+            },
+            "text": "你准备好了，我们再一起走。",
+            "tts_text": "你准备好了，我们再一起走。",
+            "voice": {
+              "voice": "en-US-EmmaMultilingualNeural",
+              "rate": "-10%",
+              "pitch": "+0Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.080792,
+            "pause_after_s": 0.5,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 833330,
+                "duration": 1527910,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 2500000,
+                "duration": 4027910,
+                "text": "准备"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6666660,
+                "duration": 3472080,
+                "text": "好"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 10138750,
+                "duration": 2916660,
+                "text": "了"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 15555410,
+                "duration": 3194580,
+                "text": "我们"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 18888750,
+                "duration": 1944580,
+                "text": "再"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 20972080,
+                "duration": 4722080,
+                "text": "一起"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 25694580,
+                "duration": 4444580,
+                "text": "走"
+              }
+            ],
+            "start_s": 2.455771,
+            "end_s": 5.461875
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.35638538002967834,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      },
+      {
+        "kind": "断句与语气",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/owl_mother/声音/断句与语气.mp3",
+          "sha256": "71b22baf897212e120cfe370111685039c293a05d3ac6053b36238fda0c5a4bc",
+          "bytes": 154412
+        },
+        "duration_s": 9.624,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/owl_mother/声音/原音/1_01.mp3",
+              "sha256": "0a177c92396db5195f2e6eb0c0b66ca09f3619f07d89fb25980d8d65b959d2b4",
+              "bytes": 11232
+            },
+            "text": "怎么样？",
+            "tts_text": "怎么样？",
+            "voice": {
+              "voice": "en-US-EmmaMultilingualNeural",
+              "rate": "-14%",
+              "pitch": "+0Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.083521,
+            "pause_after_s": 0.6,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 872080,
+                "duration": 8430410,
+                "text": "怎么样"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 1.061937
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/owl_mother/声音/原音/1_02.mp3",
+              "sha256": "9b2f13f8562fbf0dee5e85d559ab1d89fe54849a8ac1defc514e2be0a47d5f36",
+              "bytes": 23616
+            },
+            "text": "你平时也是这样，一直等着？",
+            "tts_text": "你平时也是这样，一直等着？",
+            "voice": {
+              "voice": "en-US-EmmaMultilingualNeural",
+              "rate": "-14%",
+              "pitch": "+0Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.086104,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 872080,
+                "duration": 1744160,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 2616250,
+                "duration": 7267500,
+                "text": "平时"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 10610410,
+                "duration": 2180410,
+                "text": "也"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 12790830,
+                "duration": 1744160,
+                "text": "是"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 14680410,
+                "duration": 5813750,
+                "text": "这样"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 23691660,
+                "duration": 4651250,
+                "text": "一直"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 28488330,
+                "duration": 2616250,
+                "text": "等"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 31104580,
+                "duration": 3924580,
+                "text": "着"
+              }
+            ],
+            "start_s": 1.661937,
+            "end_s": 5.150062
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/owl_mother/声音/原音/1_03.mp3",
+              "sha256": "36d85010a44f0ad0cb3c86455cac19d92165500e56c3dd8e322680ab8163fa5a",
+              "bytes": 23184
+            },
+            "text": "好。你先进巢，我再走。",
+            "tts_text": "好。你先进巢，我再走。",
+            "voice": {
+              "voice": "en-US-EmmaMultilingualNeural",
+              "rate": "-14%",
+              "pitch": "+0Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.093438,
+            "pause_after_s": 0.65,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1017500,
+                "duration": 4941660,
+                "text": "好"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 10465000,
+                "duration": 1598750,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 12209160,
+                "duration": 5087080,
+                "text": "先进"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 17296660,
+                "duration": 4796660,
+                "text": "巢"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 24854580,
+                "duration": 1598750,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 26598750,
+                "duration": 2761660,
+                "text": "再"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 29360410,
+                "duration": 4941660,
+                "text": "走"
+              }
+            ],
+            "start_s": 5.530062,
+            "end_s": 8.933771
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.33012253046035767,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      }
+    ],
+    "origin": "森林居民新增角色",
+    "sample_plan": [
+      {
+        "kind": "音色基准",
+        "segments": [
+          {
+            "text": "我先在这里等一会儿。",
+            "rate": "-10%",
+            "pitch": "+0Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "你准备好了，我们再一起走。",
+            "rate": "-10%",
+            "pitch": "+0Hz",
+            "pause_after_s": 0.5
+          }
+        ]
+      },
+      {
+        "kind": "断句与语气",
+        "segments": [
+          {
+            "text": "怎么样？",
+            "rate": "-14%",
+            "pitch": "+0Hz",
+            "pause_after_s": 0.6
+          },
+          {
+            "text": "你平时也是这样，一直等着？",
+            "rate": "-14%",
+            "pitch": "+0Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "好。你先进巢，我再走。",
+            "rate": "-14%",
+            "pitch": "+0Hz",
+            "pause_after_s": 0.65
+          }
+        ],
+        "note": "剧情短句或同风格试听文字，供音色、回应间隔和表演方向比较；不自动改动剧本。"
+      }
+    ],
+    "asset_root": "03_素材与参数/角色库/角色/owl_mother"
+  }
+}

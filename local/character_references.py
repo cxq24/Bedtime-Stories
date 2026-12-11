@@ -23,6 +23,13 @@ def verified_file(item):
 
 
 def resolve(character_ids, outfits=None):
+    unified = ROOT / "03_素材与参数/角色库/manifest.json"
+    if unified.is_file():
+        try:
+            from .role_library import resolve_images
+        except ImportError:
+            from role_library import resolve_images
+        return resolve_images(character_ids, outfits)
     registry = read_registry()
     cast = {c['id']: c for c in registry['characters'] + registry['supporting_roles']}
     paths, roles = [], []
@@ -66,7 +73,13 @@ def main():
     parser.add_argument('--validate-all', action='store_true')
     parser.add_argument('--output', type=Path, help='可选，保存本次加载清单')
     args = parser.parse_args()
-    if args.validate_all:
+    if args.validate_all and (ROOT / '03_素材与参数/角色库/manifest.json').is_file():
+        try:
+            from .role_library import validate
+        except ImportError:
+            from role_library import validate
+        result = validate()
+    elif args.validate_all:
         registry = read_registry()
         ready = [c for c in registry['characters'] + registry['supporting_roles']
                  if c.get('identity_reference', {}).get('status') == 'ready_assistant_reviewed']

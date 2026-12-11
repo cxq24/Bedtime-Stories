@@ -1,0 +1,114 @@
+{
+  "generated_from": "03_素材与参数/角色库/manifest.json",
+  "role": {
+    "id": "narrator",
+    "name": "皮皮妈妈／旁白",
+    "aliases": [
+      "旁白",
+      "皮皮妈妈"
+    ],
+    "series_usage": {
+      "west_wind": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "forest_residents": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "identity": {
+      "fixed": true,
+      "reference": null,
+      "anchors": "皮皮妈妈是画外讲述者；不是FR011兔妈妈，不新增出镜头像。",
+      "version": "v001",
+      "status": "offscreen_no_image_required"
+    },
+    "wardrobe": {
+      "policy": "身份固定，服装可按故事、季节和活动更换；同一篇及连续场景保持一致；身份参考和服装参考须同时加载。",
+      "default_id": "natural_v001",
+      "variants": []
+    },
+    "voice": {
+      "id": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "-2Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "温暖的成年女性讲述",
+      "audition_note": "旁白声源沿用",
+      "status": "user_approved_preserved",
+      "user_approved": true
+    },
+    "prosody": {
+      "baseline": "正常自然口语，不整体拉伸，不套用旧主线-35%。",
+      "emotion_style_api": false,
+      "phrase_policy": "按语义和呼吸断句，不逐字或固定字数切分；问句、犹豫、回应分别留白。",
+      "within_phrase_pause_s": [
+        0.18,
+        0.32
+      ],
+      "between_sentences_pause_s": [
+        0.3,
+        0.5
+      ],
+      "response_pause_s": [
+        0.45,
+        0.7
+      ],
+      "hesitation_pause_s": [
+        0.35,
+        0.65
+      ],
+      "sentence_timing": "以实际原音及词边界校准，停顿参数是起点。",
+      "listen_status": "未认证完整人工听审"
+    },
+    "auditions": [
+      {
+        "kind": "已确认声音参考",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/narrator/声音/既有已确认试听.mp3",
+          "sha256": "d78003a4c466bb54cb3ef797735d8dfd6d5ec648ed2edba05acaae39df15c06a",
+          "bytes": 249644,
+          "source_path": "downloads/westwind-cast-v001/audio/roles/01_narrator.mp3"
+        },
+        "duration_s": 12.456,
+        "note": "原始声音参考；小鳟鱼使用用户已选B方案。"
+      }
+    ],
+    "origin": "既有角色",
+    "asset_root": "03_素材与参数/角色库/角色/narrator"
+  }
+}

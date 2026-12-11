@@ -1,0 +1,454 @@
+{
+  "generated_from": "03_素材与参数/角色库/manifest.json",
+  "role": {
+    "id": "brown_moth",
+    "name": "小棕蛾",
+    "aliases": [],
+    "series_usage": {
+      "forest_residents": [
+        5
+      ]
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/brown_moth/身份图/v001.png",
+        "sha256": "e2feac3e06ffc6e6ba95889bc7aea6ed83481062c408b72654bf7f98c5d04cb4",
+        "bytes": 2655050
+      },
+      "anchors": "小棕蛾，肉桂棕绒毛、两根较直的羽状触角、棕色翅面配奶油色波纹边和浅色椭圆斑；六足，不画人手。",
+      "version": "v001",
+      "status": "assistant_visually_reviewed_default_user_review_pending",
+      "height_relative_to_pipi": 0.09,
+      "scale_note": "本轮绘本构图的建议比例，不是原作尺寸或生物学数值；透视和特写另算。",
+      "review": "已逐张查看物种、关键特征、四视角与轮廓；用户尚未逐项验收。",
+      "generation": {
+        "prompt": "A professional children's bedtime watercolor picture-book character identity sheet on lightly textured warm ivory paper, matching the project's existing soft rounded plush-animal illustrations: delicate hand-painted fur or feather texture, muted warm earth colors, clean gentle contours, small dark expressive eyes, neutral alert relaxed expression (not permanently sad or sleepy), soft minimal grounding shadow, no scenery. Four consistent views of ONE character only: upper left front full body, upper right three-quarter full body, lower left full side body, lower right a large face detail. Same identity, palette, anatomy and proportions in all views. Do not crop ears, tail, feet or wings. No text, typography, watermark, logo, frames or other animals. Animal anatomy, not a human in an animal costume. Identity only, not a fixed emotion. Small friendly brown moth, warm cinnamon brown soft fuzzy body and round head, two straight feathery antennae, two dark small eyes, four broad moth wings resting flat in a shallow tent with muted cinnamon and cream scalloped borders and a tiny cream oval on each forewing. Six slender rounded legs, never human hands. No clothing, no cartoon human mouth, preserve moth rather than butterfly clubbed antenna anatomy.",
+        "source_file": "/workspace/generated_images/exec-f8248d7e-287f-4969-874c-45e91491a969.png",
+        "reference_inputs": [],
+        "correction": null
+      }
+    },
+    "wardrobe": {
+      "policy": "身份固定，服装可按故事、季节和活动更换；同一篇及连续场景保持一致；身份参考和服装参考须同时加载。",
+      "default_id": "natural_v001",
+      "variants": [
+        {
+          "id": "natural_v001",
+          "description": "自然身体与羽毛/绒毛，无衣服；身份基准。",
+          "status": "rendered_natural_identity",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/brown_moth/身份图/v001.png",
+              "sha256": "e2feac3e06ffc6e6ba95889bc7aea6ed83481062c408b72654bf7f98c5d04cb4",
+              "bytes": 2655050
+            }
+          ]
+        }
+      ],
+      "use_rule": "衣服可以跨篇变化；只有生成实际服装参考并登记哈希后，才将该服装标为有图可用。无衣服设定的自然鸟虫不强行套人类上衣。"
+    },
+    "voice": {
+      "id": "zh-CN-YunxiNeural",
+      "provider": "edge-tts",
+      "rate": "-4%",
+      "pitch": "+8Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "年轻、直率，询问时真诚；改变主意时不夸张懊悔。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。",
+      "rejected_candidate": {
+        "id": "zh-TW-YunJheNeural",
+        "reason": "2026-12-11 新试听短句多次返回NoAudioReceived；旧已确认小乌龟声线保持不变。"
+      }
+    },
+    "prosody": {
+      "baseline": "正常自然口语，不整体拉伸，不套用旧主线-35%。",
+      "emotion_style_api": false,
+      "phrase_policy": "按语义和呼吸断句，不逐字或固定字数切分；问句、犹豫、回应分别留白。",
+      "within_phrase_pause_s": [
+        0.18,
+        0.32
+      ],
+      "between_sentences_pause_s": [
+        0.3,
+        0.5
+      ],
+      "response_pause_s": [
+        0.45,
+        0.7
+      ],
+      "hesitation_pause_s": [
+        0.35,
+        0.65
+      ],
+      "sentence_timing": "以实际原音及词边界校准，停顿参数是起点。",
+      "listen_status": "未认证完整人工听审",
+      "direction": "年轻、直率，询问时真诚；改变主意时不夸张懊悔。"
+    },
+    "auditions": [
+      {
+        "kind": "音色基准",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/brown_moth/声音/音色基准.mp3",
+          "sha256": "9bb4f81c3a35038af5ba9df4786c8a36b0807f45d32412858a10b6b36b99eda7",
+          "bytes": 68780
+        },
+        "duration_s": 4.272,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/brown_moth/声音/原音/0_01.mp3",
+              "sha256": "9e9b9b47d7c971689dbf8e48a8c24b251d3d3fd4d3071f55c60d0e48833e33b4",
+              "bytes": 14256
+            },
+            "text": "我先在这里等一会儿。",
+            "tts_text": "我先在这里等一会儿。",
+            "voice": {
+              "voice": "zh-CN-YunxiNeural",
+              "rate": "-4%",
+              "pitch": "+8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.240417,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1020830,
+                "duration": 2343750,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3364580,
+                "duration": 1432500,
+                "text": "先"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4927080,
+                "duration": 781250,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5838750,
+                "duration": 1952910,
+                "text": "这里"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7791660,
+                "duration": 1302080,
+                "text": "等"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9224160,
+                "duration": 5338750,
+                "text": "一会儿"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 1.315583
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/brown_moth/声音/原音/0_02.mp3",
+              "sha256": "067aaddabfff5d378c7501e3619cebe0737c09347117af19df4cb5676730140a",
+              "bytes": 18432
+            },
+            "text": "你准备好了，我们再一起走。",
+            "tts_text": "你准备好了，我们再一起走。",
+            "voice": {
+              "voice": "zh-CN-YunxiNeural",
+              "rate": "-4%",
+              "pitch": "+8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.219542,
+            "pause_after_s": 0.5,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1020830,
+                "duration": 2213750,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3364580,
+                "duration": 1822910,
+                "text": "准备"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5317910,
+                "duration": 1692500,
+                "text": "好"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7010410,
+                "duration": 2083330,
+                "text": "了"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 13260410,
+                "duration": 2083330,
+                "text": "我们"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 15474160,
+                "duration": 781250,
+                "text": "再"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 16385410,
+                "duration": 2343750,
+                "text": "一起"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 18729160,
+                "duration": 2864580,
+                "text": "走"
+              }
+            ],
+            "start_s": 1.695583,
+            "end_s": 3.744083
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.4396689236164093,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      },
+      {
+        "kind": "断句与语气",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/brown_moth/声音/断句与语气.mp3",
+          "sha256": "f7f98835fdb2727bec5ccef02620337953c83d9d66b676bab7793929576614c0",
+          "bytes": 96812
+        },
+        "duration_s": 6.024,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/brown_moth/声音/原音/1_01.mp3",
+              "sha256": "722e280f9d9e6428c5f2ee61cc2a007a592b6e363599554b80ff3425d9647dee",
+              "bytes": 13824
+            },
+            "text": "我可以帮你掰回来。",
+            "tts_text": "我可以帮你掰回来。",
+            "voice": {
+              "voice": "zh-CN-YunxiNeural",
+              "rate": "-8%",
+              "pitch": "+8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.253063,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1043330,
+                "duration": 2581660,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3625000,
+                "duration": 1902080,
+                "text": "可以"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5662910,
+                "duration": 1222910,
+                "text": "帮"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6885830,
+                "duration": 679160,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7701250,
+                "duration": 1902080,
+                "text": "掰"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9603330,
+                "duration": 4076250,
+                "text": "回来"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 1.296312
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/brown_moth/声音/原音/1_02.mp3",
+              "sha256": "f6cd176df2803bdfa8b2f06ea346e38315a1481db1c047fa0a787fd6a494fdcf",
+              "bytes": 12096
+            },
+            "text": "现在不想了。",
+            "tts_text": "现在不想了。",
+            "voice": {
+              "voice": "zh-CN-YunxiNeural",
+              "rate": "-8%",
+              "pitch": "+8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.145479,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1043330,
+                "duration": 3804160,
+                "text": "现在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4983750,
+                "duration": 3125000,
+                "text": "不想"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8108750,
+                "duration": 2581660,
+                "text": "了"
+              }
+            ],
+            "start_s": 1.676312,
+            "end_s": 2.677021
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/brown_moth/声音/原音/1_03.mp3",
+              "sha256": "021c294c158c4b8b76c88e897441cea13f3aeb87a3b4e8f121f84eefedd2019f",
+              "bytes": 20016
+            },
+            "text": "那，你愿意坐我旁边吗？",
+            "tts_text": "那，你愿意坐我旁边吗？",
+            "voice": {
+              "voice": "zh-CN-YunxiNeural",
+              "rate": "-8%",
+              "pitch": "+8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.169833,
+            "pause_after_s": 0.65,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1043330,
+                "duration": 4891250,
+                "text": "那"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9739160,
+                "duration": 3668330,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 13543330,
+                "duration": 2173750,
+                "text": "愿意"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 15989160,
+                "duration": 951250,
+                "text": "坐"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 16940410,
+                "duration": 679160,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 17755410,
+                "duration": 3532500,
+                "text": "旁边"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 21287910,
+                "duration": 2581660,
+                "text": "吗"
+              }
+            ],
+            "start_s": 3.057021,
+            "end_s": 5.32775
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.42855796217918396,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      }
+    ],
+    "origin": "森林居民新增角色",
+    "sample_plan": [
+      {
+        "kind": "音色基准",
+        "segments": [
+          {
+            "text": "我先在这里等一会儿。",
+            "rate": "-4%",
+            "pitch": "+8Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "你准备好了，我们再一起走。",
+            "rate": "-4%",
+            "pitch": "+8Hz",
+            "pause_after_s": 0.5
+          }
+        ]
+      },
+      {
+        "kind": "断句与语气",
+        "segments": [
+          {
+            "text": "我可以帮你掰回来。",
+            "rate": "-8%",
+            "pitch": "+8Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "现在不想了。",
+            "rate": "-8%",
+            "pitch": "+8Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "那，你愿意坐我旁边吗？",
+            "rate": "-8%",
+            "pitch": "+8Hz",
+            "pause_after_s": 0.65
+          }
+        ],
+        "note": "剧情短句或同风格试听文字，供音色、回应间隔和表演方向比较；不自动改动剧本。"
+      }
+    ],
+    "asset_root": "03_素材与参数/角色库/角色/brown_moth"
+  }
+}

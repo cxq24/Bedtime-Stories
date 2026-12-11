@@ -1,0 +1,450 @@
+{
+  "generated_from": "03_素材与参数/角色库/manifest.json",
+  "role": {
+    "id": "grouse_father",
+    "name": "松鸡爸爸",
+    "aliases": [],
+    "series_usage": {
+      "forest_residents": [
+        19
+      ]
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/grouse_father/身份图/v001.png",
+        "sha256": "3e103c11b8ba065d69a62c53b72878e48a31f8b10e59f6afb45414c688f6d15d",
+        "bytes": 2892316
+      },
+      "anchors": "松鸡爸爸，较厚实栗棕圆身、短软羽冠、两侧深棕颈羽领、奶油喉细斑、棕斑翼、圆尾暗端带；鼓翅仍保持同一身体。",
+      "version": "v001",
+      "status": "assistant_visually_reviewed_default_user_review_pending",
+      "height_relative_to_pipi": 0.65,
+      "scale_note": "本轮绘本构图的建议比例，不是原作尺寸或生物学数值；透视和特写另算。",
+      "review": "已逐张查看物种、关键特征、四视角与轮廓；用户尚未逐项验收。",
+      "generation": {
+        "prompt": "A professional children's bedtime watercolor picture-book character identity sheet on lightly textured warm ivory paper, matching the project's existing soft rounded plush-animal illustrations: delicate hand-painted fur or feather texture, muted warm earth colors, clean gentle contours, small dark expressive eyes, neutral alert relaxed expression (not permanently sad or sleepy), soft minimal grounding shadow, no scenery. Four consistent views of ONE character only: upper left front full body, upper right three-quarter full body, lower left full side body, lower right a large face detail. Same identity, palette, anatomy and proportions in all views. Do not crop ears, tail, feet or wings. No text, typography, watermark, logo, frames or other animals. Animal anatomy, not a human in an animal costume. Identity only, not a fixed emotion. Adult ruffed grouse father, round robust chestnut-brown bird, modest upright soft crown crest, a broad dark brown neck ruff on both sides, cream throat with chestnut speckling, small dark grey beak, warm dark eyes, folded mottled brown wings, rounded broad tail with a dark terminal band. One side view can lift the chest slightly to suggest drumming readiness without displaying a turkey fan. No clothes or red wattle.",
+        "source_file": "/workspace/generated_images/exec-cb3b03d6-159f-4c0a-847e-742eb337eea9.png",
+        "reference_inputs": [],
+        "correction": null
+      }
+    },
+    "wardrobe": {
+      "policy": "身份固定，服装可按故事、季节和活动更换；同一篇及连续场景保持一致；身份参考和服装参考须同时加载。",
+      "default_id": "natural_v001",
+      "variants": [
+        {
+          "id": "natural_v001",
+          "description": "自然身体与羽毛/绒毛，无衣服；身份基准。",
+          "status": "rendered_natural_identity",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/grouse_father/身份图/v001.png",
+              "sha256": "3e103c11b8ba065d69a62c53b72878e48a31f8b10e59f6afb45414c688f6d15d",
+              "bytes": 2892316
+            }
+          ]
+        },
+        {
+          "id": "rain_v001",
+          "description": "雨天款：轻便低饱和雨具；不遮挡耳型、翅膀、尾巴或物种特征，不影响飞行。",
+          "status": "design_spec_not_rendered",
+          "references": []
+        },
+        {
+          "id": "winter_v001",
+          "description": "冬日款：素色小围巾或短披肩，翅根和动作关节保持可用；同一集颜色与系法固定。",
+          "status": "design_spec_not_rendered",
+          "references": []
+        }
+      ],
+      "use_rule": "衣服可以跨篇变化；只有生成实际服装参考并登记哈希后，才将该服装标为有图可用。无衣服设定的自然鸟虫不强行套人类上衣。"
+    },
+    "voice": {
+      "id": "en-US-BrianMultilingualNeural",
+      "provider": "edge-tts",
+      "rate": "-6%",
+      "pitch": "-8Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "朴实温暖，带一点轻松幽默，鼓翅动作前留反应空间。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+    },
+    "prosody": {
+      "baseline": "正常自然口语，不整体拉伸，不套用旧主线-35%。",
+      "emotion_style_api": false,
+      "phrase_policy": "按语义和呼吸断句，不逐字或固定字数切分；问句、犹豫、回应分别留白。",
+      "within_phrase_pause_s": [
+        0.18,
+        0.32
+      ],
+      "between_sentences_pause_s": [
+        0.3,
+        0.5
+      ],
+      "response_pause_s": [
+        0.45,
+        0.7
+      ],
+      "hesitation_pause_s": [
+        0.35,
+        0.65
+      ],
+      "sentence_timing": "以实际原音及词边界校准，停顿参数是起点。",
+      "listen_status": "未认证完整人工听审",
+      "direction": "朴实温暖，带一点轻松幽默，鼓翅动作前留反应空间。"
+    },
+    "auditions": [
+      {
+        "kind": "音色基准",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/grouse_father/声音/音色基准.mp3",
+          "sha256": "6ce1363d776ddfacc0fcf499906ce3132efc3be57110ac4d64a8700d7e801c1b",
+          "bytes": 89132
+        },
+        "duration_s": 5.544,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/grouse_father/声音/原音/0_01.mp3",
+              "sha256": "5201024d909423f0eaa76ac32cdd0ab2c7b50d7bacb96d67e2173826ac9aa495",
+              "bytes": 13104
+            },
+            "text": "我先在这里等一会儿。",
+            "tts_text": "我先在这里等一会儿。",
+            "voice": {
+              "voice": "en-US-BrianMultilingualNeural",
+              "rate": "-6%",
+              "pitch": "-8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.147229,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 500000,
+                "duration": 2526660,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3026660,
+                "duration": 2526660,
+                "text": "先"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5686250,
+                "duration": 1595830,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7415000,
+                "duration": 3058330,
+                "text": "这里"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 10473330,
+                "duration": 1861660,
+                "text": "等"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 12467910,
+                "duration": 5452080,
+                "text": "一会儿"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 1.879792
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/grouse_father/声音/原音/0_02.mp3",
+              "sha256": "24017393c3eb75107a447fce54818daaa57d90dacb3a4a3689c0fbc82ee7dea0",
+              "bytes": 19152
+            },
+            "text": "你准备好了，我们再一起走。",
+            "tts_text": "你准备好了，我们再一起走。",
+            "voice": {
+              "voice": "en-US-BrianMultilingualNeural",
+              "rate": "-6%",
+              "pitch": "-8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.1345,
+            "pause_after_s": 0.5,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 500000,
+                "duration": 2260830,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 2893750,
+                "duration": 3590410,
+                "text": "准备"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6617080,
+                "duration": 2925410,
+                "text": "好"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9542500,
+                "duration": 3324580,
+                "text": "了"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 15393750,
+                "duration": 2792500,
+                "text": "我们"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 18319160,
+                "duration": 1728750,
+                "text": "再"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 20180830,
+                "duration": 3989160,
+                "text": "一起"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 24170410,
+                "duration": 3856250,
+                "text": "走"
+              }
+            ],
+            "start_s": 2.259792,
+            "end_s": 4.997438
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.4945443272590637,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      },
+      {
+        "kind": "断句与语气",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/grouse_father/声音/断句与语气.mp3",
+          "sha256": "03648a32ab9e7dfcabfa30c20f7ca14d173ba4ebd14ef978acbbd7745aaa4741",
+          "bytes": 114092
+        },
+        "duration_s": 7.104,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/grouse_father/声音/原音/1_01.mp3",
+              "sha256": "0d74995d43edfc0e0184a2ab26eb9121a5440b27ae76d89ab62b7cc6203facc1",
+              "bytes": 11232
+            },
+            "text": "先到这边。",
+            "tts_text": "先到这边。",
+            "voice": {
+              "voice": "en-US-BrianMultilingualNeural",
+              "rate": "-10%",
+              "pitch": "-8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.137104,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 500000,
+                "duration": 4305410,
+                "text": "先"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4805410,
+                "duration": 1666660,
+                "text": "到"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6611250,
+                "duration": 6250000,
+                "text": "这边"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 1.394479
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/grouse_father/声音/原音/1_02.mp3",
+              "sha256": "0ed9b0c672d25bc6713ed38dda42a29043dddfbb5851d00ef35c43541ef1c47c",
+              "bytes": 11232
+            },
+            "text": "风小一些。",
+            "tts_text": "风小一些。",
+            "voice": {
+              "voice": "en-US-BrianMultilingualNeural",
+              "rate": "-10%",
+              "pitch": "-8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.137729,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 500000,
+                "duration": 3611250,
+                "text": "风"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4111250,
+                "duration": 2638750,
+                "text": "小"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6750000,
+                "duration": 6111250,
+                "text": "一些"
+              }
+            ],
+            "start_s": 1.774479,
+            "end_s": 2.999792
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/grouse_father/声音/原音/1_03.mp3",
+              "sha256": "ae6a69bd2d4e73fd7be36a005f95c96c071c7d9f957c8e08560c485f815102e4",
+              "bytes": 21168
+            },
+            "text": "这一下，可比我刚才的响。",
+            "tts_text": "这一下，可比我刚才的响。",
+            "voice": {
+              "voice": "en-US-BrianMultilingualNeural",
+              "rate": "-10%",
+              "pitch": "-8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.146917,
+            "pause_after_s": 0.65,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 500000,
+                "duration": 2777910,
+                "text": "这"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3277910,
+                "duration": 5694580,
+                "text": "一下"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 12166660,
+                "duration": 2222080,
+                "text": "可"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 14388750,
+                "duration": 1527910,
+                "text": "比"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 15916660,
+                "duration": 3750000,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 20222080,
+                "duration": 5000000,
+                "text": "刚才"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 25222080,
+                "duration": 1111250,
+                "text": "的"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 26333330,
+                "duration": 4861250,
+                "text": "响"
+              }
+            ],
+            "start_s": 3.379792,
+            "end_s": 6.419625
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.48531436920166016,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      }
+    ],
+    "origin": "森林居民新增角色",
+    "sample_plan": [
+      {
+        "kind": "音色基准",
+        "segments": [
+          {
+            "text": "我先在这里等一会儿。",
+            "rate": "-6%",
+            "pitch": "-8Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "你准备好了，我们再一起走。",
+            "rate": "-6%",
+            "pitch": "-8Hz",
+            "pause_after_s": 0.5
+          }
+        ]
+      },
+      {
+        "kind": "断句与语气",
+        "segments": [
+          {
+            "text": "先到这边。",
+            "rate": "-10%",
+            "pitch": "-8Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "风小一些。",
+            "rate": "-10%",
+            "pitch": "-8Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "这一下，可比我刚才的响。",
+            "rate": "-10%",
+            "pitch": "-8Hz",
+            "pause_after_s": 0.65
+          }
+        ],
+        "note": "剧情短句或同风格试听文字，供音色、回应间隔和表演方向比较；不自动改动剧本。"
+      }
+    ],
+    "asset_root": "03_素材与参数/角色库/角色/grouse_father"
+  }
+}

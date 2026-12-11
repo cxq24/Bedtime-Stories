@@ -1,0 +1,492 @@
+{
+  "generated_from": "03_素材与参数/角色库/manifest.json",
+  "role": {
+    "id": "young_woodpecker",
+    "name": "小啄木鸟",
+    "aliases": [],
+    "series_usage": {
+      "forest_residents": [
+        4
+      ]
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/young_woodpecker/身份图/v001.png",
+        "sha256": "0aee6c89f573417b168aa8a0d96ca5b9e1cf081cf507b5dfded96669d52ee7d4",
+        "bytes": 2660726
+      },
+      "anchors": "小啄木鸟，红色头顶羽区、奶油色脸颊与腹部、黑色背羽、翅上浅色横纹、细尖灰喙与短硬尾。",
+      "version": "v001",
+      "status": "assistant_visually_reviewed_default_user_review_pending",
+      "height_relative_to_pipi": 0.3,
+      "scale_note": "本轮绘本构图的建议比例，不是原作尺寸或生物学数值；透视和特写另算。",
+      "review": "已逐张查看物种、关键特征、四视角与轮廓；用户尚未逐项验收。",
+      "generation": {
+        "prompt": "A professional children's bedtime watercolor picture-book character identity sheet on lightly textured warm ivory paper, matching the project's existing soft rounded plush-animal illustrations: delicate hand-painted fur or feather texture, muted warm earth colors, clean gentle contours, small dark expressive eyes, neutral alert relaxed expression (not permanently sad or sleepy), soft minimal grounding shadow, no scenery. Four consistent views of ONE character only: upper left front full body, upper right three-quarter full body, lower left full side body, lower right a large face detail. Same identity, palette, anatomy and proportions in all views. Do not crop ears, tail, feet or wings. No text, typography, watermark, logo, frames or other animals. Animal anatomy, not a human in an animal costume. Identity only, not a fixed emotion. Young picture-book woodpecker: compact rounded body, small crimson-red crown patch, cream cheeks and cream belly, soft black back and black wings with two ivory wing bars, short pointed dark grey woodpecker beak, stiff short black tail, dark bird feet. Species must remain woodpecker, no human arms, no clothes. Quiet curious expression.",
+        "source_file": "/workspace/generated_images/exec-764a0812-9999-459d-83ae-39976fec9dd9.png",
+        "reference_inputs": [],
+        "correction": null
+      }
+    },
+    "wardrobe": {
+      "policy": "身份固定，服装可按故事、季节和活动更换；同一篇及连续场景保持一致；身份参考和服装参考须同时加载。",
+      "default_id": "natural_v001",
+      "variants": [
+        {
+          "id": "natural_v001",
+          "description": "自然身体与羽毛/绒毛，无衣服；身份基准。",
+          "status": "rendered_natural_identity",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/young_woodpecker/身份图/v001.png",
+              "sha256": "0aee6c89f573417b168aa8a0d96ca5b9e1cf081cf507b5dfded96669d52ee7d4",
+              "bytes": 2660726
+            }
+          ]
+        },
+        {
+          "id": "rain_v001",
+          "description": "雨天款：轻便低饱和雨具；不遮挡耳型、翅膀、尾巴或物种特征，不影响飞行。",
+          "status": "design_spec_not_rendered",
+          "references": []
+        },
+        {
+          "id": "winter_v001",
+          "description": "冬日款：素色小围巾或短披肩，翅根和动作关节保持可用；同一集颜色与系法固定。",
+          "status": "design_spec_not_rendered",
+          "references": []
+        }
+      ],
+      "use_rule": "衣服可以跨篇变化；只有生成实际服装参考并登记哈希后，才将该服装标为有图可用。无衣服设定的自然鸟虫不强行套人类上衣。"
+    },
+    "voice": {
+      "id": "zh-TW-HsiaoYuNeural",
+      "provider": "edge-tts",
+      "rate": "+2%",
+      "pitch": "+4Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "轻快好奇，喜欢新羽毛；认真听时逐意群落稳，不逐字念。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+    },
+    "prosody": {
+      "baseline": "正常自然口语，不整体拉伸，不套用旧主线-35%。",
+      "emotion_style_api": false,
+      "phrase_policy": "按语义和呼吸断句，不逐字或固定字数切分；问句、犹豫、回应分别留白。",
+      "within_phrase_pause_s": [
+        0.18,
+        0.32
+      ],
+      "between_sentences_pause_s": [
+        0.3,
+        0.5
+      ],
+      "response_pause_s": [
+        0.45,
+        0.7
+      ],
+      "hesitation_pause_s": [
+        0.35,
+        0.65
+      ],
+      "sentence_timing": "以实际原音及词边界校准，停顿参数是起点。",
+      "listen_status": "未认证完整人工听审",
+      "direction": "轻快好奇，喜欢新羽毛；认真听时逐意群落稳，不逐字念。"
+    },
+    "auditions": [
+      {
+        "kind": "音色基准",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/young_woodpecker/声音/音色基准.mp3",
+          "sha256": "3f475df6a76f97edf9ae457851fe5ca1a12391963bc2610a663ee490c2072144",
+          "bytes": 101420
+        },
+        "duration_s": 6.312,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/young_woodpecker/声音/原音/0_01.mp3",
+              "sha256": "52e4f03994f4a30914c9fc20ca3f9a1c724295d9e18c2a7902f6d419b5301497",
+              "bytes": 19440
+            },
+            "text": "我先在这里等一会儿。",
+            "tts_text": "我先在这里等一会儿。",
+            "voice": {
+              "voice": "zh-TW-HsiaoYuNeural",
+              "rate": "+2%",
+              "pitch": "+4Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.190792,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 990000,
+                "duration": 1960830,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3441250,
+                "duration": 2205830,
+                "text": "先"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5769580,
+                "duration": 2083330,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8588330,
+                "duration": 2083330,
+                "text": "这"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 10794160,
+                "duration": 1470410,
+                "text": "里"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 13245000,
+                "duration": 1225410,
+                "text": "等"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 14838330,
+                "duration": 3676660,
+                "text": "一会"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 19985410,
+                "duration": 1225410,
+                "text": "儿"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 2.480938
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/young_woodpecker/声音/原音/0_02.mp3",
+              "sha256": "60d598f94f7a9a4b466243035060e423fac5f4842f2fb8d66414262b16c0773f",
+              "bytes": 22608
+            },
+            "text": "你准备好了，我们再一起走。",
+            "tts_text": "你准备好了，我们再一起走。",
+            "voice": {
+              "voice": "zh-TW-HsiaoYuNeural",
+              "rate": "+2%",
+              "pitch": "+4Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.117104,
+            "pause_after_s": 0.5,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 990000,
+                "duration": 1593330,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 2950830,
+                "duration": 1838330,
+                "text": "准"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5402080,
+                "duration": 1347910,
+                "text": "备"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7607910,
+                "duration": 1225410,
+                "text": "好"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 10181250,
+                "duration": 1347910,
+                "text": "了"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 14347910,
+                "duration": 2205830,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 16921660,
+                "duration": 1225410,
+                "text": "们"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 18392080,
+                "duration": 6127500,
+                "text": "再一起"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 25132500,
+                "duration": 2328330,
+                "text": "走"
+              }
+            ],
+            "start_s": 2.860937,
+            "end_s": 5.769917
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.45422449707984924,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      },
+      {
+        "kind": "断句与语气",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/young_woodpecker/声音/断句与语气.mp3",
+          "sha256": "8bd7f8ee279aadac314bfee163b0706f18845ea56673dc3dd410599e466c167e",
+          "bytes": 116780
+        },
+        "duration_s": 7.272,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/young_woodpecker/声音/原音/1_01.mp3",
+              "sha256": "c93c0ad2730068c2ff847bfb8d4616262cd95a7ec1651131f151a0a17ad31d7b",
+              "bytes": 18000
+            },
+            "text": "你刚才说过吗？",
+            "tts_text": "你刚才说过吗？",
+            "voice": {
+              "voice": "zh-TW-HsiaoYuNeural",
+              "rate": "-2%",
+              "pitch": "+4Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.122271,
+            "pause_after_s": 0.6,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1010000,
+                "duration": 1530410,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3178750,
+                "duration": 1658330,
+                "text": "刚"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5347080,
+                "duration": 2806250,
+                "text": "才"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8790830,
+                "duration": 2168330,
+                "text": "说"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 11597080,
+                "duration": 2295830,
+                "text": "过"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 14275410,
+                "duration": 2040830,
+                "text": "吗"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 1.992812
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/young_woodpecker/声音/原音/1_02.mp3",
+              "sha256": "2a7652f156ff585d1fcf19bad80fb633d16a57d6b6277ef07506a5dc74cf95c7",
+              "bytes": 21312
+            },
+            "text": "那你再告诉我一次吧。",
+            "tts_text": "那你再告诉我一次吧。",
+            "voice": {
+              "voice": "zh-TW-HsiaoYuNeural",
+              "rate": "-2%",
+              "pitch": "+4Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.122417,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1010000,
+                "duration": 1402910,
+                "text": "那"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3306250,
+                "duration": 1530410,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5347080,
+                "duration": 1785830,
+                "text": "再"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7897910,
+                "duration": 1147910,
+                "text": "告"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 10193750,
+                "duration": 2295830,
+                "text": "诉"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 12490000,
+                "duration": 2040830,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 15040830,
+                "duration": 3826660,
+                "text": "一次"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 19377500,
+                "duration": 2423330,
+                "text": "吧"
+              }
+            ],
+            "start_s": 2.592812,
+            "end_s": 4.898979
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/young_woodpecker/声音/原音/1_03.mp3",
+              "sha256": "525fb229f560b401fc6784c568c3cb294237a07a570f56a36e124dc49e5caac8",
+              "bytes": 12960
+            },
+            "text": "这次我听。",
+            "tts_text": "这次我听。",
+            "voice": {
+              "voice": "zh-TW-HsiaoYuNeural",
+              "rate": "-2%",
+              "pitch": "+4Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.114083,
+            "pause_after_s": 0.65,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1010000,
+                "duration": 1530410,
+                "text": "这"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 2795830,
+                "duration": 2678750,
+                "text": "次"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5729580,
+                "duration": 2040830,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8535830,
+                "duration": 2168330,
+                "text": "听"
+              }
+            ],
+            "start_s": 5.278979,
+            "end_s": 6.583708
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.48377734422683716,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      }
+    ],
+    "origin": "森林居民新增角色",
+    "sample_plan": [
+      {
+        "kind": "音色基准",
+        "segments": [
+          {
+            "text": "我先在这里等一会儿。",
+            "rate": "+2%",
+            "pitch": "+4Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "你准备好了，我们再一起走。",
+            "rate": "+2%",
+            "pitch": "+4Hz",
+            "pause_after_s": 0.5
+          }
+        ]
+      },
+      {
+        "kind": "断句与语气",
+        "segments": [
+          {
+            "text": "你刚才说过吗？",
+            "rate": "-2%",
+            "pitch": "+4Hz",
+            "pause_after_s": 0.6
+          },
+          {
+            "text": "那你再告诉我一次吧。",
+            "rate": "-2%",
+            "pitch": "+4Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "这次我听。",
+            "rate": "-2%",
+            "pitch": "+4Hz",
+            "pause_after_s": 0.65
+          }
+        ],
+        "note": "剧情短句或同风格试听文字，供音色、回应间隔和表演方向比较；不自动改动剧本。"
+      }
+    ],
+    "asset_root": "03_素材与参数/角色库/角色/young_woodpecker"
+  }
+}

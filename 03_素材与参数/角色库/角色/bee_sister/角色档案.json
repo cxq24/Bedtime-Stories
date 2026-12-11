@@ -1,0 +1,481 @@
+{
+  "generated_from": "03_素材与参数/角色库/manifest.json",
+  "role": {
+    "id": "bee_sister",
+    "name": "蜂姐姐",
+    "aliases": [],
+    "series_usage": {
+      "forest_residents": [
+        6,
+        13
+      ]
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/bee_sister/身份图/v001.png",
+        "sha256": "5efe30b37db664f72d973a4c4cc3eb3a48877c36fabd4474097260009e4895e5",
+        "bytes": 2843391
+      },
+      "anchors": "蜂姐姐，蜜金色绒毛与浅奶油眉绒、较修长的腹部、深棕横带、两对透明翅和六足；用本体比例与眉绒区别小工蜂，不靠衣服认人。",
+      "version": "v001",
+      "status": "assistant_visually_reviewed_default_user_review_pending",
+      "height_relative_to_pipi": 0.07,
+      "scale_note": "本轮绘本构图的建议比例，不是原作尺寸或生物学数值；透视和特写另算。",
+      "review": "已逐张查看物种、关键特征、四视角与轮廓；用户尚未逐项验收。",
+      "generation": {
+        "prompt": "A professional children's bedtime watercolor picture-book character identity sheet on lightly textured warm ivory paper, matching the project's existing soft rounded plush-animal illustrations: delicate hand-painted fur or feather texture, muted warm earth colors, clean gentle contours, small dark expressive eyes, neutral alert relaxed expression (not permanently sad or sleepy), soft minimal grounding shadow, no scenery. Four consistent views of ONE character only: upper left front full body, upper right three-quarter full body, lower left full side body, lower right a large face detail. Same identity, palette, anatomy and proportions in all views. Do not crop ears, tail, feet or wings. No text, typography, watermark, logo, frames or other animals. Animal anatomy, not a human in an animal costume. Identity only, not a fixed emotion. Older female worker honeybee, a little taller and more elongated than a young bee, honey-gold fuzzy head, light cream brow fuzz, amber abdomen with exactly three dark umber bands, two bent antennae, four translucent pale wings and SIX delicate legs. Small warm dark eyes, reassuring mature attentive expression. No human arms or clothes, no queen crown. Distinct through proportions and cream brow, not through costume.",
+        "source_file": "/workspace/generated_images/exec-41943c5a-eaa9-40e7-a9eb-0abfb6a56ea9.png",
+        "reference_inputs": [],
+        "correction": null
+      }
+    },
+    "wardrobe": {
+      "policy": "身份固定，服装可按故事、季节和活动更换；同一篇及连续场景保持一致；身份参考和服装参考须同时加载。",
+      "default_id": "natural_v001",
+      "variants": [
+        {
+          "id": "natural_v001",
+          "description": "自然身体与羽毛/绒毛，无衣服；身份基准。",
+          "status": "rendered_natural_identity",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/bee_sister/身份图/v001.png",
+              "sha256": "5efe30b37db664f72d973a4c4cc3eb3a48877c36fabd4474097260009e4895e5",
+              "bytes": 2843391
+            }
+          ]
+        }
+      ],
+      "use_rule": "衣服可以跨篇变化；只有生成实际服装参考并登记哈希后，才将该服装标为有图可用。无衣服设定的自然鸟虫不强行套人类上衣。"
+    },
+    "voice": {
+      "id": "zh-TW-HsiaoChenNeural",
+      "provider": "edge-tts",
+      "rate": "-12%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "可靠、清楚，先问情况再回应；安慰不拖沓，不用命令口气。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+    },
+    "prosody": {
+      "baseline": "正常自然口语，不整体拉伸，不套用旧主线-35%。",
+      "emotion_style_api": false,
+      "phrase_policy": "按语义和呼吸断句，不逐字或固定字数切分；问句、犹豫、回应分别留白。",
+      "within_phrase_pause_s": [
+        0.18,
+        0.32
+      ],
+      "between_sentences_pause_s": [
+        0.3,
+        0.5
+      ],
+      "response_pause_s": [
+        0.45,
+        0.7
+      ],
+      "hesitation_pause_s": [
+        0.35,
+        0.65
+      ],
+      "sentence_timing": "以实际原音及词边界校准，停顿参数是起点。",
+      "listen_status": "未认证完整人工听审",
+      "direction": "可靠、清楚，先问情况再回应；安慰不拖沓，不用命令口气。"
+    },
+    "auditions": [
+      {
+        "kind": "音色基准",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/bee_sister/声音/音色基准.mp3",
+          "sha256": "05c665799a062b7e64c800f859f49fff46f6b92b5ad61953acca2de3d1c18d40",
+          "bytes": 96428
+        },
+        "duration_s": 6.0,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/bee_sister/声音/原音/0_01.mp3",
+              "sha256": "ece7fd8f26efe219c57587ff97f08ac7077e4ce39eb38caa9d620c8cd6ad4c10",
+              "bytes": 18576
+            },
+            "text": "我先在这里等一会儿。",
+            "tts_text": "我先在这里等一会儿。",
+            "voice": {
+              "voice": "zh-TW-HsiaoChenNeural",
+              "rate": "-12%",
+              "pitch": "+0Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.155479,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1068330,
+                "duration": 1704580,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3056660,
+                "duration": 1988750,
+                "text": "先"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5755830,
+                "duration": 1562500,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7744160,
+                "duration": 1846660,
+                "text": "这"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9590830,
+                "duration": 1562500,
+                "text": "里"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 11721660,
+                "duration": 1420410,
+                "text": "等"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 13426250,
+                "duration": 3835410,
+                "text": "一会"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 17545410,
+                "duration": 3125000,
+                "text": "儿"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 2.290375
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/bee_sister/声音/原音/0_02.mp3",
+              "sha256": "eeaa635bb6328e4dce8ee8a9596821d0a0845949dd9a6518bf43bfad6922a97d",
+              "bytes": 22464
+            },
+            "text": "你准备好了，我们再一起走。",
+            "tts_text": "你准备好了，我们再一起走。",
+            "voice": {
+              "voice": "zh-TW-HsiaoChenNeural",
+              "rate": "-12%",
+              "pitch": "+0Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.172896,
+            "pause_after_s": 0.5,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1068330,
+                "duration": 1988750,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3340830,
+                "duration": 1846660,
+                "text": "准"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5329580,
+                "duration": 1562500,
+                "text": "备"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7318330,
+                "duration": 2272910,
+                "text": "好"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 10159160,
+                "duration": 2840830,
+                "text": "了"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 15414580,
+                "duration": 1562500,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 17119160,
+                "duration": 1420410,
+                "text": "们"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 19107910,
+                "duration": 4829580,
+                "text": "再一起"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 24647910,
+                "duration": 2982910,
+                "text": "走"
+              }
+            ],
+            "start_s": 2.670375,
+            "end_s": 5.458
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.35659265518188477,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      },
+      {
+        "kind": "断句与语气",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/bee_sister/声音/断句与语气.mp3",
+          "sha256": "3fc28f7667f14bef2ac528f617c4c2ec70285d17a1b57a89c96f46be4705ccf3",
+          "bytes": 130604
+        },
+        "duration_s": 8.136,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/bee_sister/声音/原音/1_01.mp3",
+              "sha256": "effac0035953d16482bfc520bf2518f023f2bc747fa1fe0fd061aa0c12b715c9",
+              "bytes": 16848
+            },
+            "text": "你刚才做了什么？",
+            "tts_text": "你刚才做了什么？",
+            "voice": {
+              "voice": "zh-TW-HsiaoChenNeural",
+              "rate": "-16%",
+              "pitch": "+0Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.174667,
+            "pause_after_s": 0.6,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1095410,
+                "duration": 1785830,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3476250,
+                "duration": 1785830,
+                "text": "刚"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5708330,
+                "duration": 2083330,
+                "text": "才"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8237910,
+                "duration": 1785830,
+                "text": "做"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 10619160,
+                "duration": 1190410,
+                "text": "了"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 11958330,
+                "duration": 2232080,
+                "text": "什"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 14487910,
+                "duration": 3125000,
+                "text": "么"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 1.8915
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/bee_sister/声音/原音/1_02.mp3",
+              "sha256": "fb2a18fe3db67b7dd1bb213a108c105cb5ef0a52961fe4436af87b2eaf37557f",
+              "bytes": 14688
+            },
+            "text": "先有人接上。",
+            "tts_text": "先有人接上。",
+            "voice": {
+              "voice": "zh-TW-HsiaoChenNeural",
+              "rate": "-16%",
+              "pitch": "+0Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.166042,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1095410,
+                "duration": 2827500,
+                "text": "先"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4369160,
+                "duration": 3422500,
+                "text": "有人"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8535830,
+                "duration": 5357080,
+                "text": "接上"
+              }
+            ],
+            "start_s": 2.4915,
+            "end_s": 3.93775
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/bee_sister/声音/原音/1_03.mp3",
+              "sha256": "1dfe3e9ccaae63aafce8ee6c6a33bb51280a2004502dc7b352bd88498d6e99ac",
+              "bytes": 24768
+            },
+            "text": "回来也不用一口气清完整个洞。",
+            "tts_text": "回来也不用一口气清完整个洞。",
+            "voice": {
+              "voice": "zh-TW-HsiaoChenNeural",
+              "rate": "-16%",
+              "pitch": "+0Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.171792,
+            "pause_after_s": 0.65,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1095410,
+                "duration": 2529580,
+                "text": "回"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3922500,
+                "duration": 2232080,
+                "text": "来"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6303750,
+                "duration": 1637080,
+                "text": "也"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8535830,
+                "duration": 2976250,
+                "text": "不用"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 11809580,
+                "duration": 3869160,
+                "text": "一口"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 16125000,
+                "duration": 3869160,
+                "text": "气清"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 20589160,
+                "duration": 4166660,
+                "text": "完整"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 25797500,
+                "duration": 4910830,
+                "text": "个洞"
+              }
+            ],
+            "start_s": 4.31775,
+            "end_s": 7.443208
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.37319448590278625,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      }
+    ],
+    "origin": "森林居民新增角色",
+    "sample_plan": [
+      {
+        "kind": "音色基准",
+        "segments": [
+          {
+            "text": "我先在这里等一会儿。",
+            "rate": "-12%",
+            "pitch": "+0Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "你准备好了，我们再一起走。",
+            "rate": "-12%",
+            "pitch": "+0Hz",
+            "pause_after_s": 0.5
+          }
+        ]
+      },
+      {
+        "kind": "断句与语气",
+        "segments": [
+          {
+            "text": "你刚才做了什么？",
+            "rate": "-16%",
+            "pitch": "+0Hz",
+            "pause_after_s": 0.6
+          },
+          {
+            "text": "先有人接上。",
+            "rate": "-16%",
+            "pitch": "+0Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "回来也不用一口气清完整个洞。",
+            "rate": "-16%",
+            "pitch": "+0Hz",
+            "pause_after_s": 0.65
+          }
+        ],
+        "note": "剧情短句或同风格试听文字，供音色、回应间隔和表演方向比较；不自动改动剧本。"
+      }
+    ],
+    "asset_root": "03_素材与参数/角色库/角色/bee_sister"
+  }
+}

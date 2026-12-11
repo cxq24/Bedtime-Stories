@@ -1,0 +1,462 @@
+{
+  "generated_from": "03_素材与参数/角色库/manifest.json",
+  "role": {
+    "id": "yuanyuan",
+    "name": "圆圆",
+    "aliases": [],
+    "series_usage": {
+      "forest_residents": [
+        2,
+        9
+      ]
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/yuanyuan/身份图/v001.png",
+        "sha256": "2a00c4d55dd181248afd91d4eafd245364c8732eefba2c57ae5e692453dba018",
+        "bytes": 2385516,
+        "source_path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/yuanyuan_identity_v001.png"
+      },
+      "anchors": "米褐圆身体、柔和深褐翅缘、小圆眼、短喙。",
+      "version": "v001",
+      "status": "existing_identity_preserved"
+    },
+    "wardrobe": {
+      "policy": "身份固定，服装可按故事、季节和活动更换；同一篇及连续场景保持一致；身份参考和服装参考须同时加载。",
+      "default_id": "default_v001",
+      "variants": [
+        {
+          "id": "default_v001",
+          "description": "自然羽毛造型为默认；有活动需要可使用轻便配饰",
+          "status": "existing_preserved",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/yuanyuan/身份图/v001.png",
+              "sha256": "2a00c4d55dd181248afd91d4eafd245364c8732eefba2c57ae5e692453dba018",
+              "bytes": 2385516,
+              "source_path": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/yuanyuan_identity_v001.png"
+            }
+          ]
+        },
+        {
+          "id": "rain_v001",
+          "description": "雨天款：轻便低饱和雨具；不遮挡耳型、翅膀、尾巴或物种特征，不影响飞行。",
+          "status": "design_spec_not_rendered",
+          "references": []
+        },
+        {
+          "id": "winter_v001",
+          "description": "冬日款：素色小围巾或短披肩，翅根和动作关节保持可用；同一集颜色与系法固定。",
+          "status": "design_spec_not_rendered",
+          "references": []
+        }
+      ],
+      "use_rule": "衣服可以跨篇变化；只有生成实际服装参考并登记哈希后，才将该服装标为有图可用。无衣服设定的自然鸟虫不强行套人类上衣。"
+    },
+    "voice": {
+      "id": "zh-TW-HsiaoChenNeural",
+      "provider": "edge-tts",
+      "rate": "-6%",
+      "pitch": "-4Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "清亮、安静、先观察再回应；疑问轻抬，不学成人训话。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+    },
+    "prosody": {
+      "baseline": "正常自然口语，不整体拉伸，不套用旧主线-35%。",
+      "emotion_style_api": false,
+      "phrase_policy": "按语义和呼吸断句，不逐字或固定字数切分；问句、犹豫、回应分别留白。",
+      "within_phrase_pause_s": [
+        0.18,
+        0.32
+      ],
+      "between_sentences_pause_s": [
+        0.3,
+        0.5
+      ],
+      "response_pause_s": [
+        0.45,
+        0.7
+      ],
+      "hesitation_pause_s": [
+        0.35,
+        0.65
+      ],
+      "sentence_timing": "以实际原音及词边界校准，停顿参数是起点。",
+      "listen_status": "未认证完整人工听审",
+      "direction": "清亮、安静、先观察再回应；疑问轻抬，不学成人训话。"
+    },
+    "auditions": [
+      {
+        "kind": "音色基准",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/yuanyuan/声音/音色基准.mp3",
+          "sha256": "b94e9f9192d970454c2657054ee1096763388c354c02bbf8006b7548ae86de67",
+          "bytes": 91436
+        },
+        "duration_s": 5.688,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/yuanyuan/声音/原音/0_01.mp3",
+              "sha256": "7de0deec98b7202534337f9b7b87772ed287e0ad6b1c043243aabeb9a431ec0d",
+              "bytes": 17424
+            },
+            "text": "我先在这里等一会儿。",
+            "tts_text": "我先在这里等一会儿。",
+            "voice": {
+              "voice": "zh-TW-HsiaoChenNeural",
+              "rate": "-6%",
+              "pitch": "-4Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.143125,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1032080,
+                "duration": 1595830,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 2893750,
+                "duration": 1861660,
+                "text": "先"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5420410,
+                "duration": 1462910,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7282080,
+                "duration": 1728750,
+                "text": "这"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9010830,
+                "duration": 1462910,
+                "text": "里"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 11005410,
+                "duration": 1329580,
+                "text": "等"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 12601250,
+                "duration": 3590410,
+                "text": "一会"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 16457500,
+                "duration": 2925410,
+                "text": "儿"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 2.154604
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/yuanyuan/声音/原音/0_02.mp3",
+              "sha256": "d01fab4eea04c028622d9c9e71d0065ac9823200c9878e66d4637dd21ccaf1f1",
+              "bytes": 21024
+            },
+            "text": "你准备好了，我们再一起走。",
+            "tts_text": "你准备好了，我们再一起走。",
+            "voice": {
+              "voice": "zh-TW-HsiaoChenNeural",
+              "rate": "-6%",
+              "pitch": "-4Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.157396,
+            "pause_after_s": 0.5,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1032080,
+                "duration": 1861660,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3159580,
+                "duration": 1728750,
+                "text": "准"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5021250,
+                "duration": 1462910,
+                "text": "备"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6882910,
+                "duration": 2127500,
+                "text": "好"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9542500,
+                "duration": 2659580,
+                "text": "了"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 14462910,
+                "duration": 1462910,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 16058330,
+                "duration": 1329580,
+                "text": "们"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 17920410,
+                "duration": 4521250,
+                "text": "再一起"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 23106250,
+                "duration": 2792500,
+                "text": "走"
+              }
+            ],
+            "start_s": 2.534604,
+            "end_s": 5.160917
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.3612726628780365,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      },
+      {
+        "kind": "断句与语气",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/yuanyuan/声音/断句与语气.mp3",
+          "sha256": "0f4196f143a755aab0223980379060103da8b9a9d4021baac88c0af9fb66b1d4",
+          "bytes": 88364
+        },
+        "duration_s": 5.496,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/yuanyuan/声音/原音/1_01.mp3",
+              "sha256": "7cd94880db453c51ae82c5cb2405d92e018bf437b2679582d9d842a86b345e05",
+              "bytes": 13104
+            },
+            "text": "你在找什么？",
+            "tts_text": "你在找什么？",
+            "voice": {
+              "voice": "zh-TW-HsiaoChenNeural",
+              "rate": "-10%",
+              "pitch": "-4Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.153188,
+            "pause_after_s": 0.6,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1055410,
+                "duration": 1666660,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3138750,
+                "duration": 1527910,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4805410,
+                "duration": 2083330,
+                "text": "找"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7166660,
+                "duration": 1944580,
+                "text": "什"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9388750,
+                "duration": 2777910,
+                "text": "么"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 1.368187
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/yuanyuan/声音/原音/1_02.mp3",
+              "sha256": "9c1acdb10c7ff6a09e026930660344730d8b729f3151a910844a31135a6fb1a1",
+              "bytes": 14544
+            },
+            "text": "不用飞到对面。",
+            "tts_text": "不用飞到对面。",
+            "voice": {
+              "voice": "zh-TW-HsiaoChenNeural",
+              "rate": "-10%",
+              "pitch": "-4Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.160125,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1055410,
+                "duration": 3333330,
+                "text": "不用"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4944580,
+                "duration": 1666660,
+                "text": "飞"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7027910,
+                "duration": 1666660,
+                "text": "到"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9250000,
+                "duration": 1527910,
+                "text": "对"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 11055410,
+                "duration": 3055410,
+                "text": "面"
+              }
+            ],
+            "start_s": 1.968187,
+            "end_s": 3.4325
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/yuanyuan/声音/原音/1_03.mp3",
+              "sha256": "27c3334fb3e2876ed09db26c7a6859371455e044cd883d4ce70721d7d36ee858",
+              "bytes": 12096
+            },
+            "text": "我在这里。",
+            "tts_text": "我在这里。",
+            "voice": {
+              "voice": "zh-TW-HsiaoChenNeural",
+              "rate": "-10%",
+              "pitch": "-4Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.159417,
+            "pause_after_s": 0.65,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1055410,
+                "duration": 1666660,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3138750,
+                "duration": 1666660,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5083330,
+                "duration": 1944580,
+                "text": "这"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7166660,
+                "duration": 2638750,
+                "text": "里"
+              }
+            ],
+            "start_s": 3.8125,
+            "end_s": 4.799542
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.325936496257782,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      }
+    ],
+    "origin": "既有形象，补齐独立声音",
+    "sample_plan": [
+      {
+        "kind": "音色基准",
+        "segments": [
+          {
+            "text": "我先在这里等一会儿。",
+            "rate": "-6%",
+            "pitch": "-4Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "你准备好了，我们再一起走。",
+            "rate": "-6%",
+            "pitch": "-4Hz",
+            "pause_after_s": 0.5
+          }
+        ]
+      },
+      {
+        "kind": "断句与语气",
+        "segments": [
+          {
+            "text": "你在找什么？",
+            "rate": "-10%",
+            "pitch": "-4Hz",
+            "pause_after_s": 0.6
+          },
+          {
+            "text": "不用飞到对面。",
+            "rate": "-10%",
+            "pitch": "-4Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "我在这里。",
+            "rate": "-10%",
+            "pitch": "-4Hz",
+            "pause_after_s": 0.65
+          }
+        ],
+        "note": "剧情短句或同风格试听文字，供音色、回应间隔和表演方向比较；不自动改动剧本。"
+      }
+    ],
+    "asset_root": "03_素材与参数/角色库/角色/yuanyuan"
+  }
+}

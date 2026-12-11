@@ -1,0 +1,83 @@
+{
+  "generated_from": "03_素材与参数/角色库/manifest.json",
+  "role": {
+    "id": "young_redwing_group",
+    "name": "小红翼鸟群",
+    "aliases": [],
+    "series_usage": {
+      "forest_residents": [
+        18
+      ]
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/young_redwing_group/身份图/v001.png",
+        "sha256": "1d7f64a0165f4a930928d89c8a565c4fa312dc316e8f5b65297de7c921d93868",
+        "bytes": 2927466
+      },
+      "anchors": "小红翼鸟群固定三只，沿用妈妈棕褐羽和奶油胸细纵纹、小灰喙、较短幼鸟尾；无成年雄鸟红肩章，以眉纹细微差别区分。",
+      "version": "v001",
+      "status": "assistant_visually_reviewed_default_user_review_pending",
+      "height_relative_to_pipi": 0.22,
+      "scale_note": "本轮绘本构图的建议比例，不是原作尺寸或生物学数值；透视和特写另算。",
+      "review": "已逐张查看物种、关键特征、四视角与轮廓；用户尚未逐项验收。",
+      "generation": {
+        "prompt": "A professional children's bedtime watercolor picture-book character identity sheet on lightly textured warm ivory paper, matching the project's existing soft rounded plush-animal illustrations: delicate hand-painted fur or feather texture, muted warm earth colors, clean gentle contours, small dark expressive eyes, neutral alert relaxed expression (not permanently sad or sleepy), soft minimal grounding shadow, no scenery. Four consistent views of ONE character only: upper left front full body, upper right three-quarter full body, lower left full side body, lower right a large face detail. Same identity, palette, anatomy and proportions in all views. Do not crop ears, tail, feet or wings. No text, typography, watermark, logo, frames or other animals. Animal anatomy, not a human in an animal costume. Identity only, not a fixed emotion. A single identity reference sheet for a GROUP of THREE juvenile red-winged blackbirds (silent siblings of the established brown-streaked female mother). Soft warm brown and buff plumage, fine darker streaks on cream breasts, small slender grey beaks, rounded juvenile proportions and shorter tails than mother, dark little eyes, natural bird feet. NO adult male red shoulder patches, no clothes. Upper-left: three full bodies together, upper-right: three at three-quarter angle, lower-left: three side views in a row, lower-right: three head details. Distinguish by subtle stable brow stripe width, not costume or different species.",
+        "source_file": "/workspace/generated_images/exec-4445545c-7d86-4d07-a3dc-64e5c521136c.png",
+        "reference_inputs": [],
+        "correction": null
+      }
+    },
+    "wardrobe": {
+      "policy": "身份固定，服装可按故事、季节和活动更换；同一篇及连续场景保持一致；身份参考和服装参考须同时加载。",
+      "default_id": "natural_v001",
+      "variants": [
+        {
+          "id": "natural_v001",
+          "description": "自然身体与羽毛/绒毛，无衣服；身份基准。",
+          "status": "rendered_natural_identity",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/young_redwing_group/身份图/v001.png",
+              "sha256": "1d7f64a0165f4a930928d89c8a565c4fa312dc316e8f5b65297de7c921d93868",
+              "bytes": 2927466
+            }
+          ]
+        }
+      ],
+      "use_rule": "衣服可以跨篇变化；只有生成实际服装参考并登记哈希后，才将该服装标为有图可用。无衣服设定的自然鸟虫不强行套人类上衣。"
+    },
+    "voice": {
+      "id": null,
+      "status": "not_required_no_dialogue",
+      "note": "本稿只有画面出场，无独立台词；不把旁白当成其角色音色，新增对白时再分配具体成员声音。"
+    },
+    "prosody": {
+      "baseline": "正常自然口语，不整体拉伸，不套用旧主线-35%。",
+      "emotion_style_api": false,
+      "phrase_policy": "按语义和呼吸断句，不逐字或固定字数切分；问句、犹豫、回应分别留白。",
+      "within_phrase_pause_s": [
+        0.18,
+        0.32
+      ],
+      "between_sentences_pause_s": [
+        0.3,
+        0.5
+      ],
+      "response_pause_s": [
+        0.45,
+        0.7
+      ],
+      "hesitation_pause_s": [
+        0.35,
+        0.65
+      ],
+      "sentence_timing": "以实际原音及词边界校准，停顿参数是起点。",
+      "listen_status": "未认证完整人工听审"
+    },
+    "auditions": [],
+    "origin": "森林居民无对白群体",
+    "asset_root": "03_素材与参数/角色库/角色/young_redwing_group"
+  }
+}

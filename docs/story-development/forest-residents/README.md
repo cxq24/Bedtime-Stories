@@ -16,3 +16,7 @@
 python3 docs/story-development/forest-residents/export_review.py
 python3 docs/story-development/forest-residents/export_review.py --check
 ```
+
+## 角色与声音
+
+本系列新增身份图、服装规则、音色参数与断句试听已与既有角色一起整理到[统一角色库](../../../03_素材与参数/角色库/README.md)。助手已设定当前默认方案；新方案的用户逐项看图听审状态独立记录，不扩展为剧本或成片验收。

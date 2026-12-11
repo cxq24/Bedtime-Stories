@@ -1,0 +1,88 @@
+{
+  "generated_from": "03_素材与参数/角色库/manifest.json",
+  "role": {
+    "id": "young_trout",
+    "name": "小鳟鱼",
+    "aliases": [],
+    "series_usage": {
+      "west_wind": [
+        6,
+        15
+      ]
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/young_trout/身份图/v001.png",
+        "sha256": "265cf5eee5f806460cce8c8023e0f95ee1e587014edc5c0643a9ab9a3946d145",
+        "bytes": 2272463,
+        "source_path": "downloads/westwind-cast-v001/images/young_trout_identity_v001.png"
+      },
+      "anchors": "幼年小鳟鱼，淡银灰蓝鱼身、浅奶油腹部、柔和橄榄背、侧面一条很淡玫瑰色带和小褐点、正常胸鳍背鳍尾鳍；完全水生，无手脚无衣服。",
+      "version": "v001",
+      "status": "existing_identity_preserved"
+    },
+    "wardrobe": {
+      "policy": "身份固定，服装可按故事、季节和活动更换；同一篇及连续场景保持一致；身份参考和服装参考须同时加载。",
+      "default_id": "natural_v001",
+      "variants": [
+        {
+          "id": "natural_v001",
+          "description": "自然身体与羽毛/绒毛，无衣服；身份基准。",
+          "status": "default_design",
+          "references": []
+        }
+      ],
+      "use_rule": "衣服可以跨篇变化；只有生成实际服装参考并登记哈希后，才将该服装标为有图可用。无衣服设定的自然鸟虫不强行套人类上衣。"
+    },
+    "voice": {
+      "id": "zh-TW-HsiaoYuNeural",
+      "rate": "+5%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "轻柔、爱探索的女孩感",
+      "audition_note": "用户选择B方案：同一声线rate +5%、pitch +0Hz，改善逐字拖读。",
+      "status": "user_approved_preserved",
+      "user_approved": true
+    },
+    "prosody": {
+      "baseline": "正常自然口语，不整体拉伸，不套用旧主线-35%。",
+      "emotion_style_api": false,
+      "phrase_policy": "按语义和呼吸断句，不逐字或固定字数切分；问句、犹豫、回应分别留白。",
+      "within_phrase_pause_s": [
+        0.18,
+        0.32
+      ],
+      "between_sentences_pause_s": [
+        0.3,
+        0.5
+      ],
+      "response_pause_s": [
+        0.45,
+        0.7
+      ],
+      "hesitation_pause_s": [
+        0.35,
+        0.65
+      ],
+      "sentence_timing": "以实际原音及词边界校准，停顿参数是起点。",
+      "listen_status": "未认证完整人工听审"
+    },
+    "auditions": [
+      {
+        "kind": "已确认声音参考",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/young_trout/声音/既有已确认试听.mp3",
+          "sha256": "f8601f0126265ad423851a625235d7c4f2feb62960fe9050d6904dc5550f0728",
+          "bytes": 99072,
+          "source_path": "Outputs/2026-12-09/wmw-role-voice-prosody-v005/audio/10_young_trout_edge_B.mp3"
+        },
+        "duration_s": 16.512,
+        "note": "原始声音参考；小鳟鱼使用用户已选B方案。"
+      }
+    ],
+    "origin": "既有角色",
+    "asset_root": "03_素材与参数/角色库/角色/young_trout"
+  }
+}

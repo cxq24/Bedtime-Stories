@@ -1,0 +1,474 @@
+{
+  "generated_from": "03_素材与参数/角色库/manifest.json",
+  "role": {
+    "id": "rabbit_girl",
+    "name": "小兔妹妹",
+    "aliases": [],
+    "series_usage": {
+      "forest_residents": [
+        11
+      ]
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/rabbit_girl/身份图/v001.png",
+        "sha256": "2718cf49374abbab1d40ec9719d12056b357c967b218313fd36bd4e532c648cd",
+        "bytes": 2603562
+      },
+      "anchors": "小兔妹妹，奶油米色幼兔，短圆直耳、额间淡肉桂色椭圆绒斑、小粉鼻、小尾与短幼肢；不靠蝴蝶结区别身份。",
+      "version": "v001",
+      "status": "assistant_visually_reviewed_default_user_review_pending",
+      "height_relative_to_pipi": 0.3,
+      "scale_note": "本轮绘本构图的建议比例，不是原作尺寸或生物学数值；透视和特写另算。",
+      "review": "已逐张查看物种、关键特征、四视角与轮廓；用户尚未逐项验收。",
+      "generation": {
+        "prompt": "A professional children's bedtime watercolor picture-book character identity sheet on lightly textured warm ivory paper, matching the project's existing soft rounded plush-animal illustrations: delicate hand-painted fur or feather texture, muted warm earth colors, clean gentle contours, small dark expressive eyes, neutral alert relaxed expression (not permanently sad or sleepy), soft minimal grounding shadow, no scenery. Four consistent views of ONE character only: upper left front full body, upper right three-quarter full body, lower left full side body, lower right a large face detail. Same identity, palette, anatomy and proportions in all views. Do not crop ears, tail, feet or wings. No text, typography, watermark, logo, frames or other animals. Animal anatomy, not a human in an animal costume. Identity only, not a fixed emotion. Very young female rabbit kit in the same family as a warm-grey baby brother, not Pipi's sibling. Tiny cream-beige furry round body, short rounded upright ears with pale rose insides, tiny dusty pink nose, small gentle dark eyes, a slightly warmer cinnamon oval between ears, tiny round pale tail, short baby limbs. No bow, skirt or star hat. Comfortable curled/seated baby views, no adult humanoid proportions. Distinct from the grey brother by fur palette and cinnamon crown oval.",
+        "source_file": "/workspace/generated_images/exec-b664fee3-18bf-4681-aeb8-ce88052aa63d.png",
+        "reference_inputs": [],
+        "correction": null
+      }
+    },
+    "wardrobe": {
+      "policy": "身份固定，服装可按故事、季节和活动更换；同一篇及连续场景保持一致；身份参考和服装参考须同时加载。",
+      "default_id": "natural_v001",
+      "variants": [
+        {
+          "id": "natural_v001",
+          "description": "自然身体与羽毛/绒毛，无衣服；身份基准。",
+          "status": "rendered_natural_identity",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/rabbit_girl/身份图/v001.png",
+              "sha256": "2718cf49374abbab1d40ec9719d12056b357c967b218313fd36bd4e532c648cd",
+              "bytes": 2603562
+            }
+          ]
+        }
+      ],
+      "use_rule": "衣服可以跨篇变化；只有生成实际服装参考并登记哈希后，才将该服装标为有图可用。无衣服设定的自然鸟虫不强行套人类上衣。"
+    },
+    "voice": {
+      "id": "zh-TW-HsiaoYuNeural",
+      "provider": "edge-tts",
+      "rate": "-10%",
+      "pitch": "+8Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "预留幼小、轻柔声线；本稿无台词，试听仅为将来新增对白参考，不写回剧本。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+    },
+    "prosody": {
+      "baseline": "正常自然口语，不整体拉伸，不套用旧主线-35%。",
+      "emotion_style_api": false,
+      "phrase_policy": "按语义和呼吸断句，不逐字或固定字数切分；问句、犹豫、回应分别留白。",
+      "within_phrase_pause_s": [
+        0.18,
+        0.32
+      ],
+      "between_sentences_pause_s": [
+        0.3,
+        0.5
+      ],
+      "response_pause_s": [
+        0.45,
+        0.7
+      ],
+      "hesitation_pause_s": [
+        0.35,
+        0.65
+      ],
+      "sentence_timing": "以实际原音及词边界校准，停顿参数是起点。",
+      "listen_status": "未认证完整人工听审",
+      "direction": "预留幼小、轻柔声线；本稿无台词，试听仅为将来新增对白参考，不写回剧本。"
+    },
+    "auditions": [
+      {
+        "kind": "音色基准",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/rabbit_girl/声音/音色基准.mp3",
+          "sha256": "f71bc2a6e03df4b49a7748d692acc6f5996b57f3f003f4f4ad7f7fe6d5435094",
+          "bytes": 111788
+        },
+        "duration_s": 6.96,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/rabbit_girl/声音/原音/0_01.mp3",
+              "sha256": "c83fa9c0d2b74e945c173185251a6854c36aaf6a2deadc3da6542c6d8766158f",
+              "bytes": 21888
+            },
+            "text": "我先在这里等一会儿。",
+            "tts_text": "我先在这里等一会儿。",
+            "voice": {
+              "voice": "zh-TW-HsiaoYuNeural",
+              "rate": "-10%",
+              "pitch": "+8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.219771,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1055410,
+                "duration": 2222080,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3833330,
+                "duration": 2500000,
+                "text": "先"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6472080,
+                "duration": 2361250,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9666660,
+                "duration": 2361250,
+                "text": "这"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 12166660,
+                "duration": 1666660,
+                "text": "里"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 14944580,
+                "duration": 1388750,
+                "text": "等"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 16750000,
+                "duration": 4166660,
+                "text": "一会"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 22583330,
+                "duration": 1388750,
+                "text": "儿"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 2.767396
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/rabbit_girl/声音/原音/0_02.mp3",
+              "sha256": "8fa93e58d63e4a02cb258d725190d9ae08692eac44793ae829f2f17e05b714b5",
+              "bytes": 25488
+            },
+            "text": "你准备好了，我们再一起走。",
+            "tts_text": "你准备好了，我们再一起走。",
+            "voice": {
+              "voice": "zh-TW-HsiaoYuNeural",
+              "rate": "-10%",
+              "pitch": "+8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.139542,
+            "pause_after_s": 0.5,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1055410,
+                "duration": 1805410,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3277910,
+                "duration": 2083330,
+                "text": "准"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6055410,
+                "duration": 1527910,
+                "text": "备"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8555410,
+                "duration": 1388750,
+                "text": "好"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 11472080,
+                "duration": 1527910,
+                "text": "了"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 16194580,
+                "duration": 2500000,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 19111250,
+                "duration": 1388750,
+                "text": "们"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 20777910,
+                "duration": 6944580,
+                "text": "再一起"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 28416660,
+                "duration": 2638750,
+                "text": "走"
+              }
+            ],
+            "start_s": 3.147396,
+            "end_s": 6.423271
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.45678022503852844,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      },
+      {
+        "kind": "断句与语气",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/rabbit_girl/声音/断句与语气.mp3",
+          "sha256": "e0bf034e528b76d862d345589d5bb8fd8cee48792588a23879f43e370556c29f",
+          "bytes": 134060
+        },
+        "duration_s": 8.352,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/rabbit_girl/声音/原音/1_01.mp3",
+              "sha256": "dd52cdc1f1bf15daaa263c3c2de131fcecaf6c3821920dc6696b6cc5ff3d5cf8",
+              "bytes": 15552
+            },
+            "text": "我看见你了。",
+            "tts_text": "我看见你了。",
+            "voice": {
+              "voice": "zh-TW-HsiaoYuNeural",
+              "rate": "-14%",
+              "pitch": "+8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.206417,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1081250,
+                "duration": 2180410,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3988330,
+                "duration": 2035000,
+                "text": "看"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6604580,
+                "duration": 3052500,
+                "text": "见"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9657080,
+                "duration": 2325410,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 12563750,
+                "duration": 1598750,
+                "text": "了"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 1.650813
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/rabbit_girl/声音/原音/1_02.mp3",
+              "sha256": "53c44104a2b7c4d0129f3f5a9464e7cbddb8d06776b58e5c14efc23f9bae4aec",
+              "bytes": 22464
+            },
+            "text": "再靠近一点，好吗？",
+            "tts_text": "再靠近一点，好吗？",
+            "voice": {
+              "voice": "zh-TW-HsiaoYuNeural",
+              "rate": "-14%",
+              "pitch": "+8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.122771,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1081250,
+                "duration": 1598750,
+                "text": "再"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3697500,
+                "duration": 4941660,
+                "text": "靠近"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9657080,
+                "duration": 4069580,
+                "text": "一点"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 17069580,
+                "duration": 1598750,
+                "text": "好"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 20122080,
+                "duration": 2035000,
+                "text": "吗"
+              }
+            ],
+            "start_s": 2.030813,
+            "end_s": 4.499146
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/rabbit_girl/声音/原音/1_03.mp3",
+              "sha256": "f5812c13b43bdc471c54664bb6dc57ed1af328d67f53c3ca063204c7106601b4",
+              "bytes": 23328
+            },
+            "text": "我先在这里歇一会儿。",
+            "tts_text": "我先在这里歇一会儿。",
+            "voice": {
+              "voice": "zh-TW-HsiaoYuNeural",
+              "rate": "-14%",
+              "pitch": "+8Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.228583,
+            "pause_after_s": 0.65,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1081250,
+                "duration": 2325410,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3988330,
+                "duration": 2616250,
+                "text": "先"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6750000,
+                "duration": 2616250,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 10092910,
+                "duration": 4215000,
+                "text": "这里"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 15180410,
+                "duration": 2907080,
+                "text": "歇"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 18523330,
+                "duration": 4069580,
+                "text": "一会"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 24337080,
+                "duration": 1453330,
+                "text": "儿"
+              }
+            ],
+            "start_s": 4.879146,
+            "end_s": 7.669229
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.46976855397224426,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      }
+    ],
+    "origin": "森林居民新增角色",
+    "sample_plan": [
+      {
+        "kind": "音色基准",
+        "segments": [
+          {
+            "text": "我先在这里等一会儿。",
+            "rate": "-10%",
+            "pitch": "+8Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "你准备好了，我们再一起走。",
+            "rate": "-10%",
+            "pitch": "+8Hz",
+            "pause_after_s": 0.5
+          }
+        ]
+      },
+      {
+        "kind": "断句与语气",
+        "segments": [
+          {
+            "text": "我看见你了。",
+            "rate": "-14%",
+            "pitch": "+8Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "再靠近一点，好吗？",
+            "rate": "-14%",
+            "pitch": "+8Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "我先在这里歇一会儿。",
+            "rate": "-14%",
+            "pitch": "+8Hz",
+            "pause_after_s": 0.65
+          }
+        ],
+        "note": "剧情短句或同风格试听文字，供音色、回应间隔和表演方向比较；不自动改动剧本。"
+      }
+    ],
+    "asset_root": "03_素材与参数/角色库/角色/rabbit_girl"
+  }
+}

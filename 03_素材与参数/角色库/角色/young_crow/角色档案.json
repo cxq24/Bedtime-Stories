@@ -1,0 +1,469 @@
+{
+  "generated_from": "03_素材与参数/角色库/manifest.json",
+  "role": {
+    "id": "young_crow",
+    "name": "小乌鸦",
+    "aliases": [],
+    "series_usage": {
+      "forest_residents": [
+        3,
+        7
+      ]
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/young_crow/身份图/v001.png",
+        "sha256": "4afc007f83fff51eb1c528e046901a042190adb3b45d1e19358c0eea304a2f88",
+        "bytes": 2783082
+      },
+      "anchors": "幼年乌鸦，炭灰黑羽毛带微弱蓝灰光泽、头顶小羽簇、短宽石墨灰鸟喙、圆润深眼、短尾；不变成猫头鹰或其他黑色动物。",
+      "version": "v001",
+      "status": "assistant_visually_reviewed_default_user_review_pending",
+      "height_relative_to_pipi": 0.38,
+      "scale_note": "本轮绘本构图的建议比例，不是原作尺寸或生物学数值；透视和特写另算。",
+      "review": "已逐张查看物种、关键特征、四视角与轮廓；用户尚未逐项验收。",
+      "generation": {
+        "prompt": "A professional children's bedtime watercolor picture-book character identity sheet on lightly textured warm ivory paper, matching the project's existing soft rounded plush-animal illustrations: delicate hand-painted fur or feather texture, muted warm earth colors, clean gentle contours, small dark expressive eyes, neutral alert relaxed expression (not permanently sad or sleepy), soft minimal grounding shadow, no scenery. Four consistent views of ONE character only: upper left front full body, upper right three-quarter full body, lower left full side body, lower right a large face detail. Same identity, palette, anatomy and proportions in all views. Do not crop ears, tail, feet or wings. No text, typography, watermark, logo, frames or other animals. Animal anatomy, not a human in an animal costume. Identity only, not a fixed emotion. Child-sized young crow, rounded charcoal grey-black bird body with a subtle slate-blue sheen, small feather tuft on crown, warm dark eyes with tiny highlights, short broad graphite beak, compact folded black wings, short fan-shaped tail, two little dark bird legs. Clearly a crow, not a black rabbit or owl. Gentle cheerful and attentive. No clothing.",
+        "source_file": "/workspace/generated_images/exec-1604affe-1f7b-4b53-bdc1-efae18e1285a.png",
+        "reference_inputs": [],
+        "correction": null
+      }
+    },
+    "wardrobe": {
+      "policy": "身份固定，服装可按故事、季节和活动更换；同一篇及连续场景保持一致；身份参考和服装参考须同时加载。",
+      "default_id": "natural_v001",
+      "variants": [
+        {
+          "id": "natural_v001",
+          "description": "自然身体与羽毛/绒毛，无衣服；身份基准。",
+          "status": "rendered_natural_identity",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/young_crow/身份图/v001.png",
+              "sha256": "4afc007f83fff51eb1c528e046901a042190adb3b45d1e19358c0eea304a2f88",
+              "bytes": 2783082
+            }
+          ]
+        },
+        {
+          "id": "rain_v001",
+          "description": "雨天款：轻便低饱和雨具；不遮挡耳型、翅膀、尾巴或物种特征，不影响飞行。",
+          "status": "design_spec_not_rendered",
+          "references": []
+        },
+        {
+          "id": "winter_v001",
+          "description": "冬日款：素色小围巾或短披肩，翅根和动作关节保持可用；同一集颜色与系法固定。",
+          "status": "design_spec_not_rendered",
+          "references": []
+        }
+      ],
+      "use_rule": "衣服可以跨篇变化；只有生成实际服装参考并登记哈希后，才将该服装标为有图可用。无衣服设定的自然鸟虫不强行套人类上衣。"
+    },
+    "voice": {
+      "id": "zh-CN-YunxiNeural",
+      "provider": "edge-tts",
+      "rate": "+4%",
+      "pitch": "+6Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "活泼略急，自信句紧凑，承认事情时放慢并留一点犹豫。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+    },
+    "prosody": {
+      "baseline": "正常自然口语，不整体拉伸，不套用旧主线-35%。",
+      "emotion_style_api": false,
+      "phrase_policy": "按语义和呼吸断句，不逐字或固定字数切分；问句、犹豫、回应分别留白。",
+      "within_phrase_pause_s": [
+        0.18,
+        0.32
+      ],
+      "between_sentences_pause_s": [
+        0.3,
+        0.5
+      ],
+      "response_pause_s": [
+        0.45,
+        0.7
+      ],
+      "hesitation_pause_s": [
+        0.35,
+        0.65
+      ],
+      "sentence_timing": "以实际原音及词边界校准，停顿参数是起点。",
+      "listen_status": "未认证完整人工听审",
+      "direction": "活泼略急，自信句紧凑，承认事情时放慢并留一点犹豫。"
+    },
+    "auditions": [
+      {
+        "kind": "音色基准",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/young_crow/声音/音色基准.mp3",
+          "sha256": "41f5130b2cb0c4c701a9ab465e17622e86589a82d44974ce23f944686407e52a",
+          "bytes": 64940
+        },
+        "duration_s": 4.032,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/young_crow/声音/原音/0_01.mp3",
+              "sha256": "40ac7278cb80d0c0aac2ccaf88f1a93ea2d61f31f6cb811ca2a577cb2ecefe12",
+              "bytes": 13248
+            },
+            "text": "我先在这里等一会儿。",
+            "tts_text": "我先在这里等一会儿。",
+            "voice": {
+              "voice": "zh-CN-YunxiNeural",
+              "rate": "+4%",
+              "pitch": "+6Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.212812,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 980830,
+                "duration": 2163330,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3144160,
+                "duration": 1322080,
+                "text": "先"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4586660,
+                "duration": 721250,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5427910,
+                "duration": 1802910,
+                "text": "这里"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 7230830,
+                "duration": 1202080,
+                "text": "等"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 8552910,
+                "duration": 4927910,
+                "text": "一会儿"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 1.236167
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/young_crow/声音/原音/0_02.mp3",
+              "sha256": "7fd7f916a2f118aade3ea564359b7e6f2b064952dae4be0fd5a325640aa29288",
+              "bytes": 16992
+            },
+            "text": "你准备好了，我们再一起走。",
+            "tts_text": "你准备好了，我们再一起走。",
+            "voice": {
+              "voice": "zh-CN-YunxiNeural",
+              "rate": "+4%",
+              "pitch": "+6Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.199458,
+            "pause_after_s": 0.5,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 980830,
+                "duration": 2043330,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3144160,
+                "duration": 1682500,
+                "text": "准备"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4947080,
+                "duration": 1562500,
+                "text": "好"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6509580,
+                "duration": 1922910,
+                "text": "了"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 12278750,
+                "duration": 1922910,
+                "text": "我们"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 14322080,
+                "duration": 721250,
+                "text": "再"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 15163330,
+                "duration": 2163330,
+                "text": "一起"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 17327080,
+                "duration": 2644160,
+                "text": "走"
+              }
+            ],
+            "start_s": 1.616167,
+            "end_s": 3.505521
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.4439898431301117,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      },
+      {
+        "kind": "断句与语气",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/young_crow/声音/断句与语气.mp3",
+          "sha256": "68f63d6ac81c0f03853505dfcbe962eec95a25f07ac738c08982fb2b7df8a61a",
+          "bytes": 116780
+        },
+        "duration_s": 7.272,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/young_crow/声音/原音/1_01.mp3",
+              "sha256": "41676c9fd60da72837b77af27df3314f0adb7657e00ec7814ecb3a30009e0bdd",
+              "bytes": 11232
+            },
+            "text": "看见没有？",
+            "tts_text": "看见没有？",
+            "voice": {
+              "voice": "zh-CN-YunxiNeural",
+              "rate": "+0%",
+              "pitch": "+6Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.148583,
+            "pause_after_s": 0.6,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1000000,
+                "duration": 3000000,
+                "text": "看见"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4125000,
+                "duration": 4750000,
+                "text": "没有"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 0.963583
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/young_crow/声音/原音/1_02.mp3",
+              "sha256": "ff18d139cac3be897612c1e117c6a81dcd37831709e162917a83e739c3434fc9",
+              "bytes": 18288
+            },
+            "text": "我一开口，他们全让路了！",
+            "tts_text": "我一开口，他们全让路了！",
+            "voice": {
+              "voice": "zh-CN-YunxiNeural",
+              "rate": "+0%",
+              "pitch": "+6Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.142958,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1000000,
+                "duration": 1250000,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 2375000,
+                "duration": 750000,
+                "text": "一"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3125000,
+                "duration": 4500000,
+                "text": "开口"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 12375000,
+                "duration": 2500000,
+                "text": "他们"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 15000000,
+                "duration": 2000000,
+                "text": "全"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 17000000,
+                "duration": 2750000,
+                "text": "让路"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 19750000,
+                "duration": 2000000,
+                "text": "了"
+              }
+            ],
+            "start_s": 1.563583,
+            "end_s": 3.681271
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/young_crow/声音/原音/1_03.mp3",
+              "sha256": "e308a4cb66eb1f1683b5a8446b212241d1e4697e1d95a36bd920c1bdbaa6e9d8",
+              "bytes": 20736
+            },
+            "text": "这颗也滚了。我捡到了。",
+            "tts_text": "这颗也滚了。我捡到了。",
+            "voice": {
+              "voice": "zh-CN-YunxiNeural",
+              "rate": "+0%",
+              "pitch": "+6Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.129667,
+            "pause_after_s": 0.65,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 1000000,
+                "duration": 2875000,
+                "text": "这"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3875000,
+                "duration": 1375000,
+                "text": "颗"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5375000,
+                "duration": 1250000,
+                "text": "也"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6750000,
+                "duration": 2375000,
+                "text": "滚"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9125000,
+                "duration": 2750000,
+                "text": "了"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 17500000,
+                "duration": 2750000,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 20375000,
+                "duration": 3250000,
+                "text": "捡到"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 23625000,
+                "duration": 2250000,
+                "text": "了"
+              }
+            ],
+            "start_s": 4.061271,
+            "end_s": 6.587667
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.43259522318840027,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      }
+    ],
+    "origin": "森林居民新增角色",
+    "sample_plan": [
+      {
+        "kind": "音色基准",
+        "segments": [
+          {
+            "text": "我先在这里等一会儿。",
+            "rate": "+4%",
+            "pitch": "+6Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "你准备好了，我们再一起走。",
+            "rate": "+4%",
+            "pitch": "+6Hz",
+            "pause_after_s": 0.5
+          }
+        ]
+      },
+      {
+        "kind": "断句与语气",
+        "segments": [
+          {
+            "text": "看见没有？",
+            "rate": "+0%",
+            "pitch": "+6Hz",
+            "pause_after_s": 0.6
+          },
+          {
+            "text": "我一开口，他们全让路了！",
+            "rate": "+0%",
+            "pitch": "+6Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "这颗也滚了。我捡到了。",
+            "rate": "+0%",
+            "pitch": "+6Hz",
+            "pause_after_s": 0.65
+          }
+        ],
+        "note": "剧情短句或同风格试听文字，供音色、回应间隔和表演方向比较；不自动改动剧本。"
+      }
+    ],
+    "asset_root": "03_素材与参数/角色库/角色/young_crow"
+  }
+}

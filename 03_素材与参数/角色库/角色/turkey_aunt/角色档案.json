@@ -1,0 +1,486 @@
+{
+  "generated_from": "03_素材与参数/角色库/manifest.json",
+  "role": {
+    "id": "turkey_aunt",
+    "name": "火鸡阿姨",
+    "aliases": [],
+    "series_usage": {
+      "forest_residents": [
+        17
+      ]
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/turkey_aunt/身份图/v001.png",
+        "sha256": "61b21f41a5cdccda3808af64377c06a82f86e72b569d203ffccaf662f07afbc2",
+        "bytes": 2614590
+      },
+      "anchors": "火鸡阿姨，胡桃棕成年雌鸟、较小灰棕头、低饱和玫瑰色小垂肉、合拢的细横纹翅及短圆棕尾；不以雄鸟开屏尾代替。",
+      "version": "v001",
+      "status": "assistant_visually_reviewed_default_user_review_pending",
+      "height_relative_to_pipi": 1.1,
+      "scale_note": "本轮绘本构图的建议比例，不是原作尺寸或生物学数值；透视和特写另算。",
+      "review": "已逐张查看物种、关键特征、四视角与轮廓；用户尚未逐项验收。",
+      "generation": {
+        "prompt": "A professional children's bedtime watercolor picture-book character identity sheet on lightly textured warm ivory paper, matching the project's existing soft rounded plush-animal illustrations: delicate hand-painted fur or feather texture, muted warm earth colors, clean gentle contours, small dark expressive eyes, neutral alert relaxed expression (not permanently sad or sleepy), soft minimal grounding shadow, no scenery. Four consistent views of ONE character only: upper left front full body, upper right three-quarter full body, lower left full side body, lower right a large face detail. Same identity, palette, anatomy and proportions in all views. Do not crop ears, tail, feet or wings. No text, typography, watermark, logo, frames or other animals. Animal anatomy, not a human in an animal costume. Identity only, not a fixed emotion. Adult female wild turkey aunt, rounded warm walnut-brown body, small pale grey-brown head, small muted rose wattle (not exaggerated), short pale beak, kind dark eyes, compact folded brown wings with narrow cream bars, short loosely rounded brown barred tail held folded (NOT male display fan), stout soft pink-grey bird feet. Clearly a female turkey rather than chicken, no clothes.",
+        "source_file": "/workspace/generated_images/exec-d23b505a-2656-4711-94c1-27b0dc1f19cc.png",
+        "reference_inputs": [],
+        "correction": null
+      }
+    },
+    "wardrobe": {
+      "policy": "身份固定，服装可按故事、季节和活动更换；同一篇及连续场景保持一致；身份参考和服装参考须同时加载。",
+      "default_id": "natural_v001",
+      "variants": [
+        {
+          "id": "natural_v001",
+          "description": "自然身体与羽毛/绒毛，无衣服；身份基准。",
+          "status": "rendered_natural_identity",
+          "references": [
+            {
+              "path": "03_素材与参数/角色库/角色/turkey_aunt/身份图/v001.png",
+              "sha256": "61b21f41a5cdccda3808af64377c06a82f86e72b569d203ffccaf662f07afbc2",
+              "bytes": 2614590
+            }
+          ]
+        },
+        {
+          "id": "rain_v001",
+          "description": "雨天款：轻便低饱和雨具；不遮挡耳型、翅膀、尾巴或物种特征，不影响飞行。",
+          "status": "design_spec_not_rendered",
+          "references": []
+        },
+        {
+          "id": "winter_v001",
+          "description": "冬日款：素色小围巾或短披肩，翅根和动作关节保持可用；同一集颜色与系法固定。",
+          "status": "design_spec_not_rendered",
+          "references": []
+        }
+      ],
+      "use_rule": "衣服可以跨篇变化；只有生成实际服装参考并登记哈希后，才将该服装标为有图可用。无衣服设定的自然鸟虫不强行套人类上衣。"
+    },
+    "voice": {
+      "id": "en-US-EmmaMultilingualNeural",
+      "provider": "edge-tts",
+      "rate": "-5%",
+      "pitch": "-6Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "爽朗亲切、旅途后稍有疲倦；不尖叫，不用禽叫替代对白。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+    },
+    "prosody": {
+      "baseline": "正常自然口语，不整体拉伸，不套用旧主线-35%。",
+      "emotion_style_api": false,
+      "phrase_policy": "按语义和呼吸断句，不逐字或固定字数切分；问句、犹豫、回应分别留白。",
+      "within_phrase_pause_s": [
+        0.18,
+        0.32
+      ],
+      "between_sentences_pause_s": [
+        0.3,
+        0.5
+      ],
+      "response_pause_s": [
+        0.45,
+        0.7
+      ],
+      "hesitation_pause_s": [
+        0.35,
+        0.65
+      ],
+      "sentence_timing": "以实际原音及词边界校准，停顿参数是起点。",
+      "listen_status": "未认证完整人工听审",
+      "direction": "爽朗亲切、旅途后稍有疲倦；不尖叫，不用禽叫替代对白。"
+    },
+    "auditions": [
+      {
+        "kind": "音色基准",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/turkey_aunt/声音/音色基准.mp3",
+          "sha256": "4847e31a4b0426556e7cc6aac390b4634e8a5ad1b56c02b5f503d2a6b2346563",
+          "bytes": 92588
+        },
+        "duration_s": 5.76,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/turkey_aunt/声音/原音/0_01.mp3",
+              "sha256": "9f763ab74c23e0bfbc7bf9e75bf03a9b0c0a12a83fc5e30ddbc826d96af280aa",
+              "bytes": 13248
+            },
+            "text": "我先在这里等一会儿。",
+            "tts_text": "我先在这里等一会儿。",
+            "voice": {
+              "voice": "en-US-EmmaMultilingualNeural",
+              "rate": "-5%",
+              "pitch": "-6Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.091396,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 921250,
+                "duration": 1315410,
+                "text": "我"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 2236660,
+                "duration": 2368330,
+                "text": "先"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 4736660,
+                "duration": 1578750,
+                "text": "在"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6447500,
+                "duration": 3420830,
+                "text": "这里"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9868330,
+                "duration": 2105410,
+                "text": "等"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 12105410,
+                "duration": 6052500,
+                "text": "一会儿"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 1.96225
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/turkey_aunt/声音/原音/0_02.mp3",
+              "sha256": "d48b1d5b8615e4023dc14d630609c927e3fef19618e530aa976f7b5f9e4a164b",
+              "bytes": 19728
+            },
+            "text": "你准备好了，我们再一起走。",
+            "tts_text": "你准备好了，我们再一起走。",
+            "voice": {
+              "voice": "en-US-EmmaMultilingualNeural",
+              "rate": "-5%",
+              "pitch": "-6Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.079187,
+            "pause_after_s": 0.5,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 789580,
+                "duration": 1447500,
+                "text": "你"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 2368330,
+                "duration": 3947500,
+                "text": "准备"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6447500,
+                "duration": 3289160,
+                "text": "好"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 9736660,
+                "duration": 2631660,
+                "text": "了"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 15394580,
+                "duration": 2500000,
+                "text": "我们"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 18026250,
+                "duration": 1842080,
+                "text": "再"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 20000000,
+                "duration": 4342080,
+                "text": "一起"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 24342080,
+                "duration": 4473750,
+                "text": "走"
+              }
+            ],
+            "start_s": 2.34225,
+            "end_s": 5.215167
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.37697866559028625,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      },
+      {
+        "kind": "断句与语气",
+        "file": {
+          "path": "03_素材与参数/角色库/角色/turkey_aunt/声音/断句与语气.mp3",
+          "sha256": "25d77bafd5807e57743ac9b91dffbf82072fe70488a94536c23b88c9cdcf2897",
+          "bytes": 171692
+        },
+        "duration_s": 10.704,
+        "timeline": [
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/turkey_aunt/声音/原音/1_01.mp3",
+              "sha256": "7b482a9dc739e6d954b5c1754c8cd8950d92e4c07ee573c2811dcdefef0c1743",
+              "bytes": 16560
+            },
+            "text": "想找块背风的地方。",
+            "tts_text": "想找块背风的地方。",
+            "voice": {
+              "voice": "en-US-EmmaMultilingualNeural",
+              "rate": "-9%",
+              "pitch": "-6Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.077917,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 824160,
+                "duration": 2884580,
+                "text": "想"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 3846250,
+                "duration": 2610000,
+                "text": "找"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 6456250,
+                "duration": 4258330,
+                "text": "块"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 11538330,
+                "duration": 4395410,
+                "text": "背风"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 15934160,
+                "duration": 1373750,
+                "text": "的"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 17445000,
+                "duration": 6043750,
+                "text": "地方"
+              }
+            ],
+            "start_s": 0.15,
+            "end_s": 2.506979
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/turkey_aunt/声音/原音/1_02.mp3",
+              "sha256": "5649720f4ebcde2fcc227b79b6b7cda60825b1c23f77809bb5f0389cd64f37a8",
+              "bytes": 25200
+            },
+            "text": "我们这一家，走起来可不太整齐。",
+            "tts_text": "我们这一家，走起来可不太整齐。",
+            "voice": {
+              "voice": "en-US-EmmaMultilingualNeural",
+              "rate": "-9%",
+              "pitch": "-6Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.083292,
+            "pause_after_s": 0.38,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 961660,
+                "duration": 10302080,
+                "text": "我们这一家"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 15384580,
+                "duration": 2472500,
+                "text": "走"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 17994580,
+                "duration": 5219580,
+                "text": "起来"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 23901250,
+                "duration": 2060410,
+                "text": "可"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 26098750,
+                "duration": 1510830,
+                "text": "不"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 27610000,
+                "duration": 2472500,
+                "text": "太"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 30219580,
+                "duration": 7692500,
+                "text": "整齐"
+              }
+            ],
+            "start_s": 2.886979,
+            "end_s": 6.670438
+          },
+          {
+            "source": {
+              "path": "03_素材与参数/角色库/角色/turkey_aunt/声音/原音/1_03.mp3",
+              "sha256": "8aba371bf2a66a736ec31f7a15c39c2b363d9204805b053c1fcafad1658619ee",
+              "bytes": 20592
+            },
+            "text": "翅膀大，飞完也会累呀。",
+            "tts_text": "翅膀大，飞完也会累呀。",
+            "voice": {
+              "voice": "en-US-EmmaMultilingualNeural",
+              "rate": "-9%",
+              "pitch": "-6Hz",
+              "volume": "+0%"
+            },
+            "trim_start_s": 0.076604,
+            "pause_after_s": 0.65,
+            "boundaries": [
+              {
+                "type": "WordBoundary",
+                "offset": 824160,
+                "duration": 4945000,
+                "text": "翅膀"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 5906660,
+                "duration": 3296660,
+                "text": "大"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 12912080,
+                "duration": 5769160,
+                "text": "飞完"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 19368330,
+                "duration": 1510830,
+                "text": "也"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 21016660,
+                "duration": 2335000,
+                "text": "会"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 23489160,
+                "duration": 2747080,
+                "text": "累"
+              },
+              {
+                "type": "WordBoundary",
+                "offset": 26236250,
+                "duration": 3983330,
+                "text": "呀"
+              }
+            ],
+            "start_s": 7.050438,
+            "end_s": 10.024646
+          }
+        ],
+        "status": "synthesized_full_decode_passed_human_listening_pending",
+        "peak": 0.3697623014450073,
+        "time_stretch": false,
+        "dedicated_emotion_api": false
+      }
+    ],
+    "origin": "森林居民新增角色",
+    "sample_plan": [
+      {
+        "kind": "音色基准",
+        "segments": [
+          {
+            "text": "我先在这里等一会儿。",
+            "rate": "-5%",
+            "pitch": "-6Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "你准备好了，我们再一起走。",
+            "rate": "-5%",
+            "pitch": "-6Hz",
+            "pause_after_s": 0.5
+          }
+        ]
+      },
+      {
+        "kind": "断句与语气",
+        "segments": [
+          {
+            "text": "想找块背风的地方。",
+            "rate": "-9%",
+            "pitch": "-6Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "我们这一家，走起来可不太整齐。",
+            "rate": "-9%",
+            "pitch": "-6Hz",
+            "pause_after_s": 0.38
+          },
+          {
+            "text": "翅膀大，飞完也会累呀。",
+            "rate": "-9%",
+            "pitch": "-6Hz",
+            "pause_after_s": 0.65
+          }
+        ],
+        "note": "剧情短句或同风格试听文字，供音色、回应间隔和表演方向比较；不自动改动剧本。"
+      }
+    ],
+    "asset_root": "03_素材与参数/角色库/角色/turkey_aunt"
+  }
+}
