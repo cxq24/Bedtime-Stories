@@ -1,0 +1,87 @@
+{
+  "status": "planned_for_render",
+  "scope": "full_wmw014",
+  "cast": [
+    "皮皮",
+    "小水獭",
+    "栗栗",
+    "山羊老师"
+  ],
+  "safety": "拒绝下水得到尊重；新玩法远离池塘，平缓、底部平坦无石头和树根，老师陪同。",
+  "props": {
+    "pond_slide": "原池边滑道，仅小水獭使用",
+    "leaf_demo": "低矮土堆、落叶和小石子演示",
+    "grass_slope": "远离池塘的低缓草坡，平地落点，老师检查和陪同"
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "start_source": null,
+      "visible": [
+        "pipi",
+        "young_otter"
+      ],
+      "state": "小水獭在池边滑入水中，皮皮站在远离水边的干地上说不想滑。",
+      "panel": 0
+    },
+    {
+      "id": "B",
+      "start_source": "wmw014_u006_p1",
+      "visible": [
+        "pipi",
+        "young_otter",
+        "lili"
+      ],
+      "state": "栗栗来到皮皮身边，先问他是不想弄湿还是不想下水。",
+      "panel": 1
+    },
+    {
+      "id": "C",
+      "start_source": "wmw014_u012_p1",
+      "visible": [
+        "pipi",
+        "lili",
+        "young_otter"
+      ],
+      "state": "栗栗用落叶和小石子演示低矮土堆滑坡，石子在草边停住。",
+      "panel": 2
+    },
+    {
+      "id": "D",
+      "start_source": "wmw014_u014_p1",
+      "visible": [
+        "pipi",
+        "lili",
+        "young_otter",
+        "goat_teacher"
+      ],
+      "state": "大家请山羊老师查看远离池塘的平缓草坡，坡底平坦无障碍。",
+      "panel": 3
+    },
+    {
+      "id": "E",
+      "start_source": "wmw014_u015_p1",
+      "visible": [
+        "pipi",
+        "lili",
+        "young_otter",
+        "goat_teacher"
+      ],
+      "state": "老师陪伴，小水獭先坐着试滑，在平草地上停下。",
+      "panel": 4
+    },
+    {
+      "id": "F",
+      "start_source": "wmw014_u016_p1",
+      "visible": [
+        "pipi",
+        "lili",
+        "young_otter",
+        "goat_teacher"
+      ],
+      "state": "皮皮走上草坡查看后坐下尝试，只滑一小段，自己选择慢慢来。",
+      "panel": 5
+    }
+  ],
+  "transition_s": 0.16
+}
