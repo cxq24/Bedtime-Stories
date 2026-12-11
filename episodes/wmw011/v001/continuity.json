@@ -1,0 +1,91 @@
+{
+  "status": "planned_for_render",
+  "scope": "full_wmw011",
+  "cast": [
+    "皮皮",
+    "栗栗",
+    "团团",
+    "小水獭"
+  ],
+  "safety": "所有游戏在稳定岸边及浅水进行；不会游泳者不入水，不使用无防护载人浮木。",
+  "props": {
+    "leaf_boats": "不同大小和形状的落叶小船",
+    "snacks": "开场收起、结尾分享的点心篮",
+    "finish": "岸边芦苇作为观察终点"
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "start_source": null,
+      "visible": [
+        "young_otter",
+        "pipi",
+        "lili",
+        "tuantuan"
+      ],
+      "state": "小水獭发现朋友正在收点心篮；大家仍在岸上，水獭在近岸水中。",
+      "panel": 0
+    },
+    {
+      "id": "B",
+      "start_source": "wmw011_u005_p1",
+      "visible": [
+        "young_otter",
+        "pipi",
+        "lili",
+        "tuantuan"
+      ],
+      "state": "小水獭上岸倾听，朋友说明无法参与水下捉迷藏。",
+      "panel": 1
+    },
+    {
+      "id": "C",
+      "start_source": "wmw011_u010_p1",
+      "visible": [
+        "young_otter",
+        "pipi",
+        "lili",
+        "tuantuan"
+      ],
+      "state": "皮皮拿出叶子船，团团找落叶，栗栗选稳妥的船在近岸浅水试放。",
+      "panel": 2
+    },
+    {
+      "id": "D",
+      "start_source": "wmw011_u012_p1",
+      "visible": [
+        "young_otter",
+        "pipi",
+        "lili",
+        "tuantuan"
+      ],
+      "state": "叶子船打转，小水獭解释水流并建议换到平石旁。",
+      "panel": 3
+    },
+    {
+      "id": "E",
+      "start_source": "wmw011_u014_p1",
+      "visible": [
+        "young_otter",
+        "pipi",
+        "lili",
+        "tuantuan"
+      ],
+      "state": "小水獭从浅水推回船，其他朋友留在稳固岸边，叶船沿岸漂行。",
+      "panel": 4
+    },
+    {
+      "id": "F",
+      "start_source": "wmw011_u017_p1",
+      "visible": [
+        "young_otter",
+        "pipi",
+        "lili",
+        "tuantuan"
+      ],
+      "state": "收回叶船、分享点心，夕阳下小水獭送朋友到路口。",
+      "panel": 5
+    }
+  ],
+  "transition_s": 0.16
+}

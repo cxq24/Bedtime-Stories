@@ -1,0 +1,65 @@
+{
+  "status": "technical_checks_passed",
+  "duration_s": 97.68,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": "25/1",
+  "videos": {
+    "wmw011.mp4": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "25/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 1,
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "97.680000",
+        "size": "5288091"
+      }
+    },
+    "wmw011_clean.mp4": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "25/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 1,
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "97.680000",
+        "size": "4521432"
+      }
+    }
+  },
+  "full_decode": "Both MP4 files completed full ffmpeg decode without errors.",
+  "layout": "Bubble containment assertions passed; six encoded frames were reviewed at phone size.",
+  "pinyin": "371 Chinese characters; 44 cues; maximum two rows per cue.",
+  "human_full_episode_listening": "pending; not claimed complete",
+  "user_acceptance": "pending",
+  "publication": "not_published"
+}
