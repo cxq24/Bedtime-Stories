@@ -1,0 +1,87 @@
+{
+  "status": "planned_for_render",
+  "scope": "full_wmw013",
+  "cast": [
+    "皮皮",
+    "团团",
+    "绒绒",
+    "栗栗",
+    "山羊老师"
+  ],
+  "safety": "寻找过程安全；不将好奇探索描述为错误，也不强迫所有角色选择同一种答案。",
+  "props": {
+    "picnic_blanket": "栗栗整理平铺的野餐垫，四角压石",
+    "snacks": "大家原本带来的点心与几颗熟莓果",
+    "basket": "绒绒带来的空篮子"
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "start_source": null,
+      "visible": [
+        "tuantuan",
+        "pipi"
+      ],
+      "state": "TuanTuan跑来告诉Pipi草地上有“最好最好的东西”，两人向林中跑去。",
+      "panel": 0
+    },
+    {
+      "id": "B",
+      "start_source": "wmw013_u004_p1",
+      "visible": [
+        "tuantuan",
+        "pipi",
+        "rongrong"
+      ],
+      "state": "Rongrong听见后加入，大家各自想象是喜欢的食物。",
+      "panel": 1
+    },
+    {
+      "id": "C",
+      "start_source": "wmw013_u006_p2",
+      "visible": [
+        "lili"
+      ],
+      "state": "Lili留在树荫下整理野餐垫，耐心压平卷起的角。",
+      "panel": 2
+    },
+    {
+      "id": "D",
+      "start_source": "wmw013_u008_p1",
+      "visible": [
+        "tuantuan",
+        "pipi",
+        "rongrong",
+        "lili"
+      ],
+      "state": "伙伴们去榛树、菜园边和莓果丛寻找，收获有限但一起探索。",
+      "panel": 3
+    },
+    {
+      "id": "E",
+      "start_source": "wmw013_u011_p1",
+      "visible": [
+        "tuantuan",
+        "pipi",
+        "rongrong",
+        "lili"
+      ],
+      "state": "大家回到树下，野餐垫铺平，点心放好，Rongrong坐下休息。",
+      "panel": 4
+    },
+    {
+      "id": "F",
+      "start_source": "wmw013_u014_p1",
+      "visible": [
+        "tuantuan",
+        "pipi",
+        "rongrong",
+        "lili",
+        "goat_teacher"
+      ],
+      "state": "山羊老师回来解释刚才的话，朋友们坐在树荫下分享莓果、点心和聊天。",
+      "panel": 5
+    }
+  ],
+  "transition_s": 0.16
+}
