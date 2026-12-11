@@ -1,0 +1,84 @@
+{
+  "status": "planned_for_render",
+  "scope": "full_wmw006",
+  "cast": [
+    "pipi",
+    "young_fox",
+    "grandfather_frog",
+    "young_trout"
+  ],
+  "safety": "小狐狸和皮皮始终在岸上观察；无落水、捕食、羞辱或体罚。",
+  "props": {
+    "pond01": "同一片浅池塘，岸边石头和水草保持位置连续",
+    "fish01": "小鳟鱼从石缝出现，在水草间游动",
+    "stone01": "圆石与石缝固定在池塘一侧"
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "start_source": null,
+      "visible": [
+        "pipi",
+        "young_fox"
+      ],
+      "state": "池塘边，小狐狸朝水面自信地指着；皮皮站在一旁看水。",
+      "panel": 0
+    },
+    {
+      "id": "B",
+      "start_source": "wmw006_u006_p1",
+      "visible": [
+        "pipi",
+        "young_fox",
+        "young_trout"
+      ],
+      "state": "小狐狸伸爪但不碰水，小鳟鱼从石下游开；两人保持在岸上。",
+      "panel": 1
+    },
+    {
+      "id": "C",
+      "start_source": "wmw006_u008_p1",
+      "visible": [
+        "pipi",
+        "young_fox"
+      ],
+      "state": "小狐狸与皮皮沿岸移动，影子投在水面，鱼躲进石缝。",
+      "panel": 2
+    },
+    {
+      "id": "D",
+      "start_source": "wmw006_u011",
+      "visible": [
+        "pipi",
+        "young_fox",
+        "grandfather_frog"
+      ],
+      "state": "青蛙爷爷坐在岸内石头上温和招手；皮皮和小狐狸在岸边停下。",
+      "panel": 3
+    },
+    {
+      "id": "E",
+      "start_source": "wmw006_u012_p3",
+      "visible": [
+        "pipi",
+        "young_fox",
+        "grandfather_frog",
+        "young_trout"
+      ],
+      "state": "皮皮和小狐狸退到青蛙爷爷身旁，小鳟鱼从石缝探头。",
+      "panel": 4
+    },
+    {
+      "id": "F",
+      "start_source": "wmw006_u018_p1",
+      "visible": [
+        "pipi",
+        "young_fox",
+        "young_trout"
+      ],
+      "state": "皮皮和小狐狸坐在岸边安静看鱼；小鳟鱼在水草间游动。",
+      "panel": 5
+    }
+  ],
+  "transition_s": 0.16
+}

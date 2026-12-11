@@ -1,0 +1,4166 @@
+{
+  "version": "v001",
+  "status": "generated_for_user_review",
+  "duration_s": 104.16,
+  "fps": 25,
+  "voices": {
+    "narrator": "zh-CN-XiaoxiaoNeural",
+    "pipi": "zh-CN-YunxiaNeural",
+    "young_fox": "zh-CN-YunxiNeural",
+    "grandfather_frog": "zh-CN-YunyangNeural",
+    "young_trout": "zh-TW-HsiaoYuNeural"
+  },
+  "emotion_style_api": false,
+  "time_stretch": false,
+  "units": [
+    {
+      "unit": {
+        "id": "wmw006_u001",
+        "speaker_id": "young_fox",
+        "speaker": "小狐狸",
+        "text": "你数到三，我就能捉到一条。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u001"
+      },
+      "source": null,
+      "start_s": 0.15,
+      "end_s": 2.546625,
+      "performance_direction": "起初有点得意，随后逐渐坦率；不夸张、不尖叫。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u001",
+          "phrase_id": "u00_p01",
+          "speaker_id": "young_fox",
+          "text": "你数到三，",
+          "start_s": 0.15,
+          "end_s": 1.165646,
+          "source": "audio/phrases/u00_p01.mp3",
+          "trim_start_s": 0.212375,
+          "voice": "zh-CN-YunxiNeural",
+          "rate": "-5%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.14
+        },
+        {
+          "unit_id": "wmw006_u001",
+          "phrase_id": "u00_p02",
+          "speaker_id": "young_fox",
+          "text": "我就能捉到一条。",
+          "start_s": 1.305646,
+          "end_s": 2.546625,
+          "source": "audio/phrases/u00_p02.mp3",
+          "trim_start_s": 0.18535416666666665,
+          "voice": "zh-CN-YunxiNeural",
+          "rate": "-5%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.34
+    },
+    {
+      "unit": {
+        "id": "wmw006_u002_p1",
+        "speaker_id": "narrator",
+        "speaker": "旁白",
+        "text": "小狐狸站在岸边，朝水里指了指。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u002"
+      },
+      "source": null,
+      "start_s": 2.886625,
+      "end_s": 6.237729,
+      "performance_direction": "温暖自然讲述，句间留白；描述动作时清楚呈现前后变化。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u002_p1",
+          "phrase_id": "u01_p01",
+          "speaker_id": "narrator",
+          "text": "小狐狸站在岸边，",
+          "start_s": 2.886625,
+          "end_s": 4.5975,
+          "source": "audio/phrases/u01_p01.mp3",
+          "trim_start_s": 0.10895833333333334,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.14
+        },
+        {
+          "unit_id": "wmw006_u002_p1",
+          "phrase_id": "u01_p02",
+          "speaker_id": "narrator",
+          "text": "朝水里指了指。",
+          "start_s": 4.7375,
+          "end_s": 6.237729,
+          "source": "audio/phrases/u01_p02.mp3",
+          "trim_start_s": 0.12852083333333333,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.42
+    },
+    {
+      "unit": {
+        "id": "wmw006_u002_p2",
+        "speaker_id": "narrator",
+        "speaker": "旁白",
+        "text": "皮皮顺着他指的方向看，只看见一片晃动的树影。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u002"
+      },
+      "source": null,
+      "start_s": 6.657729,
+      "end_s": 11.36,
+      "performance_direction": "温暖自然讲述，句间留白；描述动作时清楚呈现前后变化。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u002_p2",
+          "phrase_id": "u02_p01",
+          "speaker_id": "narrator",
+          "text": "皮皮顺着他指的方向看，",
+          "start_s": 6.657729,
+          "end_s": 8.981042,
+          "source": "audio/phrases/u02_p01.mp3",
+          "trim_start_s": 0.12716666666666668,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.14
+        },
+        {
+          "unit_id": "wmw006_u002_p2",
+          "phrase_id": "u02_p02",
+          "speaker_id": "narrator",
+          "text": "只看见一片晃动的树影。",
+          "start_s": 9.121042,
+          "end_s": 11.36,
+          "source": "audio/phrases/u02_p02.mp3",
+          "trim_start_s": 0.12795833333333334,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.42
+    },
+    {
+      "unit": {
+        "id": "wmw006_u003",
+        "speaker_id": "pipi",
+        "speaker": "皮皮",
+        "text": "哪儿有鱼？",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u003"
+      },
+      "source": null,
+      "start_s": 11.78,
+      "end_s": 12.683896,
+      "performance_direction": "孩子式好奇与轻声观察，不急促。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u003",
+          "phrase_id": "u03_p01",
+          "speaker_id": "pipi",
+          "text": "哪儿有鱼？",
+          "start_s": 11.78,
+          "end_s": 12.683896,
+          "source": "audio/phrases/u03_p01.mp3",
+          "trim_start_s": 0.135875,
+          "voice": "zh-CN-YunxiaNeural",
+          "rate": "-6%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.34
+    },
+    {
+      "unit": {
+        "id": "wmw006_u004_p1",
+        "speaker_id": "young_fox",
+        "speaker": "小狐狸",
+        "text": "刚才还在。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u004"
+      },
+      "source": null,
+      "start_s": 13.023896,
+      "end_s": 13.864937,
+      "performance_direction": "起初有点得意，随后逐渐坦率；不夸张、不尖叫。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u004_p1",
+          "phrase_id": "u04_p01",
+          "speaker_id": "young_fox",
+          "text": "刚才还在。",
+          "start_s": 13.023896,
+          "end_s": 13.864937,
+          "source": "audio/phrases/u04_p01.mp3",
+          "trim_start_s": 0.25697916666666665,
+          "voice": "zh-CN-YunxiNeural",
+          "rate": "-5%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.34
+    },
+    {
+      "unit": {
+        "id": "wmw006_u004_p2",
+        "speaker_id": "young_fox",
+        "speaker": "小狐狸",
+        "text": "你先数。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u004"
+      },
+      "source": null,
+      "start_s": 14.204937,
+      "end_s": 14.961896,
+      "performance_direction": "起初有点得意，随后逐渐坦率；不夸张、不尖叫。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u004_p2",
+          "phrase_id": "u05_p01",
+          "speaker_id": "young_fox",
+          "text": "你先数。",
+          "start_s": 14.204937,
+          "end_s": 14.961896,
+          "source": "audio/phrases/u05_p01.mp3",
+          "trim_start_s": 0.3136875,
+          "voice": "zh-CN-YunxiNeural",
+          "rate": "-5%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.34
+    },
+    {
+      "unit": {
+        "id": "wmw006_u005",
+        "speaker_id": "pipi",
+        "speaker": "皮皮",
+        "text": "一、二、三。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u005"
+      },
+      "source": null,
+      "start_s": 15.301896,
+      "end_s": 17.058833,
+      "performance_direction": "孩子式好奇与轻声观察，不急促。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u005",
+          "phrase_id": "u06_p01",
+          "speaker_id": "pipi",
+          "text": "一、",
+          "start_s": 15.301896,
+          "end_s": 15.800708,
+          "source": "audio/phrases/u06_p01.mp3",
+          "trim_start_s": 0.13922916666666665,
+          "voice": "zh-CN-YunxiaNeural",
+          "rate": "-6%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.14
+        },
+        {
+          "unit_id": "wmw006_u005",
+          "phrase_id": "u06_p02",
+          "speaker_id": "pipi",
+          "text": "二、",
+          "start_s": 15.940708,
+          "end_s": 16.341896,
+          "source": "audio/phrases/u06_p02.mp3",
+          "trim_start_s": 0.1563125,
+          "voice": "zh-CN-YunxiaNeural",
+          "rate": "-6%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.14
+        },
+        {
+          "unit_id": "wmw006_u005",
+          "phrase_id": "u06_p03",
+          "speaker_id": "pipi",
+          "text": "三。",
+          "start_s": 16.481896,
+          "end_s": 17.058833,
+          "source": "audio/phrases/u06_p03.mp3",
+          "trim_start_s": 0.12985416666666666,
+          "voice": "zh-CN-YunxiaNeural",
+          "rate": "-6%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.34
+    },
+    {
+      "unit": {
+        "id": "wmw006_u006_p1",
+        "speaker_id": "narrator",
+        "speaker": "旁白",
+        "text": "小狐狸伸出爪子。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u006"
+      },
+      "source": null,
+      "start_s": 17.398833,
+      "end_s": 19.153667,
+      "performance_direction": "温暖自然讲述，句间留白；描述动作时清楚呈现前后变化。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u006_p1",
+          "phrase_id": "u07_p01",
+          "speaker_id": "narrator",
+          "text": "小狐狸伸出爪子。",
+          "start_s": 17.398833,
+          "end_s": 19.153667,
+          "source": "audio/phrases/u07_p01.mp3",
+          "trim_start_s": 0.11170833333333334,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.42
+    },
+    {
+      "unit": {
+        "id": "wmw006_u006_p2",
+        "speaker_id": "narrator",
+        "speaker": "旁白",
+        "text": "还没碰到水，水下就闪过一条银色的影子，钻进石头后面。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u006"
+      },
+      "source": null,
+      "start_s": 19.573667,
+      "end_s": 25.446396,
+      "performance_direction": "温暖自然讲述，句间留白；描述动作时清楚呈现前后变化。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u006_p2",
+          "phrase_id": "u08_p01",
+          "speaker_id": "narrator",
+          "text": "还没碰到水，",
+          "start_s": 19.573667,
+          "end_s": 20.872271,
+          "source": "audio/phrases/u08_p01.mp3",
+          "trim_start_s": 0.11608333333333333,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.14
+        },
+        {
+          "unit_id": "wmw006_u006_p2",
+          "phrase_id": "u08_p02",
+          "speaker_id": "narrator",
+          "text": "水下就闪过一条银色的影子，",
+          "start_s": 21.012271,
+          "end_s": 23.751208,
+          "source": "audio/phrases/u08_p02.mp3",
+          "trim_start_s": 0.126125,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.14
+        },
+        {
+          "unit_id": "wmw006_u006_p2",
+          "phrase_id": "u08_p03",
+          "speaker_id": "narrator",
+          "text": "钻进石头后面。",
+          "start_s": 23.891208,
+          "end_s": 25.446396,
+          "source": "audio/phrases/u08_p03.mp3",
+          "trim_start_s": 0.1108125,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.42
+    },
+    {
+      "unit": {
+        "id": "wmw006_u007",
+        "speaker_id": "young_fox",
+        "speaker": "小狐狸",
+        "text": "这条不算，太快了。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u007"
+      },
+      "source": null,
+      "start_s": 25.866396,
+      "end_s": 27.840896,
+      "performance_direction": "起初有点得意，随后逐渐坦率；不夸张、不尖叫。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u007",
+          "phrase_id": "u09_p01",
+          "speaker_id": "young_fox",
+          "text": "这条不算，",
+          "start_s": 25.866396,
+          "end_s": 26.836708,
+          "source": "audio/phrases/u09_p01.mp3",
+          "trim_start_s": 0.14633333333333334,
+          "voice": "zh-CN-YunxiNeural",
+          "rate": "-5%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.14
+        },
+        {
+          "unit_id": "wmw006_u007",
+          "phrase_id": "u09_p02",
+          "speaker_id": "young_fox",
+          "text": "太快了。",
+          "start_s": 26.976708,
+          "end_s": 27.840896,
+          "source": "audio/phrases/u09_p02.mp3",
+          "trim_start_s": 0.14333333333333334,
+          "voice": "zh-CN-YunxiNeural",
+          "rate": "-5%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.34
+    },
+    {
+      "unit": {
+        "id": "wmw006_u008_p1",
+        "speaker_id": "narrator",
+        "speaker": "旁白",
+        "text": "他换了个地方，皮皮也跟着换。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u008"
+      },
+      "source": null,
+      "start_s": 28.180896,
+      "end_s": 30.980354,
+      "performance_direction": "温暖自然讲述，句间留白；描述动作时清楚呈现前后变化。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u008_p1",
+          "phrase_id": "u10_p01",
+          "speaker_id": "narrator",
+          "text": "他换了个地方，",
+          "start_s": 28.180896,
+          "end_s": 29.440417,
+          "source": "audio/phrases/u10_p01.mp3",
+          "trim_start_s": 0.12204166666666667,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.14
+        },
+        {
+          "unit_id": "wmw006_u008_p1",
+          "phrase_id": "u10_p02",
+          "speaker_id": "narrator",
+          "text": "皮皮也跟着换。",
+          "start_s": 29.580417,
+          "end_s": 30.980354,
+          "source": "audio/phrases/u10_p02.mp3",
+          "trim_start_s": 0.12283333333333334,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.42
+    },
+    {
+      "unit": {
+        "id": "wmw006_u008_p2",
+        "speaker_id": "narrator",
+        "speaker": "旁白",
+        "text": "两道影子盖在水面上，刚露头的小鱼又躲了回去。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u008"
+      },
+      "source": null,
+      "start_s": 31.400354,
+      "end_s": 36.208625,
+      "performance_direction": "温暖自然讲述，句间留白；描述动作时清楚呈现前后变化。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u008_p2",
+          "phrase_id": "u11_p01",
+          "speaker_id": "narrator",
+          "text": "两道影子盖在水面上，",
+          "start_s": 31.400354,
+          "end_s": 33.569188,
+          "source": "audio/phrases/u11_p01.mp3",
+          "trim_start_s": 0.12135416666666667,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.14
+        },
+        {
+          "unit_id": "wmw006_u008_p2",
+          "phrase_id": "u11_p02",
+          "speaker_id": "narrator",
+          "text": "刚露头的小鱼又躲了回去。",
+          "start_s": 33.709188,
+          "end_s": 36.208625,
+          "source": "audio/phrases/u11_p02.mp3",
+          "trim_start_s": 0.1286875,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.42
+    },
+    {
+      "unit": {
+        "id": "wmw006_u009_p1",
+        "speaker_id": "pipi",
+        "speaker": "皮皮",
+        "text": "你别捉了。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u009"
+      },
+      "source": null,
+      "start_s": 36.628625,
+      "end_s": 37.561438,
+      "performance_direction": "孩子式好奇与轻声观察，不急促。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u009_p1",
+          "phrase_id": "u12_p01",
+          "speaker_id": "pipi",
+          "text": "你别捉了。",
+          "start_s": 36.628625,
+          "end_s": 37.561438,
+          "source": "audio/phrases/u12_p01.mp3",
+          "trim_start_s": 0.13189583333333332,
+          "voice": "zh-CN-YunxiaNeural",
+          "rate": "-6%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.34
+    },
+    {
+      "unit": {
+        "id": "wmw006_u009_p2",
+        "speaker_id": "pipi",
+        "speaker": "皮皮",
+        "text": "我连看都看不见。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u009"
+      },
+      "source": null,
+      "start_s": 37.901438,
+      "end_s": 39.4375,
+      "performance_direction": "孩子式好奇与轻声观察，不急促。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u009_p2",
+          "phrase_id": "u13_p01",
+          "speaker_id": "pipi",
+          "text": "我连看都看不见。",
+          "start_s": 37.901438,
+          "end_s": 39.4375,
+          "source": "audio/phrases/u13_p01.mp3",
+          "trim_start_s": 0.15360416666666668,
+          "voice": "zh-CN-YunxiaNeural",
+          "rate": "-6%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.34
+    },
+    {
+      "unit": {
+        "id": "wmw006_u010",
+        "speaker_id": "young_fox",
+        "speaker": "小狐狸",
+        "text": "那我们再靠近一点。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u010"
+      },
+      "source": null,
+      "start_s": 39.7775,
+      "end_s": 40.895938,
+      "performance_direction": "起初有点得意，随后逐渐坦率；不夸张、不尖叫。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u010",
+          "phrase_id": "u14_p01",
+          "speaker_id": "young_fox",
+          "text": "那我们再靠近一点。",
+          "start_s": 39.7775,
+          "end_s": 40.895938,
+          "source": "audio/phrases/u14_p01.mp3",
+          "trim_start_s": 0.28839583333333335,
+          "voice": "zh-CN-YunxiNeural",
+          "rate": "-5%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.34
+    },
+    {
+      "unit": {
+        "id": "wmw006_u011",
+        "speaker_id": "grandfather_frog",
+        "speaker": "青蛙爷爷",
+        "text": "你们越靠近，它们越不敢出来。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u011"
+      },
+      "source": null,
+      "start_s": 41.235938,
+      "end_s": 43.779729,
+      "performance_direction": "稳重温和地提醒，语速舒缓。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u011",
+          "phrase_id": "u15_p01",
+          "speaker_id": "grandfather_frog",
+          "text": "你们越靠近，",
+          "start_s": 41.235938,
+          "end_s": 42.221542,
+          "source": "audio/phrases/u15_p01.mp3",
+          "trim_start_s": 0.16014583333333332,
+          "voice": "zh-CN-YunyangNeural",
+          "rate": "-8%",
+          "pitch": "-12Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.14
+        },
+        {
+          "unit_id": "wmw006_u011",
+          "phrase_id": "u15_p02",
+          "speaker_id": "grandfather_frog",
+          "text": "它们越不敢出来。",
+          "start_s": 42.361542,
+          "end_s": 43.779729,
+          "source": "audio/phrases/u15_p02.mp3",
+          "trim_start_s": 0.18441666666666667,
+          "voice": "zh-CN-YunyangNeural",
+          "rate": "-8%",
+          "pitch": "-12Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.34
+    },
+    {
+      "unit": {
+        "id": "wmw006_u012_p1",
+        "speaker_id": "narrator",
+        "speaker": "旁白",
+        "text": "青蛙爷爷坐在岸内的石头上，招呼他们退到自己旁边。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u012"
+      },
+      "source": null,
+      "start_s": 44.119729,
+      "end_s": 49.617667,
+      "performance_direction": "温暖自然讲述，句间留白；描述动作时清楚呈现前后变化。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u012_p1",
+          "phrase_id": "u16_p01",
+          "speaker_id": "narrator",
+          "text": "青蛙爷爷坐在岸内的石头上，",
+          "start_s": 44.119729,
+          "end_s": 47.031792,
+          "source": "audio/phrases/u16_p01.mp3",
+          "trim_start_s": 0.10902083333333333,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.14
+        },
+        {
+          "unit_id": "wmw006_u012_p1",
+          "phrase_id": "u16_p02",
+          "speaker_id": "narrator",
+          "text": "招呼他们退到自己旁边。",
+          "start_s": 47.171792,
+          "end_s": 49.617667,
+          "source": "audio/phrases/u16_p02.mp3",
+          "trim_start_s": 0.12914583333333332,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.42
+    },
+    {
+      "unit": {
+        "id": "wmw006_u012_p2",
+        "speaker_id": "narrator",
+        "speaker": "旁白",
+        "text": "小狐狸有些不服气，但还是退了回来。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u012"
+      },
+      "source": null,
+      "start_s": 50.037667,
+      "end_s": 53.533604,
+      "performance_direction": "温暖自然讲述，句间留白；描述动作时清楚呈现前后变化。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u012_p2",
+          "phrase_id": "u17_p01",
+          "speaker_id": "narrator",
+          "text": "小狐狸有些不服气，",
+          "start_s": 50.037667,
+          "end_s": 51.8455,
+          "source": "audio/phrases/u17_p01.mp3",
+          "trim_start_s": 0.11147916666666667,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.14
+        },
+        {
+          "unit_id": "wmw006_u012_p2",
+          "phrase_id": "u17_p02",
+          "speaker_id": "narrator",
+          "text": "但还是退了回来。",
+          "start_s": 51.9855,
+          "end_s": 53.533604,
+          "source": "audio/phrases/u17_p02.mp3",
+          "trim_start_s": 0.1256875,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.42
+    },
+    {
+      "unit": {
+        "id": "wmw006_u012_p3",
+        "speaker_id": "narrator",
+        "speaker": "旁白",
+        "text": "等了一会儿，一条小鳟鱼从石缝里探出头。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u012"
+      },
+      "source": null,
+      "start_s": 53.953604,
+      "end_s": 58.027479,
+      "performance_direction": "温暖自然讲述，句间留白；描述动作时清楚呈现前后变化。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u012_p3",
+          "phrase_id": "u18_p01",
+          "speaker_id": "narrator",
+          "text": "等了一会儿，",
+          "start_s": 53.953604,
+          "end_s": 54.84925,
+          "source": "audio/phrases/u18_p01.mp3",
+          "trim_start_s": 0.12779166666666666,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.14
+        },
+        {
+          "unit_id": "wmw006_u012_p3",
+          "phrase_id": "u18_p02",
+          "speaker_id": "narrator",
+          "text": "一条小鳟鱼从石缝里探出头。",
+          "start_s": 54.98925,
+          "end_s": 58.027479,
+          "source": "audio/phrases/u18_p02.mp3",
+          "trim_start_s": 0.11975,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.42
+    },
+    {
+      "unit": {
+        "id": "wmw006_u013",
+        "speaker_id": "young_trout",
+        "speaker": "小鳟鱼",
+        "text": "刚才是谁要捉我？",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u013"
+      },
+      "source": null,
+      "start_s": 58.447479,
+      "end_s": 60.369938,
+      "performance_direction": "轻快清楚，保持温和友好。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u013",
+          "phrase_id": "u19_p01",
+          "speaker_id": "young_trout",
+          "text": "刚才是谁要捉我？",
+          "start_s": 58.447479,
+          "end_s": 60.369938,
+          "source": "audio/phrases/u19_p01.mp3",
+          "trim_start_s": 0.09216666666666666,
+          "voice": "zh-TW-HsiaoYuNeural",
+          "rate": "+5%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.34
+    },
+    {
+      "unit": {
+        "id": "wmw006_u014_p1",
+        "speaker_id": "narrator",
+        "speaker": "旁白",
+        "text": "小狐狸看了看皮皮。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u014"
+      },
+      "source": null,
+      "start_s": 60.709938,
+      "end_s": 62.561417,
+      "performance_direction": "温暖自然讲述，句间留白；描述动作时清楚呈现前后变化。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u014_p1",
+          "phrase_id": "u20_p01",
+          "speaker_id": "narrator",
+          "text": "小狐狸看了看皮皮。",
+          "start_s": 60.709938,
+          "end_s": 62.561417,
+          "source": "audio/phrases/u20_p01.mp3",
+          "trim_start_s": 0.11197916666666667,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.42
+    },
+    {
+      "unit": {
+        "id": "wmw006_u014_p2",
+        "speaker_id": "narrator",
+        "speaker": "旁白",
+        "text": "皮皮没说话。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u014"
+      },
+      "source": null,
+      "start_s": 62.981417,
+      "end_s": 64.261521,
+      "performance_direction": "温暖自然讲述，句间留白；描述动作时清楚呈现前后变化。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u014_p2",
+          "phrase_id": "u21_p01",
+          "speaker_id": "narrator",
+          "text": "皮皮没说话。",
+          "start_s": 62.981417,
+          "end_s": 64.261521,
+          "source": "audio/phrases/u21_p01.mp3",
+          "trim_start_s": 0.12291666666666666,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.42
+    },
+    {
+      "unit": {
+        "id": "wmw006_u015_p1",
+        "speaker_id": "young_fox",
+        "speaker": "小狐狸",
+        "text": "是我。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u015"
+      },
+      "source": null,
+      "start_s": 64.681521,
+      "end_s": 65.587208,
+      "performance_direction": "起初有点得意，随后逐渐坦率；不夸张、不尖叫。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u015_p1",
+          "phrase_id": "u22_p01",
+          "speaker_id": "young_fox",
+          "text": "是我。",
+          "start_s": 64.681521,
+          "end_s": 65.587208,
+          "source": "audio/phrases/u22_p01.mp3",
+          "trim_start_s": 0.1393125,
+          "voice": "zh-CN-YunxiNeural",
+          "rate": "-5%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.34
+    },
+    {
+      "unit": {
+        "id": "wmw006_u015_p2",
+        "speaker_id": "young_fox",
+        "speaker": "小狐狸",
+        "text": "不过我没捉到。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u015"
+      },
+      "source": null,
+      "start_s": 65.927208,
+      "end_s": 67.336417,
+      "performance_direction": "起初有点得意，随后逐渐坦率；不夸张、不尖叫。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u015_p2",
+          "phrase_id": "u23_p01",
+          "speaker_id": "young_fox",
+          "text": "不过我没捉到。",
+          "start_s": 65.927208,
+          "end_s": 67.336417,
+          "source": "audio/phrases/u23_p01.mp3",
+          "trim_start_s": 0.18129166666666666,
+          "voice": "zh-CN-YunxiNeural",
+          "rate": "-5%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.34
+    },
+    {
+      "unit": {
+        "id": "wmw006_u016",
+        "speaker_id": "young_trout",
+        "speaker": "小鳟鱼",
+        "text": "你还要捉吗？",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u016"
+      },
+      "source": null,
+      "start_s": 67.676417,
+      "end_s": 69.073146,
+      "performance_direction": "轻快清楚，保持温和友好。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u016",
+          "phrase_id": "u24_p01",
+          "speaker_id": "young_trout",
+          "text": "你还要捉吗？",
+          "start_s": 67.676417,
+          "end_s": 69.073146,
+          "source": "audio/phrases/u24_p01.mp3",
+          "trim_start_s": 0.09741666666666667,
+          "voice": "zh-TW-HsiaoYuNeural",
+          "rate": "+5%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.34
+    },
+    {
+      "unit": {
+        "id": "wmw006_u017_p1",
+        "speaker_id": "young_fox",
+        "speaker": "小狐狸",
+        "text": "不捉了。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u017"
+      },
+      "source": null,
+      "start_s": 69.413146,
+      "end_s": 70.086521,
+      "performance_direction": "起初有点得意，随后逐渐坦率；不夸张、不尖叫。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u017_p1",
+          "phrase_id": "u25_p01",
+          "speaker_id": "young_fox",
+          "text": "不捉了。",
+          "start_s": 69.413146,
+          "end_s": 70.086521,
+          "source": "audio/phrases/u25_p01.mp3",
+          "trim_start_s": 0.2023125,
+          "voice": "zh-CN-YunxiNeural",
+          "rate": "-5%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.34
+    },
+    {
+      "unit": {
+        "id": "wmw006_u017_p2",
+        "speaker_id": "young_fox",
+        "speaker": "小狐狸",
+        "text": "就看一会儿。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u017"
+      },
+      "source": null,
+      "start_s": 70.426521,
+      "end_s": 71.256854,
+      "performance_direction": "起初有点得意，随后逐渐坦率；不夸张、不尖叫。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u017_p2",
+          "phrase_id": "u26_p01",
+          "speaker_id": "young_fox",
+          "text": "就看一会儿。",
+          "start_s": 70.426521,
+          "end_s": 71.256854,
+          "source": "audio/phrases/u26_p01.mp3",
+          "trim_start_s": 0.13072916666666667,
+          "voice": "zh-CN-YunxiNeural",
+          "rate": "-5%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.34
+    },
+    {
+      "unit": {
+        "id": "wmw006_u018_p1",
+        "speaker_id": "narrator",
+        "speaker": "旁白",
+        "text": "小鳟鱼游出了石缝。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u018"
+      },
+      "source": null,
+      "start_s": 71.596854,
+      "end_s": 73.465958,
+      "performance_direction": "温暖自然讲述，句间留白；描述动作时清楚呈现前后变化。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u018_p1",
+          "phrase_id": "u27_p01",
+          "speaker_id": "narrator",
+          "text": "小鳟鱼游出了石缝。",
+          "start_s": 71.596854,
+          "end_s": 73.465958,
+          "source": "audio/phrases/u27_p01.mp3",
+          "trim_start_s": 0.11766666666666667,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.42
+    },
+    {
+      "unit": {
+        "id": "wmw006_u018_p2",
+        "speaker_id": "narrator",
+        "speaker": "旁白",
+        "text": "它在水草间转了个弯，尾巴一摆，又游了回来。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u018"
+      },
+      "source": null,
+      "start_s": 73.885958,
+      "end_s": 78.428229,
+      "performance_direction": "温暖自然讲述，句间留白；描述动作时清楚呈现前后变化。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u018_p2",
+          "phrase_id": "u28_p01",
+          "speaker_id": "narrator",
+          "text": "它在水草间转了个弯，",
+          "start_s": 73.885958,
+          "end_s": 75.871604,
+          "source": "audio/phrases/u28_p01.mp3",
+          "trim_start_s": 0.12310416666666667,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.14
+        },
+        {
+          "unit_id": "wmw006_u018_p2",
+          "phrase_id": "u28_p02",
+          "speaker_id": "narrator",
+          "text": "尾巴一摆，",
+          "start_s": 76.011604,
+          "end_s": 77.048354,
+          "source": "audio/phrases/u28_p02.mp3",
+          "trim_start_s": 0.120625,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.14
+        },
+        {
+          "unit_id": "wmw006_u018_p2",
+          "phrase_id": "u28_p03",
+          "speaker_id": "narrator",
+          "text": "又游了回来。",
+          "start_s": 77.188354,
+          "end_s": 78.428229,
+          "source": "audio/phrases/u28_p03.mp3",
+          "trim_start_s": 0.1193125,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.42
+    },
+    {
+      "unit": {
+        "id": "wmw006_u018_p3",
+        "speaker_id": "narrator",
+        "speaker": "旁白",
+        "text": "皮皮刚想说话，赶紧压低声音。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u018"
+      },
+      "source": null,
+      "start_s": 78.848229,
+      "end_s": 81.99625,
+      "performance_direction": "温暖自然讲述，句间留白；描述动作时清楚呈现前后变化。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u018_p3",
+          "phrase_id": "u29_p01",
+          "speaker_id": "narrator",
+          "text": "皮皮刚想说话，",
+          "start_s": 78.848229,
+          "end_s": 80.333417,
+          "source": "audio/phrases/u29_p01.mp3",
+          "trim_start_s": 0.12272916666666667,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.14
+        },
+        {
+          "unit_id": "wmw006_u018_p3",
+          "phrase_id": "u29_p02",
+          "speaker_id": "narrator",
+          "text": "赶紧压低声音。",
+          "start_s": 80.473417,
+          "end_s": 81.99625,
+          "source": "audio/phrases/u29_p02.mp3",
+          "trim_start_s": 0.1285,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.42
+    },
+    {
+      "unit": {
+        "id": "wmw006_u019",
+        "speaker_id": "pipi",
+        "speaker": "皮皮",
+        "text": "你刚才真会捉鱼吗？",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u019"
+      },
+      "source": null,
+      "start_s": 82.41625,
+      "end_s": 84.209917,
+      "performance_direction": "孩子式好奇与轻声观察，不急促。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u019",
+          "phrase_id": "u30_p01",
+          "speaker_id": "pipi",
+          "text": "你刚才真会捉鱼吗？",
+          "start_s": 82.41625,
+          "end_s": 84.209917,
+          "source": "audio/phrases/u30_p01.mp3",
+          "trim_start_s": 0.14616666666666667,
+          "voice": "zh-CN-YunxiaNeural",
+          "rate": "-6%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.34
+    },
+    {
+      "unit": {
+        "id": "wmw006_u020_p1",
+        "speaker_id": "young_fox",
+        "speaker": "小狐狸",
+        "text": "……不会。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u020"
+      },
+      "source": null,
+      "start_s": 84.549917,
+      "end_s": 85.164958,
+      "performance_direction": "起初有点得意，随后逐渐坦率；不夸张、不尖叫。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u020_p1",
+          "phrase_id": "u31_p01",
+          "speaker_id": "young_fox",
+          "text": "……不会。",
+          "start_s": 84.549917,
+          "end_s": 85.164958,
+          "source": "audio/phrases/u31_p01.mp3",
+          "trim_start_s": 0.1741875,
+          "voice": "zh-CN-YunxiNeural",
+          "rate": "-5%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.34
+    },
+    {
+      "unit": {
+        "id": "wmw006_u020_p2",
+        "speaker_id": "young_fox",
+        "speaker": "小狐狸",
+        "text": "我以为伸手就行。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u020"
+      },
+      "source": null,
+      "start_s": 85.504958,
+      "end_s": 86.844563,
+      "performance_direction": "起初有点得意，随后逐渐坦率；不夸张、不尖叫。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u020_p2",
+          "phrase_id": "u32_p01",
+          "speaker_id": "young_fox",
+          "text": "我以为伸手就行。",
+          "start_s": 85.504958,
+          "end_s": 86.844563,
+          "source": "audio/phrases/u32_p01.mp3",
+          "trim_start_s": 0.15633333333333332,
+          "voice": "zh-CN-YunxiNeural",
+          "rate": "-5%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.34
+    },
+    {
+      "unit": {
+        "id": "wmw006_u021",
+        "speaker_id": "pipi",
+        "speaker": "皮皮",
+        "text": "那你还让我数。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u021"
+      },
+      "source": null,
+      "start_s": 87.184563,
+      "end_s": 88.444354,
+      "performance_direction": "孩子式好奇与轻声观察，不急促。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u021",
+          "phrase_id": "u33_p01",
+          "speaker_id": "pipi",
+          "text": "那你还让我数。",
+          "start_s": 87.184563,
+          "end_s": 88.444354,
+          "source": "audio/phrases/u33_p01.mp3",
+          "trim_start_s": 0.141625,
+          "voice": "zh-CN-YunxiaNeural",
+          "rate": "-6%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.34
+    },
+    {
+      "unit": {
+        "id": "wmw006_u022",
+        "speaker_id": "young_fox",
+        "speaker": "小狐狸",
+        "text": "我都说出来了，不好意思改口。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u022"
+      },
+      "source": null,
+      "start_s": 88.784354,
+      "end_s": 90.873938,
+      "performance_direction": "起初有点得意，随后逐渐坦率；不夸张、不尖叫。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u022",
+          "phrase_id": "u34_p01",
+          "speaker_id": "young_fox",
+          "text": "我都说出来了，",
+          "start_s": 88.784354,
+          "end_s": 89.77225,
+          "source": "audio/phrases/u34_p01.mp3",
+          "trim_start_s": 0.15616666666666668,
+          "voice": "zh-CN-YunxiNeural",
+          "rate": "-5%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.14
+        },
+        {
+          "unit_id": "wmw006_u022",
+          "phrase_id": "u34_p02",
+          "speaker_id": "young_fox",
+          "text": "不好意思改口。",
+          "start_s": 89.91225,
+          "end_s": 90.873938,
+          "source": "audio/phrases/u34_p02.mp3",
+          "trim_start_s": 0.16620833333333335,
+          "voice": "zh-CN-YunxiNeural",
+          "rate": "-5%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.34
+    },
+    {
+      "unit": {
+        "id": "wmw006_u023_p1",
+        "speaker_id": "narrator",
+        "speaker": "旁白",
+        "text": "皮皮把两只脚往身边收了收，给他留出位置。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u023"
+      },
+      "source": null,
+      "start_s": 91.213938,
+      "end_s": 95.635958,
+      "performance_direction": "温暖自然讲述，句间留白；描述动作时清楚呈现前后变化。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u023_p1",
+          "phrase_id": "u35_p01",
+          "speaker_id": "narrator",
+          "text": "皮皮把两只脚往身边收了收，",
+          "start_s": 91.213938,
+          "end_s": 94.115833,
+          "source": "audio/phrases/u35_p01.mp3",
+          "trim_start_s": 0.12708333333333333,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.14
+        },
+        {
+          "unit_id": "wmw006_u023_p1",
+          "phrase_id": "u35_p02",
+          "speaker_id": "narrator",
+          "text": "给他留出位置。",
+          "start_s": 94.255833,
+          "end_s": 95.635958,
+          "source": "audio/phrases/u35_p02.mp3",
+          "trim_start_s": 0.1219375,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.42
+    },
+    {
+      "unit": {
+        "id": "wmw006_u023_p2",
+        "speaker_id": "narrator",
+        "speaker": "旁白",
+        "text": "两个人坐了一会儿，小鳟鱼又从面前经过。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u023"
+      },
+      "source": null,
+      "start_s": 96.055958,
+      "end_s": 99.779146,
+      "performance_direction": "温暖自然讲述，句间留白；描述动作时清楚呈现前后变化。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u023_p2",
+          "phrase_id": "u36_p01",
+          "speaker_id": "narrator",
+          "text": "两个人坐了一会儿，",
+          "start_s": 96.055958,
+          "end_s": 97.434646,
+          "source": "audio/phrases/u36_p01.mp3",
+          "trim_start_s": 0.11170833333333334,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0.14
+        },
+        {
+          "unit_id": "wmw006_u023_p2",
+          "phrase_id": "u36_p02",
+          "speaker_id": "narrator",
+          "text": "小鳟鱼又从面前经过。",
+          "start_s": 97.574646,
+          "end_s": 99.779146,
+          "source": "audio/phrases/u36_p02.mp3",
+          "trim_start_s": 0.116375,
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "-10%",
+          "pitch": "-2Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.42
+    },
+    {
+      "unit": {
+        "id": "wmw006_u024",
+        "speaker_id": "pipi",
+        "speaker": "皮皮",
+        "text": "这次我看清了。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u024"
+      },
+      "source": null,
+      "start_s": 100.199146,
+      "end_s": 101.599438,
+      "performance_direction": "孩子式好奇与轻声观察，不急促。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u024",
+          "phrase_id": "u37_p01",
+          "speaker_id": "pipi",
+          "text": "这次我看清了。",
+          "start_s": 100.199146,
+          "end_s": 101.599438,
+          "source": "audio/phrases/u37_p01.mp3",
+          "trim_start_s": 0.14029166666666668,
+          "voice": "zh-CN-YunxiaNeural",
+          "rate": "-6%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.34
+    },
+    {
+      "unit": {
+        "id": "wmw006_u025",
+        "speaker_id": "young_fox",
+        "speaker": "小狐狸",
+        "text": "我也是。",
+        "delivery_hint": null,
+        "source_utterance_id": "wmw006_u025"
+      },
+      "source": null,
+      "start_s": 101.939438,
+      "end_s": 102.711,
+      "performance_direction": "起初有点得意，随后逐渐坦率；不夸张、不尖叫。",
+      "parts": [
+        {
+          "unit_id": "wmw006_u025",
+          "phrase_id": "u38_p01",
+          "speaker_id": "young_fox",
+          "text": "我也是。",
+          "start_s": 101.939438,
+          "end_s": 102.711,
+          "source": "audio/phrases/u38_p01.mp3",
+          "trim_start_s": 0.23810416666666667,
+          "voice": "zh-CN-YunxiNeural",
+          "rate": "-5%",
+          "pitch": "+0Hz",
+          "gain_db": 0,
+          "pause_after_s": 0
+        }
+      ],
+      "pause_after_s": 0.34
+    }
+  ],
+  "phrases": [
+    {
+      "unit_id": "wmw006_u001",
+      "phrase_id": "u00_p01",
+      "speaker_id": "young_fox",
+      "text": "你数到三，",
+      "start_s": 0.15,
+      "end_s": 1.165646,
+      "source": "audio/phrases/u00_p01.mp3",
+      "trim_start_s": 0.212375,
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.14,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1026250,
+          "duration": 3157910,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4184160,
+          "duration": 1973750,
+          "text": "数"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6289580,
+          "duration": 1578750,
+          "text": "到"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7868330,
+          "duration": 3947500,
+          "text": "三"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u001",
+      "phrase_id": "u00_p02",
+      "speaker_id": "young_fox",
+      "text": "我就能捉到一条。",
+      "start_s": 1.305646,
+      "end_s": 2.546625,
+      "source": "audio/phrases/u00_p02.mp3",
+      "trim_start_s": 0.18535416666666665,
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1026250,
+          "duration": 1973750,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3000000,
+          "duration": 1184160,
+          "text": "就"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4184160,
+          "duration": 1315830,
+          "text": "能"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5763330,
+          "duration": 1315410,
+          "text": "捉"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7078750,
+          "duration": 1184160,
+          "text": "到"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8394580,
+          "duration": 5000000,
+          "text": "一条"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u002_p1",
+      "phrase_id": "u01_p01",
+      "speaker_id": "narrator",
+      "text": "小狐狸站在岸边，",
+      "start_s": 2.886625,
+      "end_s": 4.5975,
+      "source": "audio/phrases/u01_p01.mp3",
+      "trim_start_s": 0.10895833333333334,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.14,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 3055410,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4111250,
+          "duration": 5694580,
+          "text": "狐狸站"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9944580,
+          "duration": 1388750,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11472080,
+          "duration": 5555410,
+          "text": "岸边"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u002_p1",
+      "phrase_id": "u01_p02",
+      "speaker_id": "narrator",
+      "text": "朝水里指了指。",
+      "start_s": 4.7375,
+      "end_s": 6.237729,
+      "source": "audio/phrases/u01_p02.mp3",
+      "trim_start_s": 0.12852083333333333,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 2500000,
+          "text": "朝"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3555410,
+          "duration": 2500000,
+          "text": "水"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6055410,
+          "duration": 1666660,
+          "text": "里"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8000000,
+          "duration": 1944580,
+          "text": "指"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9944580,
+          "duration": 1527500,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11472080,
+          "duration": 3750000,
+          "text": "指"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u002_p2",
+      "phrase_id": "u02_p01",
+      "speaker_id": "narrator",
+      "text": "皮皮顺着他指的方向看，",
+      "start_s": 6.657729,
+      "end_s": 8.981042,
+      "source": "audio/phrases/u02_p01.mp3",
+      "trim_start_s": 0.12716666666666668,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.14,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 5416660,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6750000,
+          "duration": 3611250,
+          "text": "顺着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10500000,
+          "duration": 1944580,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12444580,
+          "duration": 1805410,
+          "text": "指"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14250000,
+          "duration": 1111250,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15500000,
+          "duration": 8055410,
+          "text": "方向看"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u002_p2",
+      "phrase_id": "u02_p02",
+      "speaker_id": "narrator",
+      "text": "只看见一片晃动的树影。",
+      "start_s": 9.121042,
+      "end_s": 11.36,
+      "source": "audio/phrases/u02_p02.mp3",
+      "trim_start_s": 0.12795833333333334,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 1944580,
+          "text": "只"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3000000,
+          "duration": 4166660,
+          "text": "看见"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7305410,
+          "duration": 3750000,
+          "text": "一片"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11333330,
+          "duration": 4305410,
+          "text": "晃动"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15638750,
+          "duration": 972080,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16750000,
+          "duration": 5694580,
+          "text": "树影"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u003",
+      "phrase_id": "u03_p01",
+      "speaker_id": "pipi",
+      "text": "哪儿有鱼？",
+      "start_s": 11.78,
+      "end_s": 12.683896,
+      "source": "audio/phrases/u03_p01.mp3",
+      "trim_start_s": 0.135875,
+      "voice": "zh-CN-YunxiaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1032080,
+          "duration": 2260830,
+          "text": "哪儿"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3425410,
+          "duration": 1994580,
+          "text": "有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5420410,
+          "duration": 3723330,
+          "text": "鱼"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u004_p1",
+      "phrase_id": "u04_p01",
+      "speaker_id": "young_fox",
+      "text": "刚才还在。",
+      "start_s": 13.023896,
+      "end_s": 13.864937,
+      "source": "audio/phrases/u04_p01.mp3",
+      "trim_start_s": 0.25697916666666665,
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1026250,
+          "duration": 4868330,
+          "text": "刚才"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6026250,
+          "duration": 1315830,
+          "text": "还"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7342080,
+          "duration": 3421250,
+          "text": "在"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u004_p2",
+      "phrase_id": "u05_p01",
+      "speaker_id": "young_fox",
+      "text": "你先数。",
+      "start_s": 14.204937,
+      "end_s": 14.961896,
+      "source": "audio/phrases/u05_p01.mp3",
+      "trim_start_s": 0.3136875,
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1026250,
+          "duration": 3157910,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4315830,
+          "duration": 1973750,
+          "text": "先"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6289580,
+          "duration": 3815830,
+          "text": "数"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u005",
+      "phrase_id": "u06_p01",
+      "speaker_id": "pipi",
+      "text": "一、",
+      "start_s": 15.301896,
+      "end_s": 15.800708,
+      "source": "audio/phrases/u06_p01.mp3",
+      "trim_start_s": 0.13922916666666665,
+      "voice": "zh-CN-YunxiaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.14,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1032080,
+          "duration": 4255410,
+          "text": "一"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u005",
+      "phrase_id": "u06_p02",
+      "speaker_id": "pipi",
+      "text": "二、",
+      "start_s": 15.940708,
+      "end_s": 16.341896,
+      "source": "audio/phrases/u06_p02.mp3",
+      "trim_start_s": 0.1563125,
+      "voice": "zh-CN-YunxiaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.14,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1032080,
+          "duration": 3457500,
+          "text": "二"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u005",
+      "phrase_id": "u06_p03",
+      "speaker_id": "pipi",
+      "text": "三。",
+      "start_s": 16.481896,
+      "end_s": 17.058833,
+      "source": "audio/phrases/u06_p03.mp3",
+      "trim_start_s": 0.12985416666666666,
+      "voice": "zh-CN-YunxiaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1032080,
+          "duration": 4920410,
+          "text": "三"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u006_p1",
+      "phrase_id": "u07_p01",
+      "speaker_id": "narrator",
+      "text": "小狐狸伸出爪子。",
+      "start_s": 17.398833,
+      "end_s": 19.153667,
+      "source": "audio/phrases/u07_p01.mp3",
+      "trim_start_s": 0.11170833333333334,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 2916660,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3972080,
+          "duration": 3611250,
+          "text": "狐狸"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7861250,
+          "duration": 3750000,
+          "text": "伸出"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11750000,
+          "duration": 5833330,
+          "text": "爪子"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u006_p2",
+      "phrase_id": "u08_p01",
+      "speaker_id": "narrator",
+      "text": "还没碰到水，",
+      "start_s": 19.573667,
+      "end_s": 20.872271,
+      "source": "audio/phrases/u08_p01.mp3",
+      "trim_start_s": 0.11608333333333333,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.14,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 2083330,
+          "text": "还"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3138750,
+          "duration": 1527910,
+          "text": "没"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4805410,
+          "duration": 4166660,
+          "text": "碰到"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8972080,
+          "duration": 4166660,
+          "text": "水"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u006_p2",
+      "phrase_id": "u08_p02",
+      "speaker_id": "narrator",
+      "text": "水下就闪过一条银色的影子，",
+      "start_s": 21.012271,
+      "end_s": 23.751208,
+      "source": "audio/phrases/u08_p02.mp3",
+      "trim_start_s": 0.126125,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.14,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 6666660,
+          "text": "水下"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8000000,
+          "duration": 1250000,
+          "text": "就"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9388750,
+          "duration": 3194580,
+          "text": "闪过"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12722080,
+          "duration": 3333330,
+          "text": "一条"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16333330,
+          "duration": 4861250,
+          "text": "银色"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21194580,
+          "duration": 833330,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22166660,
+          "duration": 5416660,
+          "text": "影子"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u006_p2",
+      "phrase_id": "u08_p03",
+      "speaker_id": "narrator",
+      "text": "钻进石头后面。",
+      "start_s": 23.891208,
+      "end_s": 25.446396,
+      "source": "audio/phrases/u08_p03.mp3",
+      "trim_start_s": 0.1108125,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 4583330,
+          "text": "钻进"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5916660,
+          "duration": 3888750,
+          "text": "石头"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9944580,
+          "duration": 5694580,
+          "text": "后面"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u007",
+      "phrase_id": "u09_p01",
+      "speaker_id": "young_fox",
+      "text": "这条不算，",
+      "start_s": 25.866396,
+      "end_s": 26.836708,
+      "source": "audio/phrases/u09_p01.mp3",
+      "trim_start_s": 0.14633333333333334,
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.14,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1026250,
+          "duration": 2894580,
+          "text": "这"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3921250,
+          "duration": 1578750,
+          "text": "条"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5631660,
+          "duration": 1315830,
+          "text": "不"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6947500,
+          "duration": 3552500,
+          "text": "算"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u007",
+      "phrase_id": "u09_p02",
+      "speaker_id": "young_fox",
+      "text": "太快了。",
+      "start_s": 26.976708,
+      "end_s": 27.840896,
+      "source": "audio/phrases/u09_p02.mp3",
+      "trim_start_s": 0.14333333333333334,
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1026250,
+          "duration": 3157910,
+          "text": "太"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4184160,
+          "duration": 2500000,
+          "text": "快"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6684160,
+          "duration": 2894580,
+          "text": "了"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u008_p1",
+      "phrase_id": "u10_p01",
+      "speaker_id": "narrator",
+      "text": "他换了个地方，",
+      "start_s": 28.180896,
+      "end_s": 29.440417,
+      "source": "audio/phrases/u10_p01.mp3",
+      "trim_start_s": 0.12204166666666667,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.14,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 1805410,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2861250,
+          "duration": 2360830,
+          "text": "换"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5222080,
+          "duration": 972080,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6194580,
+          "duration": 972080,
+          "text": "个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7305410,
+          "duration": 5416660,
+          "text": "地方"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u008_p1",
+      "phrase_id": "u10_p02",
+      "speaker_id": "narrator",
+      "text": "皮皮也跟着换。",
+      "start_s": 29.580417,
+      "end_s": 30.980354,
+      "source": "audio/phrases/u10_p02.mp3",
+      "trim_start_s": 0.12283333333333334,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 4444580,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5638750,
+          "duration": 1527910,
+          "text": "也"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7166660,
+          "duration": 3333330,
+          "text": "跟着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10638750,
+          "duration": 3611250,
+          "text": "换"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u008_p2",
+      "phrase_id": "u11_p01",
+      "speaker_id": "narrator",
+      "text": "两道影子盖在水面上，",
+      "start_s": 31.400354,
+      "end_s": 33.569188,
+      "source": "audio/phrases/u11_p01.mp3",
+      "trim_start_s": 0.12135416666666667,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.14,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 4166660,
+          "text": "两道"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5361250,
+          "duration": 4027910,
+          "text": "影子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9666660,
+          "duration": 1805410,
+          "text": "盖"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11472080,
+          "duration": 1527910,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13138750,
+          "duration": 5555410,
+          "text": "水面"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18694580,
+          "duration": 3472080,
+          "text": "上"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u008_p2",
+      "phrase_id": "u11_p02",
+      "speaker_id": "narrator",
+      "text": "刚露头的小鱼又躲了回去。",
+      "start_s": 33.709188,
+      "end_s": 36.208625,
+      "source": "audio/phrases/u11_p02.mp3",
+      "trim_start_s": 0.1286875,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 2222080,
+          "text": "刚"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3416660,
+          "duration": 3055410,
+          "text": "露头"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6472080,
+          "duration": 972080,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7583330,
+          "duration": 6111250,
+          "text": "小鱼"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14805410,
+          "duration": 2083330,
+          "text": "又"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16888750,
+          "duration": 1944580,
+          "text": "躲"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18833330,
+          "duration": 833330,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19805410,
+          "duration": 5416660,
+          "text": "回去"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u009_p1",
+      "phrase_id": "u12_p01",
+      "speaker_id": "pipi",
+      "text": "你别捉了。",
+      "start_s": 36.628625,
+      "end_s": 37.561438,
+      "source": "audio/phrases/u12_p01.mp3",
+      "trim_start_s": 0.13189583333333332,
+      "voice": "zh-CN-YunxiaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1032080,
+          "duration": 1861660,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2893750,
+          "duration": 2127500,
+          "text": "别"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5154160,
+          "duration": 2127500,
+          "text": "捉"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7282080,
+          "duration": 2260830,
+          "text": "了"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u009_p2",
+      "phrase_id": "u13_p01",
+      "speaker_id": "pipi",
+      "text": "我连看都看不见。",
+      "start_s": 37.901438,
+      "end_s": 39.4375,
+      "source": "audio/phrases/u13_p01.mp3",
+      "trim_start_s": 0.15360416666666668,
+      "voice": "zh-CN-YunxiaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1032080,
+          "duration": 2127500,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3159580,
+          "duration": 1994580,
+          "text": "连"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5154160,
+          "duration": 2792500,
+          "text": "看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8079580,
+          "duration": 1329580,
+          "text": "都"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9409580,
+          "duration": 2260830,
+          "text": "看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11670410,
+          "duration": 3989160,
+          "text": "不见"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u010",
+      "phrase_id": "u14_p01",
+      "speaker_id": "young_fox",
+      "text": "那我们再靠近一点。",
+      "start_s": 39.7775,
+      "end_s": 40.895938,
+      "source": "audio/phrases/u14_p01.mp3",
+      "trim_start_s": 0.28839583333333335,
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1026250,
+          "duration": 3026250,
+          "text": "那"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4184160,
+          "duration": 1710410,
+          "text": "我们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6157910,
+          "duration": 920830,
+          "text": "再"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7078750,
+          "duration": 6578750,
+          "text": "靠近一点"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u011",
+      "phrase_id": "u15_p01",
+      "speaker_id": "grandfather_frog",
+      "text": "你们越靠近，",
+      "start_s": 41.235938,
+      "end_s": 42.221542,
+      "source": "audio/phrases/u15_p01.mp3",
+      "trim_start_s": 0.16014583333333332,
+      "voice": "zh-CN-YunyangNeural",
+      "rate": "-8%",
+      "pitch": "-12Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.14,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 2989160,
+          "text": "你们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4168330,
+          "duration": 1630410,
+          "text": "越"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5798750,
+          "duration": 4891250,
+          "text": "靠近"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u011",
+      "phrase_id": "u15_p02",
+      "speaker_id": "grandfather_frog",
+      "text": "它们越不敢出来。",
+      "start_s": 42.361542,
+      "end_s": 43.779729,
+      "source": "audio/phrases/u15_p02.mp3",
+      "trim_start_s": 0.18441666666666667,
+      "voice": "zh-CN-YunyangNeural",
+      "rate": "-8%",
+      "pitch": "-12Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1032500,
+          "duration": 4212080,
+          "text": "它们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5516250,
+          "duration": 2717500,
+          "text": "越"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8233750,
+          "duration": 2717500,
+          "text": "不敢"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11087080,
+          "duration": 4212080,
+          "text": "出来"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u012_p1",
+      "phrase_id": "u16_p01",
+      "speaker_id": "narrator",
+      "text": "青蛙爷爷坐在岸内的石头上，",
+      "start_s": 44.119729,
+      "end_s": 47.031792,
+      "source": "audio/phrases/u16_p01.mp3",
+      "trim_start_s": 0.10902083333333333,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.14,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 4444580,
+          "text": "青蛙"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5638750,
+          "duration": 6111250,
+          "text": "爷爷"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13000000,
+          "duration": 1944580,
+          "text": "坐"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14944580,
+          "duration": 1666660,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16750000,
+          "duration": 2222080,
+          "text": "岸"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18972080,
+          "duration": 1944580,
+          "text": "内"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20916660,
+          "duration": 972080,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22027910,
+          "duration": 4027500,
+          "text": "石头"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26055410,
+          "duration": 3472080,
+          "text": "上"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u012_p1",
+      "phrase_id": "u16_p02",
+      "speaker_id": "narrator",
+      "text": "招呼他们退到自己旁边。",
+      "start_s": 47.171792,
+      "end_s": 49.617667,
+      "source": "audio/phrases/u16_p02.mp3",
+      "trim_start_s": 0.12914583333333332,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 3888750,
+          "text": "招呼"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5083330,
+          "duration": 5277910,
+          "text": "他们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11333330,
+          "duration": 4027910,
+          "text": "退到"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15638750,
+          "duration": 2916660,
+          "text": "自己"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18694580,
+          "duration": 5972080,
+          "text": "旁边"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u012_p2",
+      "phrase_id": "u17_p01",
+      "speaker_id": "narrator",
+      "text": "小狐狸有些不服气，",
+      "start_s": 50.037667,
+      "end_s": 51.8455,
+      "source": "audio/phrases/u17_p01.mp3",
+      "trim_start_s": 0.11147916666666667,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.14,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 2916660,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3972080,
+          "duration": 2916660,
+          "text": "狐狸"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7166660,
+          "duration": 3055410,
+          "text": "有些"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10361250,
+          "duration": 1805410,
+          "text": "不"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12166660,
+          "duration": 6111250,
+          "text": "服气"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u012_p2",
+      "phrase_id": "u17_p02",
+      "speaker_id": "narrator",
+      "text": "但还是退了回来。",
+      "start_s": 51.9855,
+      "end_s": 53.533604,
+      "source": "audio/phrases/u17_p02.mp3",
+      "trim_start_s": 0.1256875,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 1666660,
+          "text": "但"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2861250,
+          "duration": 3750000,
+          "text": "还是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6750000,
+          "duration": 2916660,
+          "text": "退"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9666660,
+          "duration": 972080,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10777910,
+          "duration": 4722080,
+          "text": "回来"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u012_p3",
+      "phrase_id": "u18_p01",
+      "speaker_id": "narrator",
+      "text": "等了一会儿，",
+      "start_s": 53.953604,
+      "end_s": 54.84925,
+      "source": "audio/phrases/u18_p01.mp3",
+      "trim_start_s": 0.12779166666666666,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.14,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 2361250,
+          "text": "等"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3416660,
+          "duration": 972080,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4527910,
+          "duration": 4583330,
+          "text": "一会儿"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u012_p3",
+      "phrase_id": "u18_p02",
+      "speaker_id": "narrator",
+      "text": "一条小鳟鱼从石缝里探出头。",
+      "start_s": 54.98925,
+      "end_s": 58.027479,
+      "source": "audio/phrases/u18_p02.mp3",
+      "trim_start_s": 0.11975,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 3611250,
+          "text": "一条"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4805410,
+          "duration": 2222080,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7027910,
+          "duration": 5694580,
+          "text": "鳟鱼"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13833330,
+          "duration": 2361250,
+          "text": "从"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16333330,
+          "duration": 2361250,
+          "text": "石"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18694580,
+          "duration": 2083330,
+          "text": "缝"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20777910,
+          "duration": 1527910,
+          "text": "里"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22583330,
+          "duration": 2222080,
+          "text": "探"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24805410,
+          "duration": 5694580,
+          "text": "出头"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u013",
+      "phrase_id": "u19_p01",
+      "speaker_id": "young_trout",
+      "text": "刚才是谁要捉我？",
+      "start_s": 58.447479,
+      "end_s": 60.369938,
+      "source": "audio/phrases/u19_p01.mp3",
+      "trim_start_s": 0.09216666666666666,
+      "voice": "zh-TW-HsiaoYuNeural",
+      "rate": "+5%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 976250,
+          "duration": 3928750,
+          "text": "刚才"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5619160,
+          "duration": 1666660,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7523750,
+          "duration": 2023750,
+          "text": "谁"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10142910,
+          "duration": 1428750,
+          "text": "要"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12523750,
+          "duration": 1904580,
+          "text": "捉"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14904580,
+          "duration": 2500000,
+          "text": "我"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u014_p1",
+      "phrase_id": "u20_p01",
+      "speaker_id": "narrator",
+      "text": "小狐狸看了看皮皮。",
+      "start_s": 60.709938,
+      "end_s": 62.561417,
+      "source": "audio/phrases/u20_p01.mp3",
+      "trim_start_s": 0.11197916666666667,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 6527910,
+          "text": "小狐狸"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7861250,
+          "duration": 1805410,
+          "text": "看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9666660,
+          "duration": 833330,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10500000,
+          "duration": 1944580,
+          "text": "看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12583330,
+          "duration": 5972080,
+          "text": "皮皮"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u014_p2",
+      "phrase_id": "u21_p01",
+      "speaker_id": "narrator",
+      "text": "皮皮没说话。",
+      "start_s": 62.981417,
+      "end_s": 64.261521,
+      "source": "audio/phrases/u21_p01.mp3",
+      "trim_start_s": 0.12291666666666666,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 4166660,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5361250,
+          "duration": 2083330,
+          "text": "没"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7444580,
+          "duration": 5694580,
+          "text": "说话"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u015_p1",
+      "phrase_id": "u22_p01",
+      "speaker_id": "young_fox",
+      "text": "是我。",
+      "start_s": 64.681521,
+      "end_s": 65.587208,
+      "source": "audio/phrases/u22_p01.mp3",
+      "trim_start_s": 0.1393125,
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1026250,
+          "duration": 4078750,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5105410,
+          "duration": 4342080,
+          "text": "我"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u015_p2",
+      "phrase_id": "u23_p01",
+      "speaker_id": "young_fox",
+      "text": "不过我没捉到。",
+      "start_s": 65.927208,
+      "end_s": 67.336417,
+      "source": "audio/phrases/u23_p01.mp3",
+      "trim_start_s": 0.18129166666666666,
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1026250,
+          "duration": 5526250,
+          "text": "不过"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6815830,
+          "duration": 2631660,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9447500,
+          "duration": 1184160,
+          "text": "没"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10763330,
+          "duration": 1710410,
+          "text": "捉"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12473750,
+          "duration": 2894580,
+          "text": "到"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u016",
+      "phrase_id": "u24_p01",
+      "speaker_id": "young_trout",
+      "text": "你还要捉吗？",
+      "start_s": 67.676417,
+      "end_s": 69.073146,
+      "source": "audio/phrases/u24_p01.mp3",
+      "trim_start_s": 0.09741666666666667,
+      "voice": "zh-TW-HsiaoYuNeural",
+      "rate": "+5%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 976250,
+          "duration": 1428750,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2762080,
+          "duration": 1904580,
+          "text": "还"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5023750,
+          "duration": 1428750,
+          "text": "要"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7404580,
+          "duration": 2023750,
+          "text": "捉"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9904580,
+          "duration": 1785830,
+          "text": "吗"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u017_p1",
+      "phrase_id": "u25_p01",
+      "speaker_id": "young_fox",
+      "text": "不捉了。",
+      "start_s": 69.413146,
+      "end_s": 70.086521,
+      "source": "audio/phrases/u25_p01.mp3",
+      "trim_start_s": 0.2023125,
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1026250,
+          "duration": 2368330,
+          "text": "不"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3394580,
+          "duration": 2236660,
+          "text": "捉"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5631660,
+          "duration": 2631660,
+          "text": "了"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u017_p2",
+      "phrase_id": "u26_p01",
+      "speaker_id": "young_fox",
+      "text": "就看一会儿。",
+      "start_s": 70.426521,
+      "end_s": 71.256854,
+      "source": "audio/phrases/u26_p01.mp3",
+      "trim_start_s": 0.13072916666666667,
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1026250,
+          "duration": 1710410,
+          "text": "就"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2736660,
+          "duration": 1842080,
+          "text": "看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4710410,
+          "duration": 5394580,
+          "text": "一会儿"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u018_p1",
+      "phrase_id": "u27_p01",
+      "speaker_id": "narrator",
+      "text": "小鳟鱼游出了石缝。",
+      "start_s": 71.596854,
+      "end_s": 73.465958,
+      "source": "audio/phrases/u27_p01.mp3",
+      "trim_start_s": 0.11766666666666667,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 3055410,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4111250,
+          "duration": 3888750,
+          "text": "鳟鱼"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8277910,
+          "duration": 3750000,
+          "text": "游出"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12027910,
+          "duration": 833330,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13000000,
+          "duration": 5833330,
+          "text": "石缝"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u018_p2",
+      "phrase_id": "u28_p01",
+      "speaker_id": "narrator",
+      "text": "它在水草间转了个弯，",
+      "start_s": 73.885958,
+      "end_s": 75.871604,
+      "source": "audio/phrases/u28_p01.mp3",
+      "trim_start_s": 0.12310416666666667,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.14,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 1666660,
+          "text": "它"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2722080,
+          "duration": 1666660,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4527910,
+          "duration": 4722080,
+          "text": "水草"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9250000,
+          "duration": 3194580,
+          "text": "间"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12722080,
+          "duration": 2083330,
+          "text": "转"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14805410,
+          "duration": 972080,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15777910,
+          "duration": 1111250,
+          "text": "个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17027910,
+          "duration": 3055410,
+          "text": "弯"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u018_p2",
+      "phrase_id": "u28_p02",
+      "speaker_id": "narrator",
+      "text": "尾巴一摆，",
+      "start_s": 76.011604,
+      "end_s": 77.048354,
+      "source": "audio/phrases/u28_p02.mp3",
+      "trim_start_s": 0.120625,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.14,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 4027910,
+          "text": "尾巴"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5222080,
+          "duration": 1666660,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6888750,
+          "duration": 3750000,
+          "text": "摆"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u018_p2",
+      "phrase_id": "u28_p03",
+      "speaker_id": "narrator",
+      "text": "又游了回来。",
+      "start_s": 77.188354,
+      "end_s": 78.428229,
+      "source": "audio/phrases/u28_p03.mp3",
+      "trim_start_s": 0.1193125,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 2500000,
+          "text": "又"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3555410,
+          "duration": 2361250,
+          "text": "游"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5916660,
+          "duration": 1111250,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7166660,
+          "duration": 5277910,
+          "text": "回来"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u018_p3",
+      "phrase_id": "u29_p01",
+      "speaker_id": "narrator",
+      "text": "皮皮刚想说话，",
+      "start_s": 78.848229,
+      "end_s": 80.333417,
+      "source": "audio/phrases/u29_p01.mp3",
+      "trim_start_s": 0.12272916666666667,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.14,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 3888750,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5222080,
+          "duration": 2222080,
+          "text": "刚"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7444580,
+          "duration": 2083330,
+          "text": "想"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9666660,
+          "duration": 5277910,
+          "text": "说话"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u018_p3",
+      "phrase_id": "u29_p02",
+      "speaker_id": "narrator",
+      "text": "赶紧压低声音。",
+      "start_s": 80.473417,
+      "end_s": 81.99625,
+      "source": "audio/phrases/u29_p02.mp3",
+      "trim_start_s": 0.1285,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 4305410,
+          "text": "赶紧"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5638750,
+          "duration": 3888750,
+          "text": "压低"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9666660,
+          "duration": 5555410,
+          "text": "声音"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u019",
+      "phrase_id": "u30_p01",
+      "speaker_id": "pipi",
+      "text": "你刚才真会捉鱼吗？",
+      "start_s": 82.41625,
+      "end_s": 84.209917,
+      "source": "audio/phrases/u30_p01.mp3",
+      "trim_start_s": 0.14616666666666667,
+      "voice": "zh-CN-YunxiaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1032080,
+          "duration": 1994580,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3026660,
+          "duration": 4255410,
+          "text": "刚才"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7415000,
+          "duration": 2393330,
+          "text": "真"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9808330,
+          "duration": 1728750,
+          "text": "会"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11670410,
+          "duration": 3723330,
+          "text": "捉鱼"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15393750,
+          "duration": 3058330,
+          "text": "吗"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u020_p1",
+      "phrase_id": "u31_p01",
+      "speaker_id": "young_fox",
+      "text": "……不会。",
+      "start_s": 84.549917,
+      "end_s": 85.164958,
+      "source": "audio/phrases/u31_p01.mp3",
+      "trim_start_s": 0.1741875,
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1026250,
+          "duration": 5394580,
+          "text": "不会"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u020_p2",
+      "phrase_id": "u32_p01",
+      "speaker_id": "young_fox",
+      "text": "我以为伸手就行。",
+      "start_s": 85.504958,
+      "end_s": 86.844563,
+      "source": "audio/phrases/u32_p01.mp3",
+      "trim_start_s": 0.15633333333333332,
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1026250,
+          "duration": 1842080,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3000000,
+          "duration": 2105410,
+          "text": "以为"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5368330,
+          "duration": 3684160,
+          "text": "伸手"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9184160,
+          "duration": 1315830,
+          "text": "就"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10500000,
+          "duration": 3684160,
+          "text": "行"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u021",
+      "phrase_id": "u33_p01",
+      "speaker_id": "pipi",
+      "text": "那你还让我数。",
+      "start_s": 87.184563,
+      "end_s": 88.444354,
+      "source": "audio/phrases/u33_p01.mp3",
+      "trim_start_s": 0.141625,
+      "voice": "zh-CN-YunxiaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1032080,
+          "duration": 2260410,
+          "text": "那"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3292500,
+          "duration": 1063750,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4489160,
+          "duration": 1994580,
+          "text": "还"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6484160,
+          "duration": 1462910,
+          "text": "让"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8079580,
+          "duration": 1728750,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9808330,
+          "duration": 3191660,
+          "text": "数"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u022",
+      "phrase_id": "u34_p01",
+      "speaker_id": "young_fox",
+      "text": "我都说出来了，",
+      "start_s": 88.784354,
+      "end_s": 89.77225,
+      "source": "audio/phrases/u34_p01.mp3",
+      "trim_start_s": 0.15616666666666668,
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.14,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1026250,
+          "duration": 2105410,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3131660,
+          "duration": 1315830,
+          "text": "都"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4578750,
+          "duration": 1578750,
+          "text": "说"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6157910,
+          "duration": 2368330,
+          "text": "出来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8526250,
+          "duration": 2105410,
+          "text": "了"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u022",
+      "phrase_id": "u34_p02",
+      "speaker_id": "young_fox",
+      "text": "不好意思改口。",
+      "start_s": 89.91225,
+      "end_s": 90.873938,
+      "source": "audio/phrases/u34_p02.mp3",
+      "trim_start_s": 0.16620833333333335,
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1026250,
+          "duration": 4736660,
+          "text": "不好意思"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5894580,
+          "duration": 4736660,
+          "text": "改口"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u023_p1",
+      "phrase_id": "u35_p01",
+      "speaker_id": "narrator",
+      "text": "皮皮把两只脚往身边收了收，",
+      "start_s": 91.213938,
+      "end_s": 94.115833,
+      "source": "audio/phrases/u35_p01.mp3",
+      "trim_start_s": 0.12708333333333333,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.14,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 3888750,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4944580,
+          "duration": 1666660,
+          "text": "把"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6750000,
+          "duration": 2638750,
+          "text": "两"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9388750,
+          "duration": 3333330,
+          "text": "只"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13833330,
+          "duration": 3888750,
+          "text": "脚往"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17861250,
+          "duration": 4166660,
+          "text": "身边"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22166660,
+          "duration": 2361250,
+          "text": "收"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24527910,
+          "duration": 1110830,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 25638750,
+          "duration": 3750000,
+          "text": "收"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u023_p1",
+      "phrase_id": "u35_p02",
+      "speaker_id": "narrator",
+      "text": "给他留出位置。",
+      "start_s": 94.255833,
+      "end_s": 95.635958,
+      "source": "audio/phrases/u35_p02.mp3",
+      "trim_start_s": 0.1219375,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 1527910,
+          "text": "给"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2583330,
+          "duration": 1527910,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4250000,
+          "duration": 3750000,
+          "text": "留出"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8138750,
+          "duration": 5972080,
+          "text": "位置"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u023_p2",
+      "phrase_id": "u36_p01",
+      "speaker_id": "narrator",
+      "text": "两个人坐了一会儿，",
+      "start_s": 96.055958,
+      "end_s": 97.434646,
+      "source": "audio/phrases/u36_p01.mp3",
+      "trim_start_s": 0.11170833333333334,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0.14,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 2222080,
+          "text": "两"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3277910,
+          "duration": 833330,
+          "text": "个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4111250,
+          "duration": 1666660,
+          "text": "人"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6055410,
+          "duration": 2222080,
+          "text": "坐"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8277910,
+          "duration": 833330,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9250000,
+          "duration": 4444580,
+          "text": "一会儿"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u023_p2",
+      "phrase_id": "u36_p02",
+      "speaker_id": "narrator",
+      "text": "小鳟鱼又从面前经过。",
+      "start_s": 97.574646,
+      "end_s": 99.779146,
+      "source": "audio/phrases/u36_p02.mp3",
+      "trim_start_s": 0.116375,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "-2Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1055410,
+          "duration": 3055410,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4111250,
+          "duration": 4444580,
+          "text": "鳟鱼"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8833330,
+          "duration": 1666660,
+          "text": "又"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10500000,
+          "duration": 1805410,
+          "text": "从"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12583330,
+          "duration": 4027910,
+          "text": "面前"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16750000,
+          "duration": 5416660,
+          "text": "经过"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u024",
+      "phrase_id": "u37_p01",
+      "speaker_id": "pipi",
+      "text": "这次我看清了。",
+      "start_s": 100.199146,
+      "end_s": 101.599438,
+      "source": "audio/phrases/u37_p01.mp3",
+      "trim_start_s": 0.14029166666666668,
+      "voice": "zh-CN-YunxiaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1032080,
+          "duration": 2393330,
+          "text": "这"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3425410,
+          "duration": 1728750,
+          "text": "次"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5287080,
+          "duration": 1196660,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6617080,
+          "duration": 5585000,
+          "text": "看清"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12202080,
+          "duration": 2127500,
+          "text": "了"
+        }
+      ]
+    },
+    {
+      "unit_id": "wmw006_u025",
+      "phrase_id": "u38_p01",
+      "speaker_id": "young_fox",
+      "text": "我也是。",
+      "start_s": 101.939438,
+      "end_s": 102.711,
+      "source": "audio/phrases/u38_p01.mp3",
+      "trim_start_s": 0.23810416666666667,
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz",
+      "gain_db": 0,
+      "pause_after_s": 0,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1026250,
+          "duration": 3157910,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4184160,
+          "duration": 1578750,
+          "text": "也"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5763330,
+          "duration": 4342080,
+          "text": "是"
+        }
+      ]
+    }
+  ]
+}
