@@ -2,6 +2,11 @@
 
 FR001完整审看版，依据仓库唯一稿源 `docs/story-development/forest-residents/结构化JSON/series_v001.json` 制作。原文未改，69句、974个汉字；对白稿面引号不参与朗读与字幕。时长4分32.9秒，1080×1920、25fps、H.264/AAC。
 
+## 直接下载
+
+- [带拼音成片（MP4）](https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-12/fr001-v001/FR001_v001.mp4)
+- [无气泡母版（MP4）](https://raw.githubusercontent.com/cxq24/Bedtime-Stories/main/Outputs/2026-12-12/fr001-v001/FR001_v001_clean.mp4)
+
 ## 文件
 
 - `FR001_v001.mp4`：气泡与逐字拼音烧录版。
