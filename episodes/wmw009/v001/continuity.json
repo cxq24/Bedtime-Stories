@@ -1,0 +1,84 @@
+{
+  "status": "planned_for_render",
+  "scope": "full_wmw009",
+  "cast": [
+    "皮皮",
+    "绒绒",
+    "小狐狸"
+  ],
+  "safety": "没有撞伤、捕食威胁或追赶逃责；皮皮停下承担影响，莓果分类整理。",
+  "props": {
+    "log01": "同一根横倒的树干，绒绒从一侧跨过",
+    "basket01": "小狐狸装野莓的篮子，碰倒后由三人整理",
+    "berries01": "干净野莓放回篮中，沾泥的单独装起准备清洗",
+    "leaf01": "宽叶用于暂放野莓"
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "start_source": null,
+      "visible": [
+        "pipi",
+        "rongrong"
+      ],
+      "state": "皮皮指向横倒的树干，向绒绒讲一个秘密；两人停在树干旁。",
+      "panel": 0
+    },
+    {
+      "id": "B",
+      "start_source": "wmw009_u005_p1",
+      "visible": [
+        "pipi",
+        "rongrong",
+        "young_fox"
+      ],
+      "state": "绒绒扶住树干跨过去，碰翻草里的野莓篮；倒木后的小狐狸醒来。",
+      "panel": 1
+    },
+    {
+      "id": "C",
+      "start_source": "wmw009_u006",
+      "visible": [
+        "pipi",
+        "rongrong",
+        "young_fox"
+      ],
+      "state": "小狐狸坐起问篮子是谁碰的；绒绒道歉，皮皮过来查看。",
+      "panel": 2
+    },
+    {
+      "id": "D",
+      "start_source": "wmw009_u008_p1",
+      "visible": [
+        "pipi",
+        "rongrong",
+        "young_fox"
+      ],
+      "state": "皮皮停下承认自己知道小狐狸在倒木后；三人不追赶，开始听彼此说明。",
+      "panel": 3
+    },
+    {
+      "id": "E",
+      "start_source": "wmw009_u014",
+      "visible": [
+        "pipi",
+        "rongrong",
+        "young_fox"
+      ],
+      "state": "皮皮蹲下在宽叶上整理野莓，干净和沾泥的分开放；朋友们一起帮忙。",
+      "panel": 4
+    },
+    {
+      "id": "F",
+      "start_source": "wmw009_u020",
+      "visible": [
+        "pipi",
+        "rongrong",
+        "young_fox"
+      ],
+      "state": "小狐狸提起野莓篮，走到另一处安静地方午睡；皮皮和绒绒看着他走开。",
+      "panel": 5
+    }
+  ],
+  "transition_s": 0.16
+}
