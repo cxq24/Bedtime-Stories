@@ -1,0 +1,96 @@
+{
+  "status": "planned_for_render",
+  "scope": "full_wmw016",
+  "cast": [
+    "皮皮",
+    "小狐狸",
+    "小水獭",
+    "小乌龟",
+    "山羊老师"
+  ],
+  "safety": "规则明确且公平；每人只取带有自己标记的松果。沿岸步行路线始终可选，水路由会游泳者在老师岸上照看时选择；不设危险水域、不偷拿物品。",
+  "props": {
+    "cones": "四颗各有独特记号的松果，活动后归还浅盘",
+    "routes": "树下到池塘对岸标识清楚的岸路和浅缓水路",
+    "fork": "皮皮和小狐狸短暂争论路线，小乌龟持续前行"
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "start_source": null,
+      "visible": [
+        "pipi",
+        "young_fox",
+        "young_otter",
+        "young_turtle",
+        "goat_teacher"
+      ],
+      "state": "小乌龟将画圆圈的松果交给山羊老师；其他伙伴尚在远处。",
+      "panel": 0
+    },
+    {
+      "id": "B",
+      "start_source": "wmw016_u003_p1",
+      "visible": [
+        "pipi",
+        "young_fox",
+        "young_otter",
+        "young_turtle",
+        "goat_teacher"
+      ],
+      "state": "老师说明每人拿自己的标记松果，可走岸边路线，会游泳的可选水路。",
+      "panel": 1
+    },
+    {
+      "id": "C",
+      "start_source": "wmw016_u006_p1",
+      "visible": [
+        "pipi",
+        "young_fox",
+        "young_turtle",
+        "goat_teacher"
+      ],
+      "state": "皮皮和小狐狸到岔路口争论哪边更近，小乌龟选择适合的水路稳步前行。",
+      "panel": 2
+    },
+    {
+      "id": "D",
+      "start_source": "wmw016_u009_p1",
+      "visible": [
+        "pipi",
+        "young_fox",
+        "young_otter",
+        "young_turtle"
+      ],
+      "state": "小水獭到对岸后停下来玩水边打转的叶子；小乌龟拿好圆圈松果沿原路返回。",
+      "panel": 3
+    },
+    {
+      "id": "E",
+      "start_source": "wmw016_u014_p1",
+      "visible": [
+        "pipi",
+        "young_fox",
+        "young_otter",
+        "young_turtle",
+        "goat_teacher"
+      ],
+      "state": "小乌龟先在树荫下休息，伙伴们陆续回来并询问他选择的路线。",
+      "panel": 4
+    },
+    {
+      "id": "F",
+      "start_source": "wmw016_u017_p1",
+      "visible": [
+        "pipi",
+        "young_fox",
+        "young_otter",
+        "young_turtle",
+        "goat_teacher"
+      ],
+      "state": "老师排好四颗有标记的松果，小乌龟的圆圈松果排在最前，大家一同休息。",
+      "panel": 5
+    }
+  ],
+  "transition_s": 0.16
+}
