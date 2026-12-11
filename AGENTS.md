@@ -3,7 +3,7 @@
 ## 每次接手
 
 1. 先读[仓库工作台](WORKBENCH.md)，再运行 `python3 workbench/workbench.py queue --active` 和 `check`。
-2. 只按任务的 `profile` 读取对应制作规范、稿源与单集 `RECORD.md`。三条制作线（原100集v5、《西风妈妈》、寓言试片）编号、稿源、声音和标准互不覆盖。
+2. 只按任务的 `profile` 读取对应制作规范、稿源与单集 `RECORD.md`。四条制作线（原100集v5、《西风妈妈》、《森林居民》、寓言试片）编号、稿源、声音和标准互不覆盖。
 3. 当前任务状态以 `workbench/tasks.json` 为准；制作事实与证据以单集工程 `RECORD.md` 为准。导航文档和 `PROJECT_STATE.json` 只做摘要。
 
 ## 授权与状态

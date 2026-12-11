@@ -12,11 +12,12 @@ python3 workbench/workbench.py check
 
 先看任务队列，再读对应 profile 的规则、剧本稿源和单集 `RECORD.md`。如任务处于审片或等待授权状态，按该状态继续；不要凭旧聊天记录或目录里“看起来最新”的文件推断进度。
 
-## 三类制作流程
+## 故事系列制作流程
 
 | profile | 用途 | 主要规则/稿源 |
 | --- | --- | --- |
 | `west_wind` | 《西风妈妈》16篇绘本系列，编号 WMW001–WMW016 | `docs/production/WEST_WIND_VIDEO_STANDARD.md`、`docs/production/WEST_WIND_VOICE_CAST.md`、`docs/story-development/mother-west-wind/结构化JSON/series_v001.json` |
+| `forest_residents` | 《森林居民》20篇绘本系列，编号 FR001–FR020 | `docs/production/WEST_WIND_VIDEO_STANDARD.md`、`docs/production/SUBTITLE_SPEC.md`、`docs/story-development/forest-residents/结构化JSON/series_v001.json` |
 | `mainline_v5` | 原100集绘本主线，编号 ep001–ep100 | `docs/production/EPISODE_WORKFLOW.md`、`02_100集剧本/用户长稿v5/结构化JSON/epNNN.json`、`docs/production/EPISODE_STATUS.md` |
 | `fable_pilot` | 独立寓言试行系列 | `docs/production/FABLE_PILOT_SPEC.md`、`02_100集剧本/寓言改编试行版/结构化JSON/` |
 
@@ -53,6 +54,7 @@ python3 workbench/workbench.py authorize-publish WMW006-v001 --evidence "用户�
 ## 目前登记的重点
 
 - WMW005 v002 已制作，等待用户审片。用户现已明确授权依序制作WMW006–WMW016；每集按现行标准完成工程、双视频、封面与三平台文案，记录检查结果，同步GitHub后继续下一集。不向社交平台自动发布。
+- 《森林居民》FR001 v001 完整成片和工程已完成并同步记录；用户审片、逐句听审与拼音人工核校待完成。本次授权仅限FR001，未发布。
 - 原100集主线最新完成为 ep063 v001；ep064 是候选，尚未授权。
 - `fable001` 试片已制作，等待用户审看；独立于上述两条线。
 

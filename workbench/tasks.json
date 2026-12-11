@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-11",
+  "updated_on": "2026-12-12",
   "tasks": [
     {
       "id": "WMW005-v002",
@@ -381,6 +381,31 @@
         "WMW016 v001产物完成：38条Edge-TTS、119.28秒、54条/539字拼音字幕；双版1080x1920 25fps H.264/AAC，逐版全片解码通过，封面版式和编码后手机抽帧通过，完整人工听审与用户验收仍待完成。",
         "技术检查通过，现交用户完整听审和审片；未发布。",
         "已推送至 origin/main 并核验远端对象：制作提交 d73a9319e20adaf9f93fb6ad62839d4ce0a470ac；wmw016.mp4 6,324,487字节，wmw016_clean.mp4 5,725,292字节。"
+      ],
+      "notes": []
+    },
+    {
+      "id": "FR001-v001",
+      "profile": "forest_residents",
+      "item": "FR001",
+      "version": "v001",
+      "title": "团团的新家在哪儿？",
+      "state": "user_review",
+      "production_authorized": true,
+      "authorization_evidence": "2026-12-11 用户明确要求制作森林居民第一集完整成片；最新指示明确要求同步到 cxq24/Bedtime-Stories。授权仅含 FR001 制作与GitHub同步，不含平台发布。",
+      "publication_authorized": false,
+      "publication_authorization_evidence": null,
+      "created_on": "2026-12-12",
+      "updated_on": "2026-12-12",
+      "episode_dir": "episodes/fr001/v001",
+      "delivery_dir": "Outputs/2026-12-12/fr001-v001",
+      "source": "docs/story-development/forest-residents/结构化JSON/series_v001.json",
+      "evidence": [
+        "核对唯一稿源 series_v001.json 的 FR001；保留已认可试稿正文，仅为旁白与角色对白合成成片。",
+        "核对绘本标准、字幕规范、官方角色及服装参考、连续性方案；准备22镜、双版本成片。",
+        "按用户明确授权制作FR001，采用角色库已确认声线、官方参考图与25fps竖屏标准。",
+        "双版 H.264/AAC 1080×1920 25fps 272.931秒；69句/974汉字，104拼音卡；两版完整解码和编码后5帧手机尺寸抽样通过；人工逐句听审与拼音校对仍待完成。",
+        "完整审看版、无气泡母版、封面、字幕、分镜和工程已备；用户审片及完整人工听审待完成。尚未发布。"
       ],
       "notes": []
     }

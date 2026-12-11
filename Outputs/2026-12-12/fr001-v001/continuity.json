@@ -1,0 +1,61 @@
+{
+  "episode": "FR001",
+  "version": "v001-preview",
+  "status": "visual continuity draft",
+  "locations": [
+    "morning forest path",
+    "tree hollow area"
+  ],
+  "assets": [
+    {
+      "asset_id": "fr001_pipi_identity",
+      "source": "downloads/westwind-cast-v001/images/pipi_identity_v001.png",
+      "wardrobe": "day_v001: gray-blue overalls, cream shirt, yellow backpack, blue shoes",
+      "status": "reference_loaded"
+    },
+    {
+      "asset_id": "fr001_tuantuan_identity",
+      "source": "downloads/westwind-cast-v001/images/tuantuan_identity_v001.png",
+      "wardrobe": "default_v001: rust scarf",
+      "status": "reference_loaded"
+    },
+    {
+      "asset_id": "fr001_dry_grass",
+      "visual_anchor": "single tied bundle of dry grass",
+      "start_state": "held by TuanTuan",
+      "scene_B_state": "placed at tree roots",
+      "status": "checked_in_preview_stills"
+    },
+    {
+      "asset_id": "fr001_tree_hollow",
+      "visual_anchor": "tree hollow on forest path",
+      "state": "visible; exact path position to be refined in full storyboard",
+      "status": "draft"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "A",
+      "image": "generated_images/exec-a517b18e-c730-4c1b-8636-7eb95d61cee9.png",
+      "start_unit": "fr001_u001",
+      "end_unit": "fr001_u006",
+      "characters": [
+        "pipi",
+        "tuantuan"
+      ],
+      "action": "TuanTuan tells Pipi he has found three large trees; Pipi points out the flat stone; TuanTuan corrects her."
+    },
+    {
+      "id": "B",
+      "image": "generated_images/exec-ec53734d-bf8f-4a7b-ac35-84ad76cd545e.png",
+      "start_unit": "fr001_u007",
+      "end_unit": "fr001_u009",
+      "characters": [
+        "pipi",
+        "tuantuan"
+      ],
+      "action": "TuanTuan puts the dry grass down and counts tree features on his paw while Pipi listens."
+    }
+  ],
+  "review": "Scene B follows the spoken grass-placement/counting action. Recheck path geography, tree positions and character side continuity against later full-episode shots before final render."
+}

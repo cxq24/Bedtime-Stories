@@ -13,6 +13,18 @@
         "docs/story-development/mother-west-wind/README.md"
       ]
     },
+    "forest_residents": {
+      "label": "《森林居民》故事绘本系列",
+      "item_pattern": "^FR[0-9]{3}$",
+      "episode_dir": "episodes/{item_lower}/{version}",
+      "delivery_dir": "Outputs/{date}/{item_lower}-{version}",
+      "source": "docs/story-development/forest-residents/结构化JSON/series_v001.json",
+      "required_reads": [
+        "docs/production/WEST_WIND_VIDEO_STANDARD.md",
+        "docs/production/SUBTITLE_SPEC.md",
+        "docs/story-development/forest-residents/README.md"
+      ]
+    },
     "mainline_v5": {
       "label": "原100集v5主线",
       "item_pattern": "^ep[0-9]{3}$",

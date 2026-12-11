@@ -1,0 +1,35 @@
+{
+  "series": "森林居民",
+  "episode": "FR001",
+  "version": "v001-preview",
+  "generator": "image_gen",
+  "references_loaded": [
+    {
+      "character": "皮皮",
+      "identity_reference": "downloads/westwind-cast-v001/images/pipi_identity_v001.png",
+      "wardrobe_reference": "03_素材与参数/角色参考图库/v4/初始化与转场评估_v001/角色原图/pipi_wardrobe_v001.png",
+      "wardrobe_id": "day_v001"
+    },
+    {
+      "character": "团团",
+      "identity_reference": "downloads/westwind-cast-v001/images/tuantuan_identity_v001.png",
+      "wardrobe_id": "default_v001"
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "A",
+      "output": "images/scene_A.png",
+      "prompt_summary": "Vertical 9:16 watercolor storybook scene in a morning forest clearing. Match Pipi's established cream-beige lop-eared rabbit identity and the exact day outfit from the leftmost wardrobe reference: gray-blue overalls, cream shirt, yellow backpack, blue shoes, no hat. Pipi is attentive, bright-eyed and gently supportive, pointing down the path. TuanTuan is the same warm-brown squirrel with cream muzzle and belly, curled fluffy tail and rust scarf, puzzled but friendly, holding one dry-grass bundle with two fallen leaves caught on the tail. Ferns, tree roots, tree hollow, warm morning light, clear faces and full bodies, lower 23 percent quiet dark foliage for subtitle overlay. No text, bubbles or border."
+    },
+    {
+      "shot_id": "B",
+      "output": "images/scene_B.png",
+      "prompt_summary": "Next moment in the same morning forest clearing and exact same character identities, outfits, proportions, fur and watercolor palette. TuanTuan has placed the grass bundle at the tree roots and counts tree directions on one paw. Pipi remains to his right, attentive and empathetic with the same daytime outfit; the basket is lowered beside Pipi. Continue the same fern path, tree roots, hollow and sunlight. Full bodies and clear faces, soft paper texture, lower 23 percent quiet dark foliage for subtitles. No text, bubbles or border."
+    }
+  ],
+  "limitations": [
+    "Scene A and B are candidate generated illustrations, not accepted final character or wardrobe assets.",
+    "Only these two preview scenes have been generated and reviewed; the full episode needs a complete storyboard and contact-sheet continuity review."
+  ]
+}
