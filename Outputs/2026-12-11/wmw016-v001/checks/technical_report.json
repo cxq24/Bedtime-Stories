@@ -12,10 +12,27 @@
     "audio_codec": "aac",
     "audio_sample_rate_hz": 48000,
     "full_decode": "passed",
-    "wmw016.mp4": {"size_bytes": 6324487},
-    "wmw016_clean.mp4": {"size_bytes": 5725292}
+    "wmw016.mp4": {
+      "size_bytes": 6324487
+    },
+    "wmw016_clean.mp4": {
+      "size_bytes": 5725292
+    }
   },
-  "subtitles": {"cue_count": 54, "hanzi_count": 539, "max_rows": 2},
+  "subtitles": {
+    "cue_count": 54,
+    "hanzi_count": 539,
+    "max_rows": 2
+  },
   "cover_layout": "passed",
-  "encoded_phone_frame_review": "passed"
+  "encoded_phone_frame_review": "passed",
+  "github_sync": {
+    "repository": "cxq24/Bedtime-Stories",
+    "branch": "main",
+    "production_commit": "d73a9319e20adaf9f93fb6ad62839d4ce0a470ac",
+    "remote_object_sizes_bytes": {
+      "wmw016.mp4": 6324487,
+      "wmw016_clean.mp4": 5725292
+    }
+  }
 }
