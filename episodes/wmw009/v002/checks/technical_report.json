@@ -1,0 +1,69 @@
+{
+  "status": "technical_checks_passed",
+  "duration_s": 112.92,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": "25/1",
+  "videos": {
+    "wmw009-v002.mp4": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "25/1",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "width": null,
+          "height": null,
+          "r_frame_rate": "0/0",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "duration_s": 112.92,
+      "size_bytes": 8572104,
+      "full_decode": "passed"
+    },
+    "wmw009-v002_clean.mp4": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "25/1",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "width": null,
+          "height": null,
+          "r_frame_rate": "0/0",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "duration_s": 112.92,
+      "size_bytes": 7746600,
+      "full_decode": "passed"
+    }
+  },
+  "full_decode": "Both MP4 files completed full ffmpeg decode without errors.",
+  "layout": "61 dialogue cue layouts generated; text boxes stayed inside their bubbles; six encoded phone-size frames reviewed.",
+  "pinyin": "61 timed cues with ruby/pinyin metadata; maximum two displayed rows per cue.",
+  "character_identity_review": "All six source scene frames and encoded scene samples visually checked against the project identity references; visible ears, faces, proportions, and cast count reviewed.",
+  "cover_centering": "centered title panel at [125,760,955,1160] on 1080x1920 canvas; verified center [540,960].",
+  "human_full_episode_listening": "pending; not claimed complete",
+  "user_acceptance": "pending",
+  "publication": "not_published"
+}

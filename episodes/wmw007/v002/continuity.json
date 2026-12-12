@@ -1,0 +1,87 @@
+{
+  "status": "planned_for_render",
+  "scope": "full_wmw007",
+  "cast": [
+    "皮皮",
+    "小臭鼬",
+    "点点",
+    "团团",
+    "米米"
+  ],
+  "safety": "屋顶和储藏口被挪开后及时放回；米米尾巴未被拉动；观察甲虫时不翻动住处。",
+  "props": {
+    "bark01": "点点的树皮屋顶，挪开后由小臭鼬与皮皮放回正确位置",
+    "pinecone01": "团团的松果壳盖子，榛子归回后等待团团检查",
+    "mouse_tail01": "平石旁露出的尾巴属于米米，未被拉动",
+    "beetle01": "金绿色甲虫爬向叶尖，朋友们保持距离"
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "start_source": null,
+      "visible": [
+        "pipi",
+        "young_skunk",
+        "diandian"
+      ],
+      "state": "小臭鼬举起点点的树皮屋顶，点点露出头喊停；皮皮托住树皮。",
+      "panel": 0
+    },
+    {
+      "id": "B",
+      "start_source": "wmw007_u005_p3",
+      "visible": [
+        "pipi",
+        "young_skunk",
+        "diandian"
+      ],
+      "state": "小臭鼬蹲下从低处看树皮屋顶，把它重新摆正。",
+      "panel": 1
+    },
+    {
+      "id": "C",
+      "start_source": "wmw007_u007_p1",
+      "visible": [
+        "pipi",
+        "young_skunk",
+        "tuantuan"
+      ],
+      "state": "树下松果壳盖子滚开，地上有几颗榛子；团团从树枝上探头。",
+      "panel": 2
+    },
+    {
+      "id": "D",
+      "start_source": "wmw007_u010_p1",
+      "visible": [
+        "pipi",
+        "young_skunk",
+        "tuantuan"
+      ],
+      "state": "小臭鼬把榛子捡回去，皮皮扶着松果壳盖子等团团检查。",
+      "panel": 3
+    },
+    {
+      "id": "E",
+      "start_source": "wmw007_u012_p2",
+      "visible": [
+        "pipi",
+        "young_skunk",
+        "mimi"
+      ],
+      "state": "平石旁露出米米的尾巴，皮皮抬手拦住小臭鼬，米米从石边出来。",
+      "panel": 4
+    },
+    {
+      "id": "F",
+      "start_source": "wmw007_u019_p1",
+      "visible": [
+        "pipi",
+        "young_skunk",
+        "mimi"
+      ],
+      "state": "草茎叶尖有一只金绿色甲虫，朋友们保持距离观察。",
+      "panel": 5
+    }
+  ],
+  "transition_s": 0.16
+}
