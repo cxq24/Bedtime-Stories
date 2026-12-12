@@ -3,21 +3,75 @@
   "outputs": [
     {
       "file": "wmw006-v002.mp4",
-      "video": {"codec": "h264", "width": 1080, "height": 1920, "fps": "25/1", "frames": 2604, "pixel_format": "yuv420p", "duration_s": 104.16},
-      "audio": {"codec": "aac", "sample_rate_hz": 48000, "channels": 1, "duration_s": 104.16},
+      "video": {
+        "codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "fps": "25/1",
+        "frames": 2604,
+        "pixel_format": "yuv420p",
+        "duration_s": 104.16
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "duration_s": 104.16
+      },
       "full_decode": "passed"
     },
     {
       "file": "wmw006-v002_clean.mp4",
-      "video": {"codec": "h264", "width": 1080, "height": 1920, "fps": "25/1", "frames": 2604, "pixel_format": "yuv420p", "duration_s": 104.16},
-      "audio": {"codec": "aac", "sample_rate_hz": 48000, "channels": 1, "duration_s": 104.16},
+      "video": {
+        "codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "fps": "25/1",
+        "frames": 2604,
+        "pixel_format": "yuv420p",
+        "duration_s": 104.16
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "duration_s": 104.16
+      },
       "full_decode": "passed"
     }
   ],
-  "encoded_phone_samples": ["A", "B", "C", "D", "E", "F"],
+  "encoded_phone_samples": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
   "fullscreen_artwork": "passed; all six scene illustrations cover the full portrait frame, with no blurred filler bars",
   "dialogue_layout": "passed in sampled frames; bubbles remain in upper negative space and point to the speaker",
   "human_audio_review": "pending",
   "user_acceptance": "pending",
-  "publication": "not authorized; not published"
+  "publication": "not authorized; not published",
+  "cover": {
+    "canvas_px": [
+      1080,
+      1920
+    ],
+    "panel_bounds_px": [
+      125,
+      760,
+      955,
+      1160
+    ],
+    "panel_center_px": [
+      540,
+      960
+    ],
+    "canvas_center_px": [
+      540,
+      960
+    ],
+    "check": "passed; panel centered on canvas and title remains within panel"
+  }
 }
