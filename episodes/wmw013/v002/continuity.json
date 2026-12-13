@@ -1,0 +1,256 @@
+{
+  "status": "planned_for_render",
+  "scope": "full_wmw013",
+  "cast": [
+    "皮皮",
+    "团团",
+    "绒绒",
+    "栗栗",
+    "山羊老师"
+  ],
+  "safety": "寻找过程安全；不将好奇探索描述为错误，也不强迫所有角色选择同一种答案。",
+  "props": {
+    "picnic_blanket": "栗栗整理平铺的野餐垫，四角压石",
+    "snacks": "大家原本带来的点心与几颗熟莓果",
+    "basket": "绒绒带来的空篮子"
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "start_source": null,
+      "visible": [
+        "tuantuan",
+        "pipi"
+      ],
+      "state": "TuanTuan跑来告诉Pipi草地上有“最好最好的东西”，两人向林中跑去。",
+      "panel": 0,
+      "key_element_states": [],
+      "image": "images/scene_A.png"
+    },
+    {
+      "id": "B",
+      "start_source": "wmw013_u004_p1",
+      "visible": [
+        "tuantuan",
+        "pipi",
+        "rongrong"
+      ],
+      "state": "Rongrong听见后加入，大家各自想象是喜欢的食物。",
+      "panel": 1,
+      "key_element_states": [
+        {
+          "element_id": "best_food_imaginary_01",
+          "entry_exit_state": "Rongrong听见后加入，大家各自想象是喜欢的食物。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        }
+      ],
+      "image": "images/scene_B.png"
+    },
+    {
+      "id": "C",
+      "start_source": "wmw013_u006_p2",
+      "visible": [
+        "lili"
+      ],
+      "state": "Lili留在树荫下整理野餐垫，耐心压平卷起的角。",
+      "panel": 2,
+      "key_element_states": [
+        {
+          "element_id": "snack_basket_01",
+          "entry_exit_state": "Lili留在树荫下整理野餐垫，耐心压平卷起的角。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        },
+        {
+          "element_id": "shade_tree_01",
+          "entry_exit_state": "Lili留在树荫下整理野餐垫，耐心压平卷起的角。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        }
+      ],
+      "image": "images/scene_C.png"
+    },
+    {
+      "id": "D",
+      "start_source": "wmw013_u008_p1",
+      "visible": [
+        "tuantuan",
+        "pipi",
+        "rongrong",
+        "lili"
+      ],
+      "state": "伙伴们去榛树、菜园边和莓果丛寻找，收获有限但一起探索。",
+      "panel": 3,
+      "key_element_states": [],
+      "image": "images/scene_D.png"
+    },
+    {
+      "id": "E",
+      "start_source": "wmw013_u011_p1",
+      "visible": [
+        "tuantuan",
+        "pipi",
+        "rongrong",
+        "lili"
+      ],
+      "state": "大家回到树下，野餐垫铺平，点心放好，Rongrong坐下休息。",
+      "panel": 4,
+      "key_element_states": [
+        {
+          "element_id": "snack_basket_01",
+          "entry_exit_state": "大家回到树下，野餐垫铺平，点心放好，Rongrong坐下休息。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        },
+        {
+          "element_id": "shade_tree_01",
+          "entry_exit_state": "大家回到树下，野餐垫铺平，点心放好，Rongrong坐下休息。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        }
+      ],
+      "image": "images/scene_E.png"
+    },
+    {
+      "id": "F",
+      "start_source": "wmw013_u014_p1",
+      "visible": [
+        "tuantuan",
+        "pipi",
+        "rongrong",
+        "lili",
+        "goat_teacher"
+      ],
+      "state": "山羊老师回来解释刚才的话，朋友们坐在树荫下分享莓果、点心和聊天。",
+      "panel": 5,
+      "key_element_states": [
+        {
+          "element_id": "snack_basket_01",
+          "entry_exit_state": "山羊老师回来解释刚才的话，朋友们坐在树荫下分享莓果、点心和聊天。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        },
+        {
+          "element_id": "shade_tree_01",
+          "entry_exit_state": "山羊老师回来解释刚才的话，朋友们坐在树荫下分享莓果、点心和聊天。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        }
+      ],
+      "image": "images/scene_F.png"
+    }
+  ],
+  "transition_s": 0.16,
+  "element_catalog": {
+    "picnic_blanket_01": {
+      "canonical_visual_description": "栗栗带来的红白小方格野餐毯，矩形四角各用一颗灰色圆石压住；毯子在同一棵宽树下，格纹与石角不变。",
+      "anchor_reference": "images/scene_C.png",
+      "change_policy": "剧情有明确动作时才更新；离镜后保留状态",
+      "visual_anchor_image": "images/scene_C.png"
+    },
+    "snack_basket_01": {
+      "canonical_visual_description": "同一只棕编篮，装有少量点心/浆果；返回时放在毯子中央附近，故事结束大家分享，不能凭空增加。",
+      "anchor_reference": "images/scene_A.png",
+      "change_policy": "剧情有明确动作时才更新；离镜后保留状态",
+      "visual_anchor_image": "images/scene_A.png"
+    },
+    "best_food_imaginary_01": {
+      "canonical_visual_description": "团团/荣荣想象中的食物只允许以想象小云朵出现；现实场景不可出现凭空变出的巨型食物。",
+      "anchor_reference": "images/scene_B.png",
+      "change_policy": "剧情有明确动作时才更新；离镜后保留状态",
+      "visual_anchor_image": "images/scene_B.png"
+    },
+    "shade_tree_01": {
+      "canonical_visual_description": "野餐树：粗分叉树干、低垂宽树冠、树荫落在毯子上；地点从开场留守到结尾位置一致。",
+      "anchor_reference": "images/scene_C.png",
+      "change_policy": "剧情有明确动作时才更新；离镜后保留状态",
+      "visual_anchor_image": "images/scene_C.png"
+    }
+  },
+  "state_ledger_status": "preproduction_locked_from_full_script_before_art",
+  "asset_consistency_rule": "逐镜复用element_id视觉锚点；离开画面后回归仍使用同一外观/数量/位置关系。",
+  "speech_tips": {
+    "A": {
+      "tuantuan": [
+        650,
+        1170
+      ],
+      "pipi": [
+        350,
+        1170
+      ]
+    },
+    "B": {
+      "tuantuan": [
+        650,
+        1170
+      ],
+      "pipi": [
+        350,
+        1170
+      ],
+      "rongrong": [
+        820,
+        1090
+      ]
+    },
+    "C": {
+      "lili": [
+        530,
+        1170
+      ]
+    },
+    "D": {
+      "tuantuan": [
+        650,
+        1170
+      ],
+      "pipi": [
+        350,
+        1170
+      ],
+      "rongrong": [
+        820,
+        1090
+      ],
+      "lili": [
+        530,
+        1170
+      ]
+    },
+    "E": {
+      "tuantuan": [
+        650,
+        1170
+      ],
+      "pipi": [
+        350,
+        1170
+      ],
+      "rongrong": [
+        820,
+        1090
+      ],
+      "lili": [
+        530,
+        1170
+      ]
+    },
+    "F": {
+      "tuantuan": [
+        650,
+        1170
+      ],
+      "pipi": [
+        350,
+        1170
+      ],
+      "rongrong": [
+        820,
+        1090
+      ],
+      "lili": [
+        530,
+        1170
+      ],
+      "goat_teacher": [
+        880,
+        1090
+      ]
+    }
+  }
+}

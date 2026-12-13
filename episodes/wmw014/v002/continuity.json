@@ -1,0 +1,271 @@
+{
+  "status": "planned_for_render",
+  "scope": "full_wmw014",
+  "cast": [
+    "皮皮",
+    "小水獭",
+    "栗栗",
+    "山羊老师"
+  ],
+  "safety": "拒绝下水得到尊重；新玩法远离池塘，平缓、底部平坦无石头和树根，老师陪同。",
+  "props": {
+    "pond_slide": "原池边滑道，仅小水獭使用",
+    "leaf_demo": "低矮土堆、落叶和小石子演示",
+    "grass_slope": "远离池塘的低缓草坡，平地落点，老师检查和陪同"
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "start_source": null,
+      "visible": [
+        "pipi",
+        "young_otter"
+      ],
+      "state": "小水獭在池边滑入水中，皮皮站在远离水边的干地上说不想滑。",
+      "panel": 0,
+      "key_element_states": [
+        {
+          "element_id": "pond_slide_01",
+          "entry_exit_state": "小水獭在池边滑入水中，皮皮站在远离水边的干地上说不想滑。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        }
+      ],
+      "image": "images/scene_A.png"
+    },
+    {
+      "id": "B",
+      "start_source": "wmw014_u006_p1",
+      "visible": [
+        "pipi",
+        "young_otter",
+        "lili"
+      ],
+      "state": "栗栗来到皮皮身边，先问他是不想弄湿还是不想下水。",
+      "panel": 1,
+      "key_element_states": [],
+      "image": "images/scene_B.png"
+    },
+    {
+      "id": "C",
+      "start_source": "wmw014_u012_p1",
+      "visible": [
+        "pipi",
+        "lili",
+        "young_otter"
+      ],
+      "state": "栗栗用落叶和小石子演示低矮土堆滑坡，石子在草边停住。",
+      "panel": 2,
+      "key_element_states": [
+        {
+          "element_id": "pond_slide_01",
+          "entry_exit_state": "栗栗用落叶和小石子演示低矮土堆滑坡，石子在草边停住。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        }
+      ],
+      "image": "images/scene_C.png"
+    },
+    {
+      "id": "D",
+      "start_source": "wmw014_u014_p1",
+      "visible": [
+        "pipi",
+        "lili",
+        "young_otter",
+        "goat_teacher"
+      ],
+      "state": "大家请山羊老师查看远离池塘的平缓草坡，坡底平坦无障碍。",
+      "panel": 3,
+      "key_element_states": [
+        {
+          "element_id": "pond_slide_01",
+          "entry_exit_state": "大家请山羊老师查看远离池塘的平缓草坡，坡底平坦无障碍。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        },
+        {
+          "element_id": "grassy_slope_01",
+          "entry_exit_state": "大家请山羊老师查看远离池塘的平缓草坡，坡底平坦无障碍。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        }
+      ],
+      "image": "images/scene_D.png"
+    },
+    {
+      "id": "E",
+      "start_source": "wmw014_u015_p1",
+      "visible": [
+        "pipi",
+        "lili",
+        "young_otter",
+        "goat_teacher"
+      ],
+      "state": "老师陪伴，小水獭先坐着试滑，在平草地上停下。",
+      "panel": 4,
+      "key_element_states": [
+        {
+          "element_id": "pond_slide_01",
+          "entry_exit_state": "老师陪伴，小水獭先坐着试滑，在平草地上停下。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        },
+        {
+          "element_id": "grassy_slope_01",
+          "entry_exit_state": "老师陪伴，小水獭先坐着试滑，在平草地上停下。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        },
+        {
+          "element_id": "flat_landing_01",
+          "entry_exit_state": "老师陪伴，小水獭先坐着试滑，在平草地上停下。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        }
+      ],
+      "image": "images/scene_E.png"
+    },
+    {
+      "id": "F",
+      "start_source": "wmw014_u016_p1",
+      "visible": [
+        "pipi",
+        "lili",
+        "young_otter",
+        "goat_teacher"
+      ],
+      "state": "皮皮走上草坡查看后坐下尝试，只滑一小段，自己选择慢慢来。",
+      "panel": 5,
+      "key_element_states": [
+        {
+          "element_id": "pond_slide_01",
+          "entry_exit_state": "皮皮走上草坡查看后坐下尝试，只滑一小段，自己选择慢慢来。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        },
+        {
+          "element_id": "grassy_slope_01",
+          "entry_exit_state": "皮皮走上草坡查看后坐下尝试，只滑一小段，自己选择慢慢来。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        }
+      ],
+      "image": "images/scene_F.png"
+    }
+  ],
+  "transition_s": 0.16,
+  "element_catalog": {
+    "pond_slide_01": {
+      "canonical_visual_description": "池塘边天然滑坡/水滑道，坡末直接邻近水面，明显标出不适合不愿入水者；与草坡分隔清楚。",
+      "anchor_reference": "images/scene_A.png",
+      "change_policy": "剧情有明确动作时才更新；离镜后保留状态",
+      "visual_anchor_image": "images/scene_A.png"
+    },
+    "grassy_slope_01": {
+      "canonical_visual_description": "远离池塘的低矮柔缓草坡，坡脚平整、干燥、无遮挡；滑行只到平坦草地即停。坡度浅，成人老师在旁。",
+      "anchor_reference": "images/scene_C.png",
+      "change_policy": "剧情有明确动作时才更新；离镜后保留状态",
+      "visual_anchor_image": "images/scene_C.png"
+    },
+    "demo_leaf_01": {
+      "canonical_visual_description": "小水獭示范用的一片绿色叶子，在皮皮面前轻轻滑过草面；不与池塘滑道混为一体。",
+      "anchor_reference": "images/scene_C.png",
+      "change_policy": "剧情有明确动作时才更新；离镜后保留状态",
+      "visual_anchor_image": "images/scene_C.png"
+    },
+    "flat_landing_01": {
+      "canonical_visual_description": "草坡底端固定的平坦草地停靠区，浅绿短草、无石块/树枝/水边。",
+      "anchor_reference": "images/scene_F.png",
+      "change_policy": "剧情有明确动作时才更新；离镜后保留状态",
+      "visual_anchor_image": "images/scene_F.png"
+    }
+  },
+  "state_ledger_status": "preproduction_locked_from_full_script_before_art",
+  "asset_consistency_rule": "逐镜复用element_id视觉锚点；离开画面后回归仍使用同一外观/数量/位置关系。",
+  "speech_tips": {
+    "A": {
+      "pipi": [
+        300,
+        1190
+      ],
+      "young_otter": [
+        820,
+        1090
+      ]
+    },
+    "B": {
+      "pipi": [
+        300,
+        1190
+      ],
+      "young_otter": [
+        820,
+        1090
+      ],
+      "lili": [
+        560,
+        1190
+      ]
+    },
+    "C": {
+      "pipi": [
+        300,
+        1190
+      ],
+      "young_otter": [
+        820,
+        1090
+      ],
+      "lili": [
+        560,
+        1190
+      ]
+    },
+    "D": {
+      "pipi": [
+        300,
+        1190
+      ],
+      "young_otter": [
+        820,
+        1090
+      ],
+      "lili": [
+        560,
+        1190
+      ],
+      "goat_teacher": [
+        880,
+        1080
+      ]
+    },
+    "E": {
+      "pipi": [
+        300,
+        1190
+      ],
+      "young_otter": [
+        820,
+        1090
+      ],
+      "lili": [
+        560,
+        1190
+      ],
+      "goat_teacher": [
+        880,
+        1080
+      ]
+    },
+    "F": {
+      "pipi": [
+        300,
+        1190
+      ],
+      "young_otter": [
+        820,
+        1090
+      ],
+      "lili": [
+        560,
+        1190
+      ],
+      "goat_teacher": [
+        880,
+        1080
+      ]
+    }
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "status": "planned_for_render",
+  "scope": "full_wmw012",
+  "cast": [
+    "皮皮",
+    "团团",
+    "点点",
+    "灰灰"
+  ],
+  "safety": "不堵塞住宅出口，不报复；先停下倾听和清理，得到点点邀请后才摆放惊喜。",
+  "props": {
+    "pinecones": "松果笑脸材料，夜间收进垫布篮，次日下午再摆",
+    "basket": "篮底垫布减少收拾声响",
+    "doorway": "始终保持住宅出入口和行走路线畅通"
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "start_source": null,
+      "visible": [
+        "pipi",
+        "tuantuan",
+        "diandian"
+      ],
+      "state": "夜里皮皮和团团在点点家门前摆松果笑脸，门口路径保持清楚；点点刚被动静吵醒。",
+      "panel": 0,
+      "key_element_states": [
+        {
+          "element_id": "diandian_home_01",
+          "entry_exit_state": "夜里皮皮和团团在点点家门前摆松果笑脸，门口路径保持清楚；点点刚被动静吵醒。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        },
+        {
+          "element_id": "pinecone_smile_01",
+          "entry_exit_state": "夜里皮皮和团团在点点家门前摆松果笑脸，门口路径保持清楚；点点刚被动静吵醒。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        },
+        {
+          "element_id": "door_path_01",
+          "entry_exit_state": "夜里皮皮和团团在点点家门前摆松果笑脸，门口路径保持清楚；点点刚被动静吵醒。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        }
+      ],
+      "image": "images/scene_A.png"
+    },
+    {
+      "id": "B",
+      "start_source": "wmw012_u005_p1",
+      "visible": [
+        "pipi",
+        "tuantuan",
+        "diandian"
+      ],
+      "state": "点点开门后询问，皮皮和团团停下动作。",
+      "panel": 1,
+      "key_element_states": [
+        {
+          "element_id": "diandian_home_01",
+          "entry_exit_state": "点点开门后询问，皮皮和团团停下动作。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        }
+      ],
+      "image": "images/scene_B.png"
+    },
+    {
+      "id": "C",
+      "start_source": "wmw012_u009_p1",
+      "visible": [
+        "pipi",
+        "tuantuan",
+        "diandian",
+        "huihui"
+      ],
+      "state": "灰灰经过，提醒他们先问点点想要什么。",
+      "panel": 2,
+      "key_element_states": [],
+      "image": "images/scene_C.png"
+    },
+    {
+      "id": "D",
+      "start_source": "wmw012_u013_p1",
+      "visible": [
+        "pipi",
+        "tuantuan",
+        "diandian",
+        "huihui"
+      ],
+      "state": "点点想睡觉并要清空门口；大家安静地把松果收进垫布篮子。",
+      "panel": 3,
+      "key_element_states": [
+        {
+          "element_id": "diandian_home_01",
+          "entry_exit_state": "点点想睡觉并要清空门口；大家安静地把松果收进垫布篮子。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        },
+        {
+          "element_id": "pinecone_smile_01",
+          "entry_exit_state": "点点想睡觉并要清空门口；大家安静地把松果收进垫布篮子。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        },
+        {
+          "element_id": "basket_cloth_01",
+          "entry_exit_state": "点点想睡觉并要清空门口；大家安静地把松果收进垫布篮子。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        },
+        {
+          "element_id": "door_path_01",
+          "entry_exit_state": "点点想睡觉并要清空门口；大家安静地把松果收进垫布篮子。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        }
+      ],
+      "image": "images/scene_D.png"
+    },
+    {
+      "id": "E",
+      "start_source": "wmw012_u017_p1",
+      "visible": [
+        "pipi",
+        "tuantuan",
+        "diandian",
+        "huihui"
+      ],
+      "state": "次日下午，点点坐在门边等，出门小路保持畅通，他们在旁边空地摆笑脸。",
+      "panel": 4,
+      "key_element_states": [
+        {
+          "element_id": "diandian_home_01",
+          "entry_exit_state": "次日下午，点点坐在门边等，出门小路保持畅通，他们在旁边空地摆笑脸。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        },
+        {
+          "element_id": "pinecone_smile_01",
+          "entry_exit_state": "次日下午，点点坐在门边等，出门小路保持畅通，他们在旁边空地摆笑脸。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        },
+        {
+          "element_id": "door_path_01",
+          "entry_exit_state": "次日下午，点点坐在门边等，出门小路保持畅通，他们在旁边空地摆笑脸。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        }
+      ],
+      "image": "images/scene_E.png"
+    },
+    {
+      "id": "F",
+      "start_source": "wmw012_u018_p1",
+      "visible": [
+        "pipi",
+        "tuantuan",
+        "diandian",
+        "huihui"
+      ],
+      "state": "点点指出最后一颗松果的位置，大家一起完成笑脸。",
+      "panel": 5,
+      "key_element_states": [
+        {
+          "element_id": "pinecone_smile_01",
+          "entry_exit_state": "点点指出最后一颗松果的位置，大家一起完成笑脸。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        }
+      ],
+      "image": "images/scene_F.png"
+    }
+  ],
+  "transition_s": 0.16,
+  "element_catalog": {
+    "diandian_home_01": {
+      "canonical_visual_description": "点点的土窝住宅：圆拱形木门、暖色门框、门外小空地；门槛和从门到小路的通道全程畅通。夜晚和次日下午只能改光线，不改门洞/布局。",
+      "anchor_reference": "images/scene_A.png",
+      "change_policy": "剧情有明确动作时才更新；离镜后保留状态",
+      "visual_anchor_image": "images/scene_A.png"
+    },
+    "pinecone_smile_01": {
+      "canonical_visual_description": "同一组松果笑脸材料，逐颗沿用scene_A锚点中的形状、颜色和数量。剧本未给总数时不凭空增减；只在明确收纳/摆放动作时改变位置，始终追踪两颗“剩下的松果”和最后一颗的状态。",
+      "anchor_reference": "images/scene_A.png",
+      "change_policy": "剧情有明确动作时才更新；离镜后保留状态",
+      "visual_anchor_image": "images/scene_A.png"
+    },
+    "basket_cloth_01": {
+      "canonical_visual_description": "单一浅棕圆编织篮，内衬米白软布；收取前无布，灰灰垫入后布固定在篮底且松果轻放不散落。",
+      "anchor_reference": "images/scene_D.png",
+      "change_policy": "剧情有明确动作时才更新；离镜后保留状态",
+      "visual_anchor_image": "images/scene_D.png"
+    },
+    "door_path_01": {
+      "canonical_visual_description": "门外到小路的净空带始终不得堆放松果/篮子；晚间清空后次日下午仍无障碍。",
+      "anchor_reference": "images/scene_E.png",
+      "change_policy": "剧情有明确动作时才更新；离镜后保留状态",
+      "visual_anchor_image": "images/scene_E.png"
+    }
+  },
+  "state_ledger_status": "preproduction_locked_from_full_script_before_art",
+  "asset_consistency_rule": "逐镜复用element_id视觉锚点；离开画面后回归仍使用同一外观/数量/位置关系。",
+  "speech_tips": {
+    "A": {
+      "pipi": [
+        300,
+        1190
+      ],
+      "tuantuan": [
+        560,
+        1190
+      ],
+      "diandian": [
+        850,
+        1080
+      ]
+    },
+    "B": {
+      "pipi": [
+        300,
+        1190
+      ],
+      "tuantuan": [
+        560,
+        1190
+      ],
+      "diandian": [
+        850,
+        1080
+      ]
+    },
+    "C": {
+      "pipi": [
+        300,
+        1190
+      ],
+      "tuantuan": [
+        560,
+        1190
+      ],
+      "diandian": [
+        850,
+        1080
+      ],
+      "huihui": [
+        790,
+        1080
+      ]
+    },
+    "D": {
+      "pipi": [
+        300,
+        1190
+      ],
+      "tuantuan": [
+        560,
+        1190
+      ],
+      "diandian": [
+        850,
+        1080
+      ],
+      "huihui": [
+        790,
+        1080
+      ]
+    },
+    "E": {
+      "pipi": [
+        300,
+        1190
+      ],
+      "tuantuan": [
+        560,
+        1190
+      ],
+      "diandian": [
+        850,
+        1080
+      ],
+      "huihui": [
+        790,
+        1080
+      ]
+    },
+    "F": {
+      "pipi": [
+        300,
+        1190
+      ],
+      "tuantuan": [
+        560,
+        1190
+      ],
+      "diandian": [
+        850,
+        1080
+      ],
+      "huihui": [
+        790,
+        1080
+      ]
+    }
+  }
+}

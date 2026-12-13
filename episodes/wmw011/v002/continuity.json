@@ -1,0 +1,307 @@
+{
+  "status": "planned_for_render",
+  "scope": "full_wmw011",
+  "cast": [
+    "皮皮",
+    "栗栗",
+    "团团",
+    "小水獭"
+  ],
+  "safety": "所有游戏在稳定岸边及浅水进行；不会游泳者不入水，不使用无防护载人浮木。",
+  "props": {
+    "leaf_boats": "不同大小和形状的落叶小船",
+    "snacks": "开场收起、结尾分享的点心篮",
+    "finish": "岸边芦苇作为观察终点"
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "start_source": null,
+      "visible": [
+        "young_otter",
+        "pipi",
+        "lili",
+        "tuantuan"
+      ],
+      "state": "小水獭发现朋友正在收点心篮；大家仍在岸上，水獭在近岸水中。",
+      "panel": 0,
+      "key_element_states": [
+        {
+          "element_id": "snack_basket_01",
+          "entry_exit_state": "小水獭发现朋友正在收点心篮；大家仍在岸上，水獭在近岸水中。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        },
+        {
+          "element_id": "pond_bank_01",
+          "entry_exit_state": "小水獭发现朋友正在收点心篮；大家仍在岸上，水獭在近岸水中。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        }
+      ],
+      "image": "images/scene_A.png"
+    },
+    {
+      "id": "B",
+      "start_source": "wmw011_u005_p1",
+      "visible": [
+        "young_otter",
+        "pipi",
+        "lili",
+        "tuantuan"
+      ],
+      "state": "小水獭上岸倾听，朋友说明无法参与水下捉迷藏。",
+      "panel": 1,
+      "key_element_states": [
+        {
+          "element_id": "pond_bank_01",
+          "entry_exit_state": "小水獭上岸倾听，朋友说明无法参与水下捉迷藏。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        }
+      ],
+      "image": "images/scene_B.png"
+    },
+    {
+      "id": "C",
+      "start_source": "wmw011_u010_p1",
+      "visible": [
+        "young_otter",
+        "pipi",
+        "lili",
+        "tuantuan"
+      ],
+      "state": "皮皮拿出叶子船，团团找落叶，栗栗选稳妥的船在近岸浅水试放。",
+      "panel": 2,
+      "key_element_states": [
+        {
+          "element_id": "leaf_boat_01",
+          "entry_exit_state": "皮皮拿出叶子船，团团找落叶，栗栗选稳妥的船在近岸浅水试放。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        },
+        {
+          "element_id": "pond_bank_01",
+          "entry_exit_state": "皮皮拿出叶子船，团团找落叶，栗栗选稳妥的船在近岸浅水试放。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        }
+      ],
+      "image": "images/scene_C.png"
+    },
+    {
+      "id": "D",
+      "start_source": "wmw011_u012_p1",
+      "visible": [
+        "young_otter",
+        "pipi",
+        "lili",
+        "tuantuan"
+      ],
+      "state": "叶子船打转，小水獭解释水流并建议换到平石旁。",
+      "panel": 3,
+      "key_element_states": [
+        {
+          "element_id": "leaf_boat_01",
+          "entry_exit_state": "叶子船打转，小水獭解释水流并建议换到平石旁。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        },
+        {
+          "element_id": "pond_bank_01",
+          "entry_exit_state": "叶子船打转，小水獭解释水流并建议换到平石旁。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        }
+      ],
+      "image": "images/scene_D.png"
+    },
+    {
+      "id": "E",
+      "start_source": "wmw011_u014_p1",
+      "visible": [
+        "young_otter",
+        "pipi",
+        "lili",
+        "tuantuan"
+      ],
+      "state": "小水獭从浅水推回船，其他朋友留在稳固岸边，叶船沿岸漂行。",
+      "panel": 4,
+      "key_element_states": [
+        {
+          "element_id": "leaf_boat_01",
+          "entry_exit_state": "小水獭从浅水推回船，其他朋友留在稳固岸边，叶船沿岸漂行。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        },
+        {
+          "element_id": "pond_bank_01",
+          "entry_exit_state": "小水獭从浅水推回船，其他朋友留在稳固岸边，叶船沿岸漂行。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        }
+      ],
+      "image": "images/scene_E.png"
+    },
+    {
+      "id": "F",
+      "start_source": "wmw011_u017_p1",
+      "visible": [
+        "young_otter",
+        "pipi",
+        "lili",
+        "tuantuan"
+      ],
+      "state": "收回叶船、分享点心，夕阳下小水獭送朋友到路口。",
+      "panel": 5,
+      "key_element_states": [
+        {
+          "element_id": "leaf_boat_01",
+          "entry_exit_state": "收回叶船、分享点心，夕阳下小水獭送朋友到路口。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        },
+        {
+          "element_id": "snack_basket_01",
+          "entry_exit_state": "收回叶船、分享点心，夕阳下小水獭送朋友到路口。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        },
+        {
+          "element_id": "pond_bank_01",
+          "entry_exit_state": "收回叶船、分享点心，夕阳下小水獭送朋友到路口。",
+          "change": "仅按本镜明确动作更新；未说明者保持上镜状态。"
+        }
+      ],
+      "image": "images/scene_F.png"
+    }
+  ],
+  "transition_s": 0.16,
+  "element_catalog": {
+    "leaf_boat_01": {
+      "canonical_visual_description": "皮皮包点心的大叶子船：椭圆叶片、淡绿叶脉、卷起的双侧边；试漂的“稳船”必须可辨且一直是同一片。其余落叶尺寸不同，逐片记录。",
+      "anchor_reference": "images/scene_C.png",
+      "change_policy": "剧情有明确动作时才更新；离镜后保留状态",
+      "visual_anchor_image": "images/scene_C.png"
+    },
+    "snack_basket_01": {
+      "canonical_visual_description": "同一只浅棕编织点心篮，带圆把手；开场篮口打开、点心正在包好/收起，结尾点心分完后篮内为空。",
+      "anchor_reference": "images/scene_A.png",
+      "change_policy": "剧情有明确动作时才更新；离镜后保留状态",
+      "visual_anchor_image": "images/scene_A.png"
+    },
+    "pond_bank_01": {
+      "canonical_visual_description": "池塘弯曲岸线、近岸浅回水区与平石相对位置固定；陆地伙伴始终站在结实干燥岸面。",
+      "anchor_reference": "images/scene_A.png",
+      "change_policy": "剧情有明确动作时才更新；离镜后保留状态",
+      "visual_anchor_image": "images/scene_A.png"
+    },
+    "reed_finish_01": {
+      "canonical_visual_description": "终点芦苇固定在岸边下游一侧，叶船沿岸向它漂。",
+      "anchor_reference": "images/scene_E.png",
+      "change_policy": "剧情有明确动作时才更新；离镜后保留状态",
+      "visual_anchor_image": "images/scene_E.png"
+    }
+  },
+  "state_ledger_status": "preproduction_locked_from_full_script_before_art",
+  "asset_consistency_rule": "逐镜复用element_id视觉锚点；离开画面后回归仍使用同一外观/数量/位置关系。",
+  "speech_tips": {
+    "A": {
+      "young_otter": [
+        250,
+        1150
+      ],
+      "pipi": [
+        300,
+        1190
+      ],
+      "lili": [
+        570,
+        1190
+      ],
+      "tuantuan": [
+        850,
+        1190
+      ]
+    },
+    "B": {
+      "young_otter": [
+        250,
+        1150
+      ],
+      "pipi": [
+        300,
+        1190
+      ],
+      "lili": [
+        570,
+        1190
+      ],
+      "tuantuan": [
+        850,
+        1190
+      ]
+    },
+    "C": {
+      "young_otter": [
+        250,
+        1150
+      ],
+      "pipi": [
+        300,
+        1190
+      ],
+      "lili": [
+        570,
+        1190
+      ],
+      "tuantuan": [
+        850,
+        1190
+      ]
+    },
+    "D": {
+      "young_otter": [
+        250,
+        1150
+      ],
+      "pipi": [
+        300,
+        1190
+      ],
+      "lili": [
+        570,
+        1190
+      ],
+      "tuantuan": [
+        850,
+        1190
+      ]
+    },
+    "E": {
+      "young_otter": [
+        250,
+        1150
+      ],
+      "pipi": [
+        300,
+        1190
+      ],
+      "lili": [
+        570,
+        1190
+      ],
+      "tuantuan": [
+        850,
+        1190
+      ]
+    },
+    "F": {
+      "young_otter": [
+        850,
+        1190
+      ],
+      "pipi": [
+        300,
+        1190
+      ],
+      "lili": [
+        570,
+        1190
+      ],
+      "tuantuan": [
+        850,
+        1190
+      ]
+    }
+  }
+}
