@@ -16,7 +16,7 @@
 
 ## 不可漏掉的制作要求
 
-动态绘本执行[读音与工具检查](local/picturebook/README.md)。先逐句标注再合成，禁止从合成替字稿烧字幕。旧版工程脚本仅复现历史。
+动态绘本以《森林居民》FR002 v002 的剪辑效果为基准。新会话先读[剪辑指南与分秒对照](docs/production/PICTUREBOOK.md)，按目标故事重做时间轴、读音、头顶定位和场景动效。执行[读音与工具检查](local/picturebook/README.md)。先逐句标注再合成，禁止从合成替字稿烧字幕。旧版工程脚本仅复现历史。
 
 - 各动态绘本统一规则：[`docs/production/PICTUREBOOK.md`](docs/production/PICTUREBOOK.md)。多音字须按句意人工逐句核对口播、拼音和画面文字；屏幕汉字保留原词，必要时只在TTS输入采用同音锁音字，并保存覆盖记录。不可只相信自动注音。
 - 《西风妈妈》角色声音均沿用已确认的Edge-TTS配置；小鳟鱼已锁定B方案 `zh-TW-HsiaoYuNeural`、rate `+5%`、pitch `+0Hz`。参数源见[`WEST_WIND_VOICE_CAST.md`](docs/production/WEST_WIND_VOICE_CAST.md)及角色manifest。角色声线确定不代表某集音轨已经生成或听审。

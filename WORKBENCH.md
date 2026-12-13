@@ -10,6 +10,8 @@ python3 workbench/workbench.py show FR002-v002
 python3 workbench/workbench.py check
 ```
 
+上面的 FR002-v002 用于查看剪辑基准。实际制作时，另用 `show` 查看用户指定的任务 ID。新动态绘本先读[新会话剪辑指南](docs/production/PICTUREBOOK.md)，再按[新篇适配步骤](local/picturebook/README.md)处理本篇。
+
 先看任务队列，再读对应 profile 的规则、剧本稿源和单集 `RECORD.md`。如任务处于审片或等待授权状态，按该状态继续；不要凭旧聊天记录或目录里“看起来最新”的文件推断进度。
 
 ## 故事系列制作流程
