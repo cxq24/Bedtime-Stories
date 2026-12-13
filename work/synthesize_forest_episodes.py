@@ -1,3 +1,4 @@
+"""仅用于复现 FR002–005 v001。新制作从 WORKBENCH.md 和 local/picturebook/ 进入。"""
 from pathlib import Path
 import asyncio, json, os, re, subprocess
 import numpy as np

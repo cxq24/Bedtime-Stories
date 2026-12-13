@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-13",
+  "updated_on": "2026-12-14",
   "tasks": [
     {
       "id": "WMW005-v002",
@@ -823,6 +823,32 @@
         "双版本完成技术核验并准备用户审片：Outputs/2026-12-13/fr005-v001，含带拼音字幕成片、无气泡母版、封面、字幕文件和镜头总览。新角色试听与人工拼音校对待审；未发布。"
       ],
       "notes": []
+    },
+    {
+      "id": "FR002-v002",
+      "profile": "forest_residents",
+      "item": "FR002",
+      "version": "v002",
+      "title": "今晚谁来守着蛋？",
+      "state": "user_review",
+      "production_authorized": true,
+      "authorization_evidence": "用户指定《森林居民》第二集测试预注音、气泡与动态绘本，更新 GitHub，不发布平台",
+      "publication_authorized": false,
+      "publication_authorization_evidence": null,
+      "created_on": "2026-12-14",
+      "updated_on": "2026-12-14",
+      "episode_dir": "episodes/fr002/v002",
+      "delivery_dir": "Outputs/2026-12-14/fr002-v002",
+      "source": "docs/story-development/forest-residents/结构化JSON/series_v001.json",
+      "evidence": [
+        "已读取系列定稿与28段原文",
+        "复用 v001 原图与配音基线，父母和圆圆仍是候选音色",
+        "授权范围为 FR002 动态审片版",
+        "全长双版解码，28段537字，逐卡对比100张实际编码帧。字典义项和听音未认证。",
+        "动态绘本试剪与8段读音试听，等待用户审片。未发布。"
+      ],
+      "notes": [],
+      "reading_gate": true
     }
   ]
 }

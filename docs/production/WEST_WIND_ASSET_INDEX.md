@@ -4,7 +4,7 @@
 
 2026-12-09。仓库：`cxq24/Bedtime-Stories`，分支`main`。后续执行[制作与剪辑统一标准](WEST_WIND_VIDEO_STANDARD.md)。此索引引用已上传的真实文件，不另建一份相互独立的可编辑剧本。
 
-## 最新完整第2篇 WMW002 v005｜角色身份锁定与动作对齐
+## 第2篇 WMW002 v005｜角色身份锁定与动作对齐
 
 - [成片、配音、封面与交付包](../../Outputs/2026-12-09/wmw002-v005/README.md)
 - [配音及时间轴](../../episodes/wmw002/v005/audio/timeline.json) · [制作记录及身份/动作核查](../../episodes/wmw002/v005/RECORD.md)
@@ -15,7 +15,7 @@
 - [历史交付](../../Outputs/2026-12-09/wmw002-v004/README.md) · [制作记录](../../episodes/wmw002/v004/RECORD.md)
 - v004修复了原四足姿态问题，但未按口播画出蹲姿，且末镜角色身份比例/画法漂移；均由v005修正。
 
-## WMW002 v003｜最新角色声线重制历史版
+## WMW002 v003｜角色声线重制历史版
 
 - [v003历史交付](../../Outputs/2026-12-09/wmw002-v003/README.md)
 - [125.64秒配音](../../episodes/wmw002/v003/audio/dialogue.mp3) · [37发言/73短语时间轴](../../episodes/wmw002/v003/audio/timeline.json)

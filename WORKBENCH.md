@@ -16,12 +16,12 @@ python3 workbench/workbench.py check
 
 | profile | 用途 | 主要规则/稿源 |
 | --- | --- | --- |
-| `west_wind` | 《西风妈妈》16篇绘本系列，编号 WMW001–WMW016 | `docs/production/WEST_WIND_VIDEO_STANDARD.md`、`docs/production/WEST_WIND_VOICE_CAST.md`、`docs/story-development/mother-west-wind/结构化JSON/series_v001.json` |
-| `forest_residents` | 《森林居民》20篇绘本系列，编号 FR001–FR020 | `docs/production/WEST_WIND_VIDEO_STANDARD.md`、`docs/production/SUBTITLE_SPEC.md`、`docs/story-development/forest-residents/结构化JSON/series_v001.json` |
+| `west_wind` | 《西风妈妈》16篇绘本系列，编号 WMW001–WMW016 | `docs/production/PICTUREBOOK.md`、`docs/production/WEST_WIND_VOICE_CAST.md`、`docs/story-development/mother-west-wind/结构化JSON/series_v001.json` |
+| `forest_residents` | 《森林居民》20篇绘本系列，编号 FR001–FR020 | `docs/production/PICTUREBOOK.md`、`docs/production/SUBTITLE_SPEC.md`、`docs/story-development/forest-residents/结构化JSON/series_v001.json` |
 | `mainline_v5` | 原100集绘本主线，编号 ep001–ep100 | `docs/production/EPISODE_WORKFLOW.md`、`02_100集剧本/用户长稿v5/结构化JSON/epNNN.json`、`docs/production/EPISODE_STATUS.md` |
 | `fable_pilot` | 独立寓言试行系列 | `docs/production/FABLE_PILOT_SPEC.md`、`02_100集剧本/寓言改编试行版/结构化JSON/` |
 
-三条线编号和标准互不覆盖。`workbench/profiles.json` 记录目录路由与必读规则；一集的真实过程和产物清单以对应工程目录里的 `RECORD.md` 为准。
+各系列编号和标准互不覆盖。`workbench/profiles.json` 记录目录路由与必读规则；一集的真实过程和产物清单以对应工程目录里的 `RECORD.md` 为准。
 
 ## 任务队列与权限门
 
@@ -51,11 +51,6 @@ python3 workbench/workbench.py authorize-publish WMW006-v001 --evidence "用户�
 
 如果只是讨论想法，不要创建生产授权；若用户要求排队，可创建未授权任务。每次改状态后运行 `check`，并在交付时更新单集 `RECORD.md`、交付 README 和必要的简短导航摘要。
 
-## 目前登记的重点
+## 新增绘本与返工
 
-- WMW005 v002 已制作，等待用户审片。用户现已明确授权依序制作WMW006–WMW016；每集按现行标准完成工程、双视频、封面与三平台文案，记录检查结果，同步GitHub后继续下一集。不向社交平台自动发布。
-- 《森林居民》FR001 v001 完整成片和工程已完成并同步记录；用户审片、逐句听审与拼音人工核校待完成。本次授权仅限FR001，未发布。
-- 原100集主线最新完成为 ep063 v001；ep064 是候选，尚未授权。
-- `fable001` 试片已制作，等待用户审看；独立于上述两条线。
-
-工作台现阶段负责队列、来源路由、权限门、状态一致性检查和交接。实际生成/剪辑仍由 Codex 调用当前环境可用的仓库工具与模型；缺少的 API、模型或媒体工具要在任务记录中说明，不能把“流程已登记”说成“自动渲染已具备”。
+按本书新建一个系列目录，在 profiles.json 登记唯一编号规则、JSON 和必读文件，新绘本设置 `picturebook` 为 true。每篇分配唯一 ID，返工指定新版本。先读[统一制作规范](docs/production/PICTUREBOOK.md)与[工具说明](local/picturebook/README.md)。每集按原文、口播、审音、分镜、文字、动效顺序工作。进入审片前运行一致性检查，正式验收前须核对听审记录。当前状态只查队列，媒体证据见对应版本 RECORD。

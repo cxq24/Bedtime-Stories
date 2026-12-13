@@ -1,6 +1,6 @@
 # 《西风妈妈》绘本系列入口
 
-本系列依据 Thornton W. Burgess 的 *Old Mother West Wind* 第一册改编，共16篇，使用独立编号WMW001–WMW016，不改变原100集主线编号。当前系列标准见[绘本视频统一标准](../../production/WEST_WIND_VIDEO_STANDARD.md)，声音见[角色配音清单](../../production/WEST_WIND_VOICE_CAST.md)。
+本系列依据 Thornton W. Burgess 的 *Old Mother West Wind* 第一册改编，共16篇，使用独立编号WMW001–WMW016，不改变原100集主线编号。当前系列标准见[绘本视频统一标准](../../production/PICTUREBOOK.md)，声音见[角色配音清单](../../production/WEST_WIND_VOICE_CAST.md)。
 
 ## 剧本稿源
 
@@ -11,9 +11,7 @@
 
 ## 当前状态
 
-- 最新制作WMW016 v001《小乌龟怎么先到了？》：技术制作完成，等待用户完整听审和审片；未发布。WMW005 v002、WMW006–WMW016 v001仍待审。
 - WMW004 v002“往盘里数”读shǔ的修正、WMW003 v002画面版均已获用户确认；这些局部/单篇确认不等于已发布。
-- 用户已授权依序完成WMW006–WMW016；本系列已全部制作并同步仓库，逐集状态见[工作台队列](../../../workbench/tasks.json)。
 - 角色视觉与已选Edge-TTS主声线已经确认。小鳟鱼已采用B方案：`zh-TW-HsiaoYuNeural`，rate `+5%`、pitch `+0Hz`。音色确认不等于新篇逐句音轨已生成。
 
 ## 单篇记录

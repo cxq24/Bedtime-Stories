@@ -1,26 +1,14 @@
-# 晚安绘本馆｜项目入口
+# 晚安绘本馆
 
-新会话和批量制作从[仓库内工作台](WORKBENCH.md)开始。它汇总任务队列、系列路由、授权门和接手命令。
+[观看《今晚谁来守着蛋？》动态绘本试剪与发音试听](Outputs/2026-12-14/fr002-v002/README.md)
 
-```bash
-python3 workbench/workbench.py queue --active
-python3 workbench/workbench.py check
-```
+新制作从[仓库工作台](WORKBENCH.md)开始。每本绘本有独立的系列稿源，每一篇有自己的编号、工程和版本。制作和授权状态见[队列](workbench/tasks.json)。
 
-## 当前进度
+| 系列 | 故事稿源 |
+| --- | --- |
+| 森林居民 | [20 篇](docs/story-development/forest-residents/README.md) |
+| 西风妈妈 | [16 篇](docs/story-development/mother-west-wind/README.md) |
+| 原 100 集 | [v5 稿库](02_100集剧本/00_总目录.md) |
+| 独立寓言 | [试行版](02_100集剧本/寓言改编试行版/README.md) |
 
-- 《西风妈妈》：最新WMW005 v002，等待用户审片；用户已授权每日制作两集，从WMW006开始。
-- 原100集主线：ep063 v001为最新完成；ep064是候选、未授权。
-- 寓言试片：fable001 v001已制作，等待用户审看。
-
-查看[`workbench/tasks.json`](workbench/tasks.json)获取队列状态，查看各自`episodes/.../RECORD.md`获取单集制作证据。三条线使用不同编号、剧本和制作标准；不要将它们合并计数。
-
-## 规范与工具
-
-- [接手规则](AGENTS.md) · [项目摘要](PROJECT_STATE.json) · [状态导航](CHANNEL_MASTER.md)
-- [原100集v5制作流程](docs/production/EPISODE_WORKFLOW.md)
-- [《西风妈妈》制作标准](docs/production/WEST_WIND_VIDEO_STANDARD.md)
-- [角色声音清单](docs/production/WEST_WIND_VOICE_CAST.md)
-- [寓言试行标准](docs/production/FABLE_PILOT_SPEC.md)
-
-工作台可持续登记、排序和审计任务，并让Codex按profile读取正确的制作资产。它不是独立剪辑软件；视频生成仍依赖具体任务可用的TTS、图像、渲染工具和单集工程。
+[制作规范](docs/production/PICTUREBOOK.md) · [角色库](03_素材与参数/角色库/README.md) · [读音和字幕](docs/production/SUBTITLE_SPEC.md) · [剪辑与检查工具](local/picturebook/README.md) · [专项规范](docs/production/README.md)

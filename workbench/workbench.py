@@ -8,6 +8,7 @@ import datetime as dt
 import json
 import re
 import sys
+import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -167,6 +168,8 @@ def cmd_new(args):
         "evidence": [],
         "notes": [],
     }
+    if profile.get("picturebook"):
+        task["reading_gate"] = True
     data["tasks"].append(task)
     data["updated_on"] = date
     save_json(TASKS_FILE, data)
@@ -243,6 +246,14 @@ def cmd_set_state(args):
         raise ValueError("发布状态证据必须说明平台发布事实")
     if args.state == "published" and not task.get("publication_authorized"):
         raise ValueError("平台发布授权缺失：先获得用户明确发布授权并运行authorize-publish")
+    if task.get("reading_gate") and args.state in {"user_review", "accepted", "synced", "published"}:
+        interpreter = ROOT / ".venv/bin/python"
+        cmd = [str(interpreter) if interpreter.exists() else sys.executable,
+               str(ROOT / "local/picturebook/gate.py"), str(ROOT / task["episode_dir"])]
+        if args.state != "user_review":
+            cmd.append("--release")
+        if subprocess.run(cmd, cwd=ROOT).returncode:
+            raise ValueError("读音或字幕检查未通过，请核对该版本。")
     task["state"] = args.state
     task.setdefault("evidence", []).append(args.evidence.strip())
     task["updated_on"] = today()

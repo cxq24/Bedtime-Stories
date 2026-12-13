@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-12-10",
+  "updated_on": "2026-12-14",
   "repository": "https://github.com/cxq24/Bedtime-Stories",
   "branch": "main",
   "workbench": {
@@ -11,38 +11,20 @@
   },
   "production_tracks": {
     "west_wind": {
-      "label": "《西风妈妈》Old Mother West Wind第一册，16篇",
-      "numbering": "WMW001-WMW016",
-      "latest": "WMW005-v002",
-      "status": "user_review_pending_not_published",
-      "next_candidate": "WMW006-v001",
-      "next_authorized": true,
-      "recurring_scope": "2_WMW_episodes_per_day_starting_at_WMW006",
-      "recurring_end": "WMW016",
-      "schedule_time": "pending_user_time_selection",
-      "outputs": "episode_project_and_dual_videos_cover_platform_copy_github_sync_and_completion_notice",
-      "social_platform_publication": false,
-      "queued_first_batch": ["WMW006-v001", "WMW007-v001"],
-      "spec": "docs/production/WEST_WIND_VIDEO_STANDARD.md",
-      "voice_roster": "docs/production/WEST_WIND_VOICE_CAST.md",
-      "script_source": "docs/story-development/mother-west-wind/结构化JSON/series_v001.json"
+      "label": "《西风妈妈》绘本系列",
+      "source": "docs/story-development/mother-west-wind/结构化JSON/series_v001.json"
+    },
+    "forest_residents": {
+      "label": "《森林居民》故事绘本系列",
+      "source": "docs/story-development/forest-residents/结构化JSON/series_v001.json"
     },
     "mainline_v5": {
-      "label": "原100集绘本主线",
-      "numbering": "ep001-ep100",
-      "script_version": "v5",
-      "latest": "ep063-v001",
-      "status": "technical_passed_github_synced_user_review_pending",
-      "next_candidate": "ep064-v001",
-      "next_authorized": false,
-      "script_source": "02_100集剧本/用户长稿v5/结构化JSON/"
+      "label": "原100集v5主线",
+      "source": "02_100集剧本/用户长稿v5/结构化JSON/{item_lower}.json"
     },
     "fable_pilot": {
-      "label": "独立寓言试片",
-      "latest": "fable001-v001",
-      "status": "technical_passed_github_synced_user_review_pending",
-      "next_authorized": false,
-      "spec": "docs/production/FABLE_PILOT_SPEC.md"
+      "label": "独立寓言试行版",
+      "source": "02_100集剧本/寓言改编试行版/结构化JSON/{item_lower}.json"
     }
   },
   "confirmed_voice_decisions": {
@@ -57,12 +39,13 @@
     "details": "docs/production/WEST_WIND_VOICE_CAST.md"
   },
   "hard_rules": [
-    "三条制作线编号、剧本和标准独立维护",
+    "每本绘本独立登记系列和编号，读音、角色库与动态绘本规范共用",
     "未获明确制作授权不得开工；批量排队不等于授权",
     "发布需单独授权；技术通过、用户验收、GitHub同步和平台发布分开记录",
     "多音字按语境人工核对口播、拼音和画面文字；需要时保存TTS锁音覆盖记录",
     "返工升版本并保留历史工程、成片与证据"
   ],
   "detailed_episode_history": "episodes/<item>/<version>/RECORD.md",
-  "status_queue": "workbench/tasks.json"
+  "status_queue": "workbench/tasks.json",
+  "profiles": "workbench/profiles.json"
 }
