@@ -6,7 +6,7 @@
 
 ```bash
 python3 workbench/workbench.py queue
-python3 workbench/workbench.py show WMW005-v002
+python3 workbench/workbench.py show FR002-v002
 python3 workbench/workbench.py check
 ```
 
@@ -34,22 +34,9 @@ python3 workbench/workbench.py check
 - 批量任务逐集落队列，按 profile 规则顺序处理；遇到剧本、角色、声音或样片确认门时暂停，不把未确认的后续集自动开工。
 - 返工创建新的版本任务，保留旧工程和交付记录。不要覆盖旧版本或删除真实素材、成片、剧本快照和验收证据。
 
-## 常用命令
+## 任务操作
 
-```bash
-python3 workbench/workbench.py queue
-python3 workbench/workbench.py show WMW005-v002
-python3 workbench/workbench.py check
-python3 workbench/workbench.py new --profile west_wind --item WMW006 --title "故事标题"
-python3 workbench/workbench.py batch --profile west_wind --items WMW006,WMW007
-python3 workbench/workbench.py authorize WMW006-v001 --evidence "用户于YYYY-MM-DD明确要求制作WMW006"
-python3 workbench/workbench.py set-state WMW006-v001 --state script_review --evidence "已核对系列剧本和改编来源"
-python3 workbench/workbench.py set-state WMW006-v001 --state ready --evidence "稿件、角色、目标和参考素材已核对"
-python3 workbench/workbench.py set-state WMW006-v001 --state in_progress --evidence "授权已登记，开始制作"
-python3 workbench/workbench.py authorize-publish WMW006-v001 --evidence "用户于YYYY-MM-DD明确授权发布至指定平台"
-```
-
-如果只是讨论想法，不要创建生产授权；若用户要求排队，可创建未授权任务。每次改状态后运行 `check`，并在交付时更新单集 `RECORD.md`、交付 README 和必要的简短导航摘要。
+运行 `python3 workbench/workbench.py --help` 查看命令。新增单篇用 new，批量登记用 batch。返工用 --version 指定未占用的版本号。先登记明确制作授权，再按状态转换写入具体证据。授权、改状态和平台发布分别使用 authorize、set-state、authorize-publish。每次更新后运行 check。没有用户确认不要登记验收。
 
 ## 新增绘本与返工
 
