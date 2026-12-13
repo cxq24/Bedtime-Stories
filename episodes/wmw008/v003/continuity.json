@@ -1,0 +1,87 @@
+{
+  "status": "planned_for_render",
+  "scope": "full_wmw008",
+  "cast": [
+    "皮皮",
+    "栗栗",
+    "小水獭",
+    "青蛙爷爷"
+  ],
+  "safety": "青蛙爷爷先休息，活动改为短程慢游；小水獭不进行憋气比赛，岸上伙伴通过观察和递干布参与。",
+  "props": {
+    "lily_seat01": "翻起的荷叶恢复平稳并留在水面",
+    "grass01": "皮皮伸长草将叶角拨回",
+    "dry_cloth01": "栗栗留出干燥处并递干布",
+    "reed01": "近处芦苇是短程折返点"
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "start_source": null,
+      "visible": [
+        "pipi",
+        "young_otter",
+        "grandfather_frog"
+      ],
+      "state": "小水獭在池边跃入水中，水花翻起青蛙爷爷坐着的荷叶；皮皮在岸边看着。",
+      "panel": 0
+    },
+    {
+      "id": "B",
+      "start_source": "wmw008_u003_p1",
+      "visible": [
+        "pipi",
+        "young_otter",
+        "grandfather_frog"
+      ],
+      "state": "小水獭扶稳荷叶，皮皮从岸边伸出长草，青蛙爷爷在浅水边安稳扶叶柄。",
+      "panel": 1
+    },
+    {
+      "id": "C",
+      "start_source": "wmw008_u006",
+      "visible": [
+        "young_otter",
+        "grandfather_frog"
+      ],
+      "state": "小水獭游向近处芦苇，青蛙爷爷在池塘里跟着游一小段。",
+      "panel": 2
+    },
+    {
+      "id": "D",
+      "start_source": "wmw008_u010_p1",
+      "visible": [
+        "pipi",
+        "lili",
+        "grandfather_frog"
+      ],
+      "state": "青蛙爷爷在平石上休息；栗栗让出干处，皮皮指向池边路线。",
+      "panel": 3
+    },
+    {
+      "id": "E",
+      "start_source": "wmw008_u013_p1",
+      "visible": [
+        "pipi",
+        "lili",
+        "young_otter",
+        "grandfather_frog"
+      ],
+      "state": "小水獭从岸边慢慢滑入水中；皮皮观察路线，栗栗拿着干布，青蛙爷爷在岸边活动后腿。",
+      "panel": 4
+    },
+    {
+      "id": "F",
+      "start_source": "wmw008_u016",
+      "visible": [
+        "pipi",
+        "lili",
+        "young_otter",
+        "grandfather_frog"
+      ],
+      "state": "青蛙爷爷和小水獭在圆荷叶附近慢慢游回；皮皮和栗栗在岸边安静观看。",
+      "panel": 5
+    }
+  ],
+  "transition_s": 0.16
+}

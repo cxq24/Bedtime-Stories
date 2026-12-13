@@ -1,0 +1,25 @@
+{
+  "status": "two_dictionary_checked_tts_substitutions_applied; original_display_text_preserved",
+  "overrides": [
+    {
+      "phrase_id": "u07_p01",
+      "original_text": "皮皮从岸边伸过一根长草，",
+      "tts_text": "皮皮从岸边伸过一根常草，",
+      "display_text": "皮皮从岸边伸过一根长草，",
+      "target": "长草",
+      "substitution": "长→常",
+      "standard_pronunciation": "cháng cǎo",
+      "purpose": "常/长均读cháng；强制TTS使用长度义读音，字幕保持原字。"
+    },
+    {
+      "phrase_id": "u16_p02",
+      "original_text": "腾出一块干地方。",
+      "tts_text": "腾出一块甘地方。",
+      "display_text": "腾出一块干地方。",
+      "target": "干地方",
+      "substitution": "干→甘；保留地方词组",
+      "standard_pronunciation": "gān dìfang",
+      "purpose": "干=无水分，读gān；地方为处所词，地读dì、方轻声。"
+    }
+  ]
+}

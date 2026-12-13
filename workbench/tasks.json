@@ -494,7 +494,8 @@
         "审稿确认：保留v001定稿内容和原音频；重构六个画面为全屏竖构图，采用WMW006-v002气泡、拼音、封面与技术规范，并落实角色身份不可变规则。",
         "依据用户明确制作授权启动WMW007–WMW010 v002重剪。",
         "H.264/AAC metadata and both encoded files verified; 1080×1920, 25fps, 48kHz; complete FFmpeg decode passed; subtitle layout assertions passed; six encoded phone-size frames and centered cover reviewed.",
-        "Technical review passed; both full-screen v002 videos, clean variants, centered cover, encoded contact sheet, SRT, and ruby/pinyin JSON are complete and ready for user review."
+        "Technical review passed; both full-screen v002 videos, clean variants, centered cover, encoded contact sheet, SRT, and ruby/pinyin JSON are complete and ready for user review.",
+        "v003于2026-12-13补正两处发音/拼音错误；v002保留历史，不作为最新发音验收版本。"
       ],
       "notes": []
     },
@@ -695,6 +696,31 @@
         "依据用户本轮授权启动v002重剪；沿用确认配音/稿本并重制画面。",
         "双版本 MP4 完整解码通过；1080×1920、25fps、音轨存在且时长匹配；六镜编码后抽帧、全屏构图与居中封面已检查。",
         "交付已整理至 Outputs/2026-12-13/wmw016-v002/；技术检查通过，完整人工听审及最终验收待用户审核，未发布。"
+      ],
+      "notes": []
+    },
+    {
+      "id": "WMW008-v003",
+      "profile": "west_wind",
+      "item": "WMW008",
+      "version": "v003",
+      "title": "池塘边，谁都能参加",
+      "state": "user_review",
+      "production_authorized": true,
+      "authorization_evidence": "用户于2026-12-13明确要求重制WMW008，仅替换两处发音/拼音，并把多音字核验要求写入文档。",
+      "publication_authorized": false,
+      "publication_authorization_evidence": null,
+      "created_on": "2026-12-13",
+      "updated_on": "2026-12-13",
+      "episode_dir": "episodes/wmw008/v003",
+      "delivery_dir": "Outputs/2026-12-13/wmw008-v003",
+      "source": "docs/story-development/mother-west-wind/结构化JSON/series_v001.json",
+      "evidence": [
+        "核对用户指出的两处多音字词义、屏幕拼音和TTS原音；依据《新华字典》相应义项确定读音。",
+        "按原片仅修正两处发音与对应拼音，保持其他画面、台词、镜头、时长、封面与音轨内容不变。",
+        "按用户授权启动WMW008-v003局部发音修订。",
+        "两版1080×1920/25fps/48kHz成片已完成；ffprobe规格与95.48秒时长核对通过，完整FFmpeg解码通过，字幕拼音画面复核通过。人工完整听审待用户进行。",
+        "技术核验完成；交付v003两版视频、封面、预览、字幕拼音、抽帧与哈希清单供用户审片。两处人工听感最终确认待用户审核。"
       ],
       "notes": []
     },

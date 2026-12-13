@@ -1,0 +1,216 @@
+{
+  "status": "locked_to_measured_audio",
+  "duration_s": 95.48,
+  "shots": [
+    {
+      "id": "A",
+      "start_source": null,
+      "visible": [
+        "pipi",
+        "young_otter",
+        "grandfather_frog"
+      ],
+      "state": "小水獭在池边跃入水中，水花翻起青蛙爷爷坐着的荷叶；皮皮在岸边看着。",
+      "panel": 0,
+      "start_s": 0,
+      "image": "images/scene_A.png",
+      "end_s": 13.290792
+    },
+    {
+      "id": "B",
+      "start_source": "wmw008_u003_p1",
+      "visible": [
+        "pipi",
+        "young_otter",
+        "grandfather_frog"
+      ],
+      "state": "小水獭扶稳荷叶，皮皮从岸边伸出长草，青蛙爷爷在浅水边安稳扶叶柄。",
+      "panel": 1,
+      "start_s": 13.290792,
+      "image": "images/scene_B.png",
+      "end_s": 28.165396
+    },
+    {
+      "id": "C",
+      "start_source": "wmw008_u006",
+      "visible": [
+        "young_otter",
+        "grandfather_frog"
+      ],
+      "state": "小水獭游向近处芦苇，青蛙爷爷在池塘里跟着游一小段。",
+      "panel": 2,
+      "start_s": 28.165396,
+      "image": "images/scene_C.png",
+      "end_s": 45.65975
+    },
+    {
+      "id": "D",
+      "start_source": "wmw008_u010_p1",
+      "visible": [
+        "pipi",
+        "lili",
+        "grandfather_frog"
+      ],
+      "state": "青蛙爷爷在平石上休息；栗栗让出干处，皮皮指向池边路线。",
+      "panel": 3,
+      "start_s": 45.65975,
+      "image": "images/scene_D.png",
+      "end_s": 59.897521
+    },
+    {
+      "id": "E",
+      "start_source": "wmw008_u013_p1",
+      "visible": [
+        "pipi",
+        "lili",
+        "young_otter",
+        "grandfather_frog"
+      ],
+      "state": "小水獭从岸边慢慢滑入水中；皮皮观察路线，栗栗拿着干布，青蛙爷爷在岸边活动后腿。",
+      "panel": 4,
+      "start_s": 59.897521,
+      "image": "images/scene_E.png",
+      "end_s": 80.935146
+    },
+    {
+      "id": "F",
+      "start_source": "wmw008_u016",
+      "visible": [
+        "pipi",
+        "lili",
+        "young_otter",
+        "grandfather_frog"
+      ],
+      "state": "青蛙爷爷和小水獭在圆荷叶附近慢慢游回；皮皮和栗栗在岸边安静观看。",
+      "panel": 5,
+      "start_s": 80.935146,
+      "image": "images/scene_F.png",
+      "end_s": 95.48
+    }
+  ],
+  "speech_tips": {
+    "A": {
+      "pipi": [
+        220,
+        1200
+      ],
+      "young_otter": [
+        520,
+        1300
+      ],
+      "grandfather_frog": [
+        820,
+        1300
+      ]
+    },
+    "B": {
+      "pipi": [
+        260,
+        1250
+      ],
+      "young_otter": [
+        760,
+        1280
+      ],
+      "grandfather_frog": [
+        500,
+        1390
+      ]
+    },
+    "C": {
+      "young_otter": [
+        760,
+        1320
+      ],
+      "grandfather_frog": [
+        300,
+        1300
+      ]
+    },
+    "D": {
+      "pipi": [
+        820,
+        1230
+      ],
+      "lili": [
+        300,
+        1250
+      ],
+      "grandfather_frog": [
+        550,
+        1200
+      ]
+    },
+    "E": {
+      "pipi": [
+        250,
+        1250
+      ],
+      "lili": [
+        450,
+        1260
+      ],
+      "young_otter": [
+        800,
+        1370
+      ],
+      "grandfather_frog": [
+        700,
+        1320
+      ]
+    },
+    "F": {
+      "pipi": [
+        230,
+        1250
+      ],
+      "lili": [
+        430,
+        1280
+      ],
+      "young_otter": [
+        320,
+        1500
+      ],
+      "grandfather_frog": [
+        780,
+        1450
+      ]
+    }
+  },
+  "upper_bubble_speakers_by_scene": {
+    "A": [
+      "grandfather_frog",
+      "pipi",
+      "young_otter"
+    ],
+    "B": [
+      "grandfather_frog",
+      "pipi",
+      "young_otter"
+    ],
+    "C": [
+      "grandfather_frog",
+      "young_otter"
+    ],
+    "D": [
+      "grandfather_frog",
+      "lili",
+      "pipi"
+    ],
+    "E": [
+      "grandfather_frog",
+      "lili",
+      "pipi",
+      "young_otter"
+    ],
+    "F": [
+      "grandfather_frog",
+      "lili",
+      "pipi",
+      "young_otter"
+    ]
+  },
+  "transition_s": 0.16,
+  "fps": 25
+}
