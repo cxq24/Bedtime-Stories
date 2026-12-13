@@ -1,0 +1,1291 @@
+[Script Info]
+Title: 森林居民
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans CJK SC,114,&H00FFFFFF,&H000000FF,&H00182232,&H70000000,0,0,0,0,100,100,0,0,1,2,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.88,0:00:02.73,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\3c&H00587D9E&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:00:00.88,0:00:02.73,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\bord0\shad0\p1}m 245 313 l 244 316 l 242 317 l 240 318 l 238 317 l 236 316 l 235 313 l 236 310 l 238 309 l 240 308 l 242 309 l 244 310 c m 256 335 l 256 338 l 253 341 l 250 342 l 247 341 l 244 338 l 244 335 l 244 332 l 247 329 l 250 328 l 253 329 l 256 332 c m 266 357 l 265 361 l 262 364 l 258 365 l 254 364 l 251 361 l 250 357 l 251 353 l 254 350 l 258 349 l 262 350 l 265 353 c{\p0}
+Dialogue: 1,0:00:00.88,0:00:02.73,Default,,0,0,0,,{\an5\pos(201,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zěn
+Dialogue: 1,0:00:00.88,0:00:02.73,Default,,0,0,0,,{\an5\pos(201,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}怎
+Dialogue: 1,0:00:00.88,0:00:02.73,Default,,0,0,0,,{\an5\pos(297,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}me
+Dialogue: 1,0:00:00.88,0:00:02.73,Default,,0,0,0,,{\an5\pos(297,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}么
+Dialogue: 1,0:00:00.88,0:00:02.73,Default,,0,0,0,,{\an5\pos(395,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zuò
+Dialogue: 1,0:00:00.88,0:00:02.73,Default,,0,0,0,,{\an5\pos(395,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}坐
+Dialogue: 1,0:00:00.88,0:00:02.73,Default,,0,0,0,,{\an5\pos(482,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}，
+Dialogue: 1,0:00:00.88,0:00:02.73,Default,,0,0,0,,{\an5\pos(574,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dōu
+Dialogue: 1,0:00:00.88,0:00:02.73,Default,,0,0,0,,{\an5\pos(574,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}都
+Dialogue: 1,0:00:00.88,0:00:02.73,Default,,0,0,0,,{\an5\pos(677,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yǒu
+Dialogue: 1,0:00:00.88,0:00:02.73,Default,,0,0,0,,{\an5\pos(677,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}有
+Dialogue: 1,0:00:00.88,0:00:02.73,Default,,0,0,0,,{\an5\pos(776,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yì
+Dialogue: 1,0:00:00.88,0:00:02.73,Default,,0,0,0,,{\an5\pos(776,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}一
+Dialogue: 1,0:00:00.88,0:00:02.73,Default,,0,0,0,,{\an5\pos(876,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}gēn
+Dialogue: 1,0:00:00.88,0:00:02.73,Default,,0,0,0,,{\an5\pos(876,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}根
+Dialogue: 0,0:00:02.75,0:00:04.45,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\3c&H00587D9E&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:00:02.75,0:00:04.45,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\bord0\shad0\p1}m 245 313 l 244 316 l 242 317 l 240 318 l 238 317 l 236 316 l 235 313 l 236 310 l 238 309 l 240 308 l 242 309 l 244 310 c m 256 335 l 256 338 l 253 341 l 250 342 l 247 341 l 244 338 l 244 335 l 244 332 l 247 329 l 250 328 l 253 329 l 256 332 c m 266 357 l 265 361 l 262 364 l 258 365 l 254 364 l 251 361 l 250 357 l 251 353 l 254 350 l 258 349 l 262 350 l 265 353 c{\p0}
+Dialogue: 1,0:00:02.75,0:00:04.45,Default,,0,0,0,,{\an5\pos(309,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shù
+Dialogue: 1,0:00:02.75,0:00:04.45,Default,,0,0,0,,{\an5\pos(309,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}树
+Dialogue: 1,0:00:02.75,0:00:04.45,Default,,0,0,0,,{\an5\pos(408,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhī
+Dialogue: 1,0:00:02.75,0:00:04.45,Default,,0,0,0,,{\an5\pos(408,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}枝
+Dialogue: 1,0:00:02.75,0:00:04.45,Default,,0,0,0,,{\an5\pos(504,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}gè
+Dialogue: 1,0:00:02.75,0:00:04.45,Default,,0,0,0,,{\an5\pos(504,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}硌
+Dialogue: 1,0:00:02.75,0:00:04.45,Default,,0,0,0,,{\an5\pos(600,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhe
+Dialogue: 1,0:00:02.75,0:00:04.45,Default,,0,0,0,,{\an5\pos(600,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}着
+Dialogue: 1,0:00:02.75,0:00:04.45,Default,,0,0,0,,{\an5\pos(697,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}wǒ
+Dialogue: 1,0:00:02.75,0:00:04.45,Default,,0,0,0,,{\an5\pos(697,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}我
+Dialogue: 1,0:00:02.75,0:00:04.45,Default,,0,0,0,,{\an5\pos(783,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}。
+Dialogue: 0,0:00:04.89,0:00:06.59,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:00:04.89,0:00:06.59,Default,,0,0,0,,{\an5\pos(175,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tiān
+Dialogue: 1,0:00:04.89,0:00:06.59,Default,,0,0,0,,{\an5\pos(175,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}天
+Dialogue: 1,0:00:04.89,0:00:06.59,Default,,0,0,0,,{\an5\pos(294,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}gāng
+Dialogue: 1,0:00:04.89,0:00:06.59,Default,,0,0,0,,{\an5\pos(294,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}刚
+Dialogue: 1,0:00:04.89,0:00:06.59,Default,,0,0,0,,{\an5\pos(409,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}hēi
+Dialogue: 1,0:00:04.89,0:00:06.59,Default,,0,0,0,,{\an5\pos(409,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}黑
+Dialogue: 1,0:00:04.89,0:00:06.59,Default,,0,0,0,,{\an5\pos(495,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 1,0:00:04.89,0:00:06.59,Default,,0,0,0,,{\an5\pos(592,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}māo
+Dialogue: 1,0:00:04.89,0:00:06.59,Default,,0,0,0,,{\an5\pos(592,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}猫
+Dialogue: 1,0:00:04.89,0:00:06.59,Default,,0,0,0,,{\an5\pos(699,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tóu
+Dialogue: 1,0:00:04.89,0:00:06.59,Default,,0,0,0,,{\an5\pos(699,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}头
+Dialogue: 1,0:00:04.89,0:00:06.59,Default,,0,0,0,,{\an5\pos(804,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yīng
+Dialogue: 1,0:00:04.89,0:00:06.59,Default,,0,0,0,,{\an5\pos(804,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}鹰
+Dialogue: 1,0:00:04.89,0:00:06.59,Default,,0,0,0,,{\an5\pos(909,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}bà
+Dialogue: 1,0:00:04.89,0:00:06.59,Default,,0,0,0,,{\an5\pos(909,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}爸
+Dialogue: 0,0:00:06.61,0:00:07.91,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:00:06.61,0:00:07.91,Default,,0,0,0,,{\an5\pos(228,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}bà
+Dialogue: 1,0:00:06.61,0:00:07.91,Default,,0,0,0,,{\an5\pos(228,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}爸
+Dialogue: 1,0:00:06.61,0:00:07.91,Default,,0,0,0,,{\an5\pos(324,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yǐ
+Dialogue: 1,0:00:06.61,0:00:07.91,Default,,0,0,0,,{\an5\pos(324,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}已
+Dialogue: 1,0:00:06.61,0:00:07.91,Default,,0,0,0,,{\an5\pos(423,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}jīng
+Dialogue: 1,0:00:06.61,0:00:07.91,Default,,0,0,0,,{\an5\pos(423,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}经
+Dialogue: 1,0:00:06.61,0:00:07.91,Default,,0,0,0,,{\an5\pos(522,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zài
+Dialogue: 1,0:00:06.61,0:00:07.91,Default,,0,0,0,,{\an5\pos(522,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}在
+Dialogue: 1,0:00:06.61,0:00:07.91,Default,,0,0,0,,{\an5\pos(634,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}cháo
+Dialogue: 1,0:00:06.61,0:00:07.91,Default,,0,0,0,,{\an5\pos(634,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}巢
+Dialogue: 1,0:00:06.61,0:00:07.91,Default,,0,0,0,,{\an5\pos(745,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}lǐ
+Dialogue: 1,0:00:06.61,0:00:07.91,Default,,0,0,0,,{\an5\pos(745,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}里
+Dialogue: 1,0:00:06.61,0:00:07.91,Default,,0,0,0,,{\an5\pos(846,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}nuó
+Dialogue: 1,0:00:06.61,0:00:07.91,Default,,0,0,0,,{\an5\pos(846,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}挪
+Dialogue: 0,0:00:07.92,0:00:09.89,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:00:07.92,0:00:09.89,Default,,0,0,0,,{\an5\pos(211,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}le
+Dialogue: 1,0:00:07.92,0:00:09.89,Default,,0,0,0,,{\an5\pos(211,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}了
+Dialogue: 1,0:00:07.92,0:00:09.89,Default,,0,0,0,,{\an5\pos(308,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}sān
+Dialogue: 1,0:00:07.92,0:00:09.89,Default,,0,0,0,,{\an5\pos(308,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}三
+Dialogue: 1,0:00:07.92,0:00:09.89,Default,,0,0,0,,{\an5\pos(405,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}huí
+Dialogue: 1,0:00:07.92,0:00:09.89,Default,,0,0,0,,{\an5\pos(405,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}回
+Dialogue: 1,0:00:07.92,0:00:09.89,Default,,0,0,0,,{\an5\pos(491,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}。
+Dialogue: 1,0:00:07.92,0:00:09.89,Default,,0,0,0,,{\an5\pos(577,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tā
+Dialogue: 1,0:00:07.92,0:00:09.89,Default,,0,0,0,,{\an5\pos(577,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}他
+Dialogue: 1,0:00:07.92,0:00:09.89,Default,,0,0,0,,{\an5\pos(673,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dī
+Dialogue: 1,0:00:07.92,0:00:09.89,Default,,0,0,0,,{\an5\pos(673,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}低
+Dialogue: 1,0:00:07.92,0:00:09.89,Default,,0,0,0,,{\an5\pos(769,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tóu
+Dialogue: 1,0:00:07.92,0:00:09.89,Default,,0,0,0,,{\an5\pos(769,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}头
+Dialogue: 1,0:00:07.92,0:00:09.89,Default,,0,0,0,,{\an5\pos(867,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}kàn
+Dialogue: 1,0:00:07.92,0:00:09.89,Default,,0,0,0,,{\an5\pos(867,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}看
+Dialogue: 0,0:00:09.91,0:00:11.53,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:00:09.91,0:00:11.53,Default,,0,0,0,,{\an5\pos(194,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}kàn
+Dialogue: 1,0:00:09.91,0:00:11.53,Default,,0,0,0,,{\an5\pos(194,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}看
+Dialogue: 1,0:00:09.91,0:00:11.53,Default,,0,0,0,,{\an5\pos(282,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 1,0:00:09.91,0:00:11.53,Default,,0,0,0,,{\an5\pos(384,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}liǎng
+Dialogue: 1,0:00:09.91,0:00:11.53,Default,,0,0,0,,{\an5\pos(384,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}两
+Dialogue: 1,0:00:09.91,0:00:11.53,Default,,0,0,0,,{\an5\pos(496,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}kē
+Dialogue: 1,0:00:09.91,0:00:11.53,Default,,0,0,0,,{\an5\pos(496,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}颗
+Dialogue: 1,0:00:09.91,0:00:11.53,Default,,0,0,0,,{\an5\pos(592,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}bái
+Dialogue: 1,0:00:09.91,0:00:11.53,Default,,0,0,0,,{\an5\pos(592,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}白
+Dialogue: 1,0:00:09.91,0:00:11.53,Default,,0,0,0,,{\an5\pos(688,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}bái
+Dialogue: 1,0:00:09.91,0:00:11.53,Default,,0,0,0,,{\an5\pos(688,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}白
+Dialogue: 1,0:00:09.91,0:00:11.53,Default,,0,0,0,,{\an5\pos(784,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}de
+Dialogue: 1,0:00:09.91,0:00:11.53,Default,,0,0,0,,{\an5\pos(784,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}的
+Dialogue: 1,0:00:09.91,0:00:11.53,Default,,0,0,0,,{\an5\pos(885,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dàn
+Dialogue: 1,0:00:09.91,0:00:11.53,Default,,0,0,0,,{\an5\pos(885,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}蛋
+Dialogue: 0,0:00:11.55,0:00:13.40,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:00:11.55,0:00:13.40,Default,,0,0,0,,{\an5\pos(206,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}wěn
+Dialogue: 1,0:00:11.55,0:00:13.40,Default,,0,0,0,,{\an5\pos(206,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}稳
+Dialogue: 1,0:00:11.55,0:00:13.40,Default,,0,0,0,,{\an5\pos(318,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}wěn
+Dialogue: 1,0:00:11.55,0:00:13.40,Default,,0,0,0,,{\an5\pos(318,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}稳
+Dialogue: 1,0:00:11.55,0:00:13.40,Default,,0,0,0,,{\an5\pos(422,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dì
+Dialogue: 1,0:00:11.55,0:00:13.40,Default,,0,0,0,,{\an5\pos(422,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}地
+Dialogue: 1,0:00:11.55,0:00:13.40,Default,,0,0,0,,{\an5\pos(518,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}āi
+Dialogue: 1,0:00:11.55,0:00:13.40,Default,,0,0,0,,{\an5\pos(518,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}挨
+Dialogue: 1,0:00:11.55,0:00:13.40,Default,,0,0,0,,{\an5\pos(614,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zài
+Dialogue: 1,0:00:11.55,0:00:13.40,Default,,0,0,0,,{\an5\pos(614,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}在
+Dialogue: 1,0:00:11.55,0:00:13.40,Default,,0,0,0,,{\an5\pos(710,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yì
+Dialogue: 1,0:00:11.55,0:00:13.40,Default,,0,0,0,,{\an5\pos(710,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}一
+Dialogue: 1,0:00:11.55,0:00:13.40,Default,,0,0,0,,{\an5\pos(806,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}qǐ
+Dialogue: 1,0:00:11.55,0:00:13.40,Default,,0,0,0,,{\an5\pos(806,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}起
+Dialogue: 1,0:00:11.55,0:00:13.40,Default,,0,0,0,,{\an5\pos(892,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}。
+Dialogue: 0,0:00:13.58,0:00:15.13,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:00:13.58,0:00:15.13,Default,,0,0,0,,{\an5\pos(171,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}chū
+Dialogue: 1,0:00:13.58,0:00:15.13,Default,,0,0,0,,{\an5\pos(171,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}出
+Dialogue: 1,0:00:13.58,0:00:15.13,Default,,0,0,0,,{\an5\pos(281,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}mén
+Dialogue: 1,0:00:13.58,0:00:15.13,Default,,0,0,0,,{\an5\pos(281,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}门
+Dialogue: 1,0:00:13.58,0:00:15.13,Default,,0,0,0,,{\an5\pos(400,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}qián
+Dialogue: 1,0:00:13.58,0:00:15.13,Default,,0,0,0,,{\an5\pos(400,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}前
+Dialogue: 1,0:00:13.58,0:00:15.13,Default,,0,0,0,,{\an5\pos(496,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 1,0:00:13.58,0:00:15.13,Default,,0,0,0,,{\an5\pos(593,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}māo
+Dialogue: 1,0:00:13.58,0:00:15.13,Default,,0,0,0,,{\an5\pos(593,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}猫
+Dialogue: 1,0:00:13.58,0:00:15.13,Default,,0,0,0,,{\an5\pos(701,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tóu
+Dialogue: 1,0:00:13.58,0:00:15.13,Default,,0,0,0,,{\an5\pos(701,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}头
+Dialogue: 1,0:00:13.58,0:00:15.13,Default,,0,0,0,,{\an5\pos(806,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yīng
+Dialogue: 1,0:00:13.58,0:00:15.13,Default,,0,0,0,,{\an5\pos(806,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}鹰
+Dialogue: 1,0:00:13.58,0:00:15.13,Default,,0,0,0,,{\an5\pos(911,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}mā
+Dialogue: 1,0:00:13.58,0:00:15.13,Default,,0,0,0,,{\an5\pos(911,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}妈
+Dialogue: 0,0:00:15.15,0:00:16.62,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:00:15.15,0:00:16.62,Default,,0,0,0,,{\an5\pos(209,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}mā
+Dialogue: 1,0:00:15.15,0:00:16.62,Default,,0,0,0,,{\an5\pos(209,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}妈
+Dialogue: 1,0:00:15.15,0:00:16.62,Default,,0,0,0,,{\an5\pos(309,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}gào
+Dialogue: 1,0:00:15.15,0:00:16.62,Default,,0,0,0,,{\an5\pos(309,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}告
+Dialogue: 1,0:00:15.15,0:00:16.62,Default,,0,0,0,,{\an5\pos(409,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}sù
+Dialogue: 1,0:00:15.15,0:00:16.62,Default,,0,0,0,,{\an5\pos(409,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}诉
+Dialogue: 1,0:00:15.15,0:00:16.62,Default,,0,0,0,,{\an5\pos(505,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tā
+Dialogue: 1,0:00:15.15,0:00:16.62,Default,,0,0,0,,{\an5\pos(505,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}他
+Dialogue: 1,0:00:15.15,0:00:16.62,Default,,0,0,0,,{\an5\pos(591,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 1,0:00:15.15,0:00:16.62,Default,,0,0,0,,{\an5\pos(677,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zì
+Dialogue: 1,0:00:15.15,0:00:16.62,Default,,0,0,0,,{\an5\pos(677,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}自
+Dialogue: 1,0:00:15.15,0:00:16.62,Default,,0,0,0,,{\an5\pos(773,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}jǐ
+Dialogue: 1,0:00:15.15,0:00:16.62,Default,,0,0,0,,{\an5\pos(773,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}己
+Dialogue: 1,0:00:15.15,0:00:16.62,Default,,0,0,0,,{\an5\pos(870,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yào
+Dialogue: 1,0:00:15.15,0:00:16.62,Default,,0,0,0,,{\an5\pos(870,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}要
+Dialogue: 0,0:00:16.64,0:00:18.15,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:00:16.64,0:00:18.15,Default,,0,0,0,,{\an5\pos(187,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}qù
+Dialogue: 1,0:00:16.64,0:00:18.15,Default,,0,0,0,,{\an5\pos(187,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}去
+Dialogue: 1,0:00:16.64,0:00:18.15,Default,,0,0,0,,{\an5\pos(298,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhǎo
+Dialogue: 1,0:00:16.64,0:00:18.15,Default,,0,0,0,,{\an5\pos(298,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}找
+Dialogue: 1,0:00:16.64,0:00:18.15,Default,,0,0,0,,{\an5\pos(410,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}xiē
+Dialogue: 1,0:00:16.64,0:00:18.15,Default,,0,0,0,,{\an5\pos(410,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}些
+Dialogue: 1,0:00:16.64,0:00:18.15,Default,,0,0,0,,{\an5\pos(506,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shí
+Dialogue: 1,0:00:16.64,0:00:18.15,Default,,0,0,0,,{\an5\pos(506,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}食
+Dialogue: 1,0:00:16.64,0:00:18.15,Default,,0,0,0,,{\an5\pos(602,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}wù
+Dialogue: 1,0:00:16.64,0:00:18.15,Default,,0,0,0,,{\an5\pos(602,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}物
+Dialogue: 1,0:00:16.64,0:00:18.15,Default,,0,0,0,,{\an5\pos(688,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 1,0:00:16.64,0:00:18.15,Default,,0,0,0,,{\an5\pos(785,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}qǐng
+Dialogue: 1,0:00:16.64,0:00:18.15,Default,,0,0,0,,{\an5\pos(785,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}请
+Dialogue: 1,0:00:16.64,0:00:18.15,Default,,0,0,0,,{\an5\pos(893,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tā
+Dialogue: 1,0:00:16.64,0:00:18.15,Default,,0,0,0,,{\an5\pos(893,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}他
+Dialogue: 0,0:00:18.16,0:00:19.42,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:00:18.16,0:00:19.42,Default,,0,0,0,,{\an5\pos(245,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}jiē
+Dialogue: 1,0:00:18.16,0:00:19.42,Default,,0,0,0,,{\an5\pos(245,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}接
+Dialogue: 1,0:00:18.16,0:00:19.42,Default,,0,0,0,,{\an5\pos(341,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhe
+Dialogue: 1,0:00:18.16,0:00:19.42,Default,,0,0,0,,{\an5\pos(341,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}着
+Dialogue: 1,0:00:18.16,0:00:19.42,Default,,0,0,0,,{\an5\pos(455,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shǒu
+Dialogue: 1,0:00:18.16,0:00:19.42,Default,,0,0,0,,{\an5\pos(455,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}守
+Dialogue: 1,0:00:18.16,0:00:19.42,Default,,0,0,0,,{\an5\pos(567,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yì
+Dialogue: 1,0:00:18.16,0:00:19.42,Default,,0,0,0,,{\an5\pos(567,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}一
+Dialogue: 1,0:00:18.16,0:00:19.42,Default,,0,0,0,,{\an5\pos(663,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}huì
+Dialogue: 1,0:00:18.16,0:00:19.42,Default,,0,0,0,,{\an5\pos(663,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}会
+Dialogue: 1,0:00:18.16,0:00:19.42,Default,,0,0,0,,{\an5\pos(759,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}er
+Dialogue: 1,0:00:18.16,0:00:19.42,Default,,0,0,0,,{\an5\pos(759,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}儿
+Dialogue: 1,0:00:18.16,0:00:19.42,Default,,0,0,0,,{\an5\pos(845,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}。
+Dialogue: 0,0:00:19.86,0:00:22.28,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\3c&H00587D9E&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:00:19.86,0:00:22.28,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\bord0\shad0\p1}m 245 313 l 244 316 l 242 317 l 240 318 l 238 317 l 236 316 l 235 313 l 236 310 l 238 309 l 240 308 l 242 309 l 244 310 c m 256 335 l 256 338 l 253 341 l 250 342 l 247 341 l 244 338 l 244 335 l 244 332 l 247 329 l 250 328 l 253 329 l 256 332 c m 266 357 l 265 361 l 262 364 l 258 365 l 254 364 l 251 361 l 250 357 l 251 353 l 254 350 l 258 349 l 262 350 l 265 353 c{\p0}
+Dialogue: 1,0:00:19.86,0:00:22.28,Default,,0,0,0,,{\an5\pos(206,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}píng
+Dialogue: 1,0:00:19.86,0:00:22.28,Default,,0,0,0,,{\an5\pos(206,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}平
+Dialogue: 1,0:00:19.86,0:00:22.28,Default,,0,0,0,,{\an5\pos(313,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shí
+Dialogue: 1,0:00:19.86,0:00:22.28,Default,,0,0,0,,{\an5\pos(313,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}时
+Dialogue: 1,0:00:19.86,0:00:22.28,Default,,0,0,0,,{\an5\pos(411,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}kàn
+Dialogue: 1,0:00:19.86,0:00:22.28,Default,,0,0,0,,{\an5\pos(411,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}看
+Dialogue: 1,0:00:19.86,0:00:22.28,Default,,0,0,0,,{\an5\pos(510,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tā
+Dialogue: 1,0:00:19.86,0:00:22.28,Default,,0,0,0,,{\an5\pos(510,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}她
+Dialogue: 1,0:00:19.86,0:00:22.28,Default,,0,0,0,,{\an5\pos(607,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zuò
+Dialogue: 1,0:00:19.86,0:00:22.28,Default,,0,0,0,,{\an5\pos(607,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}坐
+Dialogue: 1,0:00:19.86,0:00:22.28,Default,,0,0,0,,{\an5\pos(705,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhe
+Dialogue: 1,0:00:19.86,0:00:22.28,Default,,0,0,0,,{\an5\pos(705,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}着
+Dialogue: 1,0:00:19.86,0:00:22.28,Default,,0,0,0,,{\an5\pos(792,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}，
+Dialogue: 1,0:00:19.86,0:00:22.28,Default,,0,0,0,,{\an5\pos(882,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}hǎo
+Dialogue: 1,0:00:19.86,0:00:22.28,Default,,0,0,0,,{\an5\pos(882,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}好
+Dialogue: 0,0:00:22.29,0:00:23.79,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\3c&H00587D9E&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:00:22.29,0:00:23.79,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\bord0\shad0\p1}m 245 313 l 244 316 l 242 317 l 240 318 l 238 317 l 236 316 l 235 313 l 236 310 l 238 309 l 240 308 l 242 309 l 244 310 c m 256 335 l 256 338 l 253 341 l 250 342 l 247 341 l 244 338 l 244 335 l 244 332 l 247 329 l 250 328 l 253 329 l 256 332 c m 266 357 l 265 361 l 262 364 l 258 365 l 254 364 l 251 361 l 250 357 l 251 353 l 254 350 l 258 349 l 262 350 l 265 353 c{\p0}
+Dialogue: 1,0:00:22.29,0:00:23.79,Default,,0,0,0,,{\an5\pos(339,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}xiàng
+Dialogue: 1,0:00:22.29,0:00:23.79,Default,,0,0,0,,{\an5\pos(339,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}像
+Dialogue: 1,0:00:22.29,0:00:23.79,Default,,0,0,0,,{\an5\pos(462,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}hěn
+Dialogue: 1,0:00:22.29,0:00:23.79,Default,,0,0,0,,{\an5\pos(462,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}很
+Dialogue: 1,0:00:22.29,0:00:23.79,Default,,0,0,0,,{\an5\pos(577,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}róng
+Dialogue: 1,0:00:22.29,0:00:23.79,Default,,0,0,0,,{\an5\pos(577,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}容
+Dialogue: 1,0:00:22.29,0:00:23.79,Default,,0,0,0,,{\an5\pos(688,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yì
+Dialogue: 1,0:00:22.29,0:00:23.79,Default,,0,0,0,,{\an5\pos(688,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}易
+Dialogue: 1,0:00:22.29,0:00:23.79,Default,,0,0,0,,{\an5\pos(774,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}。
+Dialogue: 0,0:00:24.23,0:00:25.72,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:00:24.23,0:00:25.72,Default,,0,0,0,,{\an5\pos(173,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tā
+Dialogue: 1,0:00:24.23,0:00:25.72,Default,,0,0,0,,{\an5\pos(173,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}他
+Dialogue: 1,0:00:24.23,0:00:25.72,Default,,0,0,0,,{\an5\pos(285,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shēn
+Dialogue: 1,0:00:24.23,0:00:25.72,Default,,0,0,0,,{\an5\pos(285,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}伸
+Dialogue: 1,0:00:24.23,0:00:25.72,Default,,0,0,0,,{\an5\pos(396,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}kāi
+Dialogue: 1,0:00:24.23,0:00:25.72,Default,,0,0,0,,{\an5\pos(396,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}开
+Dialogue: 1,0:00:24.23,0:00:25.72,Default,,0,0,0,,{\an5\pos(492,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}chì
+Dialogue: 1,0:00:24.23,0:00:25.72,Default,,0,0,0,,{\an5\pos(492,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}翅
+Dialogue: 1,0:00:24.23,0:00:25.72,Default,,0,0,0,,{\an5\pos(607,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}bǎng
+Dialogue: 1,0:00:24.23,0:00:25.72,Default,,0,0,0,,{\an5\pos(607,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}膀
+Dialogue: 1,0:00:24.23,0:00:25.72,Default,,0,0,0,,{\an5\pos(712,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 1,0:00:24.23,0:00:25.72,Default,,0,0,0,,{\an5\pos(800,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yòu
+Dialogue: 1,0:00:24.23,0:00:25.72,Default,,0,0,0,,{\an5\pos(800,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}又
+Dialogue: 1,0:00:24.23,0:00:25.72,Default,,0,0,0,,{\an5\pos(903,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}gǎn
+Dialogue: 1,0:00:24.23,0:00:25.72,Default,,0,0,0,,{\an5\pos(903,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}赶
+Dialogue: 0,0:00:25.73,0:00:27.39,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:00:25.73,0:00:27.39,Default,,0,0,0,,{\an5\pos(136,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}jǐn
+Dialogue: 1,0:00:25.73,0:00:27.39,Default,,0,0,0,,{\an5\pos(136,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}紧
+Dialogue: 1,0:00:25.73,0:00:27.39,Default,,0,0,0,,{\an5\pos(249,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shōu
+Dialogue: 1,0:00:25.73,0:00:27.39,Default,,0,0,0,,{\an5\pos(249,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}收
+Dialogue: 1,0:00:25.73,0:00:27.39,Default,,0,0,0,,{\an5\pos(373,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}lǒng
+Dialogue: 1,0:00:25.73,0:00:27.39,Default,,0,0,0,,{\an5\pos(373,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}拢
+Dialogue: 1,0:00:25.73,0:00:27.39,Default,,0,0,0,,{\an5\pos(470,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 1,0:00:25.73,0:00:27.39,Default,,0,0,0,,{\an5\pos(586,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shēng
+Dialogue: 1,0:00:25.73,0:00:27.39,Default,,0,0,0,,{\an5\pos(586,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}生
+Dialogue: 1,0:00:25.73,0:00:27.39,Default,,0,0,0,,{\an5\pos(713,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}pà
+Dialogue: 1,0:00:25.73,0:00:27.39,Default,,0,0,0,,{\an5\pos(713,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}怕
+Dialogue: 1,0:00:25.73,0:00:27.39,Default,,0,0,0,,{\an5\pos(828,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}pèng
+Dialogue: 1,0:00:25.73,0:00:27.39,Default,,0,0,0,,{\an5\pos(828,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}碰
+Dialogue: 1,0:00:25.73,0:00:27.39,Default,,0,0,0,,{\an5\pos(943,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhe
+Dialogue: 1,0:00:25.73,0:00:27.39,Default,,0,0,0,,{\an5\pos(943,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}着
+Dialogue: 0,0:00:27.40,0:00:29.41,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:00:27.40,0:00:29.41,Default,,0,0,0,,{\an5\pos(176,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dàn
+Dialogue: 1,0:00:27.40,0:00:29.41,Default,,0,0,0,,{\an5\pos(176,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}蛋
+Dialogue: 1,0:00:27.40,0:00:29.41,Default,,0,0,0,,{\an5\pos(266,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}。
+Dialogue: 1,0:00:27.40,0:00:29.41,Default,,0,0,0,,{\an5\pos(368,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yuán
+Dialogue: 1,0:00:27.40,0:00:29.41,Default,,0,0,0,,{\an5\pos(368,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}圆
+Dialogue: 1,0:00:27.40,0:00:29.41,Default,,0,0,0,,{\an5\pos(497,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yuán
+Dialogue: 1,0:00:27.40,0:00:29.41,Default,,0,0,0,,{\an5\pos(497,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}圆
+Dialogue: 1,0:00:27.40,0:00:29.41,Default,,0,0,0,,{\an5\pos(615,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tíng
+Dialogue: 1,0:00:27.40,0:00:29.41,Default,,0,0,0,,{\an5\pos(615,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}停
+Dialogue: 1,0:00:27.40,0:00:29.41,Default,,0,0,0,,{\an5\pos(716,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zài
+Dialogue: 1,0:00:27.40,0:00:29.41,Default,,0,0,0,,{\an5\pos(716,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}在
+Dialogue: 1,0:00:27.40,0:00:29.41,Default,,0,0,0,,{\an5\pos(812,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}lín
+Dialogue: 1,0:00:27.40,0:00:29.41,Default,,0,0,0,,{\an5\pos(812,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}邻
+Dialogue: 1,0:00:27.40,0:00:29.41,Default,,0,0,0,,{\an5\pos(908,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}jìn
+Dialogue: 1,0:00:27.40,0:00:29.41,Default,,0,0,0,,{\an5\pos(908,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}近
+Dialogue: 0,0:00:29.43,0:00:30.97,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:00:29.43,0:00:30.97,Default,,0,0,0,,{\an5\pos(178,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}de
+Dialogue: 1,0:00:29.43,0:00:30.97,Default,,0,0,0,,{\an5\pos(178,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}的
+Dialogue: 1,0:00:29.43,0:00:30.97,Default,,0,0,0,,{\an5\pos(276,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shù
+Dialogue: 1,0:00:29.43,0:00:30.97,Default,,0,0,0,,{\an5\pos(276,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}树
+Dialogue: 1,0:00:29.43,0:00:30.97,Default,,0,0,0,,{\an5\pos(374,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhī
+Dialogue: 1,0:00:29.43,0:00:30.97,Default,,0,0,0,,{\an5\pos(374,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}枝
+Dialogue: 1,0:00:29.43,0:00:30.97,Default,,0,0,0,,{\an5\pos(500,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shàng
+Dialogue: 1,0:00:29.43,0:00:30.97,Default,,0,0,0,,{\an5\pos(500,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}上
+Dialogue: 1,0:00:29.43,0:00:30.97,Default,,0,0,0,,{\an5\pos(617,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 1,0:00:29.43,0:00:30.97,Default,,0,0,0,,{\an5\pos(705,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}kàn
+Dialogue: 1,0:00:29.43,0:00:30.97,Default,,0,0,0,,{\an5\pos(705,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}看
+Dialogue: 1,0:00:29.43,0:00:30.97,Default,,0,0,0,,{\an5\pos(805,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}jiàn
+Dialogue: 1,0:00:29.43,0:00:30.97,Default,,0,0,0,,{\an5\pos(805,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}见
+Dialogue: 1,0:00:29.43,0:00:30.97,Default,,0,0,0,,{\an5\pos(902,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tā
+Dialogue: 1,0:00:29.43,0:00:30.97,Default,,0,0,0,,{\an5\pos(902,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}他
+Dialogue: 0,0:00:30.99,0:00:32.56,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:00:30.99,0:00:32.56,Default,,0,0,0,,{\an5\pos(206,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}de
+Dialogue: 1,0:00:30.99,0:00:32.56,Default,,0,0,0,,{\an5\pos(206,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}的
+Dialogue: 1,0:00:30.99,0:00:32.56,Default,,0,0,0,,{\an5\pos(306,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}nǎo
+Dialogue: 1,0:00:30.99,0:00:32.56,Default,,0,0,0,,{\an5\pos(306,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}脑
+Dialogue: 1,0:00:30.99,0:00:32.56,Default,,0,0,0,,{\an5\pos(406,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dài
+Dialogue: 1,0:00:30.99,0:00:32.56,Default,,0,0,0,,{\an5\pos(406,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}袋
+Dialogue: 1,0:00:30.99,0:00:32.56,Default,,0,0,0,,{\an5\pos(518,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}cóng
+Dialogue: 1,0:00:30.99,0:00:32.56,Default,,0,0,0,,{\an5\pos(518,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}从
+Dialogue: 1,0:00:30.99,0:00:32.56,Default,,0,0,0,,{\an5\pos(646,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}cháo
+Dialogue: 1,0:00:30.99,0:00:32.56,Default,,0,0,0,,{\an5\pos(646,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}巢
+Dialogue: 1,0:00:30.99,0:00:32.56,Default,,0,0,0,,{\an5\pos(768,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}biān
+Dialogue: 1,0:00:30.99,0:00:32.56,Default,,0,0,0,,{\an5\pos(768,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}边
+Dialogue: 1,0:00:30.99,0:00:32.56,Default,,0,0,0,,{\an5\pos(874,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tàn
+Dialogue: 1,0:00:30.99,0:00:32.56,Default,,0,0,0,,{\an5\pos(874,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}探
+Dialogue: 0,0:00:32.58,0:00:33.29,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:00:32.58,0:00:33.29,Default,,0,0,0,,{\an5\pos(454,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}chū
+Dialogue: 1,0:00:32.58,0:00:33.29,Default,,0,0,0,,{\an5\pos(454,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}出
+Dialogue: 1,0:00:32.58,0:00:33.29,Default,,0,0,0,,{\an5\pos(552,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}lái
+Dialogue: 1,0:00:32.58,0:00:33.29,Default,,0,0,0,,{\an5\pos(552,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}来
+Dialogue: 1,0:00:32.58,0:00:33.29,Default,,0,0,0,,{\an5\pos(638,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}。
+Dialogue: 0,0:00:33.73,0:00:35.11,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00FFFAF7&\3c&H00A88B70&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:00:33.73,0:00:35.11,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00FFFAF7&\bord0\shad0\p1}m 825 313 l 824 316 l 822 317 l 820 318 l 818 317 l 816 316 l 815 313 l 816 310 l 818 309 l 820 308 l 822 309 l 824 310 c m 836 335 l 836 338 l 833 341 l 830 342 l 827 341 l 824 338 l 824 335 l 824 332 l 827 329 l 830 328 l 833 329 l 836 332 c m 846 357 l 845 361 l 842 364 l 838 365 l 834 364 l 831 361 l 830 357 l 831 353 l 834 350 l 838 349 l 842 350 l 845 353 c{\p0}
+Dialogue: 1,0:00:33.73,0:00:35.11,Default,,0,0,0,,{\an5\pos(279,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}nǐ
+Dialogue: 1,0:00:33.73,0:00:35.11,Default,,0,0,0,,{\an5\pos(279,247)\fnNoto Sans CJK SC\fs114\1c&H004B4137&\bord0\shad0}你
+Dialogue: 1,0:00:33.73,0:00:35.11,Default,,0,0,0,,{\an5\pos(375,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zài
+Dialogue: 1,0:00:33.73,0:00:35.11,Default,,0,0,0,,{\an5\pos(375,247)\fnNoto Sans CJK SC\fs114\1c&H004B4137&\bord0\shad0}在
+Dialogue: 1,0:00:33.73,0:00:35.11,Default,,0,0,0,,{\an5\pos(486,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhǎo
+Dialogue: 1,0:00:33.73,0:00:35.11,Default,,0,0,0,,{\an5\pos(486,247)\fnNoto Sans CJK SC\fs114\1c&H004B4137&\bord0\shad0}找
+Dialogue: 1,0:00:33.73,0:00:35.11,Default,,0,0,0,,{\an5\pos(613,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shén
+Dialogue: 1,0:00:33.73,0:00:35.11,Default,,0,0,0,,{\an5\pos(613,247)\fnNoto Sans CJK SC\fs114\1c&H004B4137&\bord0\shad0}什
+Dialogue: 1,0:00:33.73,0:00:35.11,Default,,0,0,0,,{\an5\pos(725,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}me
+Dialogue: 1,0:00:33.73,0:00:35.11,Default,,0,0,0,,{\an5\pos(725,247)\fnNoto Sans CJK SC\fs114\1c&H004B4137&\bord0\shad0}么
+Dialogue: 1,0:00:33.73,0:00:35.11,Default,,0,0,0,,{\an5\pos(811,247)\fnNoto Sans CJK SC\fs114\1c&H004B4137&\bord0\shad0}？
+Dialogue: 0,0:00:35.55,0:00:37.36,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\3c&H00587D9E&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:00:35.55,0:00:37.36,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\bord0\shad0\p1}m 245 313 l 244 316 l 242 317 l 240 318 l 238 317 l 236 316 l 235 313 l 236 310 l 238 309 l 240 308 l 242 309 l 244 310 c m 256 335 l 256 338 l 253 341 l 250 342 l 247 341 l 244 338 l 244 335 l 244 332 l 247 329 l 250 328 l 253 329 l 256 332 c m 266 357 l 265 361 l 262 364 l 258 365 l 254 364 l 251 361 l 250 357 l 251 353 l 254 350 l 258 349 l 262 350 l 265 353 c{\p0}
+Dialogue: 1,0:00:35.55,0:00:37.36,Default,,0,0,0,,{\an5\pos(204,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}xiǎng
+Dialogue: 1,0:00:35.55,0:00:37.36,Default,,0,0,0,,{\an5\pos(204,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}想
+Dialogue: 1,0:00:35.55,0:00:37.36,Default,,0,0,0,,{\an5\pos(338,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhǎo
+Dialogue: 1,0:00:35.55,0:00:37.36,Default,,0,0,0,,{\an5\pos(338,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}找
+Dialogue: 1,0:00:35.55,0:00:37.36,Default,,0,0,0,,{\an5\pos(458,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}kuài
+Dialogue: 1,0:00:35.55,0:00:37.36,Default,,0,0,0,,{\an5\pos(458,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}块
+Dialogue: 1,0:00:35.55,0:00:37.36,Default,,0,0,0,,{\an5\pos(576,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}ruǎn
+Dialogue: 1,0:00:35.55,0:00:37.36,Default,,0,0,0,,{\an5\pos(576,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}软
+Dialogue: 1,0:00:35.55,0:00:37.36,Default,,0,0,0,,{\an5\pos(686,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yì
+Dialogue: 1,0:00:35.55,0:00:37.36,Default,,0,0,0,,{\an5\pos(686,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}一
+Dialogue: 1,0:00:35.55,0:00:37.36,Default,,0,0,0,,{\an5\pos(792,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}diǎn
+Dialogue: 1,0:00:35.55,0:00:37.36,Default,,0,0,0,,{\an5\pos(792,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}点
+Dialogue: 1,0:00:35.55,0:00:37.36,Default,,0,0,0,,{\an5\pos(899,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}de
+Dialogue: 1,0:00:35.55,0:00:37.36,Default,,0,0,0,,{\an5\pos(899,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}的
+Dialogue: 0,0:00:37.38,0:00:40.00,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\3c&H00587D9E&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:00:37.38,0:00:40.00,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\bord0\shad0\p1}m 245 313 l 244 316 l 242 317 l 240 318 l 238 317 l 236 316 l 235 313 l 236 310 l 238 309 l 240 308 l 242 309 l 244 310 c m 256 335 l 256 338 l 253 341 l 250 342 l 247 341 l 244 338 l 244 335 l 244 332 l 247 329 l 250 328 l 253 329 l 256 332 c m 266 357 l 265 361 l 262 364 l 258 365 l 254 364 l 251 361 l 250 357 l 251 353 l 254 350 l 258 349 l 262 350 l 265 353 c{\p0}
+Dialogue: 1,0:00:37.38,0:00:40.00,Default,,0,0,0,,{\an5\pos(195,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dì
+Dialogue: 1,0:00:37.38,0:00:40.00,Default,,0,0,0,,{\an5\pos(195,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}地
+Dialogue: 1,0:00:37.38,0:00:40.00,Default,,0,0,0,,{\an5\pos(303,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}fāng
+Dialogue: 1,0:00:37.38,0:00:40.00,Default,,0,0,0,,{\an5\pos(303,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}方
+Dialogue: 1,0:00:37.38,0:00:40.00,Default,,0,0,0,,{\an5\pos(402,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}。
+Dialogue: 1,0:00:37.38,0:00:40.00,Default,,0,0,0,,{\an5\pos(488,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}wǒ
+Dialogue: 1,0:00:37.38,0:00:40.00,Default,,0,0,0,,{\an5\pos(488,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}我
+Dialogue: 1,0:00:37.38,0:00:40.00,Default,,0,0,0,,{\an5\pos(585,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zuǒ
+Dialogue: 1,0:00:37.38,0:00:40.00,Default,,0,0,0,,{\an5\pos(585,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}左
+Dialogue: 1,0:00:37.38,0:00:40.00,Default,,0,0,0,,{\an5\pos(683,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tuǐ
+Dialogue: 1,0:00:37.38,0:00:40.00,Default,,0,0,0,,{\an5\pos(683,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}腿
+Dialogue: 1,0:00:37.38,0:00:40.00,Default,,0,0,0,,{\an5\pos(784,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dōu
+Dialogue: 1,0:00:37.38,0:00:40.00,Default,,0,0,0,,{\an5\pos(784,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}都
+Dialogue: 1,0:00:37.38,0:00:40.00,Default,,0,0,0,,{\an5\pos(885,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}má
+Dialogue: 1,0:00:37.38,0:00:40.00,Default,,0,0,0,,{\an5\pos(885,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}麻
+Dialogue: 0,0:00:40.01,0:00:40.64,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\3c&H00587D9E&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:00:40.01,0:00:40.64,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\bord0\shad0\p1}m 245 313 l 244 316 l 242 317 l 240 318 l 238 317 l 236 316 l 235 313 l 236 310 l 238 309 l 240 308 l 242 309 l 244 310 c m 256 335 l 256 338 l 253 341 l 250 342 l 247 341 l 244 338 l 244 335 l 244 332 l 247 329 l 250 328 l 253 329 l 256 332 c m 266 357 l 265 361 l 262 364 l 258 365 l 254 364 l 251 361 l 250 357 l 251 353 l 254 350 l 258 349 l 262 350 l 265 353 c{\p0}
+Dialogue: 1,0:00:40.01,0:00:40.64,Default,,0,0,0,,{\an5\pos(502,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}le
+Dialogue: 1,0:00:40.01,0:00:40.64,Default,,0,0,0,,{\an5\pos(502,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}了
+Dialogue: 1,0:00:40.01,0:00:40.64,Default,,0,0,0,,{\an5\pos(588,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}。
+Dialogue: 0,0:00:41.08,0:00:42.35,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00FFFAF7&\3c&H00A88B70&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:00:41.08,0:00:42.35,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00FFFAF7&\bord0\shad0\p1}m 825 313 l 824 316 l 822 317 l 820 318 l 818 317 l 816 316 l 815 313 l 816 310 l 818 309 l 820 308 l 822 309 l 824 310 c m 836 335 l 836 338 l 833 341 l 830 342 l 827 341 l 824 338 l 824 335 l 824 332 l 827 329 l 830 328 l 833 329 l 836 332 c m 846 357 l 845 361 l 842 364 l 838 365 l 834 364 l 831 361 l 830 357 l 831 353 l 834 350 l 838 349 l 842 350 l 845 353 c{\p0}
+Dialogue: 1,0:00:41.08,0:00:42.35,Default,,0,0,0,,{\an5\pos(223,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}nà
+Dialogue: 1,0:00:41.08,0:00:42.35,Default,,0,0,0,,{\an5\pos(223,247)\fnNoto Sans CJK SC\fs114\1c&H004B4137&\bord0\shad0}那
+Dialogue: 1,0:00:41.08,0:00:42.35,Default,,0,0,0,,{\an5\pos(335,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}liǎng
+Dialogue: 1,0:00:41.08,0:00:42.35,Default,,0,0,0,,{\an5\pos(335,247)\fnNoto Sans CJK SC\fs114\1c&H004B4137&\bord0\shad0}两
+Dialogue: 1,0:00:41.08,0:00:42.35,Default,,0,0,0,,{\an5\pos(447,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}kē
+Dialogue: 1,0:00:41.08,0:00:42.35,Default,,0,0,0,,{\an5\pos(447,247)\fnNoto Sans CJK SC\fs114\1c&H004B4137&\bord0\shad0}颗
+Dialogue: 1,0:00:41.08,0:00:42.35,Default,,0,0,0,,{\an5\pos(548,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dàn
+Dialogue: 1,0:00:41.08,0:00:42.35,Default,,0,0,0,,{\an5\pos(548,247)\fnNoto Sans CJK SC\fs114\1c&H004B4137&\bord0\shad0}蛋
+Dialogue: 1,0:00:41.08,0:00:42.35,Default,,0,0,0,,{\an5\pos(653,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}nuó
+Dialogue: 1,0:00:41.08,0:00:42.35,Default,,0,0,0,,{\an5\pos(653,247)\fnNoto Sans CJK SC\fs114\1c&H004B4137&\bord0\shad0}挪
+Dialogue: 1,0:00:41.08,0:00:42.35,Default,,0,0,0,,{\an5\pos(758,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dào
+Dialogue: 1,0:00:41.08,0:00:42.35,Default,,0,0,0,,{\an5\pos(758,247)\fnNoto Sans CJK SC\fs114\1c&H004B4137&\bord0\shad0}到
+Dialogue: 1,0:00:41.08,0:00:42.35,Default,,0,0,0,,{\an5\pos(857,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}nǎ
+Dialogue: 1,0:00:41.08,0:00:42.35,Default,,0,0,0,,{\an5\pos(857,247)\fnNoto Sans CJK SC\fs114\1c&H004B4137&\bord0\shad0}哪
+Dialogue: 0,0:00:42.36,0:00:43.29,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00FFFAF7&\3c&H00A88B70&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:00:42.36,0:00:43.29,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00FFFAF7&\bord0\shad0\p1}m 825 313 l 824 316 l 822 317 l 820 318 l 818 317 l 816 316 l 815 313 l 816 310 l 818 309 l 820 308 l 822 309 l 824 310 c m 836 335 l 836 338 l 833 341 l 830 342 l 827 341 l 824 338 l 824 335 l 824 332 l 827 329 l 830 328 l 833 329 l 836 332 c m 846 357 l 845 361 l 842 364 l 838 365 l 834 364 l 831 361 l 830 357 l 831 353 l 834 350 l 838 349 l 842 350 l 845 353 c{\p0}
+Dialogue: 1,0:00:42.36,0:00:43.29,Default,,0,0,0,,{\an5\pos(454,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}ér
+Dialogue: 1,0:00:42.36,0:00:43.29,Default,,0,0,0,,{\an5\pos(454,247)\fnNoto Sans CJK SC\fs114\1c&H004B4137&\bord0\shad0}儿
+Dialogue: 1,0:00:42.36,0:00:43.29,Default,,0,0,0,,{\an5\pos(550,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}qù
+Dialogue: 1,0:00:42.36,0:00:43.29,Default,,0,0,0,,{\an5\pos(550,247)\fnNoto Sans CJK SC\fs114\1c&H004B4137&\bord0\shad0}去
+Dialogue: 1,0:00:42.36,0:00:43.29,Default,,0,0,0,,{\an5\pos(636,247)\fnNoto Sans CJK SC\fs114\1c&H004B4137&\bord0\shad0}？
+Dialogue: 0,0:00:43.73,0:00:45.19,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:00:43.73,0:00:45.19,Default,,0,0,0,,{\an5\pos(174,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}bà
+Dialogue: 1,0:00:43.73,0:00:45.19,Default,,0,0,0,,{\an5\pos(174,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}爸
+Dialogue: 1,0:00:43.73,0:00:45.19,Default,,0,0,0,,{\an5\pos(270,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}bà
+Dialogue: 1,0:00:43.73,0:00:45.19,Default,,0,0,0,,{\an5\pos(270,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}爸
+Dialogue: 1,0:00:43.73,0:00:45.19,Default,,0,0,0,,{\an5\pos(369,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}kàn
+Dialogue: 1,0:00:43.73,0:00:45.19,Default,,0,0,0,,{\an5\pos(369,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}看
+Dialogue: 1,0:00:43.73,0:00:45.19,Default,,0,0,0,,{\an5\pos(469,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}kàn
+Dialogue: 1,0:00:43.73,0:00:45.19,Default,,0,0,0,,{\an5\pos(469,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}看
+Dialogue: 1,0:00:43.73,0:00:45.19,Default,,0,0,0,,{\an5\pos(583,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yuán
+Dialogue: 1,0:00:43.73,0:00:45.19,Default,,0,0,0,,{\an5\pos(583,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}圆
+Dialogue: 1,0:00:43.73,0:00:45.19,Default,,0,0,0,,{\an5\pos(712,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yuán
+Dialogue: 1,0:00:43.73,0:00:45.19,Default,,0,0,0,,{\an5\pos(712,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}圆
+Dialogue: 1,0:00:43.73,0:00:45.19,Default,,0,0,0,,{\an5\pos(814,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 1,0:00:43.73,0:00:45.19,Default,,0,0,0,,{\an5\pos(903,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yòu
+Dialogue: 1,0:00:43.73,0:00:45.19,Default,,0,0,0,,{\an5\pos(903,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}又
+Dialogue: 0,0:00:45.21,0:00:46.40,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:00:45.21,0:00:46.40,Default,,0,0,0,,{\an5\pos(340,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}kàn
+Dialogue: 1,0:00:45.21,0:00:46.40,Default,,0,0,0,,{\an5\pos(340,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}看
+Dialogue: 1,0:00:45.21,0:00:46.40,Default,,0,0,0,,{\an5\pos(440,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}kàn
+Dialogue: 1,0:00:45.21,0:00:46.40,Default,,0,0,0,,{\an5\pos(440,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}看
+Dialogue: 1,0:00:45.21,0:00:46.40,Default,,0,0,0,,{\an5\pos(554,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shēn
+Dialogue: 1,0:00:45.21,0:00:46.40,Default,,0,0,0,,{\an5\pos(554,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}身
+Dialogue: 1,0:00:45.21,0:00:46.40,Default,,0,0,0,,{\an5\pos(666,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}xià
+Dialogue: 1,0:00:45.21,0:00:46.40,Default,,0,0,0,,{\an5\pos(666,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}下
+Dialogue: 1,0:00:45.21,0:00:46.40,Default,,0,0,0,,{\an5\pos(752,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}。
+Dialogue: 0,0:00:46.84,0:00:48.99,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\3c&H00587D9E&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:00:46.84,0:00:48.99,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\bord0\shad0\p1}m 245 313 l 244 316 l 242 317 l 240 318 l 238 317 l 236 316 l 235 313 l 236 310 l 238 309 l 240 308 l 242 309 l 244 310 c m 256 335 l 256 338 l 253 341 l 250 342 l 247 341 l 244 338 l 244 335 l 244 332 l 247 329 l 250 328 l 253 329 l 256 332 c m 266 357 l 265 361 l 262 364 l 258 365 l 254 364 l 251 361 l 250 357 l 251 353 l 254 350 l 258 349 l 262 350 l 265 353 c{\p0}
+Dialogue: 1,0:00:46.84,0:00:48.99,Default,,0,0,0,,{\an5\pos(169,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yě
+Dialogue: 1,0:00:46.84,0:00:48.99,Default,,0,0,0,,{\an5\pos(169,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}也
+Dialogue: 1,0:00:46.84,0:00:48.99,Default,,0,0,0,,{\an5\pos(265,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shì
+Dialogue: 1,0:00:46.84,0:00:48.99,Default,,0,0,0,,{\an5\pos(265,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}是
+Dialogue: 1,0:00:46.84,0:00:48.99,Default,,0,0,0,,{\an5\pos(351,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}。
+Dialogue: 1,0:00:46.84,0:00:48.99,Default,,0,0,0,,{\an5\pos(437,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tā
+Dialogue: 1,0:00:46.84,0:00:48.99,Default,,0,0,0,,{\an5\pos(437,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}它
+Dialogue: 1,0:00:46.84,0:00:48.99,Default,,0,0,0,,{\an5\pos(545,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}men
+Dialogue: 1,0:00:46.84,0:00:48.99,Default,,0,0,0,,{\an5\pos(545,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}们
+Dialogue: 1,0:00:46.84,0:00:48.99,Default,,0,0,0,,{\an5\pos(652,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}kě
+Dialogue: 1,0:00:46.84,0:00:48.99,Default,,0,0,0,,{\an5\pos(652,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}可
+Dialogue: 1,0:00:46.84,0:00:48.99,Default,,0,0,0,,{\an5\pos(752,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}méi
+Dialogue: 1,0:00:46.84,0:00:48.99,Default,,0,0,0,,{\an5\pos(752,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}没
+Dialogue: 1,0:00:46.84,0:00:48.99,Default,,0,0,0,,{\an5\pos(881,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhǎng
+Dialogue: 1,0:00:46.84,0:00:48.99,Default,,0,0,0,,{\an5\pos(881,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}长
+Dialogue: 0,0:00:49.01,0:00:49.69,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\3c&H00587D9E&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:00:49.01,0:00:49.69,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\bord0\shad0\p1}m 245 313 l 244 316 l 242 317 l 240 318 l 238 317 l 236 316 l 235 313 l 236 310 l 238 309 l 240 308 l 242 309 l 244 310 c m 256 335 l 256 338 l 253 341 l 250 342 l 247 341 l 244 338 l 244 335 l 244 332 l 247 329 l 250 328 l 253 329 l 256 332 c m 266 357 l 265 361 l 262 364 l 258 365 l 254 364 l 251 361 l 250 357 l 251 353 l 254 350 l 258 349 l 262 350 l 265 353 c{\p0}
+Dialogue: 1,0:00:49.01,0:00:49.69,Default,,0,0,0,,{\an5\pos(502,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tuǐ
+Dialogue: 1,0:00:49.01,0:00:49.69,Default,,0,0,0,,{\an5\pos(502,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}腿
+Dialogue: 1,0:00:49.01,0:00:49.69,Default,,0,0,0,,{\an5\pos(588,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}。
+Dialogue: 0,0:00:50.13,0:00:52.18,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:00:50.13,0:00:52.18,Default,,0,0,0,,{\an5\pos(189,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shù
+Dialogue: 1,0:00:50.13,0:00:52.18,Default,,0,0,0,,{\an5\pos(189,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}树
+Dialogue: 1,0:00:50.13,0:00:52.18,Default,,0,0,0,,{\an5\pos(288,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yè
+Dialogue: 1,0:00:50.13,0:00:52.18,Default,,0,0,0,,{\an5\pos(288,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}叶
+Dialogue: 1,0:00:50.13,0:00:52.18,Default,,0,0,0,,{\an5\pos(384,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shā
+Dialogue: 1,0:00:50.13,0:00:52.18,Default,,0,0,0,,{\an5\pos(384,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}沙
+Dialogue: 1,0:00:50.13,0:00:52.18,Default,,0,0,0,,{\an5\pos(482,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shā
+Dialogue: 1,0:00:50.13,0:00:52.18,Default,,0,0,0,,{\an5\pos(482,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}沙
+Dialogue: 1,0:00:50.13,0:00:52.18,Default,,0,0,0,,{\an5\pos(602,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}xiǎng
+Dialogue: 1,0:00:50.13,0:00:52.18,Default,,0,0,0,,{\an5\pos(602,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}响
+Dialogue: 1,0:00:50.13,0:00:52.18,Default,,0,0,0,,{\an5\pos(711,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}。
+Dialogue: 1,0:00:50.13,0:00:52.18,Default,,0,0,0,,{\an5\pos(797,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}bié
+Dialogue: 1,0:00:50.13,0:00:52.18,Default,,0,0,0,,{\an5\pos(797,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}别
+Dialogue: 1,0:00:50.13,0:00:52.18,Default,,0,0,0,,{\an5\pos(893,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}de
+Dialogue: 1,0:00:50.13,0:00:52.18,Default,,0,0,0,,{\an5\pos(893,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}的
+Dialogue: 0,0:00:52.20,0:00:53.89,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:00:52.20,0:00:53.89,Default,,0,0,0,,{\an5\pos(191,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}niǎo
+Dialogue: 1,0:00:52.20,0:00:53.89,Default,,0,0,0,,{\an5\pos(191,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}鸟
+Dialogue: 1,0:00:52.20,0:00:53.89,Default,,0,0,0,,{\an5\pos(297,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}fēi
+Dialogue: 1,0:00:52.20,0:00:53.89,Default,,0,0,0,,{\an5\pos(297,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}飞
+Dialogue: 1,0:00:52.20,0:00:53.89,Default,,0,0,0,,{\an5\pos(398,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}guò
+Dialogue: 1,0:00:52.20,0:00:53.89,Default,,0,0,0,,{\an5\pos(398,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}过
+Dialogue: 1,0:00:52.20,0:00:53.89,Default,,0,0,0,,{\an5\pos(499,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}qù
+Dialogue: 1,0:00:52.20,0:00:53.89,Default,,0,0,0,,{\an5\pos(499,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}去
+Dialogue: 1,0:00:52.20,0:00:53.89,Default,,0,0,0,,{\an5\pos(595,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}le
+Dialogue: 1,0:00:52.20,0:00:53.89,Default,,0,0,0,,{\an5\pos(595,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}了
+Dialogue: 1,0:00:52.20,0:00:53.89,Default,,0,0,0,,{\an5\pos(681,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 1,0:00:52.20,0:00:53.89,Default,,0,0,0,,{\an5\pos(769,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yuè
+Dialogue: 1,0:00:52.20,0:00:53.89,Default,,0,0,0,,{\an5\pos(769,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}月
+Dialogue: 1,0:00:52.20,0:00:53.89,Default,,0,0,0,,{\an5\pos(883,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}liàng
+Dialogue: 1,0:00:52.20,0:00:53.89,Default,,0,0,0,,{\an5\pos(883,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}亮
+Dialogue: 0,0:00:53.91,0:00:55.14,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:00:53.91,0:00:55.14,Default,,0,0,0,,{\an5\pos(247,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}cóng
+Dialogue: 1,0:00:53.91,0:00:55.14,Default,,0,0,0,,{\an5\pos(247,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}从
+Dialogue: 1,0:00:53.91,0:00:55.14,Default,,0,0,0,,{\an5\pos(360,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhī
+Dialogue: 1,0:00:53.91,0:00:55.14,Default,,0,0,0,,{\an5\pos(360,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}枝
+Dialogue: 1,0:00:53.91,0:00:55.14,Default,,0,0,0,,{\an5\pos(457,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}chà
+Dialogue: 1,0:00:53.91,0:00:55.14,Default,,0,0,0,,{\an5\pos(457,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}杈
+Dialogue: 1,0:00:53.91,0:00:55.14,Default,,0,0,0,,{\an5\pos(555,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}jiān
+Dialogue: 1,0:00:53.91,0:00:55.14,Default,,0,0,0,,{\an5\pos(555,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}间
+Dialogue: 1,0:00:53.91,0:00:55.14,Default,,0,0,0,,{\an5\pos(653,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}lù
+Dialogue: 1,0:00:53.91,0:00:55.14,Default,,0,0,0,,{\an5\pos(653,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}露
+Dialogue: 1,0:00:53.91,0:00:55.14,Default,,0,0,0,,{\an5\pos(751,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}chū
+Dialogue: 1,0:00:53.91,0:00:55.14,Default,,0,0,0,,{\an5\pos(751,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}出
+Dialogue: 1,0:00:53.91,0:00:55.14,Default,,0,0,0,,{\an5\pos(849,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yì
+Dialogue: 1,0:00:53.91,0:00:55.14,Default,,0,0,0,,{\an5\pos(849,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}一
+Dialogue: 0,0:00:55.16,0:00:56.66,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:00:55.16,0:00:56.66,Default,,0,0,0,,{\an5\pos(199,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}diǎn
+Dialogue: 1,0:00:55.16,0:00:56.66,Default,,0,0,0,,{\an5\pos(199,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}点
+Dialogue: 1,0:00:55.16,0:00:56.66,Default,,0,0,0,,{\an5\pos(295,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 1,0:00:55.16,0:00:56.66,Default,,0,0,0,,{\an5\pos(381,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tā
+Dialogue: 1,0:00:55.16,0:00:56.66,Default,,0,0,0,,{\an5\pos(381,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}他
+Dialogue: 1,0:00:55.16,0:00:56.66,Default,,0,0,0,,{\an5\pos(477,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}hái
+Dialogue: 1,0:00:55.16,0:00:56.66,Default,,0,0,0,,{\an5\pos(477,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}还
+Dialogue: 1,0:00:55.16,0:00:56.66,Default,,0,0,0,,{\an5\pos(573,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dé
+Dialogue: 1,0:00:55.16,0:00:56.66,Default,,0,0,0,,{\an5\pos(573,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}得
+Dialogue: 1,0:00:55.16,0:00:56.66,Default,,0,0,0,,{\an5\pos(669,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}liú
+Dialogue: 1,0:00:55.16,0:00:56.66,Default,,0,0,0,,{\an5\pos(669,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}留
+Dialogue: 1,0:00:55.16,0:00:56.66,Default,,0,0,0,,{\an5\pos(765,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zài
+Dialogue: 1,0:00:55.16,0:00:56.66,Default,,0,0,0,,{\an5\pos(765,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}在
+Dialogue: 1,0:00:55.16,0:00:56.66,Default,,0,0,0,,{\an5\pos(876,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}cháo
+Dialogue: 1,0:00:55.16,0:00:56.66,Default,,0,0,0,,{\an5\pos(876,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}巢
+Dialogue: 0,0:00:56.68,0:00:58.49,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:00:56.68,0:00:58.49,Default,,0,0,0,,{\an5\pos(212,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}lǐ
+Dialogue: 1,0:00:56.68,0:00:58.49,Default,,0,0,0,,{\an5\pos(212,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}里
+Dialogue: 1,0:00:56.68,0:00:58.49,Default,,0,0,0,,{\an5\pos(298,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}。
+Dialogue: 1,0:00:56.68,0:00:58.49,Default,,0,0,0,,{\an5\pos(384,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tā
+Dialogue: 1,0:00:56.68,0:00:58.49,Default,,0,0,0,,{\an5\pos(384,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}他
+Dialogue: 1,0:00:56.68,0:00:58.49,Default,,0,0,0,,{\an5\pos(480,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shì
+Dialogue: 1,0:00:56.68,0:00:58.49,Default,,0,0,0,,{\an5\pos(480,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}试
+Dialogue: 1,0:00:56.68,0:00:58.49,Default,,0,0,0,,{\an5\pos(576,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhe
+Dialogue: 1,0:00:56.68,0:00:58.49,Default,,0,0,0,,{\an5\pos(576,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}着
+Dialogue: 1,0:00:56.68,0:00:58.49,Default,,0,0,0,,{\an5\pos(673,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tái
+Dialogue: 1,0:00:56.68,0:00:58.49,Default,,0,0,0,,{\an5\pos(673,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}抬
+Dialogue: 1,0:00:56.68,0:00:58.49,Default,,0,0,0,,{\an5\pos(769,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}qǐ
+Dialogue: 1,0:00:56.68,0:00:58.49,Default,,0,0,0,,{\an5\pos(769,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}起
+Dialogue: 1,0:00:56.68,0:00:58.49,Default,,0,0,0,,{\an5\pos(867,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zuǒ
+Dialogue: 1,0:00:56.68,0:00:58.49,Default,,0,0,0,,{\an5\pos(867,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}左
+Dialogue: 0,0:00:58.51,0:01:00.49,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:00:58.51,0:01:00.49,Default,,0,0,0,,{\an5\pos(142,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tuǐ
+Dialogue: 1,0:00:58.51,0:01:00.49,Default,,0,0,0,,{\an5\pos(142,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}腿
+Dialogue: 1,0:00:58.51,0:01:00.49,Default,,0,0,0,,{\an5\pos(228,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 1,0:00:58.51,0:01:00.49,Default,,0,0,0,,{\an5\pos(333,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}gāng
+Dialogue: 1,0:00:58.51,0:01:00.49,Default,,0,0,0,,{\an5\pos(333,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}刚
+Dialogue: 1,0:00:58.51,0:01:00.49,Default,,0,0,0,,{\an5\pos(450,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shū
+Dialogue: 1,0:00:58.51,0:01:00.49,Default,,0,0,0,,{\an5\pos(450,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}舒
+Dialogue: 1,0:00:58.51,0:01:00.49,Default,,0,0,0,,{\an5\pos(548,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}fú
+Dialogue: 1,0:00:58.51,0:01:00.49,Default,,0,0,0,,{\an5\pos(548,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}服
+Dialogue: 1,0:00:58.51,0:01:00.49,Default,,0,0,0,,{\an5\pos(644,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yì
+Dialogue: 1,0:00:58.51,0:01:00.49,Default,,0,0,0,,{\an5\pos(644,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}一
+Dialogue: 1,0:00:58.51,0:01:00.49,Default,,0,0,0,,{\an5\pos(750,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}diǎn
+Dialogue: 1,0:00:58.51,0:01:00.49,Default,,0,0,0,,{\an5\pos(750,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}点
+Dialogue: 1,0:00:58.51,0:01:00.49,Default,,0,0,0,,{\an5\pos(847,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 1,0:00:58.51,0:01:00.49,Default,,0,0,0,,{\an5\pos(935,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yòu
+Dialogue: 1,0:00:58.51,0:01:00.49,Default,,0,0,0,,{\an5\pos(935,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}右
+Dialogue: 0,0:01:00.51,0:01:01.69,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:00.51,0:01:01.69,Default,,0,0,0,,{\an5\pos(340,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tuǐ
+Dialogue: 1,0:01:00.51,0:01:01.69,Default,,0,0,0,,{\an5\pos(340,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}腿
+Dialogue: 1,0:01:00.51,0:01:01.69,Default,,0,0,0,,{\an5\pos(438,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yòu
+Dialogue: 1,0:01:00.51,0:01:01.69,Default,,0,0,0,,{\an5\pos(438,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}又
+Dialogue: 1,0:01:00.51,0:01:01.69,Default,,0,0,0,,{\an5\pos(553,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}suān
+Dialogue: 1,0:01:00.51,0:01:01.69,Default,,0,0,0,,{\an5\pos(553,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}酸
+Dialogue: 1,0:01:00.51,0:01:01.69,Default,,0,0,0,,{\an5\pos(664,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}le
+Dialogue: 1,0:01:00.51,0:01:01.69,Default,,0,0,0,,{\an5\pos(664,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}了
+Dialogue: 1,0:01:00.51,0:01:01.69,Default,,0,0,0,,{\an5\pos(750,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}。
+Dialogue: 0,0:01:01.87,0:01:03.01,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:01.87,0:01:03.01,Default,,0,0,0,,{\an5\pos(234,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yuán
+Dialogue: 1,0:01:01.87,0:01:03.01,Default,,0,0,0,,{\an5\pos(234,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}圆
+Dialogue: 1,0:01:01.87,0:01:03.01,Default,,0,0,0,,{\an5\pos(363,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yuán
+Dialogue: 1,0:01:01.87,0:01:03.01,Default,,0,0,0,,{\an5\pos(363,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}圆
+Dialogue: 1,0:01:01.87,0:01:03.01,Default,,0,0,0,,{\an5\pos(475,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}péi
+Dialogue: 1,0:01:01.87,0:01:03.01,Default,,0,0,0,,{\an5\pos(475,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}陪
+Dialogue: 1,0:01:01.87,0:01:03.01,Default,,0,0,0,,{\an5\pos(571,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tā
+Dialogue: 1,0:01:01.87,0:01:03.01,Default,,0,0,0,,{\an5\pos(571,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}他
+Dialogue: 1,0:01:01.87,0:01:03.01,Default,,0,0,0,,{\an5\pos(669,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}liáo
+Dialogue: 1,0:01:01.87,0:01:03.01,Default,,0,0,0,,{\an5\pos(669,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}聊
+Dialogue: 1,0:01:01.87,0:01:03.01,Default,,0,0,0,,{\an5\pos(766,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}le
+Dialogue: 1,0:01:01.87,0:01:03.01,Default,,0,0,0,,{\an5\pos(766,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}了
+Dialogue: 1,0:01:01.87,0:01:03.01,Default,,0,0,0,,{\an5\pos(862,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}huì
+Dialogue: 1,0:01:01.87,0:01:03.01,Default,,0,0,0,,{\an5\pos(862,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}会
+Dialogue: 0,0:01:03.02,0:01:04.45,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:03.02,0:01:04.45,Default,,0,0,0,,{\an5\pos(212,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}er
+Dialogue: 1,0:01:03.02,0:01:04.45,Default,,0,0,0,,{\an5\pos(212,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}儿
+Dialogue: 1,0:01:03.02,0:01:04.45,Default,,0,0,0,,{\an5\pos(298,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 1,0:01:03.02,0:01:04.45,Default,,0,0,0,,{\an5\pos(384,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}fēi
+Dialogue: 1,0:01:03.02,0:01:04.45,Default,,0,0,0,,{\an5\pos(384,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}飞
+Dialogue: 1,0:01:03.02,0:01:04.45,Default,,0,0,0,,{\an5\pos(480,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}huí
+Dialogue: 1,0:01:03.02,0:01:04.45,Default,,0,0,0,,{\an5\pos(480,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}回
+Dialogue: 1,0:01:03.02,0:01:04.45,Default,,0,0,0,,{\an5\pos(576,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zì
+Dialogue: 1,0:01:03.02,0:01:04.45,Default,,0,0,0,,{\an5\pos(576,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}自
+Dialogue: 1,0:01:03.02,0:01:04.45,Default,,0,0,0,,{\an5\pos(672,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}jǐ
+Dialogue: 1,0:01:03.02,0:01:04.45,Default,,0,0,0,,{\an5\pos(672,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}己
+Dialogue: 1,0:01:03.02,0:01:04.45,Default,,0,0,0,,{\an5\pos(768,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}de
+Dialogue: 1,0:01:03.02,0:01:04.45,Default,,0,0,0,,{\an5\pos(768,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}的
+Dialogue: 1,0:01:03.02,0:01:04.45,Default,,0,0,0,,{\an5\pos(866,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shù
+Dialogue: 1,0:01:03.02,0:01:04.45,Default,,0,0,0,,{\an5\pos(866,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}树
+Dialogue: 0,0:01:04.47,0:01:06.82,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:04.47,0:01:06.82,Default,,0,0,0,,{\an5\pos(157,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dòng
+Dialogue: 1,0:01:04.47,0:01:06.82,Default,,0,0,0,,{\an5\pos(157,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}洞
+Dialogue: 1,0:01:04.47,0:01:06.82,Default,,0,0,0,,{\an5\pos(262,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}。
+Dialogue: 1,0:01:04.47,0:01:06.82,Default,,0,0,0,,{\an5\pos(348,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}sì
+Dialogue: 1,0:01:04.47,0:01:06.82,Default,,0,0,0,,{\an5\pos(348,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}四
+Dialogue: 1,0:01:04.47,0:01:06.82,Default,,0,0,0,,{\an5\pos(461,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhōu
+Dialogue: 1,0:01:04.47,0:01:06.82,Default,,0,0,0,,{\an5\pos(461,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}周
+Dialogue: 1,0:01:04.47,0:01:06.82,Default,,0,0,0,,{\an5\pos(576,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}jìng
+Dialogue: 1,0:01:04.47,0:01:06.82,Default,,0,0,0,,{\an5\pos(576,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}静
+Dialogue: 1,0:01:04.47,0:01:06.82,Default,,0,0,0,,{\an5\pos(675,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}xià
+Dialogue: 1,0:01:04.47,0:01:06.82,Default,,0,0,0,,{\an5\pos(675,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}下
+Dialogue: 1,0:01:04.47,0:01:06.82,Default,,0,0,0,,{\an5\pos(771,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}lái
+Dialogue: 1,0:01:04.47,0:01:06.82,Default,,0,0,0,,{\an5\pos(771,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}来
+Dialogue: 1,0:01:04.47,0:01:06.82,Default,,0,0,0,,{\an5\pos(857,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 1,0:01:04.47,0:01:06.82,Default,,0,0,0,,{\an5\pos(943,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}bà
+Dialogue: 1,0:01:04.47,0:01:06.82,Default,,0,0,0,,{\an5\pos(943,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}爸
+Dialogue: 0,0:01:06.83,0:01:08.35,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:06.83,0:01:08.35,Default,,0,0,0,,{\an5\pos(227,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}bà
+Dialogue: 1,0:01:06.83,0:01:08.35,Default,,0,0,0,,{\an5\pos(227,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}爸
+Dialogue: 1,0:01:06.83,0:01:08.35,Default,,0,0,0,,{\an5\pos(328,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tīng
+Dialogue: 1,0:01:06.83,0:01:08.35,Default,,0,0,0,,{\an5\pos(328,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}听
+Dialogue: 1,0:01:06.83,0:01:08.35,Default,,0,0,0,,{\an5\pos(432,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}jiàn
+Dialogue: 1,0:01:06.83,0:01:08.35,Default,,0,0,0,,{\an5\pos(432,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}见
+Dialogue: 1,0:01:06.83,0:01:08.35,Default,,0,0,0,,{\an5\pos(545,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}cháo
+Dialogue: 1,0:01:06.83,0:01:08.35,Default,,0,0,0,,{\an5\pos(545,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}巢
+Dialogue: 1,0:01:06.83,0:01:08.35,Default,,0,0,0,,{\an5\pos(656,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dǐ
+Dialogue: 1,0:01:06.83,0:01:08.35,Default,,0,0,0,,{\an5\pos(656,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}底
+Dialogue: 1,0:01:06.83,0:01:08.35,Default,,0,0,0,,{\an5\pos(754,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yǒu
+Dialogue: 1,0:01:06.83,0:01:08.35,Default,,0,0,0,,{\an5\pos(754,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}有
+Dialogue: 1,0:01:06.83,0:01:08.35,Default,,0,0,0,,{\an5\pos(853,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}xì
+Dialogue: 1,0:01:06.83,0:01:08.35,Default,,0,0,0,,{\an5\pos(853,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}细
+Dialogue: 0,0:01:08.36,0:01:10.22,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:08.36,0:01:10.22,Default,,0,0,0,,{\an5\pos(182,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}xì
+Dialogue: 1,0:01:08.36,0:01:10.22,Default,,0,0,0,,{\an5\pos(182,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}细
+Dialogue: 1,0:01:08.36,0:01:10.22,Default,,0,0,0,,{\an5\pos(278,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}de
+Dialogue: 1,0:01:08.36,0:01:10.22,Default,,0,0,0,,{\an5\pos(278,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}的
+Dialogue: 1,0:01:08.36,0:01:10.22,Default,,0,0,0,,{\an5\pos(374,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}mó
+Dialogue: 1,0:01:08.36,0:01:10.22,Default,,0,0,0,,{\an5\pos(374,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}摩
+Dialogue: 1,0:01:08.36,0:01:10.22,Default,,0,0,0,,{\an5\pos(470,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}cā
+Dialogue: 1,0:01:08.36,0:01:10.22,Default,,0,0,0,,{\an5\pos(470,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}擦
+Dialogue: 1,0:01:08.36,0:01:10.22,Default,,0,0,0,,{\an5\pos(596,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shēng
+Dialogue: 1,0:01:08.36,0:01:10.22,Default,,0,0,0,,{\an5\pos(596,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}声
+Dialogue: 1,0:01:08.36,0:01:10.22,Default,,0,0,0,,{\an5\pos(713,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}。
+Dialogue: 1,0:01:08.36,0:01:10.22,Default,,0,0,0,,{\an5\pos(799,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tā
+Dialogue: 1,0:01:08.36,0:01:10.22,Default,,0,0,0,,{\an5\pos(799,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}他
+Dialogue: 1,0:01:08.36,0:01:10.22,Default,,0,0,0,,{\an5\pos(896,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}lián
+Dialogue: 1,0:01:08.36,0:01:10.22,Default,,0,0,0,,{\an5\pos(896,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}连
+Dialogue: 0,0:01:10.23,0:01:11.78,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:10.23,0:01:11.78,Default,,0,0,0,,{\an5\pos(198,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}máng
+Dialogue: 1,0:01:10.23,0:01:11.78,Default,,0,0,0,,{\an5\pos(198,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}忙
+Dialogue: 1,0:01:10.23,0:01:11.78,Default,,0,0,0,,{\an5\pos(320,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dī
+Dialogue: 1,0:01:10.23,0:01:11.78,Default,,0,0,0,,{\an5\pos(320,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}低
+Dialogue: 1,0:01:10.23,0:01:11.78,Default,,0,0,0,,{\an5\pos(416,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tóu
+Dialogue: 1,0:01:10.23,0:01:11.78,Default,,0,0,0,,{\an5\pos(416,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}头
+Dialogue: 1,0:01:10.23,0:01:11.78,Default,,0,0,0,,{\an5\pos(502,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 1,0:01:10.23,0:01:11.78,Default,,0,0,0,,{\an5\pos(604,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yuán
+Dialogue: 1,0:01:10.23,0:01:11.78,Default,,0,0,0,,{\an5\pos(604,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}原
+Dialogue: 1,0:01:10.23,0:01:11.78,Default,,0,0,0,,{\an5\pos(717,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}lái
+Dialogue: 1,0:01:10.23,0:01:11.78,Default,,0,0,0,,{\an5\pos(717,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}来
+Dialogue: 1,0:01:10.23,0:01:11.78,Default,,0,0,0,,{\an5\pos(813,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shì
+Dialogue: 1,0:01:10.23,0:01:11.78,Default,,0,0,0,,{\an5\pos(813,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}是
+Dialogue: 1,0:01:10.23,0:01:11.78,Default,,0,0,0,,{\an5\pos(909,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zì
+Dialogue: 1,0:01:10.23,0:01:11.78,Default,,0,0,0,,{\an5\pos(909,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}自
+Dialogue: 0,0:01:11.79,0:01:13.47,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:11.79,0:01:13.47,Default,,0,0,0,,{\an5\pos(158,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}jǐ
+Dialogue: 1,0:01:11.79,0:01:13.47,Default,,0,0,0,,{\an5\pos(158,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}己
+Dialogue: 1,0:01:11.79,0:01:13.47,Default,,0,0,0,,{\an5\pos(259,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}nuó
+Dialogue: 1,0:01:11.79,0:01:13.47,Default,,0,0,0,,{\an5\pos(259,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}挪
+Dialogue: 1,0:01:11.79,0:01:13.47,Default,,0,0,0,,{\an5\pos(380,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dòng
+Dialogue: 1,0:01:11.79,0:01:13.47,Default,,0,0,0,,{\an5\pos(380,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}动
+Dialogue: 1,0:01:11.79,0:01:13.47,Default,,0,0,0,,{\an5\pos(496,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shí
+Dialogue: 1,0:01:11.79,0:01:13.47,Default,,0,0,0,,{\an5\pos(496,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}时
+Dialogue: 1,0:01:11.79,0:01:13.47,Default,,0,0,0,,{\an5\pos(582,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 1,0:01:11.79,0:01:13.47,Default,,0,0,0,,{\an5\pos(683,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhuǎ
+Dialogue: 1,0:01:11.79,0:01:13.47,Default,,0,0,0,,{\an5\pos(683,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}爪
+Dialogue: 1,0:01:11.79,0:01:13.47,Default,,0,0,0,,{\an5\pos(795,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zi
+Dialogue: 1,0:01:11.79,0:01:13.47,Default,,0,0,0,,{\an5\pos(795,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}子
+Dialogue: 1,0:01:11.79,0:01:13.47,Default,,0,0,0,,{\an5\pos(906,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}cèng
+Dialogue: 1,0:01:11.79,0:01:13.47,Default,,0,0,0,,{\an5\pos(906,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}蹭
+Dialogue: 0,0:01:13.49,0:01:14.62,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:13.49,0:01:14.62,Default,,0,0,0,,{\an5\pos(356,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dào
+Dialogue: 1,0:01:13.49,0:01:14.62,Default,,0,0,0,,{\an5\pos(356,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}到
+Dialogue: 1,0:01:13.49,0:01:14.62,Default,,0,0,0,,{\an5\pos(456,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}le
+Dialogue: 1,0:01:13.49,0:01:14.62,Default,,0,0,0,,{\an5\pos(456,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}了
+Dialogue: 1,0:01:13.49,0:01:14.62,Default,,0,0,0,,{\an5\pos(554,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shù
+Dialogue: 1,0:01:13.49,0:01:14.62,Default,,0,0,0,,{\an5\pos(554,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}树
+Dialogue: 1,0:01:13.49,0:01:14.62,Default,,0,0,0,,{\an5\pos(652,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhī
+Dialogue: 1,0:01:13.49,0:01:14.62,Default,,0,0,0,,{\an5\pos(652,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}枝
+Dialogue: 1,0:01:13.49,0:01:14.62,Default,,0,0,0,,{\an5\pos(738,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}。
+Dialogue: 0,0:01:15.06,0:01:17.17,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\3c&H00587D9E&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:01:15.06,0:01:17.17,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\bord0\shad0\p1}m 245 313 l 244 316 l 242 317 l 240 318 l 238 317 l 236 316 l 235 313 l 236 310 l 238 309 l 240 308 l 242 309 l 244 310 c m 256 335 l 256 338 l 253 341 l 250 342 l 247 341 l 244 338 l 244 335 l 244 332 l 247 329 l 250 328 l 253 329 l 256 332 c m 266 357 l 265 361 l 262 364 l 258 365 l 254 364 l 251 361 l 250 357 l 251 353 l 254 350 l 258 349 l 262 350 l 265 353 c{\p0}
+Dialogue: 1,0:01:15.06,0:01:17.17,Default,,0,0,0,,{\an5\pos(210,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}xià
+Dialogue: 1,0:01:15.06,0:01:17.17,Default,,0,0,0,,{\an5\pos(210,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}吓
+Dialogue: 1,0:01:15.06,0:01:17.17,Default,,0,0,0,,{\an5\pos(306,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}wǒ
+Dialogue: 1,0:01:15.06,0:01:17.17,Default,,0,0,0,,{\an5\pos(306,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}我
+Dialogue: 1,0:01:15.06,0:01:17.17,Default,,0,0,0,,{\an5\pos(402,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yì
+Dialogue: 1,0:01:15.06,0:01:17.17,Default,,0,0,0,,{\an5\pos(402,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}一
+Dialogue: 1,0:01:15.06,0:01:17.17,Default,,0,0,0,,{\an5\pos(502,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tiào
+Dialogue: 1,0:01:15.06,0:01:17.17,Default,,0,0,0,,{\an5\pos(502,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}跳
+Dialogue: 1,0:01:15.06,0:01:17.17,Default,,0,0,0,,{\an5\pos(592,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}。
+Dialogue: 1,0:01:15.06,0:01:17.17,Default,,0,0,0,,{\an5\pos(678,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}wǒ
+Dialogue: 1,0:01:15.06,0:01:17.17,Default,,0,0,0,,{\an5\pos(678,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}我
+Dialogue: 1,0:01:15.06,0:01:17.17,Default,,0,0,0,,{\an5\pos(774,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}hái
+Dialogue: 1,0:01:15.06,0:01:17.17,Default,,0,0,0,,{\an5\pos(774,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}还
+Dialogue: 1,0:01:15.06,0:01:17.17,Default,,0,0,0,,{\an5\pos(870,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yǐ
+Dialogue: 1,0:01:15.06,0:01:17.17,Default,,0,0,0,,{\an5\pos(870,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}以
+Dialogue: 0,0:01:17.18,0:01:19.29,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\3c&H00587D9E&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:01:17.18,0:01:19.29,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\bord0\shad0\p1}m 245 313 l 244 316 l 242 317 l 240 318 l 238 317 l 236 316 l 235 313 l 236 310 l 238 309 l 240 308 l 242 309 l 244 310 c m 256 335 l 256 338 l 253 341 l 250 342 l 247 341 l 244 338 l 244 335 l 244 332 l 247 329 l 250 328 l 253 329 l 256 332 c m 266 357 l 265 361 l 262 364 l 258 365 l 254 364 l 251 361 l 250 357 l 251 353 l 254 350 l 258 349 l 262 350 l 265 353 c{\p0}
+Dialogue: 1,0:01:17.18,0:01:19.29,Default,,0,0,0,,{\an5\pos(199,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}wéi
+Dialogue: 1,0:01:17.18,0:01:19.29,Default,,0,0,0,,{\an5\pos(199,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}为
+Dialogue: 1,0:01:17.18,0:01:19.29,Default,,0,0,0,,{\an5\pos(295,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}nǐ
+Dialogue: 1,0:01:17.18,0:01:19.29,Default,,0,0,0,,{\an5\pos(295,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}你
+Dialogue: 1,0:01:17.18,0:01:19.29,Default,,0,0,0,,{\an5\pos(403,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}men
+Dialogue: 1,0:01:17.18,0:01:19.29,Default,,0,0,0,,{\an5\pos(403,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}们
+Dialogue: 1,0:01:17.18,0:01:19.29,Default,,0,0,0,,{\an5\pos(512,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yào
+Dialogue: 1,0:01:17.18,0:01:19.29,Default,,0,0,0,,{\an5\pos(512,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}要
+Dialogue: 1,0:01:17.18,0:01:19.29,Default,,0,0,0,,{\an5\pos(611,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}chū
+Dialogue: 1,0:01:17.18,0:01:19.29,Default,,0,0,0,,{\an5\pos(611,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}出
+Dialogue: 1,0:01:17.18,0:01:19.29,Default,,0,0,0,,{\an5\pos(709,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}lái
+Dialogue: 1,0:01:17.18,0:01:19.29,Default,,0,0,0,,{\an5\pos(709,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}来
+Dialogue: 1,0:01:17.18,0:01:19.29,Default,,0,0,0,,{\an5\pos(805,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}le
+Dialogue: 1,0:01:17.18,0:01:19.29,Default,,0,0,0,,{\an5\pos(805,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}了
+Dialogue: 1,0:01:17.18,0:01:19.29,Default,,0,0,0,,{\an5\pos(891,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}。
+Dialogue: 0,0:01:19.73,0:01:21.41,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:19.73,0:01:21.41,Default,,0,0,0,,{\an5\pos(156,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tā
+Dialogue: 1,0:01:19.73,0:01:21.41,Default,,0,0,0,,{\an5\pos(156,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}他
+Dialogue: 1,0:01:19.73,0:01:21.41,Default,,0,0,0,,{\an5\pos(264,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}màn
+Dialogue: 1,0:01:19.73,0:01:21.41,Default,,0,0,0,,{\an5\pos(264,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}慢
+Dialogue: 1,0:01:19.73,0:01:21.41,Default,,0,0,0,,{\an5\pos(384,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}màn
+Dialogue: 1,0:01:19.73,0:01:21.41,Default,,0,0,0,,{\an5\pos(384,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}慢
+Dialogue: 1,0:01:19.73,0:01:21.41,Default,,0,0,0,,{\an5\pos(495,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tiáo
+Dialogue: 1,0:01:19.73,0:01:21.41,Default,,0,0,0,,{\an5\pos(495,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}调
+Dialogue: 1,0:01:19.73,0:01:21.41,Default,,0,0,0,,{\an5\pos(625,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhěng
+Dialogue: 1,0:01:19.73,0:01:21.41,Default,,0,0,0,,{\an5\pos(625,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}整
+Dialogue: 1,0:01:19.73,0:01:21.41,Default,,0,0,0,,{\an5\pos(752,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zī
+Dialogue: 1,0:01:19.73,0:01:21.41,Default,,0,0,0,,{\an5\pos(752,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}姿
+Dialogue: 1,0:01:19.73,0:01:21.41,Default,,0,0,0,,{\an5\pos(848,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shì
+Dialogue: 1,0:01:19.73,0:01:21.41,Default,,0,0,0,,{\an5\pos(848,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}势
+Dialogue: 1,0:01:19.73,0:01:21.41,Default,,0,0,0,,{\an5\pos(934,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 0,0:01:21.42,0:01:22.69,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:21.42,0:01:22.69,Default,,0,0,0,,{\an5\pos(204,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}ràng
+Dialogue: 1,0:01:21.42,0:01:22.69,Default,,0,0,0,,{\an5\pos(204,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}让
+Dialogue: 1,0:01:21.42,0:01:22.69,Default,,0,0,0,,{\an5\pos(337,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}xiōng
+Dialogue: 1,0:01:21.42,0:01:22.69,Default,,0,0,0,,{\an5\pos(337,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}胸
+Dialogue: 1,0:01:21.42,0:01:22.69,Default,,0,0,0,,{\an5\pos(467,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}qián
+Dialogue: 1,0:01:21.42,0:01:22.69,Default,,0,0,0,,{\an5\pos(467,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}前
+Dialogue: 1,0:01:21.42,0:01:22.69,Default,,0,0,0,,{\an5\pos(574,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}róu
+Dialogue: 1,0:01:21.42,0:01:22.69,Default,,0,0,0,,{\an5\pos(574,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}柔
+Dialogue: 1,0:01:21.42,0:01:22.69,Default,,0,0,0,,{\an5\pos(684,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}ruǎn
+Dialogue: 1,0:01:21.42,0:01:22.69,Default,,0,0,0,,{\an5\pos(684,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}软
+Dialogue: 1,0:01:21.42,0:01:22.69,Default,,0,0,0,,{\an5\pos(794,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}de
+Dialogue: 1,0:01:21.42,0:01:22.69,Default,,0,0,0,,{\an5\pos(794,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}的
+Dialogue: 1,0:01:21.42,0:01:22.69,Default,,0,0,0,,{\an5\pos(890,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yǔ
+Dialogue: 1,0:01:21.42,0:01:22.69,Default,,0,0,0,,{\an5\pos(890,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}羽
+Dialogue: 0,0:01:22.71,0:01:24.84,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:22.71,0:01:24.84,Default,,0,0,0,,{\an5\pos(189,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}máo
+Dialogue: 1,0:01:22.71,0:01:24.84,Default,,0,0,0,,{\an5\pos(189,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}毛
+Dialogue: 1,0:01:22.71,0:01:24.84,Default,,0,0,0,,{\an5\pos(296,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}fù
+Dialogue: 1,0:01:22.71,0:01:24.84,Default,,0,0,0,,{\an5\pos(296,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}覆
+Dialogue: 1,0:01:22.71,0:01:24.84,Default,,0,0,0,,{\an5\pos(396,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}hǎo
+Dialogue: 1,0:01:22.71,0:01:24.84,Default,,0,0,0,,{\an5\pos(396,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}好
+Dialogue: 1,0:01:22.71,0:01:24.84,Default,,0,0,0,,{\an5\pos(513,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}liǎng
+Dialogue: 1,0:01:22.71,0:01:24.84,Default,,0,0,0,,{\an5\pos(513,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}两
+Dialogue: 1,0:01:22.71,0:01:24.84,Default,,0,0,0,,{\an5\pos(625,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}kē
+Dialogue: 1,0:01:22.71,0:01:24.84,Default,,0,0,0,,{\an5\pos(625,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}颗
+Dialogue: 1,0:01:22.71,0:01:24.84,Default,,0,0,0,,{\an5\pos(725,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dàn
+Dialogue: 1,0:01:22.71,0:01:24.84,Default,,0,0,0,,{\an5\pos(725,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}蛋
+Dialogue: 1,0:01:22.71,0:01:24.84,Default,,0,0,0,,{\an5\pos(815,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}。
+Dialogue: 1,0:01:22.71,0:01:24.84,Default,,0,0,0,,{\an5\pos(902,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhè
+Dialogue: 1,0:01:22.71,0:01:24.84,Default,,0,0,0,,{\an5\pos(902,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}这
+Dialogue: 0,0:01:24.86,0:01:26.41,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:24.86,0:01:26.41,Default,,0,0,0,,{\an5\pos(173,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yì
+Dialogue: 1,0:01:24.86,0:01:26.41,Default,,0,0,0,,{\an5\pos(173,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}一
+Dialogue: 1,0:01:24.86,0:01:26.41,Default,,0,0,0,,{\an5\pos(269,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}huí
+Dialogue: 1,0:01:24.86,0:01:26.41,Default,,0,0,0,,{\an5\pos(269,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}回
+Dialogue: 1,0:01:24.86,0:01:26.41,Default,,0,0,0,,{\an5\pos(355,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 1,0:01:24.86,0:01:26.41,Default,,0,0,0,,{\an5\pos(441,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tā
+Dialogue: 1,0:01:24.86,0:01:26.41,Default,,0,0,0,,{\an5\pos(441,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}他
+Dialogue: 1,0:01:24.86,0:01:26.41,Default,,0,0,0,,{\an5\pos(568,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhōng
+Dialogue: 1,0:01:24.86,0:01:26.41,Default,,0,0,0,,{\an5\pos(568,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}终
+Dialogue: 1,0:01:24.86,0:01:26.41,Default,,0,0,0,,{\an5\pos(695,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yú
+Dialogue: 1,0:01:24.86,0:01:26.41,Default,,0,0,0,,{\an5\pos(695,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}于
+Dialogue: 1,0:01:24.86,0:01:26.41,Default,,0,0,0,,{\an5\pos(793,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zuò
+Dialogue: 1,0:01:24.86,0:01:26.41,Default,,0,0,0,,{\an5\pos(793,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}坐
+Dialogue: 1,0:01:24.86,0:01:26.41,Default,,0,0,0,,{\an5\pos(899,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}wěn
+Dialogue: 1,0:01:24.86,0:01:26.41,Default,,0,0,0,,{\an5\pos(899,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}稳
+Dialogue: 0,0:01:26.42,0:01:26.98,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:26.42,0:01:26.98,Default,,0,0,0,,{\an5\pos(502,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}le
+Dialogue: 1,0:01:26.42,0:01:26.98,Default,,0,0,0,,{\an5\pos(502,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}了
+Dialogue: 1,0:01:26.42,0:01:26.98,Default,,0,0,0,,{\an5\pos(588,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}。
+Dialogue: 0,0:01:27.16,0:01:28.64,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:27.16,0:01:28.64,Default,,0,0,0,,{\an5\pos(194,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}bù
+Dialogue: 1,0:01:27.16,0:01:28.64,Default,,0,0,0,,{\an5\pos(194,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}不
+Dialogue: 1,0:01:27.16,0:01:28.64,Default,,0,0,0,,{\an5\pos(290,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}jiǔ
+Dialogue: 1,0:01:27.16,0:01:28.64,Default,,0,0,0,,{\an5\pos(290,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}久
+Dialogue: 1,0:01:27.16,0:01:28.64,Default,,0,0,0,,{\an5\pos(376,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 1,0:01:27.16,0:01:28.64,Default,,0,0,0,,{\an5\pos(473,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}māo
+Dialogue: 1,0:01:27.16,0:01:28.64,Default,,0,0,0,,{\an5\pos(473,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}猫
+Dialogue: 1,0:01:27.16,0:01:28.64,Default,,0,0,0,,{\an5\pos(580,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tóu
+Dialogue: 1,0:01:27.16,0:01:28.64,Default,,0,0,0,,{\an5\pos(580,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}头
+Dialogue: 1,0:01:27.16,0:01:28.64,Default,,0,0,0,,{\an5\pos(685,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yīng
+Dialogue: 1,0:01:27.16,0:01:28.64,Default,,0,0,0,,{\an5\pos(685,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}鹰
+Dialogue: 1,0:01:27.16,0:01:28.64,Default,,0,0,0,,{\an5\pos(790,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}mā
+Dialogue: 1,0:01:27.16,0:01:28.64,Default,,0,0,0,,{\an5\pos(790,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}妈
+Dialogue: 1,0:01:27.16,0:01:28.64,Default,,0,0,0,,{\an5\pos(886,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}mā
+Dialogue: 1,0:01:27.16,0:01:28.64,Default,,0,0,0,,{\an5\pos(886,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}妈
+Dialogue: 0,0:01:28.66,0:01:30.52,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:28.66,0:01:30.52,Default,,0,0,0,,{\an5\pos(199,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}huí
+Dialogue: 1,0:01:28.66,0:01:30.52,Default,,0,0,0,,{\an5\pos(199,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}回
+Dialogue: 1,0:01:28.66,0:01:30.52,Default,,0,0,0,,{\an5\pos(295,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}lái
+Dialogue: 1,0:01:28.66,0:01:30.52,Default,,0,0,0,,{\an5\pos(295,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}来
+Dialogue: 1,0:01:28.66,0:01:30.52,Default,,0,0,0,,{\an5\pos(391,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}le
+Dialogue: 1,0:01:28.66,0:01:30.52,Default,,0,0,0,,{\an5\pos(391,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}了
+Dialogue: 1,0:01:28.66,0:01:30.52,Default,,0,0,0,,{\an5\pos(477,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}。
+Dialogue: 1,0:01:28.66,0:01:30.52,Default,,0,0,0,,{\an5\pos(563,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tā
+Dialogue: 1,0:01:28.66,0:01:30.52,Default,,0,0,0,,{\an5\pos(563,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}她
+Dialogue: 1,0:01:28.66,0:01:30.52,Default,,0,0,0,,{\an5\pos(659,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}luò
+Dialogue: 1,0:01:28.66,0:01:30.52,Default,,0,0,0,,{\an5\pos(659,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}落
+Dialogue: 1,0:01:28.66,0:01:30.52,Default,,0,0,0,,{\an5\pos(755,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zài
+Dialogue: 1,0:01:28.66,0:01:30.52,Default,,0,0,0,,{\an5\pos(755,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}在
+Dialogue: 1,0:01:28.66,0:01:30.52,Default,,0,0,0,,{\an5\pos(866,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}cháo
+Dialogue: 1,0:01:28.66,0:01:30.52,Default,,0,0,0,,{\an5\pos(866,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}巢
+Dialogue: 0,0:01:30.54,0:01:32.03,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:30.54,0:01:32.03,Default,,0,0,0,,{\an5\pos(185,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}biān
+Dialogue: 1,0:01:30.54,0:01:32.03,Default,,0,0,0,,{\an5\pos(185,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}边
+Dialogue: 1,0:01:30.54,0:01:32.03,Default,,0,0,0,,{\an5\pos(282,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 1,0:01:30.54,0:01:32.03,Default,,0,0,0,,{\an5\pos(371,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}méi
+Dialogue: 1,0:01:30.54,0:01:32.03,Default,,0,0,0,,{\an5\pos(371,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}没
+Dialogue: 1,0:01:30.54,0:01:32.03,Default,,0,0,0,,{\an5\pos(472,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yǒu
+Dialogue: 1,0:01:30.54,0:01:32.03,Default,,0,0,0,,{\an5\pos(472,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}有
+Dialogue: 1,0:01:30.54,0:01:32.03,Default,,0,0,0,,{\an5\pos(571,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}lì
+Dialogue: 1,0:01:30.54,0:01:32.03,Default,,0,0,0,,{\an5\pos(571,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}立
+Dialogue: 1,0:01:30.54,0:01:32.03,Default,,0,0,0,,{\an5\pos(667,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}kè
+Dialogue: 1,0:01:30.54,0:01:32.03,Default,,0,0,0,,{\an5\pos(667,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}刻
+Dialogue: 1,0:01:30.54,0:01:32.03,Default,,0,0,0,,{\an5\pos(786,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}wǎng
+Dialogue: 1,0:01:30.54,0:01:32.03,Default,,0,0,0,,{\an5\pos(786,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}往
+Dialogue: 1,0:01:30.54,0:01:32.03,Default,,0,0,0,,{\an5\pos(905,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}lǐ
+Dialogue: 1,0:01:30.54,0:01:32.03,Default,,0,0,0,,{\an5\pos(905,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}里
+Dialogue: 0,0:01:32.04,0:01:32.82,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:32.04,0:01:32.82,Default,,0,0,0,,{\an5\pos(454,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}miàn
+Dialogue: 1,0:01:32.04,0:01:32.82,Default,,0,0,0,,{\an5\pos(454,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}面
+Dialogue: 1,0:01:32.04,0:01:32.82,Default,,0,0,0,,{\an5\pos(568,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}jǐ
+Dialogue: 1,0:01:32.04,0:01:32.82,Default,,0,0,0,,{\an5\pos(568,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}挤
+Dialogue: 1,0:01:32.04,0:01:32.82,Default,,0,0,0,,{\an5\pos(654,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}。
+Dialogue: 0,0:01:33.26,0:01:34.37,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F4FCF8&\3c&H00739177&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:01:33.26,0:01:34.37,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F4FCF8&\bord0\shad0\p1}m 825 313 l 824 316 l 822 317 l 820 318 l 818 317 l 816 316 l 815 313 l 816 310 l 818 309 l 820 308 l 822 309 l 824 310 c m 836 335 l 836 338 l 833 341 l 830 342 l 827 341 l 824 338 l 824 335 l 824 332 l 827 329 l 830 328 l 833 329 l 836 332 c m 846 357 l 845 361 l 842 364 l 838 365 l 834 364 l 831 361 l 830 357 l 831 353 l 834 350 l 838 349 l 842 350 l 845 353 c{\p0}
+Dialogue: 1,0:01:33.26,0:01:34.37,Default,,0,0,0,,{\an5\pos(390,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zěn
+Dialogue: 1,0:01:33.26,0:01:34.37,Default,,0,0,0,,{\an5\pos(390,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}怎
+Dialogue: 1,0:01:33.26,0:01:34.37,Default,,0,0,0,,{\an5\pos(486,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}me
+Dialogue: 1,0:01:33.26,0:01:34.37,Default,,0,0,0,,{\an5\pos(486,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}么
+Dialogue: 1,0:01:33.26,0:01:34.37,Default,,0,0,0,,{\an5\pos(599,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yàng
+Dialogue: 1,0:01:33.26,0:01:34.37,Default,,0,0,0,,{\an5\pos(599,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}样
+Dialogue: 1,0:01:33.26,0:01:34.37,Default,,0,0,0,,{\an5\pos(701,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}？
+Dialogue: 0,0:01:34.81,0:01:36.91,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\3c&H00587D9E&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:01:34.81,0:01:36.91,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\bord0\shad0\p1}m 245 313 l 244 316 l 242 317 l 240 318 l 238 317 l 236 316 l 235 313 l 236 310 l 238 309 l 240 308 l 242 309 l 244 310 c m 256 335 l 256 338 l 253 341 l 250 342 l 247 341 l 244 338 l 244 335 l 244 332 l 247 329 l 250 328 l 253 329 l 256 332 c m 266 357 l 265 361 l 262 364 l 258 365 l 254 364 l 251 361 l 250 357 l 251 353 l 254 350 l 258 349 l 262 350 l 265 353 c{\p0}
+Dialogue: 1,0:01:34.81,0:01:36.91,Default,,0,0,0,,{\an5\pos(188,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tā
+Dialogue: 1,0:01:34.81,0:01:36.91,Default,,0,0,0,,{\an5\pos(188,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}它
+Dialogue: 1,0:01:34.81,0:01:36.91,Default,,0,0,0,,{\an5\pos(296,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}men
+Dialogue: 1,0:01:34.81,0:01:36.91,Default,,0,0,0,,{\an5\pos(296,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}们
+Dialogue: 1,0:01:34.81,0:01:36.91,Default,,0,0,0,,{\an5\pos(408,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}hěn
+Dialogue: 1,0:01:34.81,0:01:36.91,Default,,0,0,0,,{\an5\pos(408,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}很
+Dialogue: 1,0:01:34.81,0:01:36.91,Default,,0,0,0,,{\an5\pos(512,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}hǎo
+Dialogue: 1,0:01:34.81,0:01:36.91,Default,,0,0,0,,{\an5\pos(512,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}好
+Dialogue: 1,0:01:34.81,0:01:36.91,Default,,0,0,0,,{\an5\pos(602,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}。
+Dialogue: 1,0:01:34.81,0:01:36.91,Default,,0,0,0,,{\an5\pos(688,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}wǒ
+Dialogue: 1,0:01:34.81,0:01:36.91,Default,,0,0,0,,{\an5\pos(688,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}我
+Dialogue: 1,0:01:34.81,0:01:36.91,Default,,0,0,0,,{\an5\pos(787,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dào
+Dialogue: 1,0:01:34.81,0:01:36.91,Default,,0,0,0,,{\an5\pos(787,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}倒
+Dialogue: 1,0:01:34.81,0:01:36.91,Default,,0,0,0,,{\an5\pos(890,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yǒu
+Dialogue: 1,0:01:34.81,0:01:36.91,Default,,0,0,0,,{\an5\pos(890,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}有
+Dialogue: 0,0:01:36.92,0:01:39.40,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\3c&H00587D9E&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:01:36.92,0:01:39.40,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\bord0\shad0\p1}m 245 313 l 244 316 l 242 317 l 240 318 l 238 317 l 236 316 l 235 313 l 236 310 l 238 309 l 240 308 l 242 309 l 244 310 c m 256 335 l 256 338 l 253 341 l 250 342 l 247 341 l 244 338 l 244 335 l 244 332 l 247 329 l 250 328 l 253 329 l 256 332 c m 266 357 l 265 361 l 262 364 l 258 365 l 254 364 l 251 361 l 250 357 l 251 353 l 254 350 l 258 349 l 262 350 l 265 353 c{\p0}
+Dialogue: 1,0:01:36.92,0:01:39.40,Default,,0,0,0,,{\an5\pos(198,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}hǎo
+Dialogue: 1,0:01:36.92,0:01:39.40,Default,,0,0,0,,{\an5\pos(198,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}好
+Dialogue: 1,0:01:36.92,0:01:39.40,Default,,0,0,0,,{\an5\pos(298,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}jǐ
+Dialogue: 1,0:01:36.92,0:01:39.40,Default,,0,0,0,,{\an5\pos(298,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}几
+Dialogue: 1,0:01:36.92,0:01:39.40,Default,,0,0,0,,{\an5\pos(394,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}gè
+Dialogue: 1,0:01:36.92,0:01:39.40,Default,,0,0,0,,{\an5\pos(394,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}个
+Dialogue: 1,0:01:36.92,0:01:39.40,Default,,0,0,0,,{\an5\pos(490,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dì
+Dialogue: 1,0:01:36.92,0:01:39.40,Default,,0,0,0,,{\an5\pos(490,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}地
+Dialogue: 1,0:01:36.92,0:01:39.40,Default,,0,0,0,,{\an5\pos(598,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}fāng
+Dialogue: 1,0:01:36.92,0:01:39.40,Default,,0,0,0,,{\an5\pos(598,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}方
+Dialogue: 1,0:01:36.92,0:01:39.40,Default,,0,0,0,,{\an5\pos(706,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}bù
+Dialogue: 1,0:01:36.92,0:01:39.40,Default,,0,0,0,,{\an5\pos(706,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}不
+Dialogue: 1,0:01:36.92,0:01:39.40,Default,,0,0,0,,{\an5\pos(806,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}hǎo
+Dialogue: 1,0:01:36.92,0:01:39.40,Default,,0,0,0,,{\an5\pos(806,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}好
+Dialogue: 1,0:01:36.92,0:01:39.40,Default,,0,0,0,,{\an5\pos(896,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}。
+Dialogue: 0,0:01:39.84,0:01:41.33,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:39.84,0:01:41.33,Default,,0,0,0,,{\an5\pos(149,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tā
+Dialogue: 1,0:01:39.84,0:01:41.33,Default,,0,0,0,,{\an5\pos(149,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}他
+Dialogue: 1,0:01:39.84,0:01:41.33,Default,,0,0,0,,{\an5\pos(265,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dòng
+Dialogue: 1,0:01:39.84,0:01:41.33,Default,,0,0,0,,{\an5\pos(265,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}动
+Dialogue: 1,0:01:39.84,0:01:41.33,Default,,0,0,0,,{\an5\pos(400,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dòng
+Dialogue: 1,0:01:39.84,0:01:41.33,Default,,0,0,0,,{\an5\pos(400,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}动
+Dialogue: 1,0:01:39.84,0:01:41.33,Default,,0,0,0,,{\an5\pos(533,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}jiāng
+Dialogue: 1,0:01:39.84,0:01:41.33,Default,,0,0,0,,{\an5\pos(533,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}僵
+Dialogue: 1,0:01:39.84,0:01:41.33,Default,,0,0,0,,{\an5\pos(654,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yìng
+Dialogue: 1,0:01:39.84,0:01:41.33,Default,,0,0,0,,{\an5\pos(654,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}硬
+Dialogue: 1,0:01:39.84,0:01:41.33,Default,,0,0,0,,{\an5\pos(759,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}de
+Dialogue: 1,0:01:39.84,0:01:41.33,Default,,0,0,0,,{\an5\pos(759,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}的
+Dialogue: 1,0:01:39.84,0:01:41.33,Default,,0,0,0,,{\an5\pos(855,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tuǐ
+Dialogue: 1,0:01:39.84,0:01:41.33,Default,,0,0,0,,{\an5\pos(855,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}腿
+Dialogue: 1,0:01:39.84,0:01:41.33,Default,,0,0,0,,{\an5\pos(941,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 0,0:01:41.35,0:01:42.45,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:41.35,0:01:42.45,Default,,0,0,0,,{\an5\pos(242,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}mā
+Dialogue: 1,0:01:41.35,0:01:42.45,Default,,0,0,0,,{\an5\pos(242,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}妈
+Dialogue: 1,0:01:41.35,0:01:42.45,Default,,0,0,0,,{\an5\pos(338,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}mā
+Dialogue: 1,0:01:41.35,0:01:42.45,Default,,0,0,0,,{\an5\pos(338,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}妈
+Dialogue: 1,0:01:41.35,0:01:42.45,Default,,0,0,0,,{\an5\pos(434,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}rěn
+Dialogue: 1,0:01:41.35,0:01:42.45,Default,,0,0,0,,{\an5\pos(434,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}忍
+Dialogue: 1,0:01:41.35,0:01:42.45,Default,,0,0,0,,{\an5\pos(530,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}bù
+Dialogue: 1,0:01:41.35,0:01:42.45,Default,,0,0,0,,{\an5\pos(530,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}不
+Dialogue: 1,0:01:41.35,0:01:42.45,Default,,0,0,0,,{\an5\pos(628,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhù
+Dialogue: 1,0:01:41.35,0:01:42.45,Default,,0,0,0,,{\an5\pos(628,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}住
+Dialogue: 1,0:01:41.35,0:01:42.45,Default,,0,0,0,,{\an5\pos(734,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}xiào
+Dialogue: 1,0:01:41.35,0:01:42.45,Default,,0,0,0,,{\an5\pos(734,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}笑
+Dialogue: 1,0:01:41.35,0:01:42.45,Default,,0,0,0,,{\an5\pos(838,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}le
+Dialogue: 1,0:01:41.35,0:01:42.45,Default,,0,0,0,,{\an5\pos(838,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}了
+Dialogue: 0,0:01:42.46,0:01:43.21,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:42.46,0:01:43.21,Default,,0,0,0,,{\an5\pos(454,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yì
+Dialogue: 1,0:01:42.46,0:01:43.21,Default,,0,0,0,,{\an5\pos(454,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}一
+Dialogue: 1,0:01:42.46,0:01:43.21,Default,,0,0,0,,{\an5\pos(550,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}xià
+Dialogue: 1,0:01:42.46,0:01:43.21,Default,,0,0,0,,{\an5\pos(550,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}下
+Dialogue: 1,0:01:42.46,0:01:43.21,Default,,0,0,0,,{\an5\pos(636,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}。
+Dialogue: 0,0:01:43.65,0:01:45.95,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\3c&H00587D9E&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:01:43.65,0:01:45.95,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\bord0\shad0\p1}m 245 313 l 244 316 l 242 317 l 240 318 l 238 317 l 236 316 l 235 313 l 236 310 l 238 309 l 240 308 l 242 309 l 244 310 c m 256 335 l 256 338 l 253 341 l 250 342 l 247 341 l 244 338 l 244 335 l 244 332 l 247 329 l 250 328 l 253 329 l 256 332 c m 266 357 l 265 361 l 262 364 l 258 365 l 254 364 l 251 361 l 250 357 l 251 353 l 254 350 l 258 349 l 262 350 l 265 353 c{\p0}
+Dialogue: 1,0:01:43.65,0:01:45.95,Default,,0,0,0,,{\an5\pos(186,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}nǐ
+Dialogue: 1,0:01:43.65,0:01:45.95,Default,,0,0,0,,{\an5\pos(186,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}你
+Dialogue: 1,0:01:43.65,0:01:45.95,Default,,0,0,0,,{\an5\pos(293,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}píng
+Dialogue: 1,0:01:43.65,0:01:45.95,Default,,0,0,0,,{\an5\pos(293,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}平
+Dialogue: 1,0:01:43.65,0:01:45.95,Default,,0,0,0,,{\an5\pos(401,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shí
+Dialogue: 1,0:01:43.65,0:01:45.95,Default,,0,0,0,,{\an5\pos(401,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}时
+Dialogue: 1,0:01:43.65,0:01:45.95,Default,,0,0,0,,{\an5\pos(497,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yě
+Dialogue: 1,0:01:43.65,0:01:45.95,Default,,0,0,0,,{\an5\pos(497,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}也
+Dialogue: 1,0:01:43.65,0:01:45.95,Default,,0,0,0,,{\an5\pos(593,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shì
+Dialogue: 1,0:01:43.65,0:01:45.95,Default,,0,0,0,,{\an5\pos(593,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}是
+Dialogue: 1,0:01:43.65,0:01:45.95,Default,,0,0,0,,{\an5\pos(689,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhè
+Dialogue: 1,0:01:43.65,0:01:45.95,Default,,0,0,0,,{\an5\pos(689,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}这
+Dialogue: 1,0:01:43.65,0:01:45.95,Default,,0,0,0,,{\an5\pos(802,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yàng
+Dialogue: 1,0:01:43.65,0:01:45.95,Default,,0,0,0,,{\an5\pos(802,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}样
+Dialogue: 1,0:01:43.65,0:01:45.95,Default,,0,0,0,,{\an5\pos(904,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}，
+Dialogue: 0,0:01:45.97,0:01:47.51,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\3c&H00587D9E&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:01:45.97,0:01:47.51,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\bord0\shad0\p1}m 245 313 l 244 316 l 242 317 l 240 318 l 238 317 l 236 316 l 235 313 l 236 310 l 238 309 l 240 308 l 242 309 l 244 310 c m 256 335 l 256 338 l 253 341 l 250 342 l 247 341 l 244 338 l 244 335 l 244 332 l 247 329 l 250 328 l 253 329 l 256 332 c m 266 357 l 265 361 l 262 364 l 258 365 l 254 364 l 251 361 l 250 357 l 251 353 l 254 350 l 258 349 l 262 350 l 265 353 c{\p0}
+Dialogue: 1,0:01:45.97,0:01:47.51,Default,,0,0,0,,{\an5\pos(338,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yì
+Dialogue: 1,0:01:45.97,0:01:47.51,Default,,0,0,0,,{\an5\pos(338,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}一
+Dialogue: 1,0:01:45.97,0:01:47.51,Default,,0,0,0,,{\an5\pos(434,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhí
+Dialogue: 1,0:01:45.97,0:01:47.51,Default,,0,0,0,,{\an5\pos(434,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}直
+Dialogue: 1,0:01:45.97,0:01:47.51,Default,,0,0,0,,{\an5\pos(549,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}děng
+Dialogue: 1,0:01:45.97,0:01:47.51,Default,,0,0,0,,{\an5\pos(549,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}等
+Dialogue: 1,0:01:45.97,0:01:47.51,Default,,0,0,0,,{\an5\pos(665,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhe
+Dialogue: 1,0:01:45.97,0:01:47.51,Default,,0,0,0,,{\an5\pos(665,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}着
+Dialogue: 1,0:01:45.97,0:01:47.51,Default,,0,0,0,,{\an5\pos(752,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}？
+Dialogue: 0,0:01:47.95,0:01:50.59,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F4FCF8&\3c&H00739177&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:01:47.95,0:01:50.59,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F4FCF8&\bord0\shad0\p1}m 825 313 l 824 316 l 822 317 l 820 318 l 818 317 l 816 316 l 815 313 l 816 310 l 818 309 l 820 308 l 822 309 l 824 310 c m 836 335 l 836 338 l 833 341 l 830 342 l 827 341 l 824 338 l 824 335 l 824 332 l 827 329 l 830 328 l 833 329 l 836 332 c m 846 357 l 845 361 l 842 364 l 838 365 l 834 364 l 831 361 l 830 357 l 831 353 l 834 350 l 838 349 l 842 350 l 845 353 c{\p0}
+Dialogue: 1,0:01:47.95,0:01:50.59,Default,,0,0,0,,{\an5\pos(152,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yě
+Dialogue: 1,0:01:47.95,0:01:50.59,Default,,0,0,0,,{\an5\pos(152,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}也
+Dialogue: 1,0:01:47.95,0:01:50.59,Default,,0,0,0,,{\an5\pos(248,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}huì
+Dialogue: 1,0:01:47.95,0:01:50.59,Default,,0,0,0,,{\an5\pos(248,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}会
+Dialogue: 1,0:01:47.95,0:01:50.59,Default,,0,0,0,,{\an5\pos(363,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}huàn
+Dialogue: 1,0:01:47.95,0:01:50.59,Default,,0,0,0,,{\an5\pos(363,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}换
+Dialogue: 1,0:01:47.95,0:01:50.59,Default,,0,0,0,,{\an5\pos(478,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zī
+Dialogue: 1,0:01:47.95,0:01:50.59,Default,,0,0,0,,{\an5\pos(478,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}姿
+Dialogue: 1,0:01:47.95,0:01:50.59,Default,,0,0,0,,{\an5\pos(574,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shì
+Dialogue: 1,0:01:47.95,0:01:50.59,Default,,0,0,0,,{\an5\pos(574,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}势
+Dialogue: 1,0:01:47.95,0:01:50.59,Default,,0,0,0,,{\an5\pos(660,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}。
+Dialogue: 1,0:01:47.95,0:01:50.59,Default,,0,0,0,,{\an5\pos(746,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}bù
+Dialogue: 1,0:01:47.95,0:01:50.59,Default,,0,0,0,,{\an5\pos(746,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}不
+Dialogue: 1,0:01:47.95,0:01:50.59,Default,,0,0,0,,{\an5\pos(847,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}guò
+Dialogue: 1,0:01:47.95,0:01:50.59,Default,,0,0,0,,{\an5\pos(847,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}过
+Dialogue: 1,0:01:47.95,0:01:50.59,Default,,0,0,0,,{\an5\pos(938,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}，
+Dialogue: 0,0:01:50.61,0:01:52.58,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F4FCF8&\3c&H00739177&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:01:50.61,0:01:52.58,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F4FCF8&\bord0\shad0\p1}m 825 313 l 824 316 l 822 317 l 820 318 l 818 317 l 816 316 l 815 313 l 816 310 l 818 309 l 820 308 l 822 309 l 824 310 c m 836 335 l 836 338 l 833 341 l 830 342 l 827 341 l 824 338 l 824 335 l 824 332 l 827 329 l 830 328 l 833 329 l 836 332 c m 846 357 l 845 361 l 842 364 l 838 365 l 834 364 l 831 361 l 830 357 l 831 353 l 834 350 l 838 349 l 842 350 l 845 353 c{\p0}
+Dialogue: 1,0:01:50.61,0:01:52.58,Default,,0,0,0,,{\an5\pos(190,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zǒng
+Dialogue: 1,0:01:50.61,0:01:52.58,Default,,0,0,0,,{\an5\pos(190,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}总
+Dialogue: 1,0:01:50.61,0:01:52.58,Default,,0,0,0,,{\an5\pos(304,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yào
+Dialogue: 1,0:01:50.61,0:01:52.58,Default,,0,0,0,,{\an5\pos(304,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}要
+Dialogue: 1,0:01:50.61,0:01:52.58,Default,,0,0,0,,{\an5\pos(411,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}diàn
+Dialogue: 1,0:01:50.61,0:01:52.58,Default,,0,0,0,,{\an5\pos(411,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}惦
+Dialogue: 1,0:01:50.61,0:01:52.58,Default,,0,0,0,,{\an5\pos(517,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}jì
+Dialogue: 1,0:01:50.61,0:01:52.58,Default,,0,0,0,,{\an5\pos(517,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}记
+Dialogue: 1,0:01:50.61,0:01:52.58,Default,,0,0,0,,{\an5\pos(614,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhe
+Dialogue: 1,0:01:50.61,0:01:52.58,Default,,0,0,0,,{\an5\pos(614,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}着
+Dialogue: 1,0:01:50.61,0:01:52.58,Default,,0,0,0,,{\an5\pos(711,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tā
+Dialogue: 1,0:01:50.61,0:01:52.58,Default,,0,0,0,,{\an5\pos(711,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}它
+Dialogue: 1,0:01:50.61,0:01:52.58,Default,,0,0,0,,{\an5\pos(819,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}men
+Dialogue: 1,0:01:50.61,0:01:52.58,Default,,0,0,0,,{\an5\pos(819,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}们
+Dialogue: 1,0:01:50.61,0:01:52.58,Default,,0,0,0,,{\an5\pos(916,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}。
+Dialogue: 0,0:01:53.02,0:01:54.19,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:53.02,0:01:54.19,Default,,0,0,0,,{\an5\pos(229,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}bà
+Dialogue: 1,0:01:53.02,0:01:54.19,Default,,0,0,0,,{\an5\pos(229,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}爸
+Dialogue: 1,0:01:53.02,0:01:54.19,Default,,0,0,0,,{\an5\pos(325,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}bà
+Dialogue: 1,0:01:53.02,0:01:54.19,Default,,0,0,0,,{\an5\pos(325,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}爸
+Dialogue: 1,0:01:53.02,0:01:54.19,Default,,0,0,0,,{\an5\pos(429,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}xiǎo
+Dialogue: 1,0:01:53.02,0:01:54.19,Default,,0,0,0,,{\an5\pos(429,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}小
+Dialogue: 1,0:01:53.02,0:01:54.19,Default,,0,0,0,,{\an5\pos(532,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}xīn
+Dialogue: 1,0:01:53.02,0:01:54.19,Default,,0,0,0,,{\an5\pos(532,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}心
+Dialogue: 1,0:01:53.02,0:01:54.19,Default,,0,0,0,,{\an5\pos(628,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dì
+Dialogue: 1,0:01:53.02,0:01:54.19,Default,,0,0,0,,{\an5\pos(628,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}地
+Dialogue: 1,0:01:53.02,0:01:54.19,Default,,0,0,0,,{\an5\pos(740,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhàn
+Dialogue: 1,0:01:53.02,0:01:54.19,Default,,0,0,0,,{\an5\pos(740,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}站
+Dialogue: 1,0:01:53.02,0:01:54.19,Default,,0,0,0,,{\an5\pos(851,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}qǐ
+Dialogue: 1,0:01:53.02,0:01:54.19,Default,,0,0,0,,{\an5\pos(851,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}起
+Dialogue: 0,0:01:54.20,0:01:55.81,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:54.20,0:01:55.81,Default,,0,0,0,,{\an5\pos(209,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}lái
+Dialogue: 1,0:01:54.20,0:01:55.81,Default,,0,0,0,,{\an5\pos(209,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}来
+Dialogue: 1,0:01:54.20,0:01:55.81,Default,,0,0,0,,{\an5\pos(295,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}。
+Dialogue: 1,0:01:54.20,0:01:55.81,Default,,0,0,0,,{\an5\pos(381,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}mā
+Dialogue: 1,0:01:54.20,0:01:55.81,Default,,0,0,0,,{\an5\pos(381,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}妈
+Dialogue: 1,0:01:54.20,0:01:55.81,Default,,0,0,0,,{\an5\pos(477,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}mā
+Dialogue: 1,0:01:54.20,0:01:55.81,Default,,0,0,0,,{\an5\pos(477,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}妈
+Dialogue: 1,0:01:54.20,0:01:55.81,Default,,0,0,0,,{\an5\pos(573,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}jiē
+Dialogue: 1,0:01:54.20,0:01:55.81,Default,,0,0,0,,{\an5\pos(573,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}接
+Dialogue: 1,0:01:54.20,0:01:55.81,Default,,0,0,0,,{\an5\pos(674,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}guò
+Dialogue: 1,0:01:54.20,0:01:55.81,Default,,0,0,0,,{\an5\pos(674,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}过
+Dialogue: 1,0:01:54.20,0:01:55.81,Default,,0,0,0,,{\an5\pos(775,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tā
+Dialogue: 1,0:01:54.20,0:01:55.81,Default,,0,0,0,,{\an5\pos(775,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}他
+Dialogue: 1,0:01:54.20,0:01:55.81,Default,,0,0,0,,{\an5\pos(871,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}de
+Dialogue: 1,0:01:54.20,0:01:55.81,Default,,0,0,0,,{\an5\pos(871,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}的
+Dialogue: 0,0:01:55.83,0:01:57.59,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:55.83,0:01:57.59,Default,,0,0,0,,{\an5\pos(182,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}wèi
+Dialogue: 1,0:01:55.83,0:01:57.59,Default,,0,0,0,,{\an5\pos(182,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}位
+Dialogue: 1,0:01:55.83,0:01:57.59,Default,,0,0,0,,{\an5\pos(278,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhì
+Dialogue: 1,0:01:55.83,0:01:57.59,Default,,0,0,0,,{\an5\pos(278,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}置
+Dialogue: 1,0:01:55.83,0:01:57.59,Default,,0,0,0,,{\an5\pos(364,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 1,0:01:55.83,0:01:57.59,Default,,0,0,0,,{\an5\pos(450,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}bǎ
+Dialogue: 1,0:01:55.83,0:01:57.59,Default,,0,0,0,,{\an5\pos(450,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}把
+Dialogue: 1,0:01:55.83,0:01:57.59,Default,,0,0,0,,{\an5\pos(563,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}liǎng
+Dialogue: 1,0:01:55.83,0:01:57.59,Default,,0,0,0,,{\an5\pos(563,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}两
+Dialogue: 1,0:01:55.83,0:01:57.59,Default,,0,0,0,,{\an5\pos(675,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}kē
+Dialogue: 1,0:01:55.83,0:01:57.59,Default,,0,0,0,,{\an5\pos(675,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}颗
+Dialogue: 1,0:01:55.83,0:01:57.59,Default,,0,0,0,,{\an5\pos(775,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dàn
+Dialogue: 1,0:01:55.83,0:01:57.59,Default,,0,0,0,,{\an5\pos(775,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}蛋
+Dialogue: 1,0:01:55.83,0:01:57.59,Default,,0,0,0,,{\an5\pos(886,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}lǒng
+Dialogue: 1,0:01:55.83,0:01:57.59,Default,,0,0,0,,{\an5\pos(886,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}拢
+Dialogue: 0,0:01:57.61,0:01:59.40,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:57.61,0:01:59.40,Default,,0,0,0,,{\an5\pos(193,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dào
+Dialogue: 1,0:01:57.61,0:01:59.40,Default,,0,0,0,,{\an5\pos(193,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}到
+Dialogue: 1,0:01:57.61,0:01:59.40,Default,,0,0,0,,{\an5\pos(308,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shēn
+Dialogue: 1,0:01:57.61,0:01:59.40,Default,,0,0,0,,{\an5\pos(308,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}身
+Dialogue: 1,0:01:57.61,0:01:59.40,Default,,0,0,0,,{\an5\pos(420,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}xià
+Dialogue: 1,0:01:57.61,0:01:59.40,Default,,0,0,0,,{\an5\pos(420,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}下
+Dialogue: 1,0:01:57.61,0:01:59.40,Default,,0,0,0,,{\an5\pos(506,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}。
+Dialogue: 1,0:01:57.61,0:01:59.40,Default,,0,0,0,,{\an5\pos(592,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}bà
+Dialogue: 1,0:01:57.61,0:01:59.40,Default,,0,0,0,,{\an5\pos(592,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}爸
+Dialogue: 1,0:01:57.61,0:01:59.40,Default,,0,0,0,,{\an5\pos(688,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}bà
+Dialogue: 1,0:01:57.61,0:01:59.40,Default,,0,0,0,,{\an5\pos(688,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}爸
+Dialogue: 1,0:01:57.61,0:01:59.40,Default,,0,0,0,,{\an5\pos(787,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}méi
+Dialogue: 1,0:01:57.61,0:01:59.40,Default,,0,0,0,,{\an5\pos(787,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}没
+Dialogue: 1,0:01:57.61,0:01:59.40,Default,,0,0,0,,{\an5\pos(889,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yǒu
+Dialogue: 1,0:01:57.61,0:01:59.40,Default,,0,0,0,,{\an5\pos(889,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}有
+Dialogue: 0,0:01:59.42,0:02:01.10,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:01:59.42,0:02:01.10,Default,,0,0,0,,{\an5\pos(155,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}mǎ
+Dialogue: 1,0:01:59.42,0:02:01.10,Default,,0,0,0,,{\an5\pos(155,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}马
+Dialogue: 1,0:01:59.42,0:02:01.10,Default,,0,0,0,,{\an5\pos(281,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shàng
+Dialogue: 1,0:01:59.42,0:02:01.10,Default,,0,0,0,,{\an5\pos(281,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}上
+Dialogue: 1,0:01:59.42,0:02:01.10,Default,,0,0,0,,{\an5\pos(408,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}fēi
+Dialogue: 1,0:01:59.42,0:02:01.10,Default,,0,0,0,,{\an5\pos(408,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}飞
+Dialogue: 1,0:01:59.42,0:02:01.10,Default,,0,0,0,,{\an5\pos(505,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zǒu
+Dialogue: 1,0:01:59.42,0:02:01.10,Default,,0,0,0,,{\an5\pos(505,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}走
+Dialogue: 1,0:01:59.42,0:02:01.10,Default,,0,0,0,,{\an5\pos(593,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 1,0:01:59.42,0:02:01.10,Default,,0,0,0,,{\an5\pos(687,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}xiān
+Dialogue: 1,0:01:59.42,0:02:01.10,Default,,0,0,0,,{\an5\pos(687,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}先
+Dialogue: 1,0:01:59.42,0:02:01.10,Default,,0,0,0,,{\an5\pos(791,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}bǎ
+Dialogue: 1,0:01:59.42,0:02:01.10,Default,,0,0,0,,{\an5\pos(791,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}把
+Dialogue: 1,0:01:59.42,0:02:01.10,Default,,0,0,0,,{\an5\pos(906,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}páng
+Dialogue: 1,0:01:59.42,0:02:01.10,Default,,0,0,0,,{\an5\pos(906,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}旁
+Dialogue: 0,0:02:01.12,0:02:02.55,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:02:01.12,0:02:02.55,Default,,0,0,0,,{\an5\pos(238,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}biān
+Dialogue: 1,0:02:01.12,0:02:02.55,Default,,0,0,0,,{\an5\pos(238,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}边
+Dialogue: 1,0:02:01.12,0:02:02.55,Default,,0,0,0,,{\an5\pos(354,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}qiào
+Dialogue: 1,0:02:01.12,0:02:02.55,Default,,0,0,0,,{\an5\pos(354,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}翘
+Dialogue: 1,0:02:01.12,0:02:02.55,Default,,0,0,0,,{\an5\pos(460,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}qǐ
+Dialogue: 1,0:02:01.12,0:02:02.55,Default,,0,0,0,,{\an5\pos(460,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}起
+Dialogue: 1,0:02:01.12,0:02:02.55,Default,,0,0,0,,{\an5\pos(556,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}lái
+Dialogue: 1,0:02:01.12,0:02:02.55,Default,,0,0,0,,{\an5\pos(556,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}来
+Dialogue: 1,0:02:01.12,0:02:02.55,Default,,0,0,0,,{\an5\pos(652,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}de
+Dialogue: 1,0:02:01.12,0:02:02.55,Default,,0,0,0,,{\an5\pos(652,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}的
+Dialogue: 1,0:02:01.12,0:02:02.55,Default,,0,0,0,,{\an5\pos(748,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yì
+Dialogue: 1,0:02:01.12,0:02:02.55,Default,,0,0,0,,{\an5\pos(748,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}一
+Dialogue: 1,0:02:01.12,0:02:02.55,Default,,0,0,0,,{\an5\pos(848,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}gēn
+Dialogue: 1,0:02:01.12,0:02:02.55,Default,,0,0,0,,{\an5\pos(848,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}根
+Dialogue: 0,0:02:02.57,0:02:03.80,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:02:02.57,0:02:03.80,Default,,0,0,0,,{\an5\pos(346,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}xì
+Dialogue: 1,0:02:02.57,0:02:03.80,Default,,0,0,0,,{\an5\pos(346,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}细
+Dialogue: 1,0:02:02.57,0:02:03.80,Default,,0,0,0,,{\an5\pos(442,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhī
+Dialogue: 1,0:02:02.57,0:02:03.80,Default,,0,0,0,,{\an5\pos(442,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}枝
+Dialogue: 1,0:02:02.57,0:02:03.80,Default,,0,0,0,,{\an5\pos(538,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}bō
+Dialogue: 1,0:02:02.57,0:02:03.80,Default,,0,0,0,,{\an5\pos(538,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}拨
+Dialogue: 1,0:02:02.57,0:02:03.80,Default,,0,0,0,,{\an5\pos(646,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}píng
+Dialogue: 1,0:02:02.57,0:02:03.80,Default,,0,0,0,,{\an5\pos(646,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}平
+Dialogue: 1,0:02:02.57,0:02:03.80,Default,,0,0,0,,{\an5\pos(744,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}。
+Dialogue: 0,0:02:04.24,0:02:06.62,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\3c&H00587D9E&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:02:04.24,0:02:06.62,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\bord0\shad0\p1}m 245 313 l 244 316 l 242 317 l 240 318 l 238 317 l 236 316 l 235 313 l 236 310 l 238 309 l 240 308 l 242 309 l 244 310 c m 256 335 l 256 338 l 253 341 l 250 342 l 247 341 l 244 338 l 244 335 l 244 332 l 247 329 l 250 328 l 253 329 l 256 332 c m 266 357 l 265 361 l 262 364 l 258 365 l 254 364 l 251 361 l 250 357 l 251 353 l 254 350 l 258 349 l 262 350 l 265 353 c{\p0}
+Dialogue: 1,0:02:04.24,0:02:06.62,Default,,0,0,0,,{\an5\pos(199,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}míng
+Dialogue: 1,0:02:04.24,0:02:06.62,Default,,0,0,0,,{\an5\pos(199,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}明
+Dialogue: 1,0:02:04.24,0:02:06.62,Default,,0,0,0,,{\an5\pos(319,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tiān
+Dialogue: 1,0:02:04.24,0:02:06.62,Default,,0,0,0,,{\an5\pos(319,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}天
+Dialogue: 1,0:02:04.24,0:02:06.62,Default,,0,0,0,,{\an5\pos(419,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}wǒ
+Dialogue: 1,0:02:04.24,0:02:06.62,Default,,0,0,0,,{\an5\pos(419,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}我
+Dialogue: 1,0:02:04.24,0:02:06.62,Default,,0,0,0,,{\an5\pos(515,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zǎo
+Dialogue: 1,0:02:04.24,0:02:06.62,Default,,0,0,0,,{\an5\pos(515,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}早
+Dialogue: 1,0:02:04.24,0:02:06.62,Default,,0,0,0,,{\an5\pos(622,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}diǎn
+Dialogue: 1,0:02:04.24,0:02:06.62,Default,,0,0,0,,{\an5\pos(622,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}点
+Dialogue: 1,0:02:04.24,0:02:06.62,Default,,0,0,0,,{\an5\pos(728,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}huí
+Dialogue: 1,0:02:04.24,0:02:06.62,Default,,0,0,0,,{\an5\pos(728,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}回
+Dialogue: 1,0:02:04.24,0:02:06.62,Default,,0,0,0,,{\an5\pos(824,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}lái
+Dialogue: 1,0:02:04.24,0:02:06.62,Default,,0,0,0,,{\an5\pos(824,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}来
+Dialogue: 1,0:02:04.24,0:02:06.62,Default,,0,0,0,,{\an5\pos(910,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}。
+Dialogue: 0,0:02:06.64,0:02:08.59,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\3c&H00587D9E&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:02:06.64,0:02:08.59,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\bord0\shad0\p1}m 245 313 l 244 316 l 242 317 l 240 318 l 238 317 l 236 316 l 235 313 l 236 310 l 238 309 l 240 308 l 242 309 l 244 310 c m 256 335 l 256 338 l 253 341 l 250 342 l 247 341 l 244 338 l 244 335 l 244 332 l 247 329 l 250 328 l 253 329 l 256 332 c m 266 357 l 265 361 l 262 364 l 258 365 l 254 364 l 251 361 l 250 357 l 251 353 l 254 350 l 258 349 l 262 350 l 265 353 c{\p0}
+Dialogue: 1,0:02:06.64,0:02:08.59,Default,,0,0,0,,{\an5\pos(184,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}nǐ
+Dialogue: 1,0:02:06.64,0:02:08.59,Default,,0,0,0,,{\an5\pos(184,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}你
+Dialogue: 1,0:02:06.64,0:02:08.59,Default,,0,0,0,,{\an5\pos(303,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}xiǎng
+Dialogue: 1,0:02:06.64,0:02:08.59,Default,,0,0,0,,{\an5\pos(303,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}想
+Dialogue: 1,0:02:06.64,0:02:08.59,Default,,0,0,0,,{\an5\pos(424,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}chū
+Dialogue: 1,0:02:06.64,0:02:08.59,Default,,0,0,0,,{\an5\pos(424,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}出
+Dialogue: 1,0:02:06.64,0:02:08.59,Default,,0,0,0,,{\an5\pos(522,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}qù
+Dialogue: 1,0:02:06.64,0:02:08.59,Default,,0,0,0,,{\an5\pos(522,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}去
+Dialogue: 1,0:02:06.64,0:02:08.59,Default,,0,0,0,,{\an5\pos(618,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}de
+Dialogue: 1,0:02:06.64,0:02:08.59,Default,,0,0,0,,{\an5\pos(618,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}的
+Dialogue: 1,0:02:06.64,0:02:08.59,Default,,0,0,0,,{\an5\pos(714,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shí
+Dialogue: 1,0:02:06.64,0:02:08.59,Default,,0,0,0,,{\an5\pos(714,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}时
+Dialogue: 1,0:02:06.64,0:02:08.59,Default,,0,0,0,,{\an5\pos(815,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}hòu
+Dialogue: 1,0:02:06.64,0:02:08.59,Default,,0,0,0,,{\an5\pos(815,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}候
+Dialogue: 1,0:02:06.64,0:02:08.59,Default,,0,0,0,,{\an5\pos(906,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}，
+Dialogue: 0,0:02:08.61,0:02:09.93,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\3c&H00587D9E&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:02:08.61,0:02:09.93,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\bord0\shad0\p1}m 245 313 l 244 316 l 242 317 l 240 318 l 238 317 l 236 316 l 235 313 l 236 310 l 238 309 l 240 308 l 242 309 l 244 310 c m 256 335 l 256 338 l 253 341 l 250 342 l 247 341 l 244 338 l 244 335 l 244 332 l 247 329 l 250 328 l 253 329 l 256 332 c m 266 357 l 265 361 l 262 364 l 258 365 l 254 364 l 251 361 l 250 357 l 251 353 l 254 350 l 258 349 l 262 350 l 265 353 c{\p0}
+Dialogue: 1,0:02:08.61,0:02:09.93,Default,,0,0,0,,{\an5\pos(405,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}jiù
+Dialogue: 1,0:02:08.61,0:02:09.93,Default,,0,0,0,,{\an5\pos(405,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}就
+Dialogue: 1,0:02:08.61,0:02:09.93,Default,,0,0,0,,{\an5\pos(502,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}jiào
+Dialogue: 1,0:02:08.61,0:02:09.93,Default,,0,0,0,,{\an5\pos(502,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}叫
+Dialogue: 1,0:02:08.61,0:02:09.93,Default,,0,0,0,,{\an5\pos(599,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}wǒ
+Dialogue: 1,0:02:08.61,0:02:09.93,Default,,0,0,0,,{\an5\pos(599,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}我
+Dialogue: 1,0:02:08.61,0:02:09.93,Default,,0,0,0,,{\an5\pos(685,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}。
+Dialogue: 0,0:02:10.37,0:02:12.81,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F4FCF8&\3c&H00739177&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:02:10.37,0:02:12.81,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F4FCF8&\bord0\shad0\p1}m 825 313 l 824 316 l 822 317 l 820 318 l 818 317 l 816 316 l 815 313 l 816 310 l 818 309 l 820 308 l 822 309 l 824 310 c m 836 335 l 836 338 l 833 341 l 830 342 l 827 341 l 824 338 l 824 335 l 824 332 l 827 329 l 830 328 l 833 329 l 836 332 c m 846 357 l 845 361 l 842 364 l 838 365 l 834 364 l 831 361 l 830 357 l 831 353 l 834 350 l 838 349 l 842 350 l 845 353 c{\p0}
+Dialogue: 1,0:02:10.37,0:02:12.81,Default,,0,0,0,,{\an5\pos(194,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}hǎo
+Dialogue: 1,0:02:10.37,0:02:12.81,Default,,0,0,0,,{\an5\pos(194,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}好
+Dialogue: 1,0:02:10.37,0:02:12.81,Default,,0,0,0,,{\an5\pos(284,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}。
+Dialogue: 1,0:02:10.37,0:02:12.81,Default,,0,0,0,,{\an5\pos(370,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}kě
+Dialogue: 1,0:02:10.37,0:02:12.81,Default,,0,0,0,,{\an5\pos(370,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}可
+Dialogue: 1,0:02:10.37,0:02:12.81,Default,,0,0,0,,{\an5\pos(466,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}bié
+Dialogue: 1,0:02:10.37,0:02:12.81,Default,,0,0,0,,{\an5\pos(466,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}别
+Dialogue: 1,0:02:10.37,0:02:12.81,Default,,0,0,0,,{\an5\pos(562,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zài
+Dialogue: 1,0:02:10.37,0:02:12.81,Default,,0,0,0,,{\an5\pos(562,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}在
+Dialogue: 1,0:02:10.37,0:02:12.81,Default,,0,0,0,,{\an5\pos(660,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shù
+Dialogue: 1,0:02:10.37,0:02:12.81,Default,,0,0,0,,{\an5\pos(660,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}树
+Dialogue: 1,0:02:10.37,0:02:12.81,Default,,0,0,0,,{\an5\pos(758,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}wài
+Dialogue: 1,0:02:10.37,0:02:12.81,Default,,0,0,0,,{\an5\pos(758,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}外
+Dialogue: 1,0:02:10.37,0:02:12.81,Default,,0,0,0,,{\an5\pos(872,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}miàn
+Dialogue: 1,0:02:10.37,0:02:12.81,Default,,0,0,0,,{\an5\pos(872,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}面
+Dialogue: 0,0:02:12.83,0:02:14.91,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F4FCF8&\3c&H00739177&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:02:12.83,0:02:14.91,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F4FCF8&\bord0\shad0\p1}m 825 313 l 824 316 l 822 317 l 820 318 l 818 317 l 816 316 l 815 313 l 816 310 l 818 309 l 820 308 l 822 309 l 824 310 c m 836 335 l 836 338 l 833 341 l 830 342 l 827 341 l 824 338 l 824 335 l 824 332 l 827 329 l 830 328 l 833 329 l 836 332 c m 846 357 l 845 361 l 842 364 l 838 365 l 834 364 l 831 361 l 830 357 l 831 353 l 834 350 l 838 349 l 842 350 l 845 353 c{\p0}
+Dialogue: 1,0:02:12.83,0:02:14.91,Default,,0,0,0,,{\an5\pos(156,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dā
+Dialogue: 1,0:02:12.83,0:02:14.91,Default,,0,0,0,,{\an5\pos(156,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}答
+Dialogue: 1,0:02:12.83,0:02:14.91,Default,,0,0,0,,{\an5\pos(261,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yìng
+Dialogue: 1,0:02:12.83,0:02:14.91,Default,,0,0,0,,{\an5\pos(261,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}应
+Dialogue: 1,0:02:12.83,0:02:14.91,Default,,0,0,0,,{\an5\pos(366,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yì
+Dialogue: 1,0:02:12.83,0:02:14.91,Default,,0,0,0,,{\an5\pos(366,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}一
+Dialogue: 1,0:02:12.83,0:02:14.91,Default,,0,0,0,,{\an5\pos(492,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shēng
+Dialogue: 1,0:02:12.83,0:02:14.91,Default,,0,0,0,,{\an5\pos(492,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}声
+Dialogue: 1,0:02:12.83,0:02:14.91,Default,,0,0,0,,{\an5\pos(609,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}，
+Dialogue: 1,0:02:12.83,0:02:14.91,Default,,0,0,0,,{\an5\pos(697,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yòu
+Dialogue: 1,0:02:12.83,0:02:14.91,Default,,0,0,0,,{\an5\pos(697,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}又
+Dialogue: 1,0:02:12.83,0:02:14.91,Default,,0,0,0,,{\an5\pos(796,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}fēi
+Dialogue: 1,0:02:12.83,0:02:14.91,Default,,0,0,0,,{\an5\pos(796,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}飞
+Dialogue: 1,0:02:12.83,0:02:14.91,Default,,0,0,0,,{\an5\pos(908,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yuǎn
+Dialogue: 1,0:02:12.83,0:02:14.91,Default,,0,0,0,,{\an5\pos(908,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}远
+Dialogue: 0,0:02:14.93,0:02:15.56,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F4FCF8&\3c&H00739177&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:02:14.93,0:02:15.56,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F4FCF8&\bord0\shad0\p1}m 825 313 l 824 316 l 822 317 l 820 318 l 818 317 l 816 316 l 815 313 l 816 310 l 818 309 l 820 308 l 822 309 l 824 310 c m 836 335 l 836 338 l 833 341 l 830 342 l 827 341 l 824 338 l 824 335 l 824 332 l 827 329 l 830 328 l 833 329 l 836 332 c m 846 357 l 845 361 l 842 364 l 838 365 l 834 364 l 831 361 l 830 357 l 831 353 l 834 350 l 838 349 l 842 350 l 845 353 c{\p0}
+Dialogue: 1,0:02:14.93,0:02:15.56,Default,,0,0,0,,{\an5\pos(502,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}le
+Dialogue: 1,0:02:14.93,0:02:15.56,Default,,0,0,0,,{\an5\pos(502,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}了
+Dialogue: 1,0:02:14.93,0:02:15.56,Default,,0,0,0,,{\an5\pos(588,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}。
+Dialogue: 0,0:02:16.00,0:02:18.96,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\3c&H00587D9E&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:02:16.00,0:02:18.96,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\bord0\shad0\p1}m 245 313 l 244 316 l 242 317 l 240 318 l 238 317 l 236 316 l 235 313 l 236 310 l 238 309 l 240 308 l 242 309 l 244 310 c m 256 335 l 256 338 l 253 341 l 250 342 l 247 341 l 244 338 l 244 335 l 244 332 l 247 329 l 250 328 l 253 329 l 256 332 c m 266 357 l 265 361 l 262 364 l 258 365 l 254 364 l 251 361 l 250 357 l 251 353 l 254 350 l 258 349 l 262 350 l 265 353 c{\p0}
+Dialogue: 1,0:02:16.00,0:02:18.96,Default,,0,0,0,,{\an5\pos(151,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}wǒ
+Dialogue: 1,0:02:16.00,0:02:18.96,Default,,0,0,0,,{\an5\pos(151,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}我
+Dialogue: 1,0:02:16.00,0:02:18.96,Default,,0,0,0,,{\an5\pos(255,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}xiān
+Dialogue: 1,0:02:16.00,0:02:18.96,Default,,0,0,0,,{\an5\pos(255,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}先
+Dialogue: 1,0:02:16.00,0:02:18.96,Default,,0,0,0,,{\an5\pos(359,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}jìn
+Dialogue: 1,0:02:16.00,0:02:18.96,Default,,0,0,0,,{\an5\pos(359,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}进
+Dialogue: 1,0:02:16.00,0:02:18.96,Default,,0,0,0,,{\an5\pos(471,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}cháo
+Dialogue: 1,0:02:16.00,0:02:18.96,Default,,0,0,0,,{\an5\pos(471,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}巢
+Dialogue: 1,0:02:16.00,0:02:18.96,Default,,0,0,0,,{\an5\pos(572,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}，
+Dialogue: 1,0:02:16.00,0:02:18.96,Default,,0,0,0,,{\an5\pos(658,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}nǐ
+Dialogue: 1,0:02:16.00,0:02:18.96,Default,,0,0,0,,{\an5\pos(658,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}你
+Dialogue: 1,0:02:16.00,0:02:18.96,Default,,0,0,0,,{\an5\pos(754,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zài
+Dialogue: 1,0:02:16.00,0:02:18.96,Default,,0,0,0,,{\an5\pos(754,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}再
+Dialogue: 1,0:02:16.00,0:02:18.96,Default,,0,0,0,,{\an5\pos(852,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zǒu
+Dialogue: 1,0:02:16.00,0:02:18.96,Default,,0,0,0,,{\an5\pos(852,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}走
+Dialogue: 1,0:02:16.00,0:02:18.96,Default,,0,0,0,,{\an5\pos(939,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}。
+Dialogue: 0,0:02:19.40,0:02:20.67,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:02:19.40,0:02:20.67,Default,,0,0,0,,{\an5\pos(199,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tā
+Dialogue: 1,0:02:19.40,0:02:20.67,Default,,0,0,0,,{\an5\pos(199,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}他
+Dialogue: 1,0:02:19.40,0:02:20.67,Default,,0,0,0,,{\an5\pos(299,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dào
+Dialogue: 1,0:02:19.40,0:02:20.67,Default,,0,0,0,,{\an5\pos(299,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}到
+Dialogue: 1,0:02:19.40,0:02:20.67,Default,,0,0,0,,{\an5\pos(399,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}jìn
+Dialogue: 1,0:02:19.40,0:02:20.67,Default,,0,0,0,,{\an5\pos(399,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}近
+Dialogue: 1,0:02:19.40,0:02:20.67,Default,,0,0,0,,{\an5\pos(513,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}páng
+Dialogue: 1,0:02:19.40,0:02:20.67,Default,,0,0,0,,{\an5\pos(513,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}旁
+Dialogue: 1,0:02:19.40,0:02:20.67,Default,,0,0,0,,{\an5\pos(628,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}de
+Dialogue: 1,0:02:19.40,0:02:20.67,Default,,0,0,0,,{\an5\pos(628,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}的
+Dialogue: 1,0:02:19.40,0:02:20.67,Default,,0,0,0,,{\an5\pos(724,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhī
+Dialogue: 1,0:02:19.40,0:02:20.67,Default,,0,0,0,,{\an5\pos(724,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}枝
+Dialogue: 1,0:02:19.40,0:02:20.67,Default,,0,0,0,,{\an5\pos(851,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shàng
+Dialogue: 1,0:02:19.40,0:02:20.67,Default,,0,0,0,,{\an5\pos(851,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}上
+Dialogue: 0,0:02:20.68,0:02:23.19,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:02:20.68,0:02:23.19,Default,,0,0,0,,{\an5\pos(98,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shū
+Dialogue: 1,0:02:20.68,0:02:23.19,Default,,0,0,0,,{\an5\pos(98,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}舒
+Dialogue: 1,0:02:20.68,0:02:23.19,Default,,0,0,0,,{\an5\pos(212,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhǎn
+Dialogue: 1,0:02:20.68,0:02:23.19,Default,,0,0,0,,{\an5\pos(212,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}展
+Dialogue: 1,0:02:20.68,0:02:23.19,Default,,0,0,0,,{\an5\pos(368,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shuāng
+Dialogue: 1,0:02:20.68,0:02:23.19,Default,,0,0,0,,{\an5\pos(368,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}双
+Dialogue: 1,0:02:20.68,0:02:23.19,Default,,0,0,0,,{\an5\pos(509,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tuǐ
+Dialogue: 1,0:02:20.68,0:02:23.19,Default,,0,0,0,,{\an5\pos(509,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}腿
+Dialogue: 1,0:02:20.68,0:02:23.19,Default,,0,0,0,,{\an5\pos(595,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}。
+Dialogue: 1,0:02:20.68,0:02:23.19,Default,,0,0,0,,{\an5\pos(697,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shēn
+Dialogue: 1,0:02:20.68,0:02:23.19,Default,,0,0,0,,{\an5\pos(697,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}伸
+Dialogue: 1,0:02:20.68,0:02:23.19,Default,,0,0,0,,{\an5\pos(810,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zuǒ
+Dialogue: 1,0:02:20.68,0:02:23.19,Default,,0,0,0,,{\an5\pos(810,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}左
+Dialogue: 1,0:02:20.68,0:02:23.19,Default,,0,0,0,,{\an5\pos(908,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tuǐ
+Dialogue: 1,0:02:20.68,0:02:23.19,Default,,0,0,0,,{\an5\pos(908,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}腿
+Dialogue: 1,0:02:20.68,0:02:23.19,Default,,0,0,0,,{\an5\pos(994,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 0,0:02:23.21,0:02:25.01,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:02:23.21,0:02:25.01,Default,,0,0,0,,{\an5\pos(203,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shēn
+Dialogue: 1,0:02:23.21,0:02:25.01,Default,,0,0,0,,{\an5\pos(203,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}伸
+Dialogue: 1,0:02:23.21,0:02:25.01,Default,,0,0,0,,{\an5\pos(317,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yòu
+Dialogue: 1,0:02:23.21,0:02:25.01,Default,,0,0,0,,{\an5\pos(317,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}右
+Dialogue: 1,0:02:23.21,0:02:25.01,Default,,0,0,0,,{\an5\pos(416,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}tuǐ
+Dialogue: 1,0:02:23.21,0:02:25.01,Default,,0,0,0,,{\an5\pos(416,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}腿
+Dialogue: 1,0:02:23.21,0:02:25.01,Default,,0,0,0,,{\an5\pos(502,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}，
+Dialogue: 1,0:02:23.21,0:02:25.01,Default,,0,0,0,,{\an5\pos(588,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zuì
+Dialogue: 1,0:02:23.21,0:02:25.01,Default,,0,0,0,,{\an5\pos(588,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}最
+Dialogue: 1,0:02:23.21,0:02:25.01,Default,,0,0,0,,{\an5\pos(689,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}hòu
+Dialogue: 1,0:02:23.21,0:02:25.01,Default,,0,0,0,,{\an5\pos(689,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}后
+Dialogue: 1,0:02:23.21,0:02:25.01,Default,,0,0,0,,{\an5\pos(792,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}lián
+Dialogue: 1,0:02:23.21,0:02:25.01,Default,,0,0,0,,{\an5\pos(792,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}连
+Dialogue: 1,0:02:23.21,0:02:25.01,Default,,0,0,0,,{\an5\pos(891,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}jiǎo
+Dialogue: 1,0:02:23.21,0:02:25.01,Default,,0,0,0,,{\an5\pos(891,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}脚
+Dialogue: 0,0:02:25.02,0:02:26.26,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:02:25.02,0:02:26.26,Default,,0,0,0,,{\an5\pos(219,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhǐ
+Dialogue: 1,0:02:25.02,0:02:26.26,Default,,0,0,0,,{\an5\pos(219,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}趾
+Dialogue: 1,0:02:25.02,0:02:26.26,Default,,0,0,0,,{\an5\pos(315,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yě
+Dialogue: 1,0:02:25.02,0:02:26.26,Default,,0,0,0,,{\an5\pos(315,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}也
+Dialogue: 1,0:02:25.02,0:02:26.26,Default,,0,0,0,,{\an5\pos(411,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yì
+Dialogue: 1,0:02:25.02,0:02:26.26,Default,,0,0,0,,{\an5\pos(411,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}一
+Dialogue: 1,0:02:25.02,0:02:26.26,Default,,0,0,0,,{\an5\pos(511,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}gēn
+Dialogue: 1,0:02:25.02,0:02:26.26,Default,,0,0,0,,{\an5\pos(511,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}根
+Dialogue: 1,0:02:25.02,0:02:26.26,Default,,0,0,0,,{\an5\pos(615,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}gēn
+Dialogue: 1,0:02:25.02,0:02:26.26,Default,,0,0,0,,{\an5\pos(615,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}根
+Dialogue: 1,0:02:25.02,0:02:26.26,Default,,0,0,0,,{\an5\pos(720,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}huó
+Dialogue: 1,0:02:25.02,0:02:26.26,Default,,0,0,0,,{\an5\pos(720,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}活
+Dialogue: 1,0:02:25.02,0:02:26.26,Default,,0,0,0,,{\an5\pos(841,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}dòng
+Dialogue: 1,0:02:25.02,0:02:26.26,Default,,0,0,0,,{\an5\pos(841,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}动
+Dialogue: 0,0:02:26.27,0:02:27.11,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:02:26.27,0:02:27.11,Default,,0,0,0,,{\an5\pos(396,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}le
+Dialogue: 1,0:02:26.27,0:02:27.11,Default,,0,0,0,,{\an5\pos(396,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}了
+Dialogue: 1,0:02:26.27,0:02:27.11,Default,,0,0,0,,{\an5\pos(492,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yì
+Dialogue: 1,0:02:26.27,0:02:27.11,Default,,0,0,0,,{\an5\pos(492,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}一
+Dialogue: 1,0:02:26.27,0:02:27.11,Default,,0,0,0,,{\an5\pos(598,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}biàn
+Dialogue: 1,0:02:26.27,0:02:27.11,Default,,0,0,0,,{\an5\pos(598,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}遍
+Dialogue: 1,0:02:26.27,0:02:27.11,Default,,0,0,0,,{\an5\pos(694,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}。
+Dialogue: 0,0:02:27.29,0:02:28.41,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:02:27.29,0:02:28.41,Default,,0,0,0,,{\an5\pos(222,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}cháo
+Dialogue: 1,0:02:27.29,0:02:28.41,Default,,0,0,0,,{\an5\pos(222,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}巢
+Dialogue: 1,0:02:27.29,0:02:28.41,Default,,0,0,0,,{\an5\pos(333,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}lǐ
+Dialogue: 1,0:02:27.29,0:02:28.41,Default,,0,0,0,,{\an5\pos(333,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}里
+Dialogue: 1,0:02:27.29,0:02:28.41,Default,,0,0,0,,{\an5\pos(459,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}chuán
+Dialogue: 1,0:02:27.29,0:02:28.41,Default,,0,0,0,,{\an5\pos(459,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}传
+Dialogue: 1,0:02:27.29,0:02:28.41,Default,,0,0,0,,{\an5\pos(586,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}lái
+Dialogue: 1,0:02:27.29,0:02:28.41,Default,,0,0,0,,{\an5\pos(586,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}来
+Dialogue: 1,0:02:27.29,0:02:28.41,Default,,0,0,0,,{\an5\pos(682,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}mā
+Dialogue: 1,0:02:27.29,0:02:28.41,Default,,0,0,0,,{\an5\pos(682,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}妈
+Dialogue: 1,0:02:27.29,0:02:28.41,Default,,0,0,0,,{\an5\pos(778,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}mā
+Dialogue: 1,0:02:27.29,0:02:28.41,Default,,0,0,0,,{\an5\pos(778,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}妈
+Dialogue: 1,0:02:27.29,0:02:28.41,Default,,0,0,0,,{\an5\pos(874,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}de
+Dialogue: 1,0:02:27.29,0:02:28.41,Default,,0,0,0,,{\an5\pos(874,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}的
+Dialogue: 0,0:02:28.42,0:02:29.30,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F0F9FF&\3c&H0061758F&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 1,0:02:28.42,0:02:29.30,Default,,0,0,0,,{\an5\pos(454,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shēng
+Dialogue: 1,0:02:28.42,0:02:29.30,Default,,0,0,0,,{\an5\pos(454,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}声
+Dialogue: 1,0:02:28.42,0:02:29.30,Default,,0,0,0,,{\an5\pos(580,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yīn
+Dialogue: 1,0:02:28.42,0:02:29.30,Default,,0,0,0,,{\an5\pos(580,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}音
+Dialogue: 1,0:02:28.42,0:02:29.30,Default,,0,0,0,,{\an5\pos(666,247)\fnNoto Sans CJK SC\fs114\1c&H0042494B&\bord0\shad0}。
+Dialogue: 0,0:02:29.74,0:02:31.05,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F4FCF8&\3c&H00739177&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:02:29.74,0:02:31.05,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00F4FCF8&\bord0\shad0\p1}m 825 313 l 824 316 l 822 317 l 820 318 l 818 317 l 816 316 l 815 313 l 816 310 l 818 309 l 820 308 l 822 309 l 824 310 c m 836 335 l 836 338 l 833 341 l 830 342 l 827 341 l 824 338 l 824 335 l 824 332 l 827 329 l 830 328 l 833 329 l 836 332 c m 846 357 l 845 361 l 842 364 l 838 365 l 834 364 l 831 361 l 830 357 l 831 353 l 834 350 l 838 349 l 842 350 l 845 353 c{\p0}
+Dialogue: 1,0:02:29.74,0:02:31.05,Default,,0,0,0,,{\an5\pos(358,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shū
+Dialogue: 1,0:02:29.74,0:02:31.05,Default,,0,0,0,,{\an5\pos(358,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}舒
+Dialogue: 1,0:02:29.74,0:02:31.05,Default,,0,0,0,,{\an5\pos(456,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}fú
+Dialogue: 1,0:02:29.74,0:02:31.05,Default,,0,0,0,,{\an5\pos(456,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}服
+Dialogue: 1,0:02:29.74,0:02:31.05,Default,,0,0,0,,{\an5\pos(552,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}le
+Dialogue: 1,0:02:29.74,0:02:31.05,Default,,0,0,0,,{\an5\pos(552,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}了
+Dialogue: 1,0:02:29.74,0:02:31.05,Default,,0,0,0,,{\an5\pos(648,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}ma
+Dialogue: 1,0:02:29.74,0:02:31.05,Default,,0,0,0,,{\an5\pos(648,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}吗
+Dialogue: 1,0:02:29.74,0:02:31.05,Default,,0,0,0,,{\an5\pos(734,247)\fnNoto Sans CJK SC\fs114\1c&H003E4840&\bord0\shad0}？
+Dialogue: 0,0:02:31.49,0:02:33.50,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\3c&H00587D9E&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:02:31.49,0:02:33.50,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\bord0\shad0\p1}m 245 313 l 244 316 l 242 317 l 240 318 l 238 317 l 236 316 l 235 313 l 236 310 l 238 309 l 240 308 l 242 309 l 244 310 c m 256 335 l 256 338 l 253 341 l 250 342 l 247 341 l 244 338 l 244 335 l 244 332 l 247 329 l 250 328 l 253 329 l 256 332 c m 266 357 l 265 361 l 262 364 l 258 365 l 254 364 l 251 361 l 250 357 l 251 353 l 254 350 l 258 349 l 262 350 l 265 353 c{\p0}
+Dialogue: 1,0:02:31.49,0:02:33.50,Default,,0,0,0,,{\an5\pos(210,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shū
+Dialogue: 1,0:02:31.49,0:02:33.50,Default,,0,0,0,,{\an5\pos(210,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}舒
+Dialogue: 1,0:02:31.49,0:02:33.50,Default,,0,0,0,,{\an5\pos(308,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}fú
+Dialogue: 1,0:02:31.49,0:02:33.50,Default,,0,0,0,,{\an5\pos(308,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}服
+Dialogue: 1,0:02:31.49,0:02:33.50,Default,,0,0,0,,{\an5\pos(404,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}le
+Dialogue: 1,0:02:31.49,0:02:33.50,Default,,0,0,0,,{\an5\pos(404,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}了
+Dialogue: 1,0:02:31.49,0:02:33.50,Default,,0,0,0,,{\an5\pos(490,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}。
+Dialogue: 1,0:02:31.49,0:02:33.50,Default,,0,0,0,,{\an5\pos(576,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}nà
+Dialogue: 1,0:02:31.49,0:02:33.50,Default,,0,0,0,,{\an5\pos(576,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}那
+Dialogue: 1,0:02:31.49,0:02:33.50,Default,,0,0,0,,{\an5\pos(676,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}gēn
+Dialogue: 1,0:02:31.49,0:02:33.50,Default,,0,0,0,,{\an5\pos(676,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}根
+Dialogue: 1,0:02:31.49,0:02:33.50,Default,,0,0,0,,{\an5\pos(776,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}gè
+Dialogue: 1,0:02:31.49,0:02:33.50,Default,,0,0,0,,{\an5\pos(776,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}硌
+Dialogue: 1,0:02:31.49,0:02:33.50,Default,,0,0,0,,{\an5\pos(872,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}rén
+Dialogue: 1,0:02:31.49,0:02:33.50,Default,,0,0,0,,{\an5\pos(872,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}人
+Dialogue: 0,0:02:33.52,0:02:35.87,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\3c&H00587D9E&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:02:33.52,0:02:35.87,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\bord0\shad0\p1}m 245 313 l 244 316 l 242 317 l 240 318 l 238 317 l 236 316 l 235 313 l 236 310 l 238 309 l 240 308 l 242 309 l 244 310 c m 256 335 l 256 338 l 253 341 l 250 342 l 247 341 l 244 338 l 244 335 l 244 332 l 247 329 l 250 328 l 253 329 l 256 332 c m 266 357 l 265 361 l 262 364 l 258 365 l 254 364 l 251 361 l 250 357 l 251 353 l 254 350 l 258 349 l 262 350 l 265 353 c{\p0}
+Dialogue: 1,0:02:33.52,0:02:35.87,Default,,0,0,0,,{\an5\pos(210,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}de
+Dialogue: 1,0:02:33.52,0:02:35.87,Default,,0,0,0,,{\an5\pos(210,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}的
+Dialogue: 1,0:02:33.52,0:02:35.87,Default,,0,0,0,,{\an5\pos(308,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}shù
+Dialogue: 1,0:02:33.52,0:02:35.87,Default,,0,0,0,,{\an5\pos(308,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}树
+Dialogue: 1,0:02:33.52,0:02:35.87,Default,,0,0,0,,{\an5\pos(406,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhī
+Dialogue: 1,0:02:33.52,0:02:35.87,Default,,0,0,0,,{\an5\pos(406,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}枝
+Dialogue: 1,0:02:33.52,0:02:35.87,Default,,0,0,0,,{\an5\pos(492,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}，
+Dialogue: 1,0:02:33.52,0:02:35.87,Default,,0,0,0,,{\an5\pos(578,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}wǒ
+Dialogue: 1,0:02:33.52,0:02:35.87,Default,,0,0,0,,{\an5\pos(578,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}我
+Dialogue: 1,0:02:33.52,0:02:35.87,Default,,0,0,0,,{\an5\pos(674,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}yě
+Dialogue: 1,0:02:33.52,0:02:35.87,Default,,0,0,0,,{\an5\pos(674,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}也
+Dialogue: 1,0:02:33.52,0:02:35.87,Default,,0,0,0,,{\an5\pos(770,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}jì
+Dialogue: 1,0:02:33.52,0:02:35.87,Default,,0,0,0,,{\an5\pos(770,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}记
+Dialogue: 1,0:02:33.52,0:02:35.87,Default,,0,0,0,,{\an5\pos(868,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}zhù
+Dialogue: 1,0:02:33.52,0:02:35.87,Default,,0,0,0,,{\an5\pos(868,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}住
+Dialogue: 0,0:02:35.88,0:02:36.46,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\3c&H00587D9E&\bord4\shad0\p1}m 96 90 l 984 90 b 1002 90 1010 98 1010 116 l 1010 269 b 1010 287 1002 295 984 295 l 96 295 b 78 295 70 287 70 269 l 70 116 b 70 98 78 90 96 90 c{\p0}
+Dialogue: 0,0:02:35.88,0:02:36.46,Default,,0,0,0,,{\an7\pos(0,0)\1c&H00ECF9FF&\bord0\shad0\p1}m 245 313 l 244 316 l 242 317 l 240 318 l 238 317 l 236 316 l 235 313 l 236 310 l 238 309 l 240 308 l 242 309 l 244 310 c m 256 335 l 256 338 l 253 341 l 250 342 l 247 341 l 244 338 l 244 335 l 244 332 l 247 329 l 250 328 l 253 329 l 256 332 c m 266 357 l 265 361 l 262 364 l 258 365 l 254 364 l 251 361 l 250 357 l 251 353 l 254 350 l 258 349 l 262 350 l 265 353 c{\p0}
+Dialogue: 1,0:02:35.88,0:02:36.46,Default,,0,0,0,,{\an5\pos(502,160)\fnNoto Sans\fs66\1c&H006E7F70&\bord0\shad0}le
+Dialogue: 1,0:02:35.88,0:02:36.46,Default,,0,0,0,,{\an5\pos(502,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}了
+Dialogue: 1,0:02:35.88,0:02:36.46,Default,,0,0,0,,{\an5\pos(588,247)\fnNoto Sans CJK SC\fs114\1c&H00364146&\bord0\shad0}。

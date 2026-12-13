@@ -1,0 +1,65 @@
+{
+  "utterance_id": "fr005_u004",
+  "speaker": "小棕蛾",
+  "role_id": "brown_moth",
+  "source_text": "“我可以帮你掰回来。”",
+  "tts_text": "我可以帮你掰回来。",
+  "voice": {
+    "id": "zh-CN-YunxiNeural",
+    "provider": "edge-tts",
+    "rate": "-4%",
+    "pitch": "+8Hz",
+    "volume": "+0%",
+    "status": "assistant_selected_default_for_audition",
+    "user_approved": false,
+    "trait": "年轻、直率，询问时真诚；改变主意时不夸张懊悔。",
+    "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+    "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。",
+    "rejected_candidate": {
+      "id": "zh-TW-YunJheNeural",
+      "reason": "2026-12-11 新试听短句多次返回NoAudioReceived；旧已确认小乌龟声线保持不变。"
+    }
+  },
+  "image_identity": "03_素材与参数/角色库/角色/brown_moth/身份图/v001.png",
+  "source_mp3": "audio/phrases/004_fr005_u004.mp3",
+  "trim_start_s": 0.23160416666666667,
+  "boundaries": [
+    {
+      "type": "WordBoundary",
+      "offset": 1020830,
+      "duration": 2474160,
+      "text": "我"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3495000,
+      "duration": 1822910,
+      "text": "可以"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5447910,
+      "duration": 1172080,
+      "text": "帮"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6620000,
+      "duration": 651250,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7401250,
+      "duration": 1822910,
+      "text": "掰"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9224160,
+      "duration": 3906250,
+      "text": "回来"
+    }
+  ],
+  "review_status": "generated_candidate_human_listening_pending"
+}

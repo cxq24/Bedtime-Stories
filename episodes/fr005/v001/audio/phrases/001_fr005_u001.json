@@ -1,0 +1,77 @@
+{
+  "utterance_id": "fr005_u001",
+  "speaker": "小棕蛾",
+  "role_id": "brown_moth",
+  "source_text": "“你的触角，是刚才碰弯的吗？”",
+  "tts_text": "你的触角，是刚才碰弯的吗？",
+  "voice": {
+    "id": "zh-CN-YunxiNeural",
+    "provider": "edge-tts",
+    "rate": "-4%",
+    "pitch": "+8Hz",
+    "volume": "+0%",
+    "status": "assistant_selected_default_for_audition",
+    "user_approved": false,
+    "trait": "年轻、直率，询问时真诚；改变主意时不夸张懊悔。",
+    "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+    "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。",
+    "rejected_candidate": {
+      "id": "zh-TW-YunJheNeural",
+      "reason": "2026-12-11 新试听短句多次返回NoAudioReceived；旧已确认小乌龟声线保持不变。"
+    }
+  },
+  "image_identity": "03_素材与参数/角色库/角色/brown_moth/身份图/v001.png",
+  "source_mp3": "audio/phrases/001_fr005_u001.mp3",
+  "trim_start_s": 0.1284375,
+  "boundaries": [
+    {
+      "type": "WordBoundary",
+      "offset": 1020830,
+      "duration": 1692910,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2713750,
+      "duration": 781250,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3625000,
+      "duration": 6510410,
+      "text": "触角"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12479160,
+      "duration": 1953330,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14562500,
+      "duration": 2474160,
+      "text": "刚才"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17297080,
+      "duration": 3515410,
+      "text": "碰弯"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 20812500,
+      "duration": 911660,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21724160,
+      "duration": 2864580,
+      "text": "吗"
+    }
+  ],
+  "review_status": "generated_candidate_human_listening_pending"
+}

@@ -1,0 +1,61 @@
+{
+  "utterance_id": "fr002_u024",
+  "speaker": "猫头鹰爸爸",
+  "role_id": "owl_father",
+  "source_text": "“我先进巢，你再走。”",
+  "tts_text": "我先进巢，你再走。",
+  "voice": {
+    "id": "en-US-AndrewMultilingualNeural",
+    "provider": "edge-tts",
+    "rate": "-8%",
+    "pitch": "-10Hz",
+    "volume": "+0%",
+    "status": "assistant_selected_default_for_audition",
+    "user_approved": false,
+    "trait": "成熟温厚，起初有点笨拙，理解后认真承诺；不刻意沙哑。",
+    "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+    "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+  },
+  "image_identity": "03_素材与参数/角色库/角色/owl_father/身份图/v001.png",
+  "source_mp3": "audio/phrases/024_fr002_u024.mp3",
+  "trim_start_s": 0.09404166666666666,
+  "boundaries": [
+    {
+      "type": "WordBoundary",
+      "offset": 1222910,
+      "duration": 950830,
+      "text": "我"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2173750,
+      "duration": 5706660,
+      "text": "先进"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7880410,
+      "duration": 4755410,
+      "text": "巢"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16440410,
+      "duration": 2309580,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21467500,
+      "duration": 2717080,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24184580,
+      "duration": 3396660,
+      "text": "走"
+    }
+  ],
+  "review_status": "generated_candidate_human_listening_pending"
+}

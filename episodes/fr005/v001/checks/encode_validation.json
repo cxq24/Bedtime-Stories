@@ -1,0 +1,36 @@
+{
+  "episode": "FR005",
+  "variants": [
+    {
+      "file": "FR005_v001.mp4",
+      "bytes": 44765092,
+      "sha256": "36ad03b3cfa47f9c889f6b61b97f1c73fe4e104f5ea8522a46db89fcdd97c8c0",
+      "duration_s": 153.16,
+      "video_codec": "h264",
+      "resolution": [
+        1080,
+        1920
+      ],
+      "frame_rate": "25/1",
+      "audio_codec": "aac",
+      "sample_rate_hz": 48000,
+      "channels": 1
+    },
+    {
+      "file": "FR005_v001_clean.mp4",
+      "bytes": 39650394,
+      "sha256": "15773f5e7b3550b14ce0c739fecd4bbd924bc540844869cdef875980baaf84ab",
+      "duration_s": 153.16,
+      "video_codec": "h264",
+      "resolution": [
+        1080,
+        1920
+      ],
+      "frame_rate": "25/1",
+      "audio_codec": "aac",
+      "sample_rate_hz": 48000,
+      "channels": 1
+    }
+  ],
+  "validation": "metadata_probe_passed;final_files_full_decode_passed"
+}

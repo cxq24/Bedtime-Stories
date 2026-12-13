@@ -1,0 +1,67 @@
+{
+  "utterance_id": "fr005_u017",
+  "speaker": "小夜蛾",
+  "role_id": "night_moth",
+  "source_text": "“我知道。你还想掰它。”",
+  "tts_text": "我知道。你还想掰它。",
+  "voice": {
+    "id": "zh-TW-HsiaoYuNeural",
+    "provider": "edge-tts",
+    "rate": "-10%",
+    "pitch": "-1Hz",
+    "volume": "+0%",
+    "status": "assistant_selected_default_for_audition",
+    "user_approved": false,
+    "trait": "温和但边界清楚，拒绝短而稳，不把触角差异演成自卑。",
+    "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+    "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+  },
+  "image_identity": "03_素材与参数/角色库/角色/night_moth/身份图/v001.png",
+  "source_mp3": "audio/phrases/017_fr005_u017.mp3",
+  "trim_start_s": 0.20516666666666666,
+  "boundaries": [
+    {
+      "type": "WordBoundary",
+      "offset": 1055410,
+      "duration": 2222080,
+      "text": "我"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3972080,
+      "duration": 4305410,
+      "text": "知道"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 20277910,
+      "duration": 1805410,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22361250,
+      "duration": 1944580,
+      "text": "还"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25000000,
+      "duration": 2083330,
+      "text": "想"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28194580,
+      "duration": 1527910,
+      "text": "掰"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30972080,
+      "duration": 1666660,
+      "text": "它"
+    }
+  ],
+  "review_status": "generated_candidate_human_listening_pending"
+}

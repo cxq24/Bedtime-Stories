@@ -1,0 +1,95 @@
+{
+  "utterance_id": "fr005_u025",
+  "speaker": "小棕蛾",
+  "role_id": "brown_moth",
+  "source_text": "“你的翅膀挡住一点。我能往前挪半步吗？”",
+  "tts_text": "你的翅膀挡住一点。我能往前挪半步吗？",
+  "voice": {
+    "id": "zh-CN-YunxiNeural",
+    "provider": "edge-tts",
+    "rate": "-4%",
+    "pitch": "+8Hz",
+    "volume": "+0%",
+    "status": "assistant_selected_default_for_audition",
+    "user_approved": false,
+    "trait": "年轻、直率，询问时真诚；改变主意时不夸张懊悔。",
+    "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+    "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。",
+    "rejected_candidate": {
+      "id": "zh-TW-YunJheNeural",
+      "reason": "2026-12-11 新试听短句多次返回NoAudioReceived；旧已确认小乌龟声线保持不变。"
+    }
+  },
+  "image_identity": "03_素材与参数/角色库/角色/brown_moth/身份图/v001.png",
+  "source_mp3": "audio/phrases/025_fr005_u025.mp3",
+  "trim_start_s": 0.15266666666666667,
+  "boundaries": [
+    {
+      "type": "WordBoundary",
+      "offset": 1020830,
+      "duration": 1953330,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2974160,
+      "duration": 781250,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3885410,
+      "duration": 4427080,
+      "text": "翅膀"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8572910,
+      "duration": 3515830,
+      "text": "挡住"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12218750,
+      "duration": 3645830,
+      "text": "一点"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21875000,
+      "duration": 2474160,
+      "text": "我"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24349160,
+      "duration": 1041660,
+      "text": "能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25520830,
+      "duration": 2864580,
+      "text": "往前"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28645830,
+      "duration": 1432500,
+      "text": "挪"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30078330,
+      "duration": 2734160,
+      "text": "半步"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 32812500,
+      "duration": 3515830,
+      "text": "吗"
+    }
+  ],
+  "review_status": "generated_candidate_human_listening_pending"
+}

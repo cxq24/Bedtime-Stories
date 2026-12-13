@@ -1,0 +1,34 @@
+{
+  "episode": "FR002",
+  "variants": [
+    {
+      "file": "FR002_v001.mp4",
+      "bytes": 19286922,
+      "duration_s": 164.68,
+      "video_codec": "h264",
+      "resolution": [
+        1080,
+        1920
+      ],
+      "frame_rate": "25/1",
+      "audio_codec": "aac",
+      "sample_rate_hz": 48000,
+      "channels": 1
+    },
+    {
+      "file": "FR002_v001_clean.mp4",
+      "bytes": 17758526,
+      "duration_s": 164.68,
+      "video_codec": "h264",
+      "resolution": [
+        1080,
+        1920
+      ],
+      "frame_rate": "25/1",
+      "audio_codec": "aac",
+      "sample_rate_hz": 48000,
+      "channels": 1
+    }
+  ],
+  "validation": "metadata_probe_passed;full_decode_passed_for_all_variants"
+}

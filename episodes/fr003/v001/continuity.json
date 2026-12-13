@@ -1,0 +1,148 @@
+{
+  "episode_id": "FR003",
+  "status": "anchor_plan_pending_image_review",
+  "anchors": [
+    {
+      "element_id": "fr003_bucket",
+      "appearance": "同一只空棕灰木桶，圆桶、木板竖纹、无盖。",
+      "states": "先倒扣树桩，受敲后滚至坡底，最终推回平地。"
+    },
+    {
+      "element_id": "fr003_basket",
+      "appearance": "栗栗的浅棕藤编单柄小篮。",
+      "states": "起初正放；被桶撞倒、豆子散出；后续直至扶正保持倾覆。"
+    },
+    {
+      "element_id": "fr003_beans",
+      "appearance": "一小把褐绿色豆子；画面数量按首次插画固定。",
+      "states": "散入草缝、卷叶下和石缝边，逐颗找回；不虚构台词未给的数量。"
+    },
+    {
+      "element_id": "fr003_dish",
+      "appearance": "一只空的浅米色圆形低边小碟。",
+      "states": "后段栗栗交给小乌鸦，用来装挑好的豆子。"
+    }
+  ],
+  "shot_state": [
+    {
+      "shot_id": "S01",
+      "continuity_refs": [
+        "fr003_bucket",
+        "fr003_basket",
+        "fr003_beans",
+        "fr003_dish"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "小乌鸦站在树桩上挺胸自夸；栗栗把篮子挪到草地，平静解释是在让路。",
+      "transition_from": null
+    },
+    {
+      "shot_id": "S02",
+      "continuity_refs": [
+        "fr003_bucket",
+        "fr003_basket",
+        "fr003_beans",
+        "fr003_dish"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "树荫下皮皮挑豆子，正想请小乌鸦帮找滚走的豆子，小乌鸦已飞向另一树桩。",
+      "transition_from": "S01"
+    },
+    {
+      "shot_id": "S03",
+      "continuity_refs": [
+        "fr003_bucket",
+        "fr003_basket",
+        "fr003_beans",
+        "fr003_dish"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "小乌鸦来到倒扣的空木桶旁，先轻啄两下，又准备使劲敲。",
+      "transition_from": "S02"
+    },
+    {
+      "shot_id": "S04",
+      "continuity_refs": [
+        "fr003_bucket",
+        "fr003_basket",
+        "fr003_beans",
+        "fr003_dish"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "空木桶歪倒滚下小坡，沿途发出连续闷响。",
+      "transition_from": "S03"
+    },
+    {
+      "shot_id": "S05",
+      "continuity_refs": [
+        "fr003_bucket",
+        "fr003_basket",
+        "fr003_beans",
+        "fr003_dish"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "小乌鸦惊飞上高枝，皮皮扶住筛子，篮子被撞倒，几颗豆子散进草缝；木桶停下，众人安静。",
+      "transition_from": "S04"
+    },
+    {
+      "shot_id": "S06",
+      "continuity_refs": [
+        "fr003_bucket",
+        "fr003_basket",
+        "fr003_beans",
+        "fr003_dish"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "栗栗指出小乌鸦也飞走了；他迟疑承认桶突然滚来；皮皮解释大家没准备好，随后大家发现豆子散落。",
+      "transition_from": "S05"
+    },
+    {
+      "shot_id": "S07",
+      "continuity_refs": [
+        "fr003_bucket",
+        "fr003_basket",
+        "fr003_beans",
+        "fr003_dish"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "小乌鸦从高处找到卷叶下和石缝边的豆子，皮皮和栗栗照着指引捡回；灰灰赶来扶桶。",
+      "transition_from": "S06"
+    },
+    {
+      "shot_id": "S08",
+      "continuity_refs": [
+        "fr003_bucket",
+        "fr003_basket",
+        "fr003_beans",
+        "fr003_dish"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "灰灰询问是谁敲桶，小乌鸦坦白想展示本领；灰灰建议先放稳、先询问。",
+      "transition_from": "S07"
+    },
+    {
+      "shot_id": "S09",
+      "continuity_refs": [
+        "fr003_bucket",
+        "fr003_basket",
+        "fr003_beans",
+        "fr003_dish"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "小乌鸦用翅膀帮忙推桶；大家重新坐好，栗栗把空小碟递给他，请他分拣豆子。",
+      "transition_from": "S08"
+    },
+    {
+      "shot_id": "S10",
+      "continuity_refs": [
+        "fr003_bucket",
+        "fr003_basket",
+        "fr003_beans",
+        "fr003_dish"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "小乌鸦收起翅膀安静帮忙；轻轻一颗豆子滚开，他发现并捡回来。",
+      "transition_from": "S09"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "utterance_id": "fr005_u012",
+  "speaker": "小夜蛾",
+  "role_id": "night_moth",
+  "source_text": "“可我刚才站得好好的。”",
+  "tts_text": "可我刚才站得好好的。",
+  "voice": {
+    "id": "zh-TW-HsiaoYuNeural",
+    "provider": "edge-tts",
+    "rate": "-10%",
+    "pitch": "-1Hz",
+    "volume": "+0%",
+    "status": "assistant_selected_default_for_audition",
+    "user_approved": false,
+    "trait": "温和但边界清楚，拒绝短而稳，不把触角差异演成自卑。",
+    "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+    "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+  },
+  "image_identity": "03_素材与参数/角色库/角色/night_moth/身份图/v001.png",
+  "source_mp3": "audio/phrases/012_fr005_u012.mp3",
+  "trim_start_s": 0.12647916666666667,
+  "boundaries": [
+    {
+      "type": "WordBoundary",
+      "offset": 1055410,
+      "duration": 1666660,
+      "text": "可"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3000000,
+      "duration": 1805410,
+      "text": "我"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5500000,
+      "duration": 4722080,
+      "text": "刚才"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10777910,
+      "duration": 1944580,
+      "text": "站"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13555410,
+      "duration": 1111250,
+      "text": "得"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14944580,
+      "duration": 1805410,
+      "text": "好"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18000000,
+      "duration": 4305410,
+      "text": "好的"
+    }
+  ],
+  "review_status": "generated_candidate_human_listening_pending"
+}

@@ -1,0 +1,144 @@
+{
+  "episode_id": "FR002",
+  "status": "anchor_plan_pending_image_review",
+  "anchors": [
+    {
+      "element_id": "fr002_nest",
+      "appearance": "同一处枝杈间的紧凑编织巢，巢沿和朝向固定。",
+      "states": "始终在同一树枝分叉；两位猫头鹰交接守护。"
+    },
+    {
+      "element_id": "fr002_eggs",
+      "appearance": "始终恰好两颗相邻、完整、白色微斑蛋。",
+      "states": "全片不增减、破损或离巢；随守巢者交接改变覆盖者。"
+    },
+    {
+      "element_id": "fr002_twig",
+      "appearance": "一根细弯、略微翘起的巢边枝条。",
+      "states": "爸爸爪子轻蹭；随后由爸爸拨平，此后保持平整。"
+    }
+  ],
+  "shot_state": [
+    {
+      "shot_id": "S01",
+      "continuity_refs": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "爸爸刚接班，挪动身体适应树枝，低头确认巢里始终是两颗相邻的白蛋。",
+      "transition_from": null
+    },
+    {
+      "shot_id": "S02",
+      "continuity_refs": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "爸爸试着伸展翅膀又收回；圆圆停在邻枝上，探问他在找什么。",
+      "transition_from": "S01"
+    },
+    {
+      "shot_id": "S03",
+      "continuity_refs": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "爸爸揉着发麻的左腿，圆圆关心蛋挪到哪里，爸爸看着两颗蛋。",
+      "transition_from": "S02"
+    },
+    {
+      "shot_id": "S04",
+      "continuity_refs": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "爸爸看圆圆又看两颗蛋，意识到蛋不能自己换位置。",
+      "transition_from": "S03"
+    },
+    {
+      "shot_id": "S05",
+      "continuity_refs": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "天色转深，月亮穿过枝杈；圆圆离开回树洞，爸爸仍在巢里听见摩擦声。",
+      "transition_from": "S04"
+    },
+    {
+      "shot_id": "S06",
+      "continuity_refs": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "声音只是爸爸的爪子蹭到树枝；他放慢动作，重新把两颗蛋安稳护在胸前羽毛下。",
+      "transition_from": "S05"
+    },
+    {
+      "shot_id": "S07",
+      "continuity_refs": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "妈妈回到巢边先停下询问；爸爸动着僵腿回答，妈妈露出理解的笑。",
+      "transition_from": "S06"
+    },
+    {
+      "shot_id": "S08",
+      "continuity_refs": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "父母隔着两颗蛋交谈；妈妈解释守巢时也要换姿势、惦记着蛋。",
+      "transition_from": "S07"
+    },
+    {
+      "shot_id": "S09",
+      "continuity_refs": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "爸爸站起让出位置，妈妈接替护住两颗蛋；爸爸先把翘枝拨平，再承诺早些回来。",
+      "transition_from": "S08"
+    },
+    {
+      "shot_id": "S10",
+      "continuity_refs": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "妈妈提醒爸爸别在外面答应后飞远；爸爸站在巢边确认交接后才离开。",
+      "transition_from": "S09"
+    },
+    {
+      "shot_id": "S11",
+      "continuity_refs": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "爸爸在近旁枝上舒展双腿和脚趾，妈妈从巢里问候，两人轻松回应。",
+      "transition_from": "S10"
+    }
+  ]
+}

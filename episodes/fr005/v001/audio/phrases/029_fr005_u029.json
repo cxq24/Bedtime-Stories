@@ -1,0 +1,55 @@
+{
+  "utterance_id": "fr005_u029",
+  "speaker": "小夜蛾",
+  "role_id": "night_moth",
+  "source_text": "“下次换你挑花。”",
+  "tts_text": "下次换你挑花。",
+  "voice": {
+    "id": "zh-TW-HsiaoYuNeural",
+    "provider": "edge-tts",
+    "rate": "-10%",
+    "pitch": "-1Hz",
+    "volume": "+0%",
+    "status": "assistant_selected_default_for_audition",
+    "user_approved": false,
+    "trait": "温和但边界清楚，拒绝短而稳，不把触角差异演成自卑。",
+    "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+    "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+  },
+  "image_identity": "03_素材与参数/角色库/角色/night_moth/身份图/v001.png",
+  "source_mp3": "audio/phrases/029_fr005_u029.mp3",
+  "trim_start_s": 0.11927083333333334,
+  "boundaries": [
+    {
+      "type": "WordBoundary",
+      "offset": 1055410,
+      "duration": 6111250,
+      "text": "下次"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8277910,
+      "duration": 1805410,
+      "text": "换"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10916660,
+      "duration": 1805410,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13833330,
+      "duration": 1527910,
+      "text": "挑"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16750000,
+      "duration": 1250000,
+      "text": "花"
+    }
+  ],
+  "review_status": "generated_candidate_human_listening_pending"
+}

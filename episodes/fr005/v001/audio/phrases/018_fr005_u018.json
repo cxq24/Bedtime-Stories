@@ -1,0 +1,113 @@
+{
+  "utterance_id": "fr005_u018",
+  "speaker": "小棕蛾",
+  "role_id": "brown_moth",
+  "source_text": "“现在不想了。那……你愿意坐我旁边吗？这次不挤。”",
+  "tts_text": "现在不想了。那……你愿意坐我旁边吗？这次不挤。",
+  "voice": {
+    "id": "zh-CN-YunxiNeural",
+    "provider": "edge-tts",
+    "rate": "-4%",
+    "pitch": "+8Hz",
+    "volume": "+0%",
+    "status": "assistant_selected_default_for_audition",
+    "user_approved": false,
+    "trait": "年轻、直率，询问时真诚；改变主意时不夸张懊悔。",
+    "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+    "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。",
+    "rejected_candidate": {
+      "id": "zh-TW-YunJheNeural",
+      "reason": "2026-12-11 新试听短句多次返回NoAudioReceived；旧已确认小乌龟声线保持不变。"
+    }
+  },
+  "image_identity": "03_素材与参数/角色库/角色/brown_moth/身份图/v001.png",
+  "source_mp3": "audio/phrases/018_fr005_u018.mp3",
+  "trim_start_s": 0.1328125,
+  "boundaries": [
+    {
+      "type": "WordBoundary",
+      "offset": 1020830,
+      "duration": 3645830,
+      "text": "现在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4797080,
+      "duration": 2994580,
+      "text": "不想"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7791660,
+      "duration": 2474160,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16145830,
+      "duration": 3776250,
+      "text": "那"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24739580,
+      "duration": 3776250,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28645830,
+      "duration": 2213750,
+      "text": "愿意"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31120000,
+      "duration": 911250,
+      "text": "坐"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 32031250,
+      "duration": 651250,
+      "text": "我"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 32812500,
+      "duration": 3385410,
+      "text": "旁边"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36197910,
+      "duration": 2734580,
+      "text": "吗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44791660,
+      "duration": 3125000,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47916660,
+      "duration": 1432500,
+      "text": "次"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49479160,
+      "duration": 1692910,
+      "text": "不"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51172080,
+      "duration": 3776250,
+      "text": "挤"
+    }
+  ],
+  "review_status": "generated_candidate_human_listening_pending"
+}

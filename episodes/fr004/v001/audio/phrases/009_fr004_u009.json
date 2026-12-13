@@ -1,0 +1,67 @@
+{
+  "utterance_id": "fr004_u009",
+  "speaker": "小啄木鸟",
+  "role_id": "young_woodpecker",
+  "source_text": "“都是漂亮的红色。和我头上差不多。”",
+  "tts_text": "都是漂亮的红色。和我头上差不多。",
+  "voice": {
+    "id": "zh-TW-HsiaoYuNeural",
+    "provider": "edge-tts",
+    "rate": "+2%",
+    "pitch": "+4Hz",
+    "volume": "+0%",
+    "status": "assistant_selected_default_for_audition",
+    "user_approved": false,
+    "trait": "轻快好奇，喜欢新羽毛；认真听时逐意群落稳，不逐字念。",
+    "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+    "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+  },
+  "image_identity": "03_素材与参数/角色库/角色/young_woodpecker/身份图/v001.png",
+  "source_mp3": "audio/phrases/009_fr004_u009.mp3",
+  "trim_start_s": 0.10070833333333333,
+  "boundaries": [
+    {
+      "type": "WordBoundary",
+      "offset": 990000,
+      "duration": 3676660,
+      "text": "都是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5279580,
+      "duration": 5760000,
+      "text": "漂亮的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11161660,
+      "duration": 4779580,
+      "text": "红色"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25980410,
+      "duration": 1838330,
+      "text": "和"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28186250,
+      "duration": 1838330,
+      "text": "我"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30760000,
+      "duration": 4411660,
+      "text": "头上"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35661660,
+      "duration": 7107910,
+      "text": "差不多"
+    }
+  ],
+  "review_status": "generated_candidate_human_listening_pending"
+}

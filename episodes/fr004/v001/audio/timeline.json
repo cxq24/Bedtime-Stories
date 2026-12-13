@@ -1,0 +1,2984 @@
+{
+  "status": "render_candidate_human_listening_pending",
+  "series": "森林居民",
+  "episode_id": "FR004",
+  "episode_title": "红羽毛照够了吗？",
+  "source_path": "docs/story-development/forest-residents/结构化JSON/series_v001.json",
+  "sample_rate": 48000,
+  "channels": 1,
+  "fps": 25,
+  "duration_s": 160.6362,
+  "spoken_duration_s": 151.7362,
+  "tail_s": 8.0,
+  "word_alignment": "Edge TTS WordBoundary offsets adjusted by trim_start_s",
+  "voice_cast": {
+    "小啄木鸟": {
+      "id": "zh-TW-HsiaoYuNeural",
+      "provider": "edge-tts",
+      "rate": "+2%",
+      "pitch": "+4Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "轻快好奇，喜欢新羽毛；认真听时逐意群落稳，不逐字念。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+    },
+    "旁白": {
+      "id": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "-2Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "温暖的成年女性讲述",
+      "audition_note": "旁白声源沿用",
+      "status": "user_approved_preserved",
+      "user_approved": true
+    },
+    "皮皮": {
+      "id": "zh-CN-YunxiaNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "清亮、好奇的男孩感",
+      "audition_note": "大陆中文优先候选",
+      "status": "user_approved_preserved",
+      "user_approved": true
+    },
+    "米米": {
+      "id": "zh-CN-shaanxi-XiaoniNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "小巧、利落的女孩感",
+      "audition_note": "陕西口音试样，需确认是否适合系列",
+      "status": "user_approved_preserved",
+      "user_approved": true
+    }
+  },
+  "units": [
+    {
+      "unit_id": "fr004_u001",
+      "speaker": "小啄木鸟",
+      "speaker_id": "young_woodpecker",
+      "source_text": "“皮皮，我头顶这一撮，歪不歪？”",
+      "text": "皮皮，我头顶这一撮，歪不歪？",
+      "start_s": 0.9,
+      "end_s": 4.382229,
+      "pause_after_s": 0.58,
+      "source_mp3": "audio/phrases/001_fr004_u001.mp3",
+      "voice": {
+        "id": "zh-TW-HsiaoYuNeural",
+        "provider": "edge-tts",
+        "rate": "+2%",
+        "pitch": "+4Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "轻快好奇，喜欢新羽毛；认真听时逐意群落稳，不逐字念。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.10114583333333334,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 990000,
+          "duration": 4289160,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8220410,
+          "duration": 2450830,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11284160,
+          "duration": 1715830,
+          "text": "头"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13857910,
+          "duration": 1347910,
+          "text": "顶"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15941250,
+          "duration": 2083330,
+          "text": "这"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18024580,
+          "duration": 4044160,
+          "text": "一撮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24887080,
+          "duration": 4166660,
+          "text": "歪不"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29299160,
+          "duration": 2328330,
+          "text": "歪"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u002",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "皮皮抬起头，小啄木鸟却已经转过去，对着一片积水看倒影。",
+      "text": "皮皮抬起头，小啄木鸟却已经转过去，对着一片积水看倒影。",
+      "start_s": 4.962229,
+      "end_s": 10.326708,
+      "pause_after_s": 0.58,
+      "source_mp3": "audio/phrases/002_fr004_u002.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.10604166666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 3250000,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4500000,
+          "duration": 2000000,
+          "text": "抬"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6500000,
+          "duration": 1500000,
+          "text": "起"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8000000,
+          "duration": 3500000,
+          "text": "头"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13875000,
+          "duration": 2000000,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15875000,
+          "duration": 6625000,
+          "text": "啄木鸟"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22750000,
+          "duration": 1875000,
+          "text": "却"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24750000,
+          "duration": 2625000,
+          "text": "已经"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27500000,
+          "duration": 2125000,
+          "text": "转"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29625000,
+          "duration": 4250000,
+          "text": "过去"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 36750000,
+          "duration": 2375000,
+          "text": "对着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 39250000,
+          "duration": 3625000,
+          "text": "一片"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 43000000,
+          "duration": 3500000,
+          "text": "积水"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 46750000,
+          "duration": 1875000,
+          "text": "看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 48625000,
+          "duration": 4750000,
+          "text": "倒影"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u003",
+      "speaker": "皮皮",
+      "speaker_id": "pipi",
+      "source_text": "“我还没看见呢。”",
+      "text": "我还没看见呢。",
+      "start_s": 10.906708,
+      "end_s": 12.314312,
+      "pause_after_s": 0.58,
+      "source_mp3": "audio/phrases/003_fr004_u003.mp3",
+      "voice": {
+        "id": "zh-CN-YunxiaNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "清亮、好奇的男孩感",
+        "audition_note": "大陆中文优先候选",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.1370625,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1875000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2875000,
+          "duration": 1625000,
+          "text": "还"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4625000,
+          "duration": 1875000,
+          "text": "没"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6625000,
+          "duration": 5000000,
+          "text": "看见"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11625000,
+          "duration": 2250000,
+          "text": "呢"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u004",
+      "speaker": "小啄木鸟",
+      "speaker_id": "young_woodpecker",
+      "source_text": "“等一下，我再理理。”",
+      "text": "等一下，我再理理。",
+      "start_s": 12.894312,
+      "end_s": 14.896604,
+      "pause_after_s": 0.58,
+      "source_mp3": "audio/phrases/004_fr004_u004.mp3",
+      "voice": {
+        "id": "zh-TW-HsiaoYuNeural",
+        "provider": "edge-tts",
+        "rate": "+2%",
+        "pitch": "+4Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "轻快好奇，喜欢新羽毛；认真听时逐意群落稳，不逐字念。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.10425,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 990000,
+          "duration": 1102910,
+          "text": "等"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2215830,
+          "duration": 4044160,
+          "text": "一下"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8833330,
+          "duration": 2083330,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11406660,
+          "duration": 1715830,
+          "text": "再"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13857910,
+          "duration": 3676660,
+          "text": "理理"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u005",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "米米抱着小本子坐在树根旁。她想给窗帘添几个树叶图样，正请皮皮帮忙找不同形状的落叶。",
+      "text": "米米抱着小本子坐在树根旁。她想给窗帘添几个树叶图样，正请皮皮帮忙找不同形状的落叶。",
+      "start_s": 15.476604,
+      "end_s": 24.307042,
+      "pause_after_s": 0.58,
+      "source_mp3": "audio/phrases/005_fr004_u005.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.087375,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 3750000,
+          "text": "米米"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4750000,
+          "duration": 1625000,
+          "text": "抱"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6375000,
+          "duration": 1000000,
+          "text": "着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7500000,
+          "duration": 2125000,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9625000,
+          "duration": 5125000,
+          "text": "本子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15750000,
+          "duration": 1875000,
+          "text": "坐"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17625000,
+          "duration": 1500000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19250000,
+          "duration": 3750000,
+          "text": "树根"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23000000,
+          "duration": 3750000,
+          "text": "旁"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32375000,
+          "duration": 1625000,
+          "text": "她"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 34000000,
+          "duration": 2000000,
+          "text": "想"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 36000000,
+          "duration": 1375000,
+          "text": "给"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37500000,
+          "duration": 5125000,
+          "text": "窗帘"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 42875000,
+          "duration": 2375000,
+          "text": "添"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 45250000,
+          "duration": 2125000,
+          "text": "几个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 47625000,
+          "duration": 3375000,
+          "text": "树叶"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 51125000,
+          "duration": 4750000,
+          "text": "图样"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 59375000,
+          "duration": 2000000,
+          "text": "正"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 61375000,
+          "duration": 1625000,
+          "text": "请"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 63125000,
+          "duration": 5125000,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 68500000,
+          "duration": 3625000,
+          "text": "帮忙"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 72250000,
+          "duration": 2000000,
+          "text": "找"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 74500000,
+          "duration": 3250000,
+          "text": "不同"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 77875000,
+          "duration": 3875000,
+          "text": "形状"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 81750000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 82750000,
+          "duration": 5000000,
+          "text": "落叶"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u006",
+      "speaker": "小啄木鸟",
+      "speaker_id": "young_woodpecker",
+      "source_text": "“我也能找。我飞一圈就回来！”",
+      "text": "我也能找。我飞一圈就回来！",
+      "start_s": 24.887042,
+      "end_s": 28.890583,
+      "pause_after_s": 0.58,
+      "source_mp3": "audio/phrases/006_fr004_u006.mp3",
+      "voice": {
+        "id": "zh-TW-HsiaoYuNeural",
+        "provider": "edge-tts",
+        "rate": "+2%",
+        "pitch": "+4Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "轻快好奇，喜欢新羽毛；认真听时逐意群落稳，不逐字念。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.21664583333333334,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 990000,
+          "duration": 2573330,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4053750,
+          "duration": 1838330,
+          "text": "也"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6382500,
+          "duration": 1470410,
+          "text": "能"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8220410,
+          "duration": 2696250,
+          "text": "找"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21200830,
+          "duration": 2083330,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23774580,
+          "duration": 1838330,
+          "text": "飞"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26347910,
+          "duration": 3676660,
+          "text": "一圈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30392080,
+          "duration": 2328330,
+          "text": "就"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33578330,
+          "duration": 1470410,
+          "text": "回"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35906660,
+          "duration": 2205830,
+          "text": "来"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u007",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "他刚飞出去，又在水洼旁停下。倒影里，新羽毛被风吹开一点，他仔细理好，才衔起脚边一片红叶。",
+      "text": "他刚飞出去，又在水洼旁停下。倒影里，新羽毛被风吹开一点，他仔细理好，才衔起脚边一片红叶。",
+      "start_s": 29.470583,
+      "end_s": 38.956875,
+      "pause_after_s": 0.32,
+      "source_mp3": "audio/phrases/007_fr004_u007.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.1056875,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1375000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2375000,
+          "duration": 2125000,
+          "text": "刚"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4625000,
+          "duration": 2000000,
+          "text": "飞"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6625000,
+          "duration": 4750000,
+          "text": "出去"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14000000,
+          "duration": 1250000,
+          "text": "又"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15250000,
+          "duration": 1500000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16875000,
+          "duration": 3625000,
+          "text": "水洼"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20500000,
+          "duration": 2125000,
+          "text": "旁"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22750000,
+          "duration": 4875000,
+          "text": "停下"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33375000,
+          "duration": 4375000,
+          "text": "倒影"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37750000,
+          "duration": 2375000,
+          "text": "里"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 43375000,
+          "duration": 2250000,
+          "text": "新"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 45625000,
+          "duration": 4000000,
+          "text": "羽毛"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 49875000,
+          "duration": 1500000,
+          "text": "被"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 51500000,
+          "duration": 1875000,
+          "text": "风"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 53375000,
+          "duration": 3250000,
+          "text": "吹开"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 56750000,
+          "duration": 4000000,
+          "text": "一点"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 63250000,
+          "duration": 1375000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 64750000,
+          "duration": 3625000,
+          "text": "仔细"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 68500000,
+          "duration": 1625000,
+          "text": "理"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 70125000,
+          "duration": 3375000,
+          "text": "好"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 76250000,
+          "duration": 1750000,
+          "text": "才"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 78000000,
+          "duration": 3375000,
+          "text": "衔起"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 81500000,
+          "duration": 4000000,
+          "text": "脚边"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 85750000,
+          "duration": 3500000,
+          "text": "一片"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 89375000,
+          "duration": 5250000,
+          "text": "红叶"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u008",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "送完一片，他又找一片。等第三片送回来，米米面前的叶子已经排成一小行。",
+      "text": "送完一片，他又找一片。等第三片送回来，米米面前的叶子已经排成一小行。",
+      "start_s": 39.276875,
+      "end_s": 46.551729,
+      "pause_after_s": 0.58,
+      "source_mp3": "audio/phrases/008_fr004_u008.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.10210416666666666,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2375000,
+          "text": "送"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3375000,
+          "duration": 1625000,
+          "text": "完"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5125000,
+          "duration": 4875000,
+          "text": "一片"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12375000,
+          "duration": 1375000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13875000,
+          "duration": 2000000,
+          "text": "又"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15875000,
+          "duration": 2000000,
+          "text": "找"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18000000,
+          "duration": 4250000,
+          "text": "一片"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28000000,
+          "duration": 2250000,
+          "text": "等"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30500000,
+          "duration": 5250000,
+          "text": "第三片"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35875000,
+          "duration": 2000000,
+          "text": "送"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37875000,
+          "duration": 3750000,
+          "text": "回来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 45250000,
+          "duration": 2750000,
+          "text": "米米"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 48125000,
+          "duration": 3375000,
+          "text": "面前"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 51500000,
+          "duration": 750000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 52375000,
+          "duration": 5250000,
+          "text": "叶子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 58625000,
+          "duration": 2625000,
+          "text": "已经"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 61375000,
+          "duration": 3625000,
+          "text": "排成"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 65250000,
+          "duration": 1125000,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 66375000,
+          "duration": 5875000,
+          "text": "小行"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u009",
+      "speaker": "小啄木鸟",
+      "speaker_id": "young_woodpecker",
+      "source_text": "“都是漂亮的红色。和我头上差不多。”",
+      "text": "都是漂亮的红色。和我头上差不多。",
+      "start_s": 47.131729,
+      "end_s": 51.719937,
+      "pause_after_s": 0.58,
+      "source_mp3": "audio/phrases/009_fr004_u009.mp3",
+      "voice": {
+        "id": "zh-TW-HsiaoYuNeural",
+        "provider": "edge-tts",
+        "rate": "+2%",
+        "pitch": "+4Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "轻快好奇，喜欢新羽毛；认真听时逐意群落稳，不逐字念。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.10070833333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 990000,
+          "duration": 3676660,
+          "text": "都是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5279580,
+          "duration": 5760000,
+          "text": "漂亮的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11161660,
+          "duration": 4779580,
+          "text": "红色"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 25980410,
+          "duration": 1838330,
+          "text": "和"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28186250,
+          "duration": 1838330,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30760000,
+          "duration": 4411660,
+          "text": "头上"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35661660,
+          "duration": 7107910,
+          "text": "差不多"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u010",
+      "speaker": "米米",
+      "speaker_id": "mimi",
+      "source_text": "“颜色是好看，可它们长得太像了。我想找几种不同的形状。”",
+      "text": "颜色是好看，可它们长得太像了。我想找几种不同的形状。",
+      "start_s": 52.299937,
+      "end_s": 57.886917,
+      "pause_after_s": 0.58,
+      "source_mp3": "audio/phrases/010_fr004_u010.mp3",
+      "voice": {
+        "id": "zh-CN-shaanxi-XiaoniNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "小巧、利落的女孩感",
+        "audition_note": "陕西口音试样，需确认是否适合系列",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.13179166666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4375000,
+          "text": "颜色"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5625000,
+          "duration": 1000000,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6750000,
+          "duration": 6250000,
+          "text": "好看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15000000,
+          "duration": 1625000,
+          "text": "可"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16625000,
+          "duration": 1875000,
+          "text": "它们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18625000,
+          "duration": 2125000,
+          "text": "长"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20750000,
+          "duration": 750000,
+          "text": "得"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21625000,
+          "duration": 2625000,
+          "text": "太"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24250000,
+          "duration": 3500000,
+          "text": "像"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27750000,
+          "duration": 2750000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 36125000,
+          "duration": 1250000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37375000,
+          "duration": 1875000,
+          "text": "想"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 39375000,
+          "duration": 2125000,
+          "text": "找"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 41500000,
+          "duration": 1750000,
+          "text": "几"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 43250000,
+          "duration": 2125000,
+          "text": "种"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 45625000,
+          "duration": 3125000,
+          "text": "不同"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 48750000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 49750000,
+          "duration": 5875000,
+          "text": "形状"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u011",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "小啄木鸟低头看。三片叶子都是尖尖的，边上各伸出几个小角，果然很像。",
+      "text": "小啄木鸟低头看。三片叶子都是尖尖的，边上各伸出几个小角，果然很像。",
+      "start_s": 58.466917,
+      "end_s": 65.659854,
+      "pause_after_s": 0.58,
+      "source_mp3": "audio/phrases/011_fr004_u011.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.10345833333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2750000,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3750000,
+          "duration": 5375000,
+          "text": "啄木鸟"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9375000,
+          "duration": 3750000,
+          "text": "低头"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13125000,
+          "duration": 3125000,
+          "text": "看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21875000,
+          "duration": 4625000,
+          "text": "三片"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26625000,
+          "duration": 3375000,
+          "text": "叶子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30250000,
+          "duration": 2750000,
+          "text": "都是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33125000,
+          "duration": 4750000,
+          "text": "尖尖"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37875000,
+          "duration": 1875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 43250000,
+          "duration": 4000000,
+          "text": "边上"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 47500000,
+          "duration": 1250000,
+          "text": "各"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 48750000,
+          "duration": 3500000,
+          "text": "伸出"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 52500000,
+          "duration": 1875000,
+          "text": "几个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 54500000,
+          "duration": 5625000,
+          "text": "小角"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 62375000,
+          "duration": 4000000,
+          "text": "果然"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 66500000,
+          "duration": 2000000,
+          "text": "很"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 68500000,
+          "duration": 3125000,
+          "text": "像"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u012",
+      "speaker": "小啄木鸟",
+      "speaker_id": "young_woodpecker",
+      "source_text": "“你刚才说过吗？”",
+      "text": "你刚才说过吗？",
+      "start_s": 66.239854,
+      "end_s": 68.078708,
+      "pause_after_s": 0.58,
+      "source_mp3": "audio/phrases/012_fr004_u012.mp3",
+      "voice": {
+        "id": "zh-TW-HsiaoYuNeural",
+        "provider": "edge-tts",
+        "rate": "+2%",
+        "pitch": "+4Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "轻快好奇，喜欢新羽毛；认真听时逐意群落稳，不逐字念。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.10691666666666666,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 990000,
+          "duration": 1470410,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3073330,
+          "duration": 1593330,
+          "text": "刚"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5156660,
+          "duration": 2696250,
+          "text": "才"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8465830,
+          "duration": 2083330,
+          "text": "说"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11161660,
+          "duration": 2205830,
+          "text": "过"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13735410,
+          "duration": 1960830,
+          "text": "吗"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u013",
+      "speaker": "米米",
+      "speaker_id": "mimi",
+      "source_text": "“说过。你那时候在看水里。”",
+      "text": "说过。你那时候在看水里。",
+      "start_s": 68.658708,
+      "end_s": 71.656,
+      "pause_after_s": 0.58,
+      "source_mp3": "audio/phrases/013_fr004_u013.mp3",
+      "voice": {
+        "id": "zh-CN-shaanxi-XiaoniNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "小巧、利落的女孩感",
+        "audition_note": "陕西口音试样，需确认是否适合系列",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.113125,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 3375000,
+          "text": "说"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4375000,
+          "duration": 4000000,
+          "text": "过"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13875000,
+          "duration": 1375000,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15250000,
+          "duration": 5250000,
+          "text": "那时候"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20750000,
+          "duration": 1250000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22125000,
+          "duration": 1875000,
+          "text": "看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24000000,
+          "duration": 5625000,
+          "text": "水里"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u014",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "小啄木鸟望了一眼水洼，没有急着再飞。",
+      "text": "小啄木鸟望了一眼水洼，没有急着再飞。",
+      "start_s": 72.236,
+      "end_s": 75.567729,
+      "pause_after_s": 0.58,
+      "source_mp3": "audio/phrases/014_fr004_u014.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.10070833333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4250000,
+          "text": "小啄"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5375000,
+          "duration": 3375000,
+          "text": "木鸟"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9000000,
+          "duration": 1500000,
+          "text": "望"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10500000,
+          "duration": 750000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11375000,
+          "duration": 1375000,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12750000,
+          "duration": 1750000,
+          "text": "眼"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14625000,
+          "duration": 4875000,
+          "text": "水洼"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22375000,
+          "duration": 2625000,
+          "text": "没有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 25125000,
+          "duration": 1750000,
+          "text": "急"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26875000,
+          "duration": 1000000,
+          "text": "着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28000000,
+          "duration": 2000000,
+          "text": "再"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30000000,
+          "duration": 2875000,
+          "text": "飞"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u015",
+      "speaker": "小啄木鸟",
+      "speaker_id": "young_woodpecker",
+      "source_text": "“那你再告诉我一次吧。这次我听。”",
+      "text": "那你再告诉我一次吧。这次我听。",
+      "start_s": 76.147729,
+      "end_s": 80.771604,
+      "pause_after_s": 0.58,
+      "source_mp3": "audio/phrases/015_fr004_u015.mp3",
+      "voice": {
+        "id": "zh-TW-HsiaoYuNeural",
+        "provider": "edge-tts",
+        "rate": "+2%",
+        "pitch": "+4Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "轻快好奇，喜欢新羽毛；认真听时逐意群落稳，不逐字念。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.1075,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 990000,
+          "duration": 1347910,
+          "text": "那"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3196250,
+          "duration": 1470410,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5156660,
+          "duration": 1715830,
+          "text": "再"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7607910,
+          "duration": 1102910,
+          "text": "告"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9813750,
+          "duration": 2205830,
+          "text": "诉"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12019580,
+          "duration": 1960830,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14470410,
+          "duration": 3676660,
+          "text": "一次"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18637080,
+          "duration": 2328330,
+          "text": "吧"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 34068750,
+          "duration": 1470410,
+          "text": "这"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35784160,
+          "duration": 2573330,
+          "text": "次"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 38602910,
+          "duration": 1960830,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 41299160,
+          "duration": 2083330,
+          "text": "听"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u016",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "米米把一片叶子压在本子上，顺着边缘轻轻画。",
+      "text": "米米把一片叶子压在本子上，顺着边缘轻轻画。",
+      "start_s": 81.351604,
+      "end_s": 85.587792,
+      "pause_after_s": 0.58,
+      "source_mp3": "audio/phrases/016_fr004_u016.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.0909375,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 3875000,
+          "text": "米米"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5125000,
+          "duration": 1500000,
+          "text": "把"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6750000,
+          "duration": 3375000,
+          "text": "一片"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10250000,
+          "duration": 5875000,
+          "text": "叶子压"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17125000,
+          "duration": 1750000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19000000,
+          "duration": 3500000,
+          "text": "本子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22500000,
+          "duration": 3000000,
+          "text": "上"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28000000,
+          "duration": 2875000,
+          "text": "顺着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31000000,
+          "duration": 3875000,
+          "text": "边缘"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35125000,
+          "duration": 6875000,
+          "text": "轻轻画"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u017",
+      "speaker": "米米",
+      "speaker_id": "mimi",
+      "source_text": "“这种已经有了。我还想找圆一点的，或者细长的。不用都红。”",
+      "text": "这种已经有了。我还想找圆一点的，或者细长的。不用都红。",
+      "start_s": 86.167792,
+      "end_s": 92.341042,
+      "pause_after_s": 0.58,
+      "source_mp3": "audio/phrases/017_fr004_u017.mp3",
+      "voice": {
+        "id": "zh-CN-shaanxi-XiaoniNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "小巧、利落的女孩感",
+        "audition_note": "陕西口音试样，需确认是否适合系列",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.11716666666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1875000,
+          "text": "这"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2875000,
+          "duration": 1875000,
+          "text": "种"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5000000,
+          "duration": 2250000,
+          "text": "已经"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7375000,
+          "duration": 3000000,
+          "text": "有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10375000,
+          "duration": 3250000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19125000,
+          "duration": 1125000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20250000,
+          "duration": 1250000,
+          "text": "还"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21625000,
+          "duration": 2125000,
+          "text": "想"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23750000,
+          "duration": 1625000,
+          "text": "找"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 25625000,
+          "duration": 1750000,
+          "text": "圆"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27375000,
+          "duration": 3250000,
+          "text": "一点"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30625000,
+          "duration": 2875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35000000,
+          "duration": 3250000,
+          "text": "或者"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 38500000,
+          "duration": 5500000,
+          "text": "细长"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 44000000,
+          "duration": 2875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 52375000,
+          "duration": 3125000,
+          "text": "不用"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 55625000,
+          "duration": 1500000,
+          "text": "都"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 57125000,
+          "duration": 4375000,
+          "text": "红"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u018",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "皮皮拨开脚边的落叶，小啄木鸟也沿着矮枝慢慢找。一片大叶子边缘卷着，看起来窄窄的；等皮皮摊开，却是宽宽的。",
+      "text": "皮皮拨开脚边的落叶，小啄木鸟也沿着矮枝慢慢找。一片大叶子边缘卷着，看起来窄窄的；等皮皮摊开，却是宽宽的。",
+      "start_s": 92.921042,
+      "end_s": 103.944917,
+      "pause_after_s": 0.58,
+      "source_mp3": "audio/phrases/018_fr004_u018.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.10852083333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 3500000,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4625000,
+          "duration": 1625000,
+          "text": "拨"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6250000,
+          "duration": 2000000,
+          "text": "开"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8500000,
+          "duration": 3500000,
+          "text": "脚边"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12000000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13000000,
+          "duration": 4875000,
+          "text": "落叶"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21125000,
+          "duration": 2000000,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23125000,
+          "duration": 6875000,
+          "text": "啄木鸟"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31125000,
+          "duration": 1375000,
+          "text": "也"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32625000,
+          "duration": 3125000,
+          "text": "沿着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35875000,
+          "duration": 1750000,
+          "text": "矮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37625000,
+          "duration": 1500000,
+          "text": "枝"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 39375000,
+          "duration": 4000000,
+          "text": "慢慢"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 43375000,
+          "duration": 3250000,
+          "text": "找"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 52250000,
+          "duration": 3625000,
+          "text": "一片"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 56125000,
+          "duration": 4875000,
+          "text": "大叶子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 61250000,
+          "duration": 3625000,
+          "text": "边缘"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 65000000,
+          "duration": 2625000,
+          "text": "卷"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 67625000,
+          "duration": 2375000,
+          "text": "着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 72250000,
+          "duration": 4750000,
+          "text": "看起来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 77250000,
+          "duration": 1875000,
+          "text": "窄"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 79125000,
+          "duration": 2375000,
+          "text": "窄"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 81500000,
+          "duration": 2000000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 87250000,
+          "duration": 1750000,
+          "text": "等"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 89125000,
+          "duration": 2875000,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 92125000,
+          "duration": 5250000,
+          "text": "摊开"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 99625000,
+          "duration": 1750000,
+          "text": "却"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 101375000,
+          "duration": 1250000,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 102750000,
+          "duration": 5375000,
+          "text": "宽宽"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 108125000,
+          "duration": 1875000,
+          "text": "的"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u019",
+      "speaker": "皮皮",
+      "speaker_id": "pipi",
+      "source_text": "“差点被它骗了。”",
+      "text": "差点被它骗了。",
+      "start_s": 104.524917,
+      "end_s": 105.894208,
+      "pause_after_s": 0.58,
+      "source_mp3": "audio/phrases/019_fr004_u019.mp3",
+      "voice": {
+        "id": "zh-CN-YunxiaNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "清亮、好奇的男孩感",
+        "audition_note": "大陆中文优先候选",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.12047916666666666,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4250000,
+          "text": "差点"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5375000,
+          "duration": 1500000,
+          "text": "被"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6875000,
+          "duration": 1375000,
+          "text": "它"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8375000,
+          "duration": 3125000,
+          "text": "骗"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11500000,
+          "duration": 1875000,
+          "text": "了"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u020",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "小啄木鸟发现，原来树叶不只是颜色不同，有的边缘平，有的带着小齿，还有一片只剩半边，露出细细的叶脉。",
+      "text": "小啄木鸟发现，原来树叶不只是颜色不同，有的边缘平，有的带着小齿，还有一片只剩半边，露出细细的叶脉。",
+      "start_s": 106.474208,
+      "end_s": 116.281646,
+      "pause_after_s": 0.32,
+      "source_mp3": "audio/phrases/020_fr004_u020.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.10072916666666666,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4125000,
+          "text": "小啄"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5250000,
+          "duration": 3250000,
+          "text": "木鸟"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8625000,
+          "duration": 5125000,
+          "text": "发现"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16875000,
+          "duration": 2750000,
+          "text": "原来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19750000,
+          "duration": 5750000,
+          "text": "树叶"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 25750000,
+          "duration": 2625000,
+          "text": "不只"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28375000,
+          "duration": 1250000,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29875000,
+          "duration": 4125000,
+          "text": "颜色"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 34125000,
+          "duration": 4500000,
+          "text": "不同"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 40875000,
+          "duration": 2250000,
+          "text": "有的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 43250000,
+          "duration": 7375000,
+          "text": "边缘平"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 52625000,
+          "duration": 2625000,
+          "text": "有的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 55375000,
+          "duration": 1625000,
+          "text": "带"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 57000000,
+          "duration": 1000000,
+          "text": "着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 58125000,
+          "duration": 6000000,
+          "text": "小齿"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 66375000,
+          "duration": 2875000,
+          "text": "还有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 69375000,
+          "duration": 3875000,
+          "text": "一片"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 73500000,
+          "duration": 1375000,
+          "text": "只"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 74875000,
+          "duration": 2250000,
+          "text": "剩"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 77250000,
+          "duration": 4875000,
+          "text": "半边"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 84875000,
+          "duration": 3125000,
+          "text": "露出"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 88250000,
+          "duration": 3875000,
+          "text": "细细"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 92125000,
+          "duration": 750000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 93000000,
+          "duration": 4500000,
+          "text": "叶脉"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u021",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "等他们回来，米米选好几片叶子，在本子上画出不同轮廓。小啄木鸟坐在旁边，终于看出自己刚才送来的三片，也有细小的不同。",
+      "text": "等他们回来，米米选好几片叶子，在本子上画出不同轮廓。小啄木鸟坐在旁边，终于看出自己刚才送来的三片，也有细小的不同。",
+      "start_s": 116.601646,
+      "end_s": 128.674729,
+      "pause_after_s": 0.32,
+      "source_mp3": "audio/phrases/021_fr004_u021.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.11233333333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1750000,
+          "text": "等"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2875000,
+          "duration": 2375000,
+          "text": "他们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5375000,
+          "duration": 4500000,
+          "text": "回来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13250000,
+          "duration": 3000000,
+          "text": "米米"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16375000,
+          "duration": 3625000,
+          "text": "选好"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20000000,
+          "duration": 3500000,
+          "text": "几片"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23625000,
+          "duration": 5000000,
+          "text": "叶子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32000000,
+          "duration": 1500000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33625000,
+          "duration": 3125000,
+          "text": "本子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 36750000,
+          "duration": 3125000,
+          "text": "上"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 40875000,
+          "duration": 2000000,
+          "text": "画"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 42875000,
+          "duration": 1625000,
+          "text": "出"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 44750000,
+          "duration": 3125000,
+          "text": "不同"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 48000000,
+          "duration": 5250000,
+          "text": "轮廓"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 59000000,
+          "duration": 2500000,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 61500000,
+          "duration": 5875000,
+          "text": "啄木鸟"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 67625000,
+          "duration": 1500000,
+          "text": "坐"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 69125000,
+          "duration": 1250000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 70500000,
+          "duration": 5250000,
+          "text": "旁边"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 79000000,
+          "duration": 3000000,
+          "text": "终于"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 82125000,
+          "duration": 5875000,
+          "text": "看出"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 89000000,
+          "duration": 3000000,
+          "text": "自己"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 92125000,
+          "duration": 3625000,
+          "text": "刚才"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 95875000,
+          "duration": 3125000,
+          "text": "送来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 99000000,
+          "duration": 750000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 99875000,
+          "duration": 2500000,
+          "text": "三"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 102375000,
+          "duration": 3125000,
+          "text": "片"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 107875000,
+          "duration": 2500000,
+          "text": "也有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 110625000,
+          "duration": 4125000,
+          "text": "细小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 114750000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 115750000,
+          "duration": 4500000,
+          "text": "不同"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u022",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "回去时，他们又经过水洼。",
+      "text": "回去时，他们又经过水洼。",
+      "start_s": 128.994729,
+      "end_s": 131.335417,
+      "pause_after_s": 0.58,
+      "source_mp3": "audio/phrases/022_fr004_u022.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.1064375,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4125000,
+          "text": "回去"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5125000,
+          "duration": 3250000,
+          "text": "时"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10250000,
+          "duration": 2375000,
+          "text": "他们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12750000,
+          "duration": 1625000,
+          "text": "又"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14375000,
+          "duration": 3125000,
+          "text": "经过"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17625000,
+          "duration": 5125000,
+          "text": "水洼"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u023",
+      "speaker": "皮皮",
+      "speaker_id": "pipi",
+      "source_text": "“现在要照照吗？”",
+      "text": "现在要照照吗？",
+      "start_s": 131.915417,
+      "end_s": 133.263396,
+      "pause_after_s": 0.58,
+      "source_mp3": "audio/phrases/023_fr004_u023.mp3",
+      "voice": {
+        "id": "zh-CN-YunxiaNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "清亮、好奇的男孩感",
+        "audition_note": "大陆中文优先候选",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.11670833333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4125000,
+          "text": "现在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5250000,
+          "duration": 1375000,
+          "text": "要"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6625000,
+          "duration": 3875000,
+          "text": "照照"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10500000,
+          "duration": 2625000,
+          "text": "吗"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u024",
+      "speaker": "小啄木鸟",
+      "speaker_id": "young_woodpecker",
+      "source_text": "“要。我想看看，刚才有没有粘上草。”",
+      "text": "要。我想看看，刚才有没有粘上草。",
+      "start_s": 133.843396,
+      "end_s": 138.608458,
+      "pause_after_s": 0.58,
+      "source_mp3": "audio/phrases/024_fr004_u024.mp3",
+      "voice": {
+        "id": "zh-TW-HsiaoYuNeural",
+        "provider": "edge-tts",
+        "rate": "+2%",
+        "pitch": "+4Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "轻快好奇，喜欢新羽毛；认真听时逐意群落稳，不逐字念。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.10370833333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 990000,
+          "duration": 1347910,
+          "text": "要"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12745000,
+          "duration": 2328330,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15563750,
+          "duration": 1715830,
+          "text": "想"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18014580,
+          "duration": 4779580,
+          "text": "看看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26225410,
+          "duration": 4779580,
+          "text": "刚才"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31372500,
+          "duration": 1593330,
+          "text": "有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33700830,
+          "duration": 1225410,
+          "text": "没"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35539160,
+          "duration": 1470410,
+          "text": "有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37867500,
+          "duration": 1715830,
+          "text": "粘"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 39828330,
+          "duration": 2083330,
+          "text": "上"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 42647080,
+          "duration": 2818750,
+          "text": "草"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u025",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "他低头理了理羽毛，抬头时，忽然看见一片细长的黄叶，正从面前慢慢落下。",
+      "text": "他低头理了理羽毛，抬头时，忽然看见一片细长的黄叶，正从面前慢慢落下。",
+      "start_s": 139.188458,
+      "end_s": 145.967854,
+      "pause_after_s": 0.58,
+      "source_mp3": "audio/phrases/025_fr004_u025.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.10860416666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1500000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2625000,
+          "duration": 4000000,
+          "text": "低头"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6625000,
+          "duration": 1250000,
+          "text": "理"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7875000,
+          "duration": 875000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8875000,
+          "duration": 1875000,
+          "text": "理"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10750000,
+          "duration": 4625000,
+          "text": "羽毛"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17500000,
+          "duration": 4375000,
+          "text": "抬头"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21875000,
+          "duration": 3375000,
+          "text": "时"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28250000,
+          "duration": 3000000,
+          "text": "忽然"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31375000,
+          "duration": 3375000,
+          "text": "看见"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 34875000,
+          "duration": 3125000,
+          "text": "一片"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 38250000,
+          "duration": 3750000,
+          "text": "细长"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 42000000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 43000000,
+          "duration": 5000000,
+          "text": "黄叶"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 51125000,
+          "duration": 1875000,
+          "text": "正"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 53000000,
+          "duration": 1500000,
+          "text": "从"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 54625000,
+          "duration": 3750000,
+          "text": "面前"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 58625000,
+          "duration": 3875000,
+          "text": "慢慢"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 62625000,
+          "duration": 4750000,
+          "text": "落下"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u026",
+      "speaker": "小啄木鸟",
+      "speaker_id": "young_woodpecker",
+      "source_text": "“米米还没有这个样子的！”",
+      "text": "米米还没有这个样子的！",
+      "start_s": 146.547854,
+      "end_s": 148.865417,
+      "pause_after_s": 0.58,
+      "source_mp3": "audio/phrases/026_fr004_u026.mp3",
+      "voice": {
+        "id": "zh-TW-HsiaoYuNeural",
+        "provider": "edge-tts",
+        "rate": "+2%",
+        "pitch": "+4Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "轻快好奇，喜欢新羽毛；认真听时逐意群落稳，不逐字念。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.1095625,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 990000,
+          "duration": 1593330,
+          "text": "米"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3073330,
+          "duration": 1715830,
+          "text": "米"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5279580,
+          "duration": 1838330,
+          "text": "还"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7607910,
+          "duration": 1347910,
+          "text": "没"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9446250,
+          "duration": 1225410,
+          "text": "有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11406660,
+          "duration": 1715830,
+          "text": "这"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13612910,
+          "duration": 7352910,
+          "text": "个样子的"
+        }
+      ]
+    },
+    {
+      "unit_id": "fr004_u027",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "他等叶子落到地上，轻轻衔起来。这一次，没有再去找第二片红色的。",
+      "text": "他等叶子落到地上，轻轻衔起来。这一次，没有再去找第二片红色的。",
+      "start_s": 149.445417,
+      "end_s": 152.316229,
+      "pause_after_s": 0.32,
+      "source_mp3": "audio/phrases/027_fr004_u027.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.10566666666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1500000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2500000,
+          "duration": 1500000,
+          "text": "等"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4125000,
+          "duration": 3500000,
+          "text": "叶子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7875000,
+          "duration": 2625000,
+          "text": "落到"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10500000,
+          "duration": 5000000,
+          "text": "地上"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17750000,
+          "duration": 3750000,
+          "text": "轻轻"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21625000,
+          "duration": 2750000,
+          "text": "衔"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24375000,
+          "duration": 3875000,
+          "text": "起来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33875000,
+          "duration": 2000000,
+          "text": "这"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35875000,
+          "duration": 4375000,
+          "text": "一次"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 43000000,
+          "duration": 2750000,
+          "text": "没有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 45875000,
+          "duration": 1750000,
+          "text": "再"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 47625000,
+          "duration": 1375000,
+          "text": "去"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 49000000,
+          "duration": 1750000,
+          "text": "找"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 51000000,
+          "duration": 4500000,
+          "text": "第二片"
+        }
+      ]
+    }
+  ]
+}

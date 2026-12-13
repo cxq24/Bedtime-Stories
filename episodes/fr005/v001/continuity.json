@@ -1,0 +1,136 @@
+{
+  "episode_id": "FR005",
+  "status": "anchor_plan_pending_image_review",
+  "anchors": [
+    {
+      "element_id": "fr005_leaf_seat",
+      "appearance": "栗栗门前宽大、柔软的绿色叶片停留处。",
+      "states": "两蛾先分开，挤近时叶片下沉；之后各自选择并留有间距。"
+    },
+    {
+      "element_id": "fr005_night_moth_antennae",
+      "appearance": "小夜蛾一根直伸、一根向旁弯成小钩的触角。",
+      "states": "左右关系固定；不被掰直、不换侧；不把触角差异等同于情绪。"
+    },
+    {
+      "element_id": "fr005_cloth",
+      "appearance": "栗栗带来的浅色小布，四角轻微卷起。",
+      "states": "起初卷边，栗栗压平并留出空间；回程时收起。"
+    },
+    {
+      "element_id": "fr005_white_flower",
+      "appearance": "一朵矮枝旁的小白花，花瓣与花心结构固定。",
+      "states": "由花苞逐渐开放；伙伴观察期间始终在同一位置。"
+    }
+  ],
+  "shot_state": [
+    {
+      "shot_id": "S01",
+      "continuity_refs": [
+        "fr005_leaf_seat",
+        "fr005_night_moth_antennae",
+        "fr005_cloth",
+        "fr005_white_flower"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "小棕蛾盯着小夜蛾一根弯曲的触角，提出帮忙掰直；小夜蛾清楚拒绝。",
+      "transition_from": null
+    },
+    {
+      "shot_id": "S02",
+      "continuity_refs": [
+        "fr005_leaf_seat",
+        "fr005_night_moth_antennae",
+        "fr005_cloth",
+        "fr005_white_flower"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "栗栗在树根边铺平小布，等皮皮来一起看白花；小棕蛾站到叶尖摆动两根直触角，提议挪到一边。",
+      "transition_from": "S01"
+    },
+    {
+      "shot_id": "S03",
+      "continuity_refs": [
+        "fr005_leaf_seat",
+        "fr005_night_moth_antennae",
+        "fr005_cloth",
+        "fr005_white_flower"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "小夜蛾坚持留在能看见花的位置；两只蛾挤到一起，叶子下沉，小夜蛾及时飞回树皮。",
+      "transition_from": "S02"
+    },
+    {
+      "shot_id": "S04",
+      "continuity_refs": [
+        "fr005_leaf_seat",
+        "fr005_night_moth_antennae",
+        "fr005_cloth",
+        "fr005_white_flower"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "小棕蛾道歉，小夜蛾指出自己原本站稳；栗栗铺平小布，给他们宽敞位置并邀请各自选择。",
+      "transition_from": "S03"
+    },
+    {
+      "shot_id": "S05",
+      "continuity_refs": [
+        "fr005_leaf_seat",
+        "fr005_night_moth_antennae",
+        "fr005_cloth",
+        "fr005_white_flower"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "小棕蛾迟疑后承认总看触角；小夜蛾说出感受，小棕蛾放下纠正念头并礼貌询问能否并坐。",
+      "transition_from": "S04"
+    },
+    {
+      "shot_id": "S06",
+      "continuity_refs": [
+        "fr005_leaf_seat",
+        "fr005_night_moth_antennae",
+        "fr005_cloth",
+        "fr005_white_flower"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "小夜蛾飞回叶片，在留有间距的位置落稳；皮皮提着小凳子到场坐下。",
+      "transition_from": "S05"
+    },
+    {
+      "shot_id": "S07",
+      "continuity_refs": [
+        "fr005_leaf_seat",
+        "fr005_night_moth_antennae",
+        "fr005_cloth",
+        "fr005_white_flower"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "白花最外层花瓣慢慢打开，伙伴安静观看花心显露，不挡住对方视线。",
+      "transition_from": "S06"
+    },
+    {
+      "shot_id": "S08",
+      "continuity_refs": [
+        "fr005_leaf_seat",
+        "fr005_night_moth_antennae",
+        "fr005_cloth",
+        "fr005_white_flower"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "两只蛾各自商量让出一点视野并各挪半步，最后都能看清花朵。",
+      "transition_from": "S07"
+    },
+    {
+      "shot_id": "S09",
+      "continuity_refs": [
+        "fr005_leaf_seat",
+        "fr005_night_moth_antennae",
+        "fr005_cloth",
+        "fr005_white_flower"
+      ],
+      "state_before": "延续前镜并按该镜口播核对",
+      "state_after": "回程时栗栗收起小布；两只蛾前后飞过矮枝，小夜蛾停下邀请下次由小棕蛾挑花。",
+      "transition_from": "S08"
+    }
+  ]
+}
