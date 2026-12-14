@@ -1,0 +1,34 @@
+{
+  "status": "passed_for_user_review",
+  "source_episode": "wmw010",
+  "version": "v003",
+  "duration_s": 101.08,
+  "main_video": {
+    "path": "wmw010-v003.mp4",
+    "video": "H.264 1080x1920 25fps, 2527 frames",
+    "audio": "AAC 48000Hz mono, 101.08s",
+    "full_decode": "passed"
+  },
+  "clean_video": {
+    "path": "wmw010-v003_clean.mp4",
+    "video": "H.264 1080x1920 25fps, 2527 frames",
+    "audio": "AAC 48000Hz mono, 101.08s",
+    "full_decode": "passed"
+  },
+  "phone_preview": {
+    "path": "wmw010-v003_phone.mp4",
+    "video": "H.264 540x960 25fps, 2527 frames",
+    "audio": "AAC 48000Hz mono, 101.098s container duration",
+    "full_decode": "passed"
+  },
+  "picturebook_gate": ".venv/bin/python local/picturebook/gate.py episodes/wmw010/v003 — passed: 22 source utterances, 381 Hanzi, 50 cards; no actual pronunciation certification implied.",
+  "visual_review": "Reviewed encoded contact sheet at 1.2, 31.48, 50.60, 58.72, 71.60, 89.52 seconds; square narration cards and three-dot dialogue tails visible; opening hollow matches empty dialogue.",
+  "human_listening": "pending",
+  "user_acceptance": "pending",
+  "github_sync": "pending",
+  "platform_publish": "not authorized",
+  "motion_limits": [
+    "Whole-character parent transforms only; no separately articulated limbs or phoneme-level mouth animation.",
+    "Verify contact paths and performances while reviewing at normal speed."
+  ]
+}

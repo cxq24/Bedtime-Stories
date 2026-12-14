@@ -1,0 +1,82 @@
+{
+  "status": "planned_for_render",
+  "scope": "full_wmw010",
+  "cast": [
+    "皮皮",
+    "团团",
+    "松鸦"
+  ],
+  "safety": "不拆毁松鸦旧巢，不永久羞辱；松鸦承认、归还并补足榛子，团团可暂时独处。",
+  "props": {
+    "basket": "团团储存榛子的小筐",
+    "leaves": "筐底垫叶和巢边落叶线索",
+    "nest": "松鸦旧巢保持完整"
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "start_source": null,
+      "visible": [
+        "tuantuan",
+        "jay"
+      ],
+      "state": "团团发现树洞里的榛子全都不见了；松鸦落在旁边枝头。",
+      "panel": 0
+    },
+    {
+      "id": "B",
+      "start_source": "wmw010_u005_p1",
+      "visible": [
+        "pipi",
+        "tuantuan",
+        "jay"
+      ],
+      "state": "皮皮加入寻找，大家看见松鸦旧巢边缘露出榛子。",
+      "panel": 1
+    },
+    {
+      "id": "C",
+      "start_source": "wmw010_u009_p1",
+      "visible": [
+        "pipi",
+        "tuantuan",
+        "jay"
+      ],
+      "state": "松鸦试图拦住他们；树叶线索与团团筐底的叶片相符。",
+      "panel": 2
+    },
+    {
+      "id": "D",
+      "start_source": "wmw010_u012_p1",
+      "visible": [
+        "pipi",
+        "tuantuan",
+        "jay"
+      ],
+      "state": "松鸦承认拿走榛子，团团表达受伤和需要独处。",
+      "panel": 3
+    },
+    {
+      "id": "E",
+      "start_source": "wmw010_u017_p1",
+      "visible": [
+        "pipi",
+        "tuantuan",
+        "jay"
+      ],
+      "state": "松鸦把榛子一颗颗送回筐里，并补足吃掉的三颗。",
+      "panel": 4
+    },
+    {
+      "id": "F",
+      "start_source": "wmw010_u022_p1",
+      "visible": [
+        "tuantuan",
+        "jay"
+      ],
+      "state": "傍晚团团收到三颗新榛子，和远处的松鸦轻轻点头。",
+      "panel": 5
+    }
+  ],
+  "transition_s": 0.16
+}

@@ -1,0 +1,261 @@
+{
+  "method": "OpenCV GrabCut masks with feathered alpha, localized inpainted holdout, affine parent transforms",
+  "canvas": [
+    1080,
+    1920
+  ],
+  "scenes": {
+    "A": [
+      {
+        "actor_id": "jay",
+        "rect_source_px": [
+          425,
+          820,
+          790,
+          1300
+        ],
+        "pivot_source_px": [
+          607,
+          1282
+        ],
+        "mask_coverage": 0.3434,
+        "mask_path": "images/motion/A/jay.png"
+      },
+      {
+        "actor_id": "tuantuan",
+        "rect_source_px": [
+          0,
+          1120,
+          505,
+          1830
+        ],
+        "pivot_source_px": [
+          252,
+          1812
+        ],
+        "mask_coverage": 0.5234,
+        "mask_path": "images/motion/A/tuantuan.png"
+      }
+    ],
+    "B": [
+      {
+        "actor_id": "jay",
+        "rect_source_px": [
+          0,
+          700,
+          450,
+          1270
+        ],
+        "pivot_source_px": [
+          225,
+          1252
+        ],
+        "mask_coverage": 0.1632,
+        "mask_path": "images/motion/B/jay.png"
+      },
+      {
+        "actor_id": "pipi",
+        "rect_source_px": [
+          0,
+          1270,
+          550,
+          1880
+        ],
+        "pivot_source_px": [
+          275,
+          1862
+        ],
+        "mask_coverage": 0.3518,
+        "mask_path": "images/motion/B/pipi.png"
+      },
+      {
+        "actor_id": "tuantuan",
+        "rect_source_px": [
+          380,
+          1250,
+          1080,
+          1880
+        ],
+        "pivot_source_px": [
+          730,
+          1862
+        ],
+        "mask_coverage": 0.3723,
+        "mask_path": "images/motion/B/tuantuan.png"
+      }
+    ],
+    "C": [
+      {
+        "actor_id": "pipi",
+        "rect_source_px": [
+          0,
+          1150,
+          350,
+          1750
+        ],
+        "pivot_source_px": [
+          175,
+          1732
+        ],
+        "mask_coverage": 0.4846,
+        "mask_path": "images/motion/C/pipi.png"
+      },
+      {
+        "actor_id": "tuantuan",
+        "rect_source_px": [
+          290,
+          1120,
+          700,
+          1770
+        ],
+        "pivot_source_px": [
+          495,
+          1752
+        ],
+        "mask_coverage": 0.3566,
+        "mask_path": "images/motion/C/tuantuan.png"
+      },
+      {
+        "actor_id": "jay",
+        "rect_source_px": [
+          600,
+          1100,
+          1080,
+          1750
+        ],
+        "pivot_source_px": [
+          840,
+          1732
+        ],
+        "mask_coverage": 0.5115,
+        "mask_path": "images/motion/C/jay.png"
+      }
+    ],
+    "D": [
+      {
+        "actor_id": "jay",
+        "rect_source_px": [
+          0,
+          1280,
+          390,
+          1880
+        ],
+        "pivot_source_px": [
+          195,
+          1862
+        ],
+        "mask_coverage": 0.2566,
+        "mask_path": "images/motion/D/jay.png"
+      },
+      {
+        "actor_id": "tuantuan",
+        "rect_source_px": [
+          220,
+          740,
+          700,
+          1590
+        ],
+        "pivot_source_px": [
+          460,
+          1572
+        ],
+        "mask_coverage": 0.4631,
+        "mask_path": "images/motion/D/tuantuan.png"
+      },
+      {
+        "actor_id": "pipi",
+        "rect_source_px": [
+          600,
+          740,
+          1080,
+          1590
+        ],
+        "pivot_source_px": [
+          840,
+          1572
+        ],
+        "mask_coverage": 0.3509,
+        "mask_path": "images/motion/D/pipi.png"
+      }
+    ],
+    "E": [
+      {
+        "actor_id": "pipi",
+        "rect_source_px": [
+          0,
+          1060,
+          430,
+          1770
+        ],
+        "pivot_source_px": [
+          215,
+          1752
+        ],
+        "mask_coverage": 0.2819,
+        "mask_path": "images/motion/E/pipi.png"
+      },
+      {
+        "actor_id": "tuantuan",
+        "rect_source_px": [
+          380,
+          1080,
+          800,
+          1770
+        ],
+        "pivot_source_px": [
+          590,
+          1752
+        ],
+        "mask_coverage": 0.3095,
+        "mask_path": "images/motion/E/tuantuan.png"
+      },
+      {
+        "actor_id": "jay",
+        "rect_source_px": [
+          710,
+          1060,
+          1080,
+          1770
+        ],
+        "pivot_source_px": [
+          895,
+          1752
+        ],
+        "mask_coverage": 0.475,
+        "mask_path": "images/motion/E/jay.png"
+      }
+    ],
+    "F": [
+      {
+        "actor_id": "tuantuan",
+        "rect_source_px": [
+          0,
+          1050,
+          480,
+          1840
+        ],
+        "pivot_source_px": [
+          240,
+          1822
+        ],
+        "mask_coverage": 0.3804,
+        "mask_path": "images/motion/F/tuantuan.png"
+      },
+      {
+        "actor_id": "jay",
+        "rect_source_px": [
+          545,
+          1090,
+          1030,
+          1780
+        ],
+        "pivot_source_px": [
+          787,
+          1762
+        ],
+        "mask_coverage": 0.216,
+        "mask_path": "images/motion/F/jay.png"
+      }
+    ]
+  }
+}

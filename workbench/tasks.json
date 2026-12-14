@@ -879,6 +879,32 @@
       ],
       "notes": [],
       "reading_gate": true
+    },
+    {
+      "id": "WMW010-v003",
+      "profile": "west_wind",
+      "item": "WMW010",
+      "version": "v003",
+      "title": "树洞里的榛子去哪儿了？",
+      "state": "user_review",
+      "production_authorized": true,
+      "authorization_evidence": "用户明确要求按照仓库要求重新剪辑《西风妈妈》系列第10集；本次按返工流程新建v003，保留v001/v002。",
+      "publication_authorized": false,
+      "publication_authorization_evidence": null,
+      "created_on": "2026-12-14",
+      "updated_on": "2026-12-14",
+      "episode_dir": "episodes/wmw010/v003",
+      "delivery_dir": "Outputs/2026-12-14/wmw010-v003",
+      "source": "docs/story-development/mother-west-wind/结构化JSON/series_v001.json",
+      "evidence": [
+        "确认系列唯一稿源WMW010、完整22句台词、v002实测原音时间轴、六场景、角色身份参考和连续性道具；不改故事文本和已确认声线。",
+        "审查完成：动作节点依据真实时间轴逐句重排，包含伸爪搜洞、沿根搜索/抬头发现榛子、叶片落地与拾取、松鸦低头承认、衔回与补足、团团收取和点头；新增逐镜动作层/支点/关键帧/接触与连续性记录。",
+        "开始制作v003分层动态重剪；以v002锁定的剧本、原音与官方身份参考为输入，输出新版本目录。",
+        "Final v003 main/clean/540x960 previews decoded fully; ffprobe confirms 1080x1920 and 540x960, 25fps, 101.08s, H.264/AAC 48kHz mono. Current picturebook gate passed (22 utterances, 381 Hanzi, 50 cards); encoded contact sheet checked. Full human listening and acceptance remain pending.",
+        "Technical review passed; deliverable package, SHA256, README, social copy, cover and phone preview prepared. Ready for user review; no human listening certification, user acceptance, or platform publishing claimed."
+      ],
+      "notes": [],
+      "reading_gate": true
     }
   ]
 }
