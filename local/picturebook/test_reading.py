@@ -13,7 +13,9 @@ class ReadingTests(unittest.TestCase):
             ('石缝里长草了，一根长草',['zhǎng','cháng']),
             ('长得很像，还得留在原地',['de','hái','děi']),
             ('他小心地放到空地上',['de','dì']),
-            ('往盘里数，数量',['shǔ','shù'])]:
+            ('往盘里数，数量',['shǔ','shù']),
+            ('但还得看看，数了数，补给你',['hái','děi','shǔ','shǔ','gěi']),
+            ('他得到了补给物资，数量增加了',['dé','shù'])]:
             ep={'utterances':[dict(id='t',speaker='旁白',text=phrase)]}
             row=draft(ep)[0]
             self.assertEqual([h['target'] for h in sorted(row['hints'], key=lambda h:h['index'])],expected)

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-14",
+  "updated_on": "2026-12-15",
   "tasks": [
     {
       "id": "WMW005-v002",
@@ -902,6 +902,33 @@
         "开始制作v003分层动态重剪；以v002锁定的剧本、原音与官方身份参考为输入，输出新版本目录。",
         "Final v003 main/clean/540x960 previews decoded fully; ffprobe confirms 1080x1920 and 540x960, 25fps, 101.08s, H.264/AAC 48kHz mono. Current picturebook gate passed (22 utterances, 381 Hanzi, 50 cards); encoded contact sheet checked. Full human listening and acceptance remain pending.",
         "Technical review passed; deliverable package, SHA256, README, social copy, cover and phone preview prepared. Ready for user review; no human listening certification, user acceptance, or platform publishing claimed."
+      ],
+      "notes": [],
+      "reading_gate": true
+    },
+    {
+      "id": "WMW010-v004",
+      "profile": "west_wind",
+      "item": "WMW010",
+      "version": "v004",
+      "title": "树洞里的榛子去哪儿了？",
+      "state": "user_review",
+      "production_authorized": true,
+      "authorization_evidence": "2026-12-14用户明确要求仔细阅读仓库剪辑要求，重新剪辑西风妈妈系列第十集，并按文档要求输出文件。",
+      "publication_authorized": false,
+      "publication_authorization_evidence": null,
+      "created_on": "2026-12-15",
+      "updated_on": "2026-12-15",
+      "episode_dir": "episodes/wmw010/v004",
+      "delivery_dir": "Outputs/2026-12-15/wmw010-v004",
+      "source": "docs/story-development/mother-west-wind/结构化JSON/series_v001.json",
+      "evidence": [
+        "唯一稿源为series_v001.json中的WMW010，剧情及既有角色保持定稿；按新基准重新审读口播。",
+        "用户明确要求重剪本集；定稿正文和角色已锁定，现有原图与官方身份锚点可用。",
+        "新建v003，按FR002 v002基准制作新时间轴、文字卡、气泡和动效。",
+        "发现远端main已有v003，保留并拉取；本次新工程递增v004，追加读取最新角色分层动作规范。",
+        "完成全新22句配音、76张逐字拼音文字卡、14幅场景/姿势原画、12个二维关节部件、一次落枝与一片线索叶动效，主片/无字片/手机预览已导出；正在验证编码数据。",
+        "主片、无字版及540手机预览三版全长解码通过；AAC码流相同；76卡实际编码帧逐卡比对最大均差2.2412；22句381字，审片一致性检查及3项读音回归通过。字典实查、完整核听和用户验收待完成，未发布。"
       ],
       "notes": [],
       "reading_gate": true

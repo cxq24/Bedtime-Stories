@@ -1,0 +1,620 @@
+{
+  "anchors": [
+    {
+      "element_id": "oak_home",
+      "reference": "images/A.png",
+      "fixed": "右侧橡树，右下椭圆树洞、洞口根部平台、左伸横枝，同处不镜像"
+    },
+    {
+      "element_id": "basket",
+      "reference": "images/A.png",
+      "fixed": "洞内浅圆蜂蜜色柳编小筐，无提手，开口向上",
+      "states": "空→归还六颗→门口补回三颗→共九颗；不在寻找期提前装满"
+    },
+    {
+      "element_id": "nest",
+      "reference": "images/C.png",
+      "fixed": "同树横枝靠近主干处的完整旧巢，开放圆形细枝巢，不拆毁",
+      "states": "六颗剩余榛子藏于巢中且边缘仅露一颗，两片垫叶；落下一片→六颗全部归筐→旧巢留一片叶"
+    },
+    {
+      "element_id": "lining_leaves",
+      "reference": "images/C.png",
+      "fixed": "两片宽大干黄橡叶",
+      "states": "两片在巢里→一片落下→团团拾起持有，一片留巢；不随风生成额外线索叶"
+    },
+    {
+      "element_id": "hazelnuts",
+      "reference": "images/C.png",
+      "fixed": "棕色圆榛子，小而有浅帽纹",
+      "states": "原九颗中三颗已被吃掉；六颗在巢→归还六颗入筐→门口恰三颗新榛子→收入筐共九颗"
+    }
+  ],
+  "status": "rendered_for_review",
+  "identity_sources": {
+    "pipi": "03_素材与参数/角色库/角色/pipi/身份图/v001.png",
+    "tuantuan": "03_素材与参数/角色库/角色/tuantuan/身份图/v001.png",
+    "jay": "03_素材与参数/角色库/角色/jay/身份图/v001.png"
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "image": "images/A0.png",
+      "start_s": 0,
+      "end_s": 3.56,
+      "units": [
+        "wmw010_u001"
+      ],
+      "before": "团团面对空筐，松鸦未到",
+      "action": "团团看向空筐，画面先行0.92秒",
+      "after": "空筐；无松鸦",
+      "heads_phone": {
+        "tuantuan": [
+          141,
+          434
+        ]
+      },
+      "element_ids": [
+        "oak_home",
+        "basket",
+        "nest",
+        "lining_leaves",
+        "hazelnuts"
+      ],
+      "rig_parts": []
+    },
+    {
+      "shot_id": 2,
+      "image": "images/A1.png",
+      "start_s": 3.56,
+      "end_s": 8.28,
+      "units": [
+        "wmw010_u002"
+      ],
+      "before": "团团探头探爪；空筐",
+      "action": "探头探爪，匹配实际音频",
+      "after": "摸两遍后仍为空，松鸦未到",
+      "heads_phone": {},
+      "element_ids": [
+        "oak_home",
+        "basket",
+        "nest",
+        "lining_leaves",
+        "hazelnuts"
+      ],
+      "rig_parts": [
+        "probing_paw"
+      ]
+    },
+    {
+      "shot_id": 3,
+      "image": "images/A0.png",
+      "start_s": 8.28,
+      "end_s": 11.56,
+      "units": [
+        "wmw010_u002"
+      ],
+      "before": "团团面对空筐，松鸦未到",
+      "action": "看清树洞空筐",
+      "after": "空筐；无松鸦",
+      "heads_phone": {},
+      "element_ids": [
+        "oak_home",
+        "basket",
+        "nest",
+        "lining_leaves",
+        "hazelnuts"
+      ],
+      "rig_parts": []
+    },
+    {
+      "shot_id": 4,
+      "image": "images/A.png",
+      "start_s": 11.56,
+      "end_s": 19.56,
+      "units": [
+        "wmw010_u002",
+        "wmw010_u003"
+      ],
+      "before": "松鸦飞入、落在原枝；空筐",
+      "action": "松鸦落在枝头后开始对话",
+      "after": "两位对话，空筐不变",
+      "heads_phone": {
+        "tuantuan": [
+          140,
+          435
+        ],
+        "jay": [
+          200,
+          313
+        ]
+      },
+      "element_ids": [
+        "oak_home",
+        "basket",
+        "nest",
+        "lining_leaves",
+        "hazelnuts"
+      ],
+      "rig_parts": [
+        "jay_landing"
+      ]
+    },
+    {
+      "shot_id": 5,
+      "image": "images/A.png",
+      "start_s": 19.56,
+      "end_s": 23.32,
+      "units": [
+        "wmw010_u004"
+      ],
+      "before": "松鸦飞入、落在原枝；空筐",
+      "action": "团团坚持就在这里",
+      "after": "两位对话，空筐不变",
+      "heads_phone": {
+        "tuantuan": [
+          140,
+          435
+        ],
+        "jay": [
+          200,
+          313
+        ]
+      },
+      "element_ids": [
+        "oak_home",
+        "basket",
+        "nest",
+        "lining_leaves",
+        "hazelnuts"
+      ],
+      "rig_parts": [
+        "jay_landing"
+      ]
+    },
+    {
+      "shot_id": 6,
+      "image": "images/B.png",
+      "start_s": 23.32,
+      "end_s": 28.44,
+      "units": [
+        "wmw010_u005"
+      ],
+      "before": "皮皮加入在根部找，巢中藏着榛子和两片叶",
+      "action": "皮皮和团团俯身沿树根找",
+      "after": "地上未发现，巢里只露一颗榛子；两片叶仍在巢里",
+      "heads_phone": {},
+      "element_ids": [
+        "oak_home",
+        "basket",
+        "nest",
+        "lining_leaves",
+        "hazelnuts"
+      ],
+      "rig_parts": [
+        "tuantuan_head",
+        "pipi_head"
+      ]
+    },
+    {
+      "shot_id": 7,
+      "image": "images/C.png",
+      "start_s": 28.44,
+      "end_s": 38.8,
+      "units": [
+        "wmw010_u005",
+        "wmw010_u006",
+        "wmw010_u007"
+      ],
+      "before": "皮皮指向原巢，松鸦挡巢，空筐",
+      "action": "抬头看见巢边一颗榛子",
+      "after": "同一巢与树洞，榛子与两片垫叶仍在巢里",
+      "heads_phone": {
+        "pipi": [
+          54,
+          443
+        ],
+        "tuantuan": [
+          169,
+          442
+        ],
+        "jay": [
+          201,
+          311
+        ]
+      },
+      "element_ids": [
+        "oak_home",
+        "basket",
+        "nest",
+        "lining_leaves",
+        "hazelnuts"
+      ],
+      "rig_parts": [
+        "pipi_pointing_arm",
+        "jay_guard_wing"
+      ]
+    },
+    {
+      "shot_id": 8,
+      "image": "images/C.png",
+      "start_s": 38.8,
+      "end_s": 45.64,
+      "units": [
+        "wmw010_u008"
+      ],
+      "before": "皮皮指向原巢，松鸦挡巢，空筐",
+      "action": "团团说明两片垫叶，旧巢保持完整",
+      "after": "同一巢与树洞，榛子与两片垫叶仍在巢里",
+      "heads_phone": {
+        "pipi": [
+          54,
+          443
+        ],
+        "tuantuan": [
+          169,
+          442
+        ],
+        "jay": [
+          201,
+          311
+        ]
+      },
+      "element_ids": [
+        "oak_home",
+        "basket",
+        "nest",
+        "lining_leaves",
+        "hazelnuts"
+      ],
+      "rig_parts": [
+        "pipi_pointing_arm",
+        "jay_guard_wing"
+      ]
+    },
+    {
+      "shot_id": 9,
+      "image": "images/C.png",
+      "start_s": 45.64,
+      "end_s": 47.88,
+      "units": [
+        "wmw010_u009"
+      ],
+      "before": "皮皮指向原巢，松鸦挡巢，空筐",
+      "action": "松鸦挪步前的承接",
+      "after": "同一巢与树洞，榛子与两片垫叶仍在巢里",
+      "heads_phone": {},
+      "element_ids": [
+        "oak_home",
+        "basket",
+        "nest",
+        "lining_leaves",
+        "hazelnuts"
+      ],
+      "rig_parts": [
+        "pipi_pointing_arm",
+        "jay_guard_wing"
+      ]
+    },
+    {
+      "shot_id": 10,
+      "image": "images/D.png",
+      "start_s": 47.88,
+      "end_s": 51.84,
+      "units": [
+        "wmw010_u009"
+      ],
+      "before": "一片垫叶离巢，第二片留巢",
+      "action": "一片干叶从巢边滑落",
+      "after": "同一片叶落到皮皮脚边；篮子空，巢里仍藏原榛子",
+      "heads_phone": {},
+      "element_ids": [
+        "oak_home",
+        "basket",
+        "nest",
+        "lining_leaves",
+        "hazelnuts"
+      ],
+      "rig_parts": []
+    },
+    {
+      "shot_id": 11,
+      "image": "images/D1.png",
+      "start_s": 51.84,
+      "end_s": 59.2,
+      "units": [
+        "wmw010_u009",
+        "wmw010_u010"
+      ],
+      "before": "团团拾起那一片叶",
+      "action": "团团拾起叶片核对",
+      "after": "团团持叶核对；第二片叶留巢，空筐",
+      "heads_phone": {
+        "pipi": [
+          55,
+          444
+        ],
+        "tuantuan": [
+          164,
+          447
+        ],
+        "jay": [
+          203,
+          312
+        ]
+      },
+      "element_ids": [
+        "oak_home",
+        "basket",
+        "nest",
+        "lining_leaves",
+        "hazelnuts"
+      ],
+      "rig_parts": []
+    },
+    {
+      "shot_id": 12,
+      "image": "images/E.png",
+      "start_s": 59.2,
+      "end_s": 71.56,
+      "units": [
+        "wmw010_u011",
+        "wmw010_u012",
+        "wmw010_u013",
+        "wmw010_u014"
+      ],
+      "before": "松鸦在地面低头，团团持叶难过",
+      "action": "松鸦低头、认错；团团难过",
+      "after": "道歉；原榛子尚未归筐，第二片叶留巢",
+      "heads_phone": {
+        "pipi": [
+          44,
+          445
+        ],
+        "tuantuan": [
+          133,
+          436
+        ],
+        "jay": [
+          201,
+          492
+        ]
+      },
+      "element_ids": [
+        "oak_home",
+        "basket",
+        "nest",
+        "lining_leaves",
+        "hazelnuts"
+      ],
+      "rig_parts": [
+        "jay_bowed_head",
+        "tuantuan_hurt_head"
+      ]
+    },
+    {
+      "shot_id": 13,
+      "image": "images/E.png",
+      "start_s": 71.56,
+      "end_s": 78.4,
+      "units": [
+        "wmw010_u015",
+        "wmw010_u016"
+      ],
+      "before": "松鸦在地面低头，团团持叶难过",
+      "action": "团团指出被隐瞒的难过",
+      "after": "道歉；原榛子尚未归筐，第二片叶留巢",
+      "heads_phone": {
+        "pipi": [
+          44,
+          445
+        ],
+        "tuantuan": [
+          133,
+          436
+        ],
+        "jay": [
+          201,
+          492
+        ]
+      },
+      "element_ids": [
+        "oak_home",
+        "basket",
+        "nest",
+        "lining_leaves",
+        "hazelnuts"
+      ],
+      "rig_parts": [
+        "jay_bowed_head",
+        "tuantuan_hurt_head"
+      ]
+    },
+    {
+      "shot_id": 14,
+      "image": "images/E.png",
+      "start_s": 78.4,
+      "end_s": 82.12,
+      "units": [
+        "wmw010_u017"
+      ],
+      "before": "松鸦在地面低头，团团持叶难过",
+      "action": "道歉后准备归还",
+      "after": "道歉；原榛子尚未归筐，第二片叶留巢",
+      "heads_phone": {
+        "pipi": [
+          44,
+          445
+        ],
+        "tuantuan": [
+          133,
+          436
+        ],
+        "jay": [
+          201,
+          492
+        ]
+      },
+      "element_ids": [
+        "oak_home",
+        "basket",
+        "nest",
+        "lining_leaves",
+        "hazelnuts"
+      ],
+      "rig_parts": [
+        "jay_bowed_head",
+        "tuantuan_hurt_head"
+      ]
+    },
+    {
+      "shot_id": 15,
+      "image": "images/F.png",
+      "start_s": 82.12,
+      "end_s": 85.24,
+      "units": [
+        "wmw010_u018"
+      ],
+      "before": "松鸦衔最后一颗回原筐，其他已归还",
+      "action": "一趟一趟归还，末颗衔回筐",
+      "after": "巢中榛子搬空，篮内恢复原有剩余榛子；一片叶仍在团团手里，一片留巢",
+      "heads_phone": {},
+      "element_ids": [
+        "oak_home",
+        "basket",
+        "nest",
+        "lining_leaves",
+        "hazelnuts"
+      ],
+      "rig_parts": [
+        "jay_far_wing",
+        "jay_near_wing"
+      ]
+    },
+    {
+      "shot_id": 16,
+      "image": "images/G.png",
+      "start_s": 85.24,
+      "end_s": 98.04,
+      "units": [
+        "wmw010_u018",
+        "wmw010_u019",
+        "wmw010_u020",
+        "wmw010_u021"
+      ],
+      "before": "松鸦空嘴回来，筐里是已归还榛子",
+      "action": "最后空嘴回来，承诺补三颗",
+      "after": "松鸦承诺补三颗，团团表达需要独处；不提前出现三颗新榛子",
+      "heads_phone": {
+        "pipi": [
+          44,
+          445
+        ],
+        "tuantuan": [
+          133,
+          436
+        ],
+        "jay": [
+          201,
+          492
+        ]
+      },
+      "element_ids": [
+        "oak_home",
+        "basket",
+        "nest",
+        "lining_leaves",
+        "hazelnuts"
+      ],
+      "rig_parts": []
+    },
+    {
+      "shot_id": 17,
+      "image": "images/H.png",
+      "start_s": 98.04,
+      "end_s": 107.8,
+      "units": [
+        "wmw010_u022"
+      ],
+      "before": "傍晚回同一树洞，松鸦停远枝；皮皮离场",
+      "action": "傍晚同一树洞，门口恰三颗新榛子，松鸦远站",
+      "after": "门口恰三颗新榛子可清点；筐内是早前归还的榛子；团团将持叶放在地面",
+      "heads_phone": {},
+      "element_ids": [
+        "oak_home",
+        "basket",
+        "nest",
+        "lining_leaves",
+        "hazelnuts"
+      ],
+      "rig_parts": []
+    },
+    {
+      "shot_id": 18,
+      "image": "images/H1.png",
+      "start_s": 107.8,
+      "end_s": 109.32,
+      "units": [
+        "wmw010_u022"
+      ],
+      "before": "团团将最后一颗新榛子放进原筐",
+      "action": "榛子收进原筐，轻轻点头",
+      "after": "三颗补回榛子全部转移至筐，地上不留散落榛子；地面一片叶、巢里一片叶",
+      "heads_phone": {},
+      "element_ids": [
+        "oak_home",
+        "basket",
+        "nest",
+        "lining_leaves",
+        "hazelnuts"
+      ],
+      "rig_parts": [
+        "hand_and_last_nut"
+      ]
+    },
+    {
+      "shot_id": 19,
+      "image": "images/H2.png",
+      "start_s": 109.32,
+      "end_s": 110.84,
+      "units": [
+        "wmw010_u022"
+      ],
+      "before": "地上三颗已收入原筐，团团对远处松鸦点头",
+      "action": "三颗收入原筐后，团团朝松鸦轻点头",
+      "after": "原巢完整、两片叶去向延续；安静尾声中不增减物件",
+      "heads_phone": {},
+      "element_ids": [
+        "oak_home",
+        "basket",
+        "nest",
+        "lining_leaves",
+        "hazelnuts"
+      ],
+      "rig_parts": [
+        "final_nod"
+      ]
+    },
+    {
+      "shot_id": 20,
+      "image": "images/H2.png",
+      "start_s": 110.84,
+      "end_s": 118.84,
+      "units": [],
+      "before": "地上三颗已收入原筐，团团对远处松鸦点头",
+      "action": "清空文字，安静缓拉远8秒，末段渐暗",
+      "after": "原巢完整、两片叶去向延续；安静尾声中不增减物件",
+      "heads_phone": {},
+      "element_ids": [
+        "oak_home",
+        "basket",
+        "nest",
+        "lining_leaves",
+        "hazelnuts"
+      ],
+      "rig_parts": [
+        "final_nod"
+      ]
+    }
+  ]
+}

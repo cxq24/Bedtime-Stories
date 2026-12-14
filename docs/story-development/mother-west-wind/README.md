@@ -16,4 +16,6 @@
 
 ## 单篇记录
 
+第十集最新返工为[WMW010 v004审片交付](../../../Outputs/2026-12-15/wmw010-v004/README.md)，制作、检查和待审事项见[单集记录](../../../episodes/wmw010/v004/RECORD.md)。旧版保留。
+
 每个版本分别保存于`episodes/wmwNNN/vNNN/`和`Outputs/YYYY-MM-DD/wmwNNN-vNNN/`。版本变化、发音覆盖、技术检查、用户反馈和GitHub同步证据写在该单篇`RECORD.md`与交付README中；旧版保留供追溯，不在本入口重复列长时间线。

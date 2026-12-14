@@ -1,0 +1,103 @@
+{
+  "references": {
+    "pipi": {
+      "path": "03_素材与参数/角色库/角色/pipi/身份图/v001.png",
+      "sha256": "6f754c72b9fa7281790bb1fce42bb18701ea055446fda2cdec7ae58b92232674",
+      "bytes": 2534286,
+      "source_path": "downloads/westwind-cast-v001/images/pipi_identity_v001.png"
+    },
+    "tuantuan": {
+      "path": "03_素材与参数/角色库/角色/tuantuan/身份图/v001.png",
+      "sha256": "27a34b5b38a1e7897039a3d3cffa4bbcc3617ddb47432b3d1e8c4f80a88e11ef",
+      "bytes": 2493418,
+      "source_path": "downloads/westwind-cast-v001/images/tuantuan_identity_v001.png"
+    },
+    "jay": {
+      "path": "03_素材与参数/角色库/角色/jay/身份图/v001.png",
+      "sha256": "5e27f3aa10c438da88beed86788b9eb7bc4fc4625864ea67a1f70e66b9f9838a",
+      "bytes": 2412984,
+      "source_path": "downloads/westwind-cast-v001/images/jay_identity_v001.png"
+    }
+  },
+  "base_scene": "images/A.png",
+  "identity_policy": "沿用初始身份、服装和比例；两只兔耳，一条松鼠尾巴；画外旁白不出镜",
+  "prompts_directory": "prompts",
+  "generation_method": "image_gen：新场景实际引用官方角色图及同一树洞锚点；局部返修明确限定变更项；原被拒F图保留在checks/rejected",
+  "images": [
+    {
+      "path": "images/A.png",
+      "sha256": "ae8460ed124e63c80854ad3ac67bd1b765aee4b8e813f6a537dfe6a075f1a399",
+      "role": "场景及动作姿势"
+    },
+    {
+      "path": "images/A0.png",
+      "sha256": "678844a90021d46fc4bb179bdccb9b0f24b740fa67d24f32abe87d14e21002bd",
+      "role": "场景及动作姿势"
+    },
+    {
+      "path": "images/A1.png",
+      "sha256": "304a1445787cd22f3db94f9335b449a4bc6c80f5ff646e5f89cc999e0701a4e8",
+      "role": "场景及动作姿势"
+    },
+    {
+      "path": "images/B.png",
+      "sha256": "cf7b98ceab5d5951bca079a934fdf6f7c8658792de0b18c2f4ef1a9ee66cd4b1",
+      "role": "场景及动作姿势"
+    },
+    {
+      "path": "images/C.png",
+      "sha256": "3d31e9052135f48fe5dc12b3487e05e1979503af93e552372000ae7a7ff46002",
+      "role": "场景及动作姿势"
+    },
+    {
+      "path": "images/D.png",
+      "sha256": "7bb73290beaa54be4692e794097fd6397d47301b4ea0939f7c3e5ee0b0d50d31",
+      "role": "场景及动作姿势"
+    },
+    {
+      "path": "images/D1.png",
+      "sha256": "b946425e56dff9d2a0b5e65544ce096b1d73573c7fdbf40eb111cf97834789ea",
+      "role": "场景及动作姿势"
+    },
+    {
+      "path": "images/D_background.png",
+      "sha256": "ea2aec42ea84a8c0dfd70e123900dbf5ada4187edb9d983a572fd2fbd0d067d8",
+      "role": "场景及动作姿势"
+    },
+    {
+      "path": "images/E.png",
+      "sha256": "2135ad9bcfae466f5e9784c0e3293e5f5c538c9927fbd128291679202cd9b5c4",
+      "role": "场景及动作姿势"
+    },
+    {
+      "path": "images/F.png",
+      "sha256": "09d0db2016c52d46c7c04b794fc22676cf036da57c8e24b66690ae8632e06623",
+      "role": "场景及动作姿势"
+    },
+    {
+      "path": "images/G.png",
+      "sha256": "d00ee45d53b2eed84170768e7a9bd824a6a31f8a542f75d1b03abf9c5b0f9361",
+      "role": "场景及动作姿势"
+    },
+    {
+      "path": "images/H.png",
+      "sha256": "dff8bd655a67a16d5db4f870df5fc1513231a4dc5476676099b76fae84367a63",
+      "role": "场景及动作姿势"
+    },
+    {
+      "path": "images/H1.png",
+      "sha256": "c7ca8f4249e16ccdff3656f87308ab58e563ea80f6eddd0d722cce30c781aa03",
+      "role": "场景及动作姿势"
+    },
+    {
+      "path": "images/H2.png",
+      "sha256": "a3a909f9c5f5110935e7bcd2d7942b7c59c3d49a87c81907f19a94fc398db3e7",
+      "role": "场景及动作姿势"
+    },
+    {
+      "path": "images/leaf.png",
+      "sha256": "6d81ce22daca6325ec2b5154ae0aa72cb7fafacc7f140ae105f76138a0bd2f12",
+      "role": "透明线索叶层"
+    }
+  ]
+}

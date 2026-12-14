@@ -1,0 +1,2179 @@
+{
+  "source_path": "docs/story-development/mother-west-wind/结构化JSON/series_v001.json",
+  "duration_s": 118.84,
+  "fps": 25,
+  "sample_rate": 48000,
+  "reading_sha256": "2e2181bdc3fcacf40dbdcfe94a258ca33b75f727bed2c0d83a10439485522317",
+  "mix_sha256": "12db08bfa8b3a1ae2883f0d0c7228a953b16b6d89fe7f0582de8a72efd48d624",
+  "tail_s": 8.065750000000008,
+  "units": [
+    {
+      "unit_id": "wmw010_u001",
+      "speaker": "团团",
+      "speaker_id": "tuantuan",
+      "source_text": "怎么一颗都没有了？",
+      "display": "怎么一颗都没有了？",
+      "text": "怎么一颗都没有了？",
+      "voice": {
+        "id": "zh-CN-liaoning-XiaobeiNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 0.92,
+      "end_s": 2.963041666666667,
+      "trim_start_s": 0.09945833333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 3000000,
+          "text": "怎么"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4125000,
+          "duration": 1875000,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6000000,
+          "duration": 3750000,
+          "text": "颗"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11000000,
+          "duration": 1375000,
+          "text": "都"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12500000,
+          "duration": 4125000,
+          "text": "没有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16625000,
+          "duration": 3250000,
+          "text": "了"
+        }
+      ],
+      "source_mp3": "episodes/wmw010/v004/audio/wmw010_u001.mp3",
+      "hash": "71c39a69ba29c46a1451d272f55354fa09b92db52610bdc24dfd8f9aec15a653",
+      "pause_after_s": 0.62,
+      "performance": "旁白温暖；团团由着急转为难过并表达边界；松鸦由回避转为低头认错，不夸张羞辱。"
+    },
+    {
+      "unit_id": "wmw010_u002",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "团团把头伸进树洞，又把爪子探进去，摸了两遍。\n\n昨天装满榛子的小筐，空了。\n\n松鸦落在旁边的树枝上。",
+      "display": "团团把头伸进树洞，又把爪子探进去，摸了两遍。\n\n昨天装满榛子的小筐，空了。\n\n松鸦落在旁边的树枝上。",
+      "text": "团团把头伸进树洞，又把爪子探进去，摸了两遍。\n\n昨天装满榛子的小筐，空了。\n\n松鸦落在旁边的树枝上。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 3.5830416666666665,
+      "end_s": 13.744479166666666,
+      "trim_start_s": 0.10791666666666666,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4125000,
+          "text": "团团"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5375000,
+          "duration": 1000000,
+          "text": "把"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6500000,
+          "duration": 1875000,
+          "text": "头"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8375000,
+          "duration": 3500000,
+          "text": "伸进"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12000000,
+          "duration": 4750000,
+          "text": "树洞"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19250000,
+          "duration": 1375000,
+          "text": "又"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20625000,
+          "duration": 1250000,
+          "text": "把"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22000000,
+          "duration": 3125000,
+          "text": "爪子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 25250000,
+          "duration": 2750000,
+          "text": "探"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28000000,
+          "duration": 4625000,
+          "text": "进去"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 34875000,
+          "duration": 1625000,
+          "text": "摸"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 36500000,
+          "duration": 875000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37500000,
+          "duration": 2375000,
+          "text": "两"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 39875000,
+          "duration": 2875000,
+          "text": "遍"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 48375000,
+          "duration": 5625000,
+          "text": "昨天"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 55000000,
+          "duration": 2000000,
+          "text": "装"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 57000000,
+          "duration": 2000000,
+          "text": "满"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 59250000,
+          "duration": 2875000,
+          "text": "榛子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 62125000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 63125000,
+          "duration": 2125000,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 65250000,
+          "duration": 3000000,
+          "text": "筐"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 70750000,
+          "duration": 2625000,
+          "text": "空"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 73375000,
+          "duration": 2125000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 81125000,
+          "duration": 5375000,
+          "text": "松鸦"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 86750000,
+          "duration": 1500000,
+          "text": "落"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 88250000,
+          "duration": 1375000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 89750000,
+          "duration": 3750000,
+          "text": "旁边"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 93500000,
+          "duration": 750000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 94375000,
+          "duration": 3875000,
+          "text": "树枝"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 98250000,
+          "duration": 3250000,
+          "text": "上"
+        }
+      ],
+      "source_mp3": "episodes/wmw010/v004/audio/wmw010_u002.mp3",
+      "hash": "2559ccfdb8052884c1be0b8c83f84762ae4e333bf4752cbaa4e0616c6d7deeea",
+      "pause_after_s": 0.62,
+      "performance": "旁白温暖；团团由着急转为难过并表达边界；松鸦由回避转为低头认错，不夸张羞辱。"
+    },
+    {
+      "unit_id": "wmw010_u003",
+      "speaker": "松鸦",
+      "speaker_id": "jay",
+      "source_text": "别急，我帮你找。是不是藏到另一棵树了？",
+      "display": "别急，我帮你找。是不是藏到另一棵树了？",
+      "text": "别急，我帮你找。是不是藏到另一棵树了？",
+      "voice": {
+        "id": "en-AU-WilliamMultilingualNeural",
+        "rate": "+0%",
+        "pitch": "+2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 14.364479166666667,
+      "end_s": 19.005416666666665,
+      "trim_start_s": 0.0521875,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 750000,
+          "duration": 2250000,
+          "text": "别"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3000000,
+          "duration": 3250000,
+          "text": "急"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8625000,
+          "duration": 2125000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10750000,
+          "duration": 2125000,
+          "text": "帮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12875000,
+          "duration": 1000000,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13875000,
+          "duration": 3500000,
+          "text": "找"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20750000,
+          "duration": 7500000,
+          "text": "是不是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28750000,
+          "duration": 3500000,
+          "text": "藏"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32250000,
+          "duration": 2500000,
+          "text": "到"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35250000,
+          "duration": 2250000,
+          "text": "另"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37500000,
+          "duration": 1375000,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 38875000,
+          "duration": 1625000,
+          "text": "棵"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 40500000,
+          "duration": 3000000,
+          "text": "树"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 43500000,
+          "duration": 2250000,
+          "text": "了"
+        }
+      ],
+      "source_mp3": "episodes/wmw010/v004/audio/wmw010_u003.mp3",
+      "hash": "665755d5b5f13927391f1612be2550216a945075c53b2aa41fa911243d0eddde",
+      "pause_after_s": 0.62,
+      "performance": "旁白温暖；团团由着急转为难过并表达边界；松鸦由回避转为低头认错，不夸张羞辱。"
+    },
+    {
+      "unit_id": "wmw010_u004",
+      "speaker": "团团",
+      "speaker_id": "tuantuan",
+      "source_text": "就是这里。我记得清清楚楚。",
+      "display": "就是这里。我记得清清楚楚。",
+      "text": "就是这里。我记得清清楚楚。",
+      "voice": {
+        "id": "zh-CN-liaoning-XiaobeiNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 19.625416666666666,
+      "end_s": 22.751791666666666,
+      "trim_start_s": 0.10816666666666666,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2625000,
+          "text": "就"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3625000,
+          "duration": 1625000,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5375000,
+          "duration": 4750000,
+          "text": "这里"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13875000,
+          "duration": 2500000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16375000,
+          "duration": 4125000,
+          "text": "记得"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20750000,
+          "duration": 9750000,
+          "text": "清清楚楚"
+        }
+      ],
+      "source_mp3": "episodes/wmw010/v004/audio/wmw010_u004.mp3",
+      "hash": "c9c247f1cc17c92613ac49adec340f54052bbc4bed853c1921e9b559ebe86dd4",
+      "pause_after_s": 0.62,
+      "performance": "旁白温暖；团团由着急转为难过并表达边界；松鸦由回避转为低头认错，不夸张羞辱。"
+    },
+    {
+      "unit_id": "wmw010_u005",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "皮皮也来帮忙。他们沿着树根找了一圈，没有发现。\n\n皮皮抬头，看见上面的旧巢边缘露出一颗榛子。",
+      "display": "皮皮也来帮忙。他们沿着树根找了一圈，没有发现。\n\n皮皮抬头，看见上面的旧巢边缘露出一颗榛子。",
+      "text": "皮皮也来帮忙。他们沿着树根找了一圈，没有发现。\n\n皮皮抬头，看见上面的旧巢边缘露出一颗榛子。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 23.371791666666667,
+      "end_s": 32.63975,
+      "trim_start_s": 0.10610416666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4125000,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5250000,
+          "duration": 1125000,
+          "text": "也"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6375000,
+          "duration": 1500000,
+          "text": "来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8000000,
+          "duration": 5125000,
+          "text": "帮忙"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18875000,
+          "duration": 2375000,
+          "text": "他们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21375000,
+          "duration": 2875000,
+          "text": "沿着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24375000,
+          "duration": 3750000,
+          "text": "树根"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28375000,
+          "duration": 2000000,
+          "text": "找"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30375000,
+          "duration": 625000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31125000,
+          "duration": 1500000,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32625000,
+          "duration": 3250000,
+          "text": "圈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 38500000,
+          "duration": 2750000,
+          "text": "没有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 41375000,
+          "duration": 4875000,
+          "text": "发现"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 52000000,
+          "duration": 3000000,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 55125000,
+          "duration": 5750000,
+          "text": "抬头"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 63125000,
+          "duration": 3375000,
+          "text": "看见"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 66625000,
+          "duration": 3000000,
+          "text": "上面"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 69625000,
+          "duration": 1000000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 70875000,
+          "duration": 3375000,
+          "text": "旧巢"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 74375000,
+          "duration": 5750000,
+          "text": "边缘"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 81000000,
+          "duration": 2875000,
+          "text": "露出"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 84000000,
+          "duration": 1250000,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 85250000,
+          "duration": 1750000,
+          "text": "颗"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 87125000,
+          "duration": 5125000,
+          "text": "榛子"
+        }
+      ],
+      "source_mp3": "episodes/wmw010/v004/audio/wmw010_u005.mp3",
+      "hash": "e4adcc12b47f28b61eb0b86f80087ae811099b6a4ff8e2c22fa0b720d9d6bdbb",
+      "pause_after_s": 0.62,
+      "performance": "旁白温暖；团团由着急转为难过并表达边界；松鸦由回避转为低头认错，不夸张羞辱。"
+    },
+    {
+      "unit_id": "wmw010_u006",
+      "speaker": "皮皮",
+      "speaker_id": "pipi",
+      "source_text": "那边也有。可以看看吗？",
+      "display": "那边也有。可以看看吗？",
+      "text": "那边也有。可以看看吗？",
+      "voice": {
+        "id": "zh-CN-YunxiaNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 33.25975,
+      "end_s": 35.7188125,
+      "trim_start_s": 0.12695833333333334,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 3625000,
+          "text": "那边"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4750000,
+          "duration": 5000000,
+          "text": "也有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15375000,
+          "duration": 3000000,
+          "text": "可以"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18500000,
+          "duration": 3250000,
+          "text": "看看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21750000,
+          "duration": 2750000,
+          "text": "吗"
+        }
+      ],
+      "source_mp3": "episodes/wmw010/v004/audio/wmw010_u006.mp3",
+      "hash": "66e9d07fe975132ade8d308f8120afdedf4796c5b2a4c94561b7bd317e0b52fc",
+      "pause_after_s": 0.62,
+      "performance": "旁白温暖；团团由着急转为难过并表达边界；松鸦由回避转为低头认错，不夸张羞辱。"
+    },
+    {
+      "unit_id": "wmw010_u007",
+      "speaker": "松鸦",
+      "speaker_id": "jay",
+      "source_text": "不用看，那是我的。",
+      "display": "不用看，那是我的。",
+      "text": "不用看，那是我的。",
+      "voice": {
+        "id": "en-AU-WilliamMultilingualNeural",
+        "rate": "+0%",
+        "pitch": "+2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 36.3388125,
+      "end_s": 38.2299375,
+      "trim_start_s": 0.057,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 750000,
+          "duration": 3500000,
+          "text": "不用"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4250000,
+          "duration": 3125000,
+          "text": "看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9875000,
+          "duration": 1750000,
+          "text": "那"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11625000,
+          "duration": 1625000,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13250000,
+          "duration": 2250000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15500000,
+          "duration": 2500000,
+          "text": "的"
+        }
+      ],
+      "source_mp3": "episodes/wmw010/v004/audio/wmw010_u007.mp3",
+      "hash": "e0bce2eea2e220e30efdc15bd4a619799e927a60a757991b4f076bbadec1bcba",
+      "pause_after_s": 0.62,
+      "performance": "旁白温暖；团团由着急转为难过并表达边界；松鸦由回避转为低头认错，不夸张羞辱。"
+    },
+    {
+      "unit_id": "wmw010_u008",
+      "speaker": "团团",
+      "speaker_id": "tuantuan",
+      "source_text": "我昨天在筐底垫了两片大叶子。搬的时候，可能一起带走了。",
+      "display": "我昨天在筐底垫了两片大叶子。搬的时候，可能一起带走了。",
+      "text": "我昨天在筐底垫了两片大叶子。搬的时候，可能一起带走了。",
+      "voice": {
+        "id": "zh-CN-liaoning-XiaobeiNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 38.8499375,
+      "end_s": 45.0605625,
+      "trim_start_s": 0.12008333333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2500000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3500000,
+          "duration": 4000000,
+          "text": "昨天"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7750000,
+          "duration": 1375000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9125000,
+          "duration": 3250000,
+          "text": "筐"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12500000,
+          "duration": 3375000,
+          "text": "底垫"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15875000,
+          "duration": 1000000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17000000,
+          "duration": 2000000,
+          "text": "两"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19000000,
+          "duration": 2125000,
+          "text": "片"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21375000,
+          "duration": 6875000,
+          "text": "大叶子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32125000,
+          "duration": 2250000,
+          "text": "搬"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 34375000,
+          "duration": 1250000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35750000,
+          "duration": 5750000,
+          "text": "时候"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 44375000,
+          "duration": 5250000,
+          "text": "可能"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 49750000,
+          "duration": 4125000,
+          "text": "一起"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 54000000,
+          "duration": 5375000,
+          "text": "带走"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 59375000,
+          "duration": 2625000,
+          "text": "了"
+        }
+      ],
+      "source_mp3": "episodes/wmw010/v004/audio/wmw010_u008.mp3",
+      "hash": "f424f3202beced4c1f3d55de2941cbfb9ea54f99eeb4d23a98628f66735cb99d",
+      "pause_after_s": 0.62,
+      "performance": "旁白温暖；团团由着急转为难过并表达边界；松鸦由回避转为低头认错，不夸张羞辱。"
+    },
+    {
+      "unit_id": "wmw010_u009",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "松鸦往巢边挪了挪。一片干叶从边缘滑下来，落在皮皮脚边。\n\n团团捡起来，看了看。",
+      "display": "松鸦往巢边挪了挪。一片干叶从边缘滑下来，落在皮皮脚边。\n\n团团捡起来，看了看。",
+      "text": "松鸦往巢边挪了挪。一片甘叶从边缘滑下来，落在皮皮脚边。\n\n团团捡起来，看了看。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 45.6805625,
+      "end_s": 53.85820833333333,
+      "trim_start_s": 0.10525,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4250000,
+          "text": "松鸦"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5500000,
+          "duration": 1625000,
+          "text": "往"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7125000,
+          "duration": 2125000,
+          "text": "巢"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9250000,
+          "duration": 2250000,
+          "text": "边"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11750000,
+          "duration": 1625000,
+          "text": "挪"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13375000,
+          "duration": 1000000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14375000,
+          "duration": 3375000,
+          "text": "挪"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23375000,
+          "duration": 3625000,
+          "text": "一片"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27125000,
+          "duration": 4125000,
+          "text": "甘叶"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31500000,
+          "duration": 2000000,
+          "text": "从"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33500000,
+          "duration": 3250000,
+          "text": "边缘"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 36875000,
+          "duration": 2250000,
+          "text": "滑"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 39125000,
+          "duration": 4250000,
+          "text": "下来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 46000000,
+          "duration": 1375000,
+          "text": "落"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 47375000,
+          "duration": 1500000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 49125000,
+          "duration": 2875000,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 52125000,
+          "duration": 5250000,
+          "text": "脚边"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 63125000,
+          "duration": 4125000,
+          "text": "团团"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 67375000,
+          "duration": 2250000,
+          "text": "捡"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 69625000,
+          "duration": 3625000,
+          "text": "起来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 75500000,
+          "duration": 2000000,
+          "text": "看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 77500000,
+          "duration": 875000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 78375000,
+          "duration": 3000000,
+          "text": "看"
+        }
+      ],
+      "source_mp3": "episodes/wmw010/v004/audio/wmw010_u009.mp3",
+      "hash": "78e35477134ff7f8cea0aaa826b1b8de88d4df987823f8e636a0420de75543d6",
+      "pause_after_s": 0.62,
+      "performance": "旁白温暖；团团由着急转为难过并表达边界；松鸦由回避转为低头认错，不夸张羞辱。"
+    },
+    {
+      "unit_id": "wmw010_u010",
+      "speaker": "团团",
+      "speaker_id": "tuantuan",
+      "source_text": "就是这样的。但还得看看里面，才能知道。",
+      "display": "就是这样的。但还得看看里面，才能知道。",
+      "text": "就是这样的。但还得看看里面，才能知道。",
+      "voice": {
+        "id": "zh-CN-liaoning-XiaobeiNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 54.478208333333335,
+      "end_s": 58.38166666666667,
+      "trim_start_s": 0.09958333333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2250000,
+          "text": "就"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3250000,
+          "duration": 1375000,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4750000,
+          "duration": 3875000,
+          "text": "这样"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8625000,
+          "duration": 2750000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15000000,
+          "duration": 1500000,
+          "text": "但"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16625000,
+          "duration": 1500000,
+          "text": "还"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18125000,
+          "duration": 1125000,
+          "text": "得"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19375000,
+          "duration": 3375000,
+          "text": "看看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22875000,
+          "duration": 3875000,
+          "text": "里面"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30125000,
+          "duration": 3500000,
+          "text": "才能"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33750000,
+          "duration": 4875000,
+          "text": "知道"
+        }
+      ],
+      "source_mp3": "episodes/wmw010/v004/audio/wmw010_u010.mp3",
+      "hash": "ac8a35b5f268d3e4a46e0ccdeb46a5b1ecd01aca56f27d912a5d74d1d10e2586",
+      "pause_after_s": 0.86,
+      "performance": "旁白温暖；团团由着急转为难过并表达边界；松鸦由回避转为低头认错，不夸张羞辱。"
+    },
+    {
+      "unit_id": "wmw010_u011",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "松鸦低下头，半天没说话。",
+      "display": "松鸦低下头，半天没说话。",
+      "text": "松鸦低下头，半天没说话。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 59.24166666666667,
+      "end_s": 61.759125,
+      "trim_start_s": 0.10285416666666666,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4125000,
+          "text": "松鸦"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5125000,
+          "duration": 7125000,
+          "text": "低下头"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14375000,
+          "duration": 3750000,
+          "text": "半天"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18250000,
+          "duration": 1625000,
+          "text": "没"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19875000,
+          "duration": 4750000,
+          "text": "说话"
+        }
+      ],
+      "source_mp3": "episodes/wmw010/v004/audio/wmw010_u011.mp3",
+      "hash": "6f2246a7fc3d57591da9af099a228c3091c663e5b63a51638d265266b7083cd1",
+      "pause_after_s": 0.86,
+      "performance": "旁白温暖；团团由着急转为难过并表达边界；松鸦由回避转为低头认错，不夸张羞辱。"
+    },
+    {
+      "unit_id": "wmw010_u012",
+      "speaker": "松鸦",
+      "speaker_id": "jay",
+      "source_text": "不用看了。是我拿的。",
+      "display": "不用看了。是我拿的。",
+      "text": "不用看了。是我拿的。",
+      "voice": {
+        "id": "en-AU-WilliamMultilingualNeural",
+        "rate": "+0%",
+        "pitch": "+2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 62.619125,
+      "end_s": 65.15329166666666,
+      "trim_start_s": 0.10272916666666666,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 500000,
+          "duration": 4750000,
+          "text": "不用"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5250000,
+          "duration": 3000000,
+          "text": "看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8250000,
+          "duration": 2625000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14250000,
+          "duration": 3125000,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17375000,
+          "duration": 1875000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19250000,
+          "duration": 2750000,
+          "text": "拿"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22000000,
+          "duration": 3000000,
+          "text": "的"
+        }
+      ],
+      "source_mp3": "episodes/wmw010/v004/audio/wmw010_u012.mp3",
+      "hash": "935517b0bf73b8bd23085bae277a24be5b0dda364a1c2b09168e772d0813c7fe",
+      "pause_after_s": 0.62,
+      "performance": "旁白温暖；团团由着急转为难过并表达边界；松鸦由回避转为低头认错，不夸张羞辱。"
+    },
+    {
+      "unit_id": "wmw010_u013",
+      "speaker": "团团",
+      "speaker_id": "tuantuan",
+      "source_text": "那你刚才为什么还说帮我找？",
+      "display": "那你刚才为什么还说帮我找？",
+      "text": "那你刚才为什么还说帮我找？",
+      "voice": {
+        "id": "zh-CN-liaoning-XiaobeiNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 65.77329166666667,
+      "end_s": 67.77964583333333,
+      "trim_start_s": 0.12472916666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2125000,
+          "text": "那"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3125000,
+          "duration": 1500000,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4750000,
+          "duration": 2750000,
+          "text": "刚才"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7750000,
+          "duration": 3000000,
+          "text": "为什么"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10875000,
+          "duration": 1250000,
+          "text": "还"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12125000,
+          "duration": 1375000,
+          "text": "说"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13500000,
+          "duration": 1500000,
+          "text": "帮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15125000,
+          "duration": 1375000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16500000,
+          "duration": 3250000,
+          "text": "找"
+        }
+      ],
+      "source_mp3": "episodes/wmw010/v004/audio/wmw010_u013.mp3",
+      "hash": "86ab766b9a084fe0744667d4f56965e1dd721b7ae1dac8773b27d1980bfa2c1b",
+      "pause_after_s": 0.86,
+      "performance": "旁白温暖；团团由着急转为难过并表达边界；松鸦由回避转为低头认错，不夸张羞辱。"
+    },
+    {
+      "unit_id": "wmw010_u014",
+      "speaker": "松鸦",
+      "speaker_id": "jay",
+      "source_text": "我怕你知道，就不理我了。",
+      "display": "我怕你知道，就不理我了。",
+      "text": "我怕你知道，就不理我了。",
+      "voice": {
+        "id": "en-AU-WilliamMultilingualNeural",
+        "rate": "+0%",
+        "pitch": "+2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 68.63964583333333,
+      "end_s": 71.0116875,
+      "trim_start_s": 0.059708333333333335,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 625000,
+          "duration": 1875000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2500000,
+          "duration": 2000000,
+          "text": "怕"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4500000,
+          "duration": 1250000,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5750000,
+          "duration": 4375000,
+          "text": "知道"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12625000,
+          "duration": 2250000,
+          "text": "就"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14875000,
+          "duration": 1875000,
+          "text": "不"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16750000,
+          "duration": 2000000,
+          "text": "理"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18750000,
+          "duration": 2125000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20875000,
+          "duration": 2125000,
+          "text": "了"
+        }
+      ],
+      "source_mp3": "episodes/wmw010/v004/audio/wmw010_u014.mp3",
+      "hash": "d7d683ad456d21514b7901c63a1fe4b51a858d3673f105903dce9185a6923bfb",
+      "pause_after_s": 0.62,
+      "performance": "旁白温暖；团团由着急转为难过并表达边界；松鸦由回避转为低头认错，不夸张羞辱。"
+    },
+    {
+      "unit_id": "wmw010_u015",
+      "speaker": "团团",
+      "speaker_id": "tuantuan",
+      "source_text": "你看见我急得都快哭了，也没告诉我。",
+      "display": "你看见我急得都快哭了，也没告诉我。",
+      "text": "你看见我急的都快哭了，也没告诉我。",
+      "voice": {
+        "id": "zh-CN-liaoning-XiaobeiNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 71.6316875,
+      "end_s": 74.70697916666667,
+      "trim_start_s": 0.11539583333333334,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1625000,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2625000,
+          "duration": 4000000,
+          "text": "看见"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6750000,
+          "duration": 1250000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8000000,
+          "duration": 2000000,
+          "text": "急"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10000000,
+          "duration": 1000000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11250000,
+          "duration": 875000,
+          "text": "都"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12125000,
+          "duration": 4625000,
+          "text": "快哭"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16750000,
+          "duration": 2625000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21125000,
+          "duration": 1500000,
+          "text": "也"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22625000,
+          "duration": 1625000,
+          "text": "没"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24375000,
+          "duration": 3375000,
+          "text": "告诉"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27750000,
+          "duration": 2750000,
+          "text": "我"
+        }
+      ],
+      "source_mp3": "episodes/wmw010/v004/audio/wmw010_u015.mp3",
+      "hash": "84bcc36397154b8d9695d185fb2d032cee84f723494ea0c292eeeef635bcf45e",
+      "pause_after_s": 0.86,
+      "performance": "旁白温暖；团团由着急转为难过并表达边界；松鸦由回避转为低头认错，不夸张羞辱。"
+    },
+    {
+      "unit_id": "wmw010_u016",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "松鸦把头埋低了一点。",
+      "display": "松鸦把头埋低了一点。",
+      "text": "松鸦把头埋低了一点。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 75.56697916666667,
+      "end_s": 77.60054166666667,
+      "trim_start_s": 0.10525,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 5625000,
+          "text": "松鸦"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7750000,
+          "duration": 1375000,
+          "text": "把"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9250000,
+          "duration": 3625000,
+          "text": "头埋"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13000000,
+          "duration": 1750000,
+          "text": "低"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14750000,
+          "duration": 750000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15625000,
+          "duration": 4375000,
+          "text": "一点"
+        }
+      ],
+      "source_mp3": "episodes/wmw010/v004/audio/wmw010_u016.mp3",
+      "hash": "8cf109f5b7e4d0f37f32c420553ea3680a4d8786f5998fdbaccff0723ed0237f",
+      "pause_after_s": 0.86,
+      "performance": "旁白温暖；团团由着急转为难过并表达边界；松鸦由回避转为低头认错，不夸张羞辱。"
+    },
+    {
+      "unit_id": "wmw010_u017",
+      "speaker": "松鸦",
+      "speaker_id": "jay",
+      "source_text": "对不起。我现在就搬下来。",
+      "display": "对不起。我现在就搬下来。",
+      "text": "对不起。我现在就搬下来。",
+      "voice": {
+        "id": "en-AU-WilliamMultilingualNeural",
+        "rate": "+0%",
+        "pitch": "+2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 78.46054166666667,
+      "end_s": 81.52883333333334,
+      "trim_start_s": 0.09485416666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 500000,
+          "duration": 8250000,
+          "text": "对不起"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12125000,
+          "duration": 2625000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14750000,
+          "duration": 6375000,
+          "text": "现在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21625000,
+          "duration": 2250000,
+          "text": "就"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23875000,
+          "duration": 2375000,
+          "text": "搬"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26250000,
+          "duration": 3875000,
+          "text": "下来"
+        }
+      ],
+      "source_mp3": "episodes/wmw010/v004/audio/wmw010_u017.mp3",
+      "hash": "501bf4c0bebf4de66a52bb01cf4187d85646fa9b0a462470ec7f923ca8f34442",
+      "pause_after_s": 0.62,
+      "performance": "旁白温暖；团团由着急转为难过并表达边界；松鸦由回避转为低头认错，不夸张羞辱。"
+    },
+    {
+      "unit_id": "wmw010_u018",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "他一趟一趟，把榛子衔回小筐。最后一趟回来，嘴里却空着。",
+      "display": "他一趟一趟，把榛子衔回小筐。最后一趟回来，嘴里却空着。",
+      "text": "他一趟一趟，把榛子衔回小筐。最后一趟回来，嘴里却空着。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 82.14883333333333,
+      "end_s": 87.75416666666666,
+      "trim_start_s": 0.1056875,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1375000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2500000,
+          "duration": 1375000,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3875000,
+          "duration": 2250000,
+          "text": "趟"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6250000,
+          "duration": 1375000,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7625000,
+          "duration": 2750000,
+          "text": "趟"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13000000,
+          "duration": 1375000,
+          "text": "把"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14500000,
+          "duration": 3000000,
+          "text": "榛子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17750000,
+          "duration": 2250000,
+          "text": "衔"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20000000,
+          "duration": 1500000,
+          "text": "回"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21625000,
+          "duration": 2125000,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23750000,
+          "duration": 3000000,
+          "text": "筐"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32375000,
+          "duration": 3750000,
+          "text": "最后"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 36250000,
+          "duration": 1000000,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37250000,
+          "duration": 1875000,
+          "text": "趟"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 39250000,
+          "duration": 4250000,
+          "text": "回来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 46000000,
+          "duration": 2125000,
+          "text": "嘴"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 48125000,
+          "duration": 1125000,
+          "text": "里"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 49375000,
+          "duration": 1375000,
+          "text": "却"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 50750000,
+          "duration": 2750000,
+          "text": "空"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 53500000,
+          "duration": 2125000,
+          "text": "着"
+        }
+      ],
+      "source_mp3": "episodes/wmw010/v004/audio/wmw010_u018.mp3",
+      "hash": "86f35bf9517a385c1d9975e474b3875a278cac9b470f20a98e7b948eba110e83",
+      "pause_after_s": 0.62,
+      "performance": "旁白温暖；团团由着急转为难过并表达边界；松鸦由回避转为低头认错，不夸张羞辱。"
+    },
+    {
+      "unit_id": "wmw010_u019",
+      "speaker": "松鸦",
+      "speaker_id": "jay",
+      "source_text": "我还吃了三颗。我再去找，补给你。",
+      "display": "我还吃了三颗。我再去找，补给你。",
+      "text": "我还吃了三颗。我再去找，补给你。",
+      "voice": {
+        "id": "en-AU-WilliamMultilingualNeural",
+        "rate": "+0%",
+        "pitch": "+2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 88.37416666666667,
+      "end_s": 92.24360416666667,
+      "trim_start_s": 0.10641666666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 500000,
+          "duration": 2625000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3125000,
+          "duration": 2625000,
+          "text": "还"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5750000,
+          "duration": 2750000,
+          "text": "吃"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8500000,
+          "duration": 1375000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9875000,
+          "duration": 2625000,
+          "text": "三"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12500000,
+          "duration": 3250000,
+          "text": "颗"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19125000,
+          "duration": 2375000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21500000,
+          "duration": 2000000,
+          "text": "再"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23500000,
+          "duration": 1875000,
+          "text": "去"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 25375000,
+          "duration": 3125000,
+          "text": "找"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30875000,
+          "duration": 4000000,
+          "text": "补给"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 34875000,
+          "duration": 3125000,
+          "text": "你"
+        }
+      ],
+      "source_mp3": "episodes/wmw010/v004/audio/wmw010_u019.mp3",
+      "hash": "3df7b4a8243131de06321086dab18e5e25136bfc2b089949970820ec49745757",
+      "pause_after_s": 0.62,
+      "performance": "旁白温暖；团团由着急转为难过并表达边界；松鸦由回避转为低头认错，不夸张羞辱。"
+    },
+    {
+      "unit_id": "wmw010_u020",
+      "speaker": "团团",
+      "speaker_id": "tuantuan",
+      "source_text": "那三颗要补。我也想先自己待一会儿。",
+      "display": "那三颗要补。我也想先自己待一会儿。",
+      "text": "那三颗要补。我也想先自己待一会儿。",
+      "voice": {
+        "id": "zh-CN-liaoning-XiaobeiNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 92.86360416666666,
+      "end_s": 96.05735416666667,
+      "trim_start_s": 0.11816666666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1375000,
+          "text": "那"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2500000,
+          "duration": 2375000,
+          "text": "三"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4875000,
+          "duration": 1250000,
+          "text": "颗"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6250000,
+          "duration": 2250000,
+          "text": "要"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8500000,
+          "duration": 2500000,
+          "text": "补"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14625000,
+          "duration": 1750000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16375000,
+          "duration": 1250000,
+          "text": "也"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17750000,
+          "duration": 2375000,
+          "text": "想"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20125000,
+          "duration": 2000000,
+          "text": "先"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22250000,
+          "duration": 2875000,
+          "text": "自己"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 25250000,
+          "duration": 2250000,
+          "text": "待"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27500000,
+          "duration": 4375000,
+          "text": "一会儿"
+        }
+      ],
+      "source_mp3": "episodes/wmw010/v004/audio/wmw010_u020.mp3",
+      "hash": "81ac7683a616d439b3a8154d18ef2fdae775e8d71829a3a405560f2a7a2fe803",
+      "pause_after_s": 0.86,
+      "performance": "旁白温暖；团团由着急转为难过并表达边界；松鸦由回避转为低头认错，不夸张羞辱。"
+    },
+    {
+      "unit_id": "wmw010_u021",
+      "speaker": "松鸦",
+      "speaker_id": "jay",
+      "source_text": "好。",
+      "display": "好。",
+      "text": "好。",
+      "voice": {
+        "id": "en-AU-WilliamMultilingualNeural",
+        "rate": "+0%",
+        "pitch": "+2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 96.91735416666667,
+      "end_s": 97.46822916666666,
+      "trim_start_s": 0.0810625,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 500000,
+          "duration": 4000000,
+          "text": "好"
+        }
+      ],
+      "source_mp3": "episodes/wmw010/v004/audio/wmw010_u021.mp3",
+      "hash": "8ceda49728d30377d41f6ef59c4bc91ab94310e3d42867b9e10e83b8e291071d",
+      "pause_after_s": 0.62,
+      "performance": "旁白温暖；团团由着急转为难过并表达边界；松鸦由回避转为低头认错，不夸张羞辱。"
+    },
+    {
+      "unit_id": "wmw010_u022",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "傍晚，团团在门口看见三颗新榛子。松鸦站在远一点的树枝上，没有像往常那样喊他。\n\n团团数了数，把榛子收进筐里，朝他点了一下头。",
+      "display": "傍晚，团团在门口看见三颗新榛子。松鸦站在远一点的树枝上，没有像往常那样喊他。\n\n团团数了数，把榛子收进筐里，朝他点了一下头。",
+      "text": "傍晚，团团在门口看见三颗新榛子。松鸦站在远一点的树枝上，没有像往常那样喊他。\n\n团团鼠了鼠，把榛子收进筐里，朝他点了一下头。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 98.08822916666666,
+      "end_s": 110.77425,
+      "trim_start_s": 0.10785416666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4625000,
+          "text": "傍晚"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8750000,
+          "duration": 4750000,
+          "text": "团团"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13625000,
+          "duration": 1250000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15000000,
+          "duration": 3250000,
+          "text": "门口"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18375000,
+          "duration": 4875000,
+          "text": "看见"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24125000,
+          "duration": 2250000,
+          "text": "三"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26375000,
+          "duration": 1375000,
+          "text": "颗"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28000000,
+          "duration": 2125000,
+          "text": "新"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30125000,
+          "duration": 4500000,
+          "text": "榛子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 40250000,
+          "duration": 6500000,
+          "text": "松鸦站"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 46875000,
+          "duration": 1625000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 48750000,
+          "duration": 2000000,
+          "text": "远"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 50750000,
+          "duration": 2625000,
+          "text": "一点"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 53375000,
+          "duration": 750000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 54250000,
+          "duration": 3500000,
+          "text": "树枝"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 57750000,
+          "duration": 3125000,
+          "text": "上"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 63625000,
+          "duration": 2250000,
+          "text": "没有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 66000000,
+          "duration": 2000000,
+          "text": "像"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 68000000,
+          "duration": 3875000,
+          "text": "往常"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 72000000,
+          "duration": 2125000,
+          "text": "那样"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 74250000,
+          "duration": 2625000,
+          "text": "喊"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 76875000,
+          "duration": 2750000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 85250000,
+          "duration": 4250000,
+          "text": "团团"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 89500000,
+          "duration": 1625000,
+          "text": "鼠"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 91125000,
+          "duration": 1250000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 92375000,
+          "duration": 3375000,
+          "text": "鼠"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 98500000,
+          "duration": 1500000,
+          "text": "把"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 100000000,
+          "duration": 3125000,
+          "text": "榛子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 103375000,
+          "duration": 1750000,
+          "text": "收"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 105125000,
+          "duration": 1500000,
+          "text": "进"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 106750000,
+          "duration": 3125000,
+          "text": "筐"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 109875000,
+          "duration": 2250000,
+          "text": "里"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 113875000,
+          "duration": 2000000,
+          "text": "朝"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 115875000,
+          "duration": 1375000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 117375000,
+          "duration": 2000000,
+          "text": "点"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 119375000,
+          "duration": 625000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 120125000,
+          "duration": 6375000,
+          "text": "一下头"
+        }
+      ],
+      "source_mp3": "episodes/wmw010/v004/audio/wmw010_u022.mp3",
+      "hash": "7e82a9b91e24ba3d8a7ecece7ad3010d04e50b8bdf3e4b33538320e80012f7eb",
+      "pause_after_s": 0.62,
+      "performance": "旁白温暖；团团由着急转为难过并表达边界；松鸦由回避转为低头认错，不夸张羞辱。"
+    }
+  ]
+}
