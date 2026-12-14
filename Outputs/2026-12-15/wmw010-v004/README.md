@@ -19,3 +19,5 @@
 工程：`episodes/wmw010/v004/`。复现：仓库根目录运行 `bash episodes/wmw010/v004/render.sh`。Python依赖见 `local/picturebook/requirements.txt`。已有原音会复用；修改送读文本或声音参数后才重新请求Edge-TTS。
 
 GitHub main已同步媒体提交`2724d86837079044519aa76c94a86d1fad2d4d5a`，远端三版视频对象与交付校验清单已核对；正式听审、用户验收仍待完成。
+
+封面已按用户要求去掉系列名与集数，仅保留故事标题。
