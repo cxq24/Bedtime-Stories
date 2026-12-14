@@ -1,6 +1,6 @@
 # 动态绘本剪辑工具
 
-画面、声音和节奏见[新会话剪辑指南](../../docs/production/PICTUREBOOK.md)。以下命令使用 Bash，自仓库根目录运行。**制作其他故事用第一节，验证第二集原样片用第二节。** 参考工程中的路径与音轨经过单集适配，直接运行原片脚本会覆盖原有输出。
+画面、声音和节奏见[新会话剪辑指南](../../docs/production/PICTUREBOOK.md)。以下命令使用 Bash，自仓库根目录运行。**制作新篇先看第一节，检查本篇看第三节。复现角色动作看第四节，复现整集基础剪辑看第二节。** 参考工程中的路径与音轨经过单集适配，直接运行原片脚本会覆盖原有输出。
 
 ## 一、剪辑新故事
 
@@ -25,7 +25,8 @@ mkdir -p "$P"
 | --- | --- |
 | `script.snapshot.json`、`reading.json`、口播稿 | 快照取目标故事原对象，字位依据去掉不读引号的 display。不得从旧集复制台词或审校标记 |
 | 原音、`audio/timeline.json`、`audio/dialogue.flac` | 从[角色库](../../03_素材与参数/角色库/manifest.json)取声线。逐句合成 tts，保留未裁原音、词边界、裁头量、停顿和混音。按样本数累计实际起止时间。混音为 48 kHz 单声道 |
-| `continuity.json`、原画、`staging.json` | 先列场景、角色和关键物件状态，再为动作变化制作画面。按实际音频校准每镜起止和说话人头顶、眼睛坐标。示例见[样片分镜](../../episodes/fr002/v002/staging.json) |
+| `continuity.json`、原画、`staging.json` | 逐句标行动者、受力物、起势与结果，先留运动空间和气泡净空。按实际音频校准每镜起止和说话人头顶、眼睛坐标。示例见[样片分镜](../../episodes/fr002/v002/staging.json) |
+| 可编辑图层、动作表或本篇动画脚本 | 依据[制作规范第 7、8 节](../../docs/production/PICTUREBOOK.md#7-动态水彩绘本)记录原画与蒙版、父层、支点、轨迹、接触、口型、遮挡和结束状态。与本篇句 ID、镜号关联 |
 | `phrasing.txt`、`subtitles.ruby.json`、`subtitles.srt`、透明图层 | 用 display 分卡，pinyin 同位置切片。每条卡记录 unit_id、speaker_id、起止帧、lines、kind、box、head、dots。时间按 25 fps 取整，上一卡不得跨入下一卡 |
 | 无字母版、带字版、手机预览 | 先按整段混音长度渲染动效，再合成无字母版。将透明图层覆盖在无字母版之上，直接复制其音轨。逐卡抽查编码结果 |
 | `checks/`、`RECORD.md` 与交付目录 | 保存技术检查、字典与听审资料、待查时间点及本次使用的命令。交付目录取任务记录 delivery_dir |
@@ -34,6 +35,15 @@ mkdir -p "$P"
 
 Edge-TTS 词起点按 `start_s + offset / 10000000 − trim_start_s` 换算为秒。样片用词内等分来估计单字时间，尽量在词边界分卡。卡首最多领先首字约 65 ms，与单元起点相比最多提前约 45 ms，末卡可留约 70 ms，下一段开口前清空。听到错位时重新定位，不能按整句字数平均分时间。
 
+### 在本篇工程实现分层动画
+
+[动作样片](../../Outputs/2026-12-14/fr002-motion-trial-v001/README.md)对应[独立脚本](../../episodes/fr002/motion_trial_v001/render.py)。整集的 `motion.py` 负责基础画面和环境效果，运行整集脚本不会自动得到这段角色表演。新篇在自己的版本目录实现角色层和关键帧，保留原工具和样片。
+
+1. **备图。** 样片从 [S02](../../episodes/fr002/v001/images/S02.png) 手工描出主体和场景蒙版，从 [S10](../../episodes/fr002/v001/images/S10.png) 取上扬翼羽。新篇先检查本篇参考图，按动作重新选素材。用 OpenCV 读图、建透明蒙版和做仿射合成，用 NumPy 计算轨迹与阻尼。保留原画尺寸、裁切原点、支点和层级。OpenCV 的 BGR 与 Pillow 的 RGB 交接时要换通道。
+2. **按帧计算。** 对第 n 帧用 `t = n / fps` 取本镜、动作进度和说话人。先更新受力物和角色父层，再更新局部关节、眼睑、瞳孔、口型。按照前后遮挡顺序画层，快速动作按需短时采样，最后得到清晰的无字帧。若使用其他软件，在对应轨道上设置同一组支点、遮罩与关键帧。
+3. **文字独立。** Pillow 只从已审定的 ruby 数据排字。在屏幕坐标里用变换后的头顶位置计算气泡和圆点。样片的 `scene(t)` 返回无字帧，`draw(n)` 还包含快速动作采样和末尾叠字。新篇要把末尾叠字单独拆出，给两版共用同一份含运动效果的无字帧。不要在带字视频上再次叠字幕，也不要为了无字版丢掉动作采样。
+4. **合成和复查。** 用 FFmpeg 按混音长度编码，无字版与带字版用相同帧序和音轨。保存本篇脚本或工程、复现命令、版本依赖和关键帧检查图。按[审片和验收](../../docs/production/PICTUREBOOK.md#10-审片和验收)检查接触和遮挡，另运行第三节的读音检查。缺少角色动作的试片要列明未实现的镜号和时间。
+
 ### 换故事前逐项改掉样片专用设置
 
 优先在本集工程中适配脚本。共用工具若需扩展，应保留旧版回归测试。使用其他剪辑软件时也按同一份口播表、镜头表和文字卡时间合成。
@@ -41,11 +51,12 @@ Edge-TTS 词起点按 `start_s + offset / 10000000 − trim_start_s` 换算为�
 | 参考文件 | 必须核对的差异 |
 | --- | --- |
 | [prepare.py](../../episodes/fr002/v002/prepare.py)、[voice.py](../../episodes/fr002/v002/voice.py) | 前者内置第二集的文字修订。后者复用 v001 的 WAV、时间槽和 23 段声音，只重录 5 段。新故事要从新录音生成整条时间轴。不能沿用第二集时间槽或批量确认读音 |
+| [动作试剪 render.py](../../episodes/fr002/motion_trial_v001/render.py) | 重做图层轮廓、姿势、支点和动作曲线，替换角色、配色、镜位、声音与输出路径。原片专用的 24 秒截点、600 帧偏移、284 帧片长、字卡切片 `[17:25]`、头顶 `[269,306]` 和口型峰值均不可沿用 |
 | [motion.py](motion.py) | 改为本篇图片路径和本次混音时长。按场景选择色调、留白与动效。第 4、8 张图的月亮位置、第 6 张图跳过眨眼、夜林星光与落叶均属于本例。其他故事先看画面再选择 |
 | [bubbles.py](bubbles.py) | 改字体路径、角色 ID 到配色的映射、头顶留白及末镜结束时间。按实际内容重算版面。圆圆的特殊留白不可照搬。想象画面需另备插画并在对应区间叠入 `thought_layer`，本例没有想象段 |
 | [render.sh](../../episodes/fr002/v002/render.sh)、[review.py](../../episodes/fr002/v002/review.py)、[listen.py](../../episodes/fr002/v002/listen.py) | 更新输入输出路径、集号、版本和抽帧时刻。根据实际卡数生成接触表，试听从本集成片按疑难词位置截取。禁用旧缓存，不复用 164.68 秒片长或固定 100 卡的布局 |
 
-## 二、在隔离副本复查 FR002 v002
+## 二、在隔离副本复查 FR002 v002 整集基础剪辑
 
 只需参考风格时，直接看[交付目录](../../Outputs/2026-12-14/fr002-v002/README.md)。要验证程序能否复现，可在含以下历史提交的仓库执行本段。它从固定提交提取必需文件，包含 v001 的图、字体、原音与 v002 的修订录音，完整缓存不需要重新请求配音。需要 Python 3.12、venv、FFmpeg、ffprobe 和依赖包来源。若浅克隆没有该提交，先取得对应版本。
 
@@ -96,3 +107,33 @@ test "$PWD" = "$box" && USE_EXISTING_BASE=0 bash episodes/fr002/v002/render.sh
 第一条检查原稿、字位、音频文件指纹、合成词边界、字幕及气泡结构。第二条还要求 checks/listening.json。缺少字典依据或实际核听证据就会返回非零。新绘本进入 user_review 运行前者，进入 accepted、synced、published 运行后者。GitHub 试剪同步单独记录，不能冒充用户验收。平台发布还须明确授权。
 
 听审文件根字段为 reviewer、dictionary_edition、full_watch、reading_sha256、mix_sha256、ruby_sha256 和 units。每个句 ID 下保存 heard、screen 两个复核结果，words 对应每个 inspect 和 hints 原文位置，保存 reading、sense、reference、heard。参考证据应写清字典字头与义项。工具只能检查记录是否完整，审核人必须真正听看，禁止批量预填通过。
+
+## 四、复现 11.36 秒角色动作样片
+
+[观看有声片和对照](../../Outputs/2026-12-14/fr002-motion-trial-v001/README.md) · [动作时间表及原理](../../docs/production/PICTUREBOOK.md#7-动态水彩绘本) · [逐帧实现](../../episodes/fr002/motion_trial_v001/render.py)
+
+这是独立的参考实验。从仓库根目录另开 Bash，使用已按第一节装好依赖的 Python 3.12。需要 FFmpeg、ffprobe、Git 和 tar。浅克隆缺少参考提交时先获取该提交。命令只提取需要的素材到临时目录，复用已合成的原声，无需访问配音服务。不要在正式工程里直接运行试剪脚本，它会覆盖同名 MP4。
+
+```bash
+set -euo pipefail
+ref=289d96e8ae37dfe44116d417914f4e0ee764d99b
+py=${PYTHON:-"$PWD/.venv/bin/python"}
+"$py" -c 'import cv2, numpy, PIL, pypinyin'
+box=$(mktemp -d)
+echo "$box"
+git archive "$ref" local/picturebook \
+  episodes/fr002/v001/images/S02.png episodes/fr002/v001/images/S10.png \
+  episodes/fr002/v001/fonts episodes/fr002/v002/subtitles.ruby.json \
+  episodes/fr002/v002/audio/dialogue.flac episodes/fr002/motion_trial_v001/render.py |
+  tar -x -C "$box"
+(
+  cd "$box"
+  "$py" episodes/fr002/motion_trial_v001/render.py
+  v=Outputs/2026-12-14/fr002-motion-trial-v001/FR002-motion.mp4
+  ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames,duration,sample_rate,channels -of compact "$v"
+  ffmpeg -v error -xerror -i "$v" -f null -
+  ffmpeg -v error -i "$v" -vf "select='eq(n,29)+eq(n,56)+eq(n,83)+eq(n,106)+eq(n,124)+eq(n,125)+eq(n,128)+eq(n,217)+eq(n,243)',scale=270:480,tile=3x3" -frames:v 1 checks.jpg
+)
+```
+
+预期图像为 H.264、1080×1920、25 fps、284 帧，声音为 AAC、48 kHz、单声道，两轨均为 11.36 秒。打开副本根目录的 `checks.jpg` 对照展翅、收翅、看蛋、空枝、落脚前后、缓冲、探头和发问。再看动态片段，确认脚与枝条同步、嘴喙和问话协调。不同编码版本可能产生不同字节。参考片仅验证这一段，不能代替新故事的双版检查、读音核听和用户验收。

@@ -10,7 +10,7 @@ python3 workbench/workbench.py show FR002-v002
 python3 workbench/workbench.py check
 ```
 
-上面的 FR002-v002 用于查看剪辑基准。实际制作时，另用 `show` 查看用户指定的任务 ID。新动态绘本先读[新会话剪辑指南](docs/production/PICTUREBOOK.md)，再按[新篇适配步骤](local/picturebook/README.md)处理本篇。
+上面的 FR002-v002 用于查看整集节奏和版式。角色表演另看[同集分层动作样片](Outputs/2026-12-14/fr002-motion-trial-v001/README.md)，执行[第 7 节](docs/production/PICTUREBOOK.md#7-动态水彩绘本)。实际制作时，另用 `show` 查看用户指定的任务 ID。新动态绘本先读[新会话剪辑指南](docs/production/PICTUREBOOK.md)，再按[新篇适配步骤](local/picturebook/README.md)处理本篇。
 
 先看任务队列，再读对应 profile 的规则、剧本稿源和单集 `RECORD.md`。如任务处于审片或等待授权状态，按该状态继续；不要凭旧聊天记录或目录里“看起来最新”的文件推断进度。
 
@@ -42,4 +42,4 @@ python3 workbench/workbench.py check
 
 ## 新增绘本与返工
 
-按本书新建一个系列目录，在 profiles.json 登记唯一编号规则、JSON 和必读文件，新绘本设置 `picturebook` 为 true。每篇分配唯一 ID，返工指定新版本。先读[统一制作规范](docs/production/PICTUREBOOK.md)与[工具说明](local/picturebook/README.md)。每集按原文、口播、审音、分镜、文字、动效顺序工作。进入审片前运行一致性检查，正式验收前须核对听审记录。当前状态只查队列，媒体证据见对应版本 RECORD。
+按本书新建一个系列目录，在 profiles.json 登记唯一编号规则、JSON 和必读文件，新绘本设置 `picturebook` 为 true。每篇分配唯一 ID，返工指定新版本。先读[统一制作规范](docs/production/PICTUREBOOK.md)与[工具说明](local/picturebook/README.md)。每集按原文、口播、审音、动作分镜、分层备图、文字、动画合成顺序工作。进入审片前运行一致性检查，正式验收前须核对听审记录。当前状态只查队列，媒体证据见对应版本 RECORD。
