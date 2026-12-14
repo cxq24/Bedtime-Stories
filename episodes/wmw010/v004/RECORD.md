@@ -28,3 +28,7 @@
 ## 复现
 
 仓库根目录运行`bash episodes/wmw010/v004/render.sh`，依赖见`local/picturebook/requirements.txt`。原音存在且文字/声线/文件哈希一致时从缓存重建混音；改动才重新请求Edge-TTS。工程素材、布局层和检查结果分开保存，临时编码文件写在`work/wmw010-v004/`。
+
+## GitHub同步
+
+媒体提交`2724d86837079044519aa76c94a86d1fad2d4d5a`已推送main并读回远端交付校验清单；三版视频的Git blob、文件大小及SHA-256已核对，见`checks/github-sync.json`。同步不代表用户验收或平台发布。

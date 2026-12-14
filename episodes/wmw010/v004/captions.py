@@ -71,7 +71,7 @@ def build():
  for (a,f),(b,_) in zip(ev,ev[1:]):concat+=['file '+f,f'duration {(b-a)/25:.4f}']
  concat+=['file empty.png'];(tmp/'list.txt').write_text('\n'.join(concat)+'\n')
  write(P/'subtitles.ruby.json',dict(fps=25,reading_sha256=tl['reading_sha256'],cues=cues))
- (P/'subtitles.srt').write_text(''.join(f"{i+1}\n{bubbles.srt(c['start_s'])} --> {bubbles.srt(c['end_s'])}\n{c['text'].replace(chr(10),'')}\n\n" for i,c in enumerate(cues)))
+ (P/'subtitles.srt').write_text(''.join(f"{i+1}\n{bubbles.srt(c['start_s'])} --> {bubbles.srt(c['end_s'])}\n{c['text'].replace(chr(10),'')}\n\n" for i,c in enumerate(cues)).rstrip()+'\n')
  write(P/'checks/layout.json',dict(cards=len(cues),fonts=[dict(path=str(x.relative_to(R)),sha256=digest(x)) for x in [fonts/'NotoSansCJKsc-Regular.otf',fonts/'NotoSans-Regular.ttf']],hanzi_px=76,pinyin_px=48,baseline_shared=True,all_glyph_corners_checked=True,short_cards=[dict(id=c['id'],text=c['text'],start=c['start_s'],duration=c['end_s']-c['start_s']) for c in cues if c['end_s']-c['start_s']<.6]))
  print('CARDS',len(cues),flush=True)
 if __name__=='__main__':build()

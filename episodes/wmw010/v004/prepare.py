@@ -46,4 +46,4 @@ md=['# WMW010 v004｜逐句口播与读音决策','','定稿原文不变。汉�
 for r in rows:
  md += [f"## {r['id']} · {r['speaker']}",'',r['source'],'','目标：'+' '.join(x or c for c,x in zip(r['display'],r['pinyin'])),'','合成输入：'+r['tts'],'']
  if r['overrides']:md+=['替字说明：'+'；'.join(str(o['index'])+' '+o['reason'] for o in r['overrides']),'']
-(P/'口播稿.md').write_text('\n'.join(md))
+(P/'口播稿.md').write_text('\n'.join(line.rstrip() for line in '\n'.join(md).splitlines()).rstrip()+'\n')
