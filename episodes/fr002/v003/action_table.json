@@ -1,0 +1,640 @@
+{
+  "episode_id": "FR002",
+  "version": "v003",
+  "status": "review_draft_with_motion_gaps",
+  "fps": 25,
+  "coordinate_system": "source-image pixel coordinates; action local time origin is mix time 24.000 s; local frames include start and exclude end",
+  "renderer": "episodes/fr002/v003/action_insert.py",
+  "source_image_size_px": [
+    992,
+    1585
+  ],
+  "implemented_sequences": [
+    {
+      "shot_id": "guard_wing",
+      "unit_id": "fr002_u005",
+      "speaker_id": "narrator",
+      "actor_id": "owl_father",
+      "target": [
+        "fr002_nest",
+        "fr002_eggs"
+      ],
+      "mix_range_s": [
+        24.0,
+        28.24
+      ],
+      "local_frames": [
+        0,
+        106
+      ],
+      "sources": [
+        "episodes/fr002/v001/images/S02.png",
+        "episodes/fr002/v001/images/S10.png"
+      ],
+      "layers_top_to_bottom": [
+        "face/eyes",
+        "near wing and chest",
+        "far wing",
+        "torso",
+        "fixed feet and nest rim",
+        "nest, exactly two eggs",
+        "painted twilight forest"
+      ],
+      "parents": {
+        "torso": "nest_perch",
+        "head": "torso",
+        "chest": "torso",
+        "wing": "torso",
+        "feet": "nest_perch"
+      },
+      "pivots_source_px": {
+        "torso": [
+          280,
+          772
+        ],
+        "wing": [
+          467,
+          515
+        ]
+      },
+      "beats_local_s": [
+        [
+          0.0,
+          "爸爸坐在巢中，脚爪与巢固定"
+        ],
+        [
+          0.31,
+          "肩部起势"
+        ],
+        [
+          0.78,
+          "右翅展开约七成"
+        ],
+        [
+          1.16,
+          "翅膀最大展开"
+        ],
+        [
+          1.24,
+          "翼尖稍后跟随"
+        ],
+        [
+          1.6,
+          "急收翅开始"
+        ],
+        [
+          2.23,
+          "收翅回位"
+        ],
+        [
+          3.3,
+          "低头看蛋"
+        ],
+        [
+          4.24,
+          "回到收翼后的姿势"
+        ]
+      ],
+      "keyframes": {
+        "wing_extension": [
+          [
+            0,
+            0.03
+          ],
+          [
+            0.31,
+            0
+          ],
+          [
+            0.78,
+            0.7
+          ],
+          [
+            1.16,
+            1.03
+          ],
+          [
+            1.44,
+            0.98
+          ],
+          [
+            1.6,
+            1
+          ],
+          [
+            1.92,
+            0.34
+          ],
+          [
+            2.23,
+            0
+          ],
+          [
+            2.39,
+            0.04
+          ],
+          [
+            2.65,
+            0
+          ]
+        ],
+        "torso_lean_deg": [
+          [
+            0,
+            0
+          ],
+          [
+            0.32,
+            7
+          ],
+          [
+            1.26,
+            -12
+          ],
+          [
+            1.92,
+            12
+          ],
+          [
+            2.38,
+            -3
+          ],
+          [
+            2.62,
+            0
+          ],
+          [
+            3.34,
+            24
+          ],
+          [
+            4.26,
+            7
+          ]
+        ]
+      },
+      "contact": "双脚固定巢内；翅尖远离两枚蛋，蛋不移动。近侧翅在躯干前，远侧翼羽先行展开。",
+      "exit": "爸爸收翅守巢，蛋仍为两颗；衔接圆圆飞入镜头。"
+    },
+    {
+      "shot_id": "yuanyuan_landing",
+      "unit_id": "fr002_u005",
+      "speaker_id": "narrator",
+      "actor_id": "yuanyuan",
+      "target": "neighbor_branch",
+      "mix_range_s": [
+        28.24,
+        30.52
+      ],
+      "local_frames": [
+        106,
+        163
+      ],
+      "sources": [
+        "episodes/fr002/v001/images/S02.png"
+      ],
+      "layers_top_to_bottom": [
+        "head/face/beak",
+        "near wing",
+        "body",
+        "far wing",
+        "feet/toes",
+        "flexible branch",
+        "nest foreground",
+        "painted twilight forest"
+      ],
+      "parents": {
+        "landing_anchor": "branch",
+        "feet": "landing_anchor",
+        "body": "landing_anchor",
+        "head": "body",
+        "wings": "body"
+      },
+      "pivots_source_px": {
+        "branch_root": [
+          994,
+          431
+        ],
+        "landing_anchor": [
+          839,
+          410
+        ],
+        "body": [
+          842,
+          405
+        ],
+        "head": [
+          831,
+          301
+        ]
+      },
+      "beats_local_s": [
+        [
+          4.24,
+          "切近景，先见空枝"
+        ],
+        [
+          4.18,
+          "飞入轨迹开始（局部时间）"
+        ],
+        [
+          4.98,
+          "脚爪抓枝，首次接触"
+        ],
+        [
+          5.12,
+          "身体下沉，枝条回弹"
+        ],
+        [
+          5.29,
+          "收翼停稳"
+        ],
+        [
+          6.52,
+          "保持落枝结果并切双人景"
+        ]
+      ],
+      "keyframes": {
+        "flight": [
+          [
+            4.18,
+            1
+          ],
+          [
+            4.98,
+            0
+          ]
+        ],
+        "branch_spring": "s=exp(-4.4*d)*sin(15*d), d=max(0,t-4.98); branch rotation=-6.6deg*s",
+        "body_bounce": "separate damped spring after foot contact; feet remain registered to the branch",
+        "wings": "flight sweep followed by folded-wing pose"
+      },
+      "occlusion": "飞行时翼羽位于躯干后；落枝后折翼切换到近侧，脚爪压住枝面。",
+      "exit": "圆圆停在右枝，枝条回稳，面向巢且闭嘴；随后爸爸探头。"
+    },
+    {
+      "secondary_actor_id": "yuanyuan",
+      "sources": [
+        "episodes/fr002/v001/images/S02.png",
+        "episodes/fr002/v001/images/S10.png"
+      ],
+      "layers_top_to_bottom": [
+        "eyes/beaks",
+        "near wing and face",
+        "torso",
+        "branch/nest rim mask",
+        "nest and eggs",
+        "yuanyuan body and folded wing",
+        "painted twilight forest"
+      ],
+      "parents": {
+        "head": "torso",
+        "eyes": "head",
+        "beak": "head",
+        "torso": "nest_perch",
+        "yuanyuan_head": "yuanyuan_body"
+      },
+      "pivots_source_px": {
+        "father_torso": [
+          280,
+          772
+        ],
+        "father_head": [
+          398,
+          423
+        ],
+        "yuanyuan_head": [
+          831,
+          301
+        ]
+      },
+      "occlusion": "巢沿遮住爸爸下身；爸爸头和圆圆头部均留出顶部文字与圆点空间。",
+      "shot_id": "father_peek",
+      "unit_id": "fr002_u005",
+      "speaker_id": "narrator",
+      "actor_id": "owl_father",
+      "target": "yuanyuan",
+      "mix_range_s": [
+        30.52,
+        33.72
+      ],
+      "local_frames": [
+        163,
+        243
+      ],
+      "beats_local_s": [
+        [
+          6.52,
+          "切双人镜，爸爸在巢沿后稍露头"
+        ],
+        [
+          6.85,
+          "探头起势"
+        ],
+        [
+          7.35,
+          "轻回收停顿"
+        ],
+        [
+          8.28,
+          "爸爸目光转向圆圆"
+        ],
+        [
+          8.68,
+          "探出至主要位置"
+        ],
+        [
+          9.09,
+          "轻回落"
+        ],
+        [
+          9.72,
+          "旁白事件结束，切入圆圆对白"
+        ]
+      ],
+      "keyframes": {
+        "peek_amount": [
+          [
+            6,
+            0
+          ],
+          [
+            6.85,
+            0.24
+          ],
+          [
+            7.35,
+            0.11
+          ],
+          [
+            7.97,
+            0.22
+          ],
+          [
+            8.68,
+            1.04
+          ],
+          [
+            9.09,
+            0.965
+          ],
+          [
+            9.5,
+            1
+          ]
+        ],
+        "father_gaze": "toward yuanyuan from local 8.28 s"
+      },
+      "exit": "爸爸探出后停住看圆圆，圆圆仍闭嘴待问。"
+    },
+    {
+      "secondary_actor_id": "owl_father",
+      "sources": [
+        "episodes/fr002/v001/images/S02.png",
+        "episodes/fr002/v001/images/S10.png"
+      ],
+      "layers_top_to_bottom": [
+        "eyes/beaks",
+        "near wing and face",
+        "torso",
+        "branch/nest rim mask",
+        "nest and eggs",
+        "yuanyuan body and folded wing",
+        "painted twilight forest"
+      ],
+      "parents": {
+        "head": "torso",
+        "eyes": "head",
+        "beak": "head",
+        "torso": "nest_perch",
+        "yuanyuan_head": "yuanyuan_body"
+      },
+      "pivots_source_px": {
+        "father_torso": [
+          280,
+          772
+        ],
+        "father_head": [
+          398,
+          423
+        ],
+        "yuanyuan_head": [
+          831,
+          301
+        ]
+      },
+      "occlusion": "巢沿遮住爸爸下身；爸爸头和圆圆头部均留出顶部文字与圆点空间。",
+      "shot_id": "yuanyuan_question",
+      "unit_id": "fr002_u006",
+      "speaker_id": "yuanyuan",
+      "actor_id": "yuanyuan",
+      "target": "owl_father",
+      "mix_range_s": [
+        33.72,
+        35.04
+      ],
+      "local_frames": [
+        243,
+        276
+      ],
+      "beats_local_s": [
+        [
+          9.72,
+          "圆圆开始发问，爸爸倾听"
+        ],
+        [
+          9.81,
+          "嘴喙全开峰值"
+        ],
+        [
+          10.0,
+          "嘴喙全开峰值"
+        ],
+        [
+          10.23,
+          "嘴喙全开峰值"
+        ],
+        [
+          10.55,
+          "嘴喙全开峰值"
+        ],
+        [
+          10.79,
+          "嘴喙全开峰值"
+        ],
+        [
+          11.04,
+          "问题文字与圆点清空"
+        ]
+      ],
+      "keyframes": {
+        "yuanyuan_head_angle_deg": [
+          [
+            9.72,
+            -9
+          ],
+          [
+            9.88,
+            -9
+          ],
+          [
+            10.35,
+            -3
+          ],
+          [
+            10.92,
+            10
+          ],
+          [
+            11.04,
+            10
+          ]
+        ],
+        "beak_peaks_local_s": [
+          9.81,
+          10.0,
+          10.23,
+          10.55,
+          10.79
+        ]
+      },
+      "exit": "圆圆闭嘴，爸爸保持倾听。"
+    },
+    {
+      "secondary_actor_id": "yuanyuan",
+      "sources": [
+        "episodes/fr002/v001/images/S02.png",
+        "episodes/fr002/v001/images/S10.png"
+      ],
+      "layers_top_to_bottom": [
+        "eyes/beaks",
+        "near wing and face",
+        "torso",
+        "branch/nest rim mask",
+        "nest and eggs",
+        "yuanyuan body and folded wing",
+        "painted twilight forest"
+      ],
+      "parents": {
+        "head": "torso",
+        "eyes": "head",
+        "beak": "head",
+        "torso": "nest_perch",
+        "yuanyuan_head": "yuanyuan_body"
+      },
+      "pivots_source_px": {
+        "father_torso": [
+          280,
+          772
+        ],
+        "father_head": [
+          398,
+          423
+        ],
+        "yuanyuan_head": [
+          831,
+          301
+        ]
+      },
+      "occlusion": "巢沿遮住爸爸下身；爸爸头和圆圆头部均留出顶部文字与圆点空间。",
+      "shot_id": "reaction_hold",
+      "unit_id": "fr002_u006",
+      "speaker_id": "yuanyuan",
+      "actor_id": "owl_father",
+      "target": "conversation_partner",
+      "mix_range_s": [
+        35.04,
+        35.36
+      ],
+      "local_frames": [
+        276,
+        284
+      ],
+      "beats_local_s": [
+        [
+          11.04,
+          "问句字幕清空"
+        ],
+        [
+          11.36,
+          "静止反应后溶接回底图"
+        ]
+      ],
+      "keyframes": {
+        "body": "hold",
+        "beak": "closed",
+        "eyes": "soft blinks only"
+      },
+      "exit": "双角色位置与巢内两枚蛋保持连续，溶接回原分镜。"
+    }
+  ],
+  "transition": {
+    "mix_range_s": [
+      35.16,
+      35.36
+    ],
+    "frames": [
+      879,
+      884
+    ],
+    "method": "逐帧以原位基准底图渐溶接，5帧约0.20秒，保持总片长及后续音画时码"
+  },
+  "unimplemented_story_actions": [
+    {
+      "unit_id": "fr002_u011",
+      "range_s": [
+        50.154,
+        61.565
+      ],
+      "action": "爸爸试抬左腿后右腿发酸；当前主要以原插画和镜头动效表现，未做完整抬腿动作。"
+    },
+    {
+      "unit_id": "fr002_u012",
+      "range_s": [
+        61.885,
+        74.498
+      ],
+      "action": "巢底摩擦声后爸爸低头查看、发现爪子蹭枝；未逐帧表现完整低头检查和爪枝接触。"
+    },
+    {
+      "unit_id": "fr002_u014",
+      "range_s": [
+        79.751,
+        86.863
+      ],
+      "action": "爸爸调整坐姿并把胸羽覆住两枚蛋；未做完整姿态调整与羽毛接触。"
+    },
+    {
+      "unit_id": "fr002_u015",
+      "range_s": [
+        87.183,
+        92.697
+      ],
+      "action": "妈妈飞回并落在巢边、停下不挤入；落巢动作未分层动画。"
+    },
+    {
+      "unit_id": "fr002_u018",
+      "range_s": [
+        99.86,
+        103.088
+      ],
+      "action": "爸爸活动僵硬的腿、妈妈轻笑；未做对应肢体/表情分层动作。"
+    },
+    {
+      "unit_id": "fr002_u021",
+      "range_s": [
+        113.042,
+        123.682
+      ],
+      "action": "爸爸站起，妈妈接班覆蛋，爸爸拨平翘枝；未完成连续交接、接触和枝条动作。"
+    },
+    {
+      "unit_id": "fr002_u025",
+      "range_s": [
+        139.422,
+        146.987
+      ],
+      "action": "爸爸依次伸展左右腿并活动脚趾；未完成逐腿、逐趾动画。"
+    }
+  ]
+}

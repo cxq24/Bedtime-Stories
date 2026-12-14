@@ -852,6 +852,32 @@
         "用户要求仅试剪一小段更丰富的动画供比较。以本版第24.00至35.36秒为底稿，独立记录在 episodes/fr002/motion_trial_v001/RECORD.md。保留全片和规范，不作平台发布。"
       ],
       "reading_gate": true
+    },
+    {
+      "id": "FR002-v003",
+      "profile": "forest_residents",
+      "item": "FR002",
+      "version": "v003",
+      "title": "今晚谁来守着蛋？",
+      "state": "user_review",
+      "production_authorized": true,
+      "authorization_evidence": "2026-12-14 用户明确指示：按照仓库最新制作规范重新剪辑《森林居民》第2集；授权建立新版本 v003 并制作审片版，不含平台发布。",
+      "publication_authorized": false,
+      "publication_authorization_evidence": null,
+      "created_on": "2026-12-14",
+      "updated_on": "2026-12-14",
+      "episode_dir": "episodes/fr002/v003",
+      "delivery_dir": "Outputs/2026-12-14/fr002-v003",
+      "source": "docs/story-development/forest-residents/结构化JSON/series_v001.json",
+      "evidence": [
+        "稿源核对完成：forest-residents/series_v001.json 中 FR002，28段537字，原文不改。沿用v001官方角色图与v002既有试音素材，均不冒充新确认；剪辑计划将独立动作试剪24.00–35.36秒融入全片，保留v002其余有效设计，并建立v003独立工程与交付。",
+        "原文与版本计划已复核，用户明确授权于2026-12-14重新剪辑；仅需旧版已存在的素材，无新增剧本、角色、声线确认门。",
+        "按用户2026-12-14明确指令开始FR002 v003重剪；授权限制作与审片交付，不含平台发布。",
+        "技术检查已完成：带字/无字两版 H.264/AAC 全长解码成功，1080×1920/25fps/48kHz，164.68秒/4117帧；100张卡逐卡比对通过，最大MAE 4.36。读音与全片人工核对仍未完成。",
+        "v003审片版已完成：新增动作镜头并入全片，片尾0.20秒逐帧溶接；封面、发布文案草稿、手机预览及8处重点试听已导出。新华字典逐词核对、实际全句听审、全片身份检查和用户验收仍待完成；平台未发布。"
+      ],
+      "notes": [],
+      "reading_gate": true
     }
   ]
 }

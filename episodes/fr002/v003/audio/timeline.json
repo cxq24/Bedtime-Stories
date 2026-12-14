@@ -1,0 +1,3119 @@
+{
+  "status": "render_candidate_human_listening_pending",
+  "series": "森林居民",
+  "episode_id": "FR002",
+  "episode_title": "今晚谁来守着蛋？",
+  "source_path": "docs/story-development/forest-residents/结构化JSON/series_v001.json",
+  "sample_rate": 48000,
+  "channels": 1,
+  "fps": 25,
+  "duration_s": 164.6624,
+  "spoken_duration_s": 155.55702083333333,
+  "tail_s": 8.20537916666666,
+  "word_alignment": "Edge TTS WordBoundary offsets adjusted by trim_start_s",
+  "voice_cast": {
+    "猫头鹰爸爸": {
+      "id": "en-US-AndrewMultilingualNeural",
+      "provider": "edge-tts",
+      "rate": "-8%",
+      "pitch": "-10Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "成熟温厚，起初有点笨拙，理解后认真承诺；不刻意沙哑。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+    },
+    "旁白": {
+      "id": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "-2Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "温暖的成年女性讲述",
+      "audition_note": "旁白声源沿用",
+      "status": "user_approved_preserved",
+      "user_approved": true
+    },
+    "圆圆": {
+      "id": "zh-TW-HsiaoChenNeural",
+      "provider": "edge-tts",
+      "rate": "-6%",
+      "pitch": "-4Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "清亮、安静、先观察再回应；疑问轻抬，不学成人训话。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+    },
+    "猫头鹰妈妈": {
+      "id": "en-US-EmmaMultilingualNeural",
+      "provider": "edge-tts",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "稳妥温暖，询问简短，交接清晰，不用训斥腔。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+    }
+  },
+  "units": [
+    {
+      "unit_id": "fr002_u001",
+      "speaker": "猫头鹰爸爸",
+      "speaker_id": "owl_father",
+      "source_text": "“怎么坐，都有一根树枝硌着我。”",
+      "text": "怎么坐，都有一根树枝各着我。",
+      "start_s": 0.9,
+      "end_s": 4.777458333333334,
+      "pause_after_s": 0.12885416666666666,
+      "source_mp3": "episodes/fr002/v003/audio/fr002_u001.mp3",
+      "voice": {
+        "id": "en-US-AndrewMultilingualNeural",
+        "provider": "edge-tts",
+        "rate": "-8%",
+        "pitch": "-10Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "成熟温厚，起初有点笨拙，理解后认真承诺；不刻意沙哑。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.08022916666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1087080,
+          "duration": 3260830,
+          "text": "怎么"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4347910,
+          "duration": 4347910,
+          "text": "坐"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12228330,
+          "duration": 1902080,
+          "text": "都"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14130410,
+          "duration": 2037910,
+          "text": "有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16304160,
+          "duration": 2445830,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18750000,
+          "duration": 1902080,
+          "text": "根"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20652080,
+          "duration": 7065410,
+          "text": "树枝"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30298750,
+          "duration": 2445830,
+          "text": "各"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32744580,
+          "duration": 1630410,
+          "text": "着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 34375000,
+          "duration": 3532500,
+          "text": "我"
+        }
+      ],
+      "display": "怎么坐，都有一根树枝硌着我。",
+      "hash": "e6aed5b702776b983f20ca13d6b41f5519822062cfbcbc8215092aabf6725faf"
+    },
+    {
+      "unit_id": "fr002_u002",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "天刚黑，猫头鹰爸爸已经在巢里挪了三回。他低头看看，两颗白白的蛋稳稳地挨在一起。",
+      "text": "天刚黑，猫头鹰爸爸已经在巢里挪了三回。他低头看看，两颗白白的蛋稳稳的挨在一起。",
+      "start_s": 4.906313,
+      "end_s": 13.331458333333334,
+      "pause_after_s": 0.2689375,
+      "source_mp3": "episodes/fr002/v003/audio/fr002_u002.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.1041875,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2250000,
+          "text": "天"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3250000,
+          "duration": 4750000,
+          "text": "刚黑"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11500000,
+          "duration": 4875000,
+          "text": "猫头鹰"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16500000,
+          "duration": 4750000,
+          "text": "爸爸"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22250000,
+          "duration": 2750000,
+          "text": "已经"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 25000000,
+          "duration": 1250000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26375000,
+          "duration": 3750000,
+          "text": "巢里"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30375000,
+          "duration": 1625000,
+          "text": "挪"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32000000,
+          "duration": 750000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32875000,
+          "duration": 2625000,
+          "text": "三"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35500000,
+          "duration": 3125000,
+          "text": "回"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 44250000,
+          "duration": 1500000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 45875000,
+          "duration": 3375000,
+          "text": "低头"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 49375000,
+          "duration": 5125000,
+          "text": "看看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 57750000,
+          "duration": 1875000,
+          "text": "两"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 59625000,
+          "duration": 1875000,
+          "text": "颗"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 61750000,
+          "duration": 3250000,
+          "text": "白白"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 65000000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 66000000,
+          "duration": 5375000,
+          "text": "蛋稳"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 72250000,
+          "duration": 1875000,
+          "text": "稳"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 74125000,
+          "duration": 1000000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 75375000,
+          "duration": 3500000,
+          "text": "挨在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 79000000,
+          "duration": 5125000,
+          "text": "一起"
+        }
+      ],
+      "display": "天刚黑，猫头鹰爸爸已经在巢里挪了三回。他低头看看，两颗白白的蛋稳稳地挨在一起。",
+      "hash": "9111de219b9072a6438867dc73a4435115bc8f4230db3df6fdce44f954077b5b"
+    },
+    {
+      "unit_id": "fr002_u003",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "出门前，猫头鹰妈妈告诉他，自己要去找些食物，请他接着守一会儿。",
+      "text": "出门前，猫头鹰妈妈告诉他，自己要去找些食物，请他接着守一会儿。",
+      "start_s": 13.600396,
+      "end_s": 19.304083,
+      "pause_after_s": 0.58,
+      "source_mp3": "episodes/fr002/v001/audio/phrases/003_fr002_u003.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.10602083333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 3625000,
+          "text": "出门"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4625000,
+          "duration": 3875000,
+          "text": "前"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10875000,
+          "duration": 5000000,
+          "text": "猫头鹰"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15875000,
+          "duration": 2875000,
+          "text": "妈妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18875000,
+          "duration": 3500000,
+          "text": "告诉"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22375000,
+          "duration": 2375000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27625000,
+          "duration": 2875000,
+          "text": "自己"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30625000,
+          "duration": 1625000,
+          "text": "要"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32250000,
+          "duration": 1375000,
+          "text": "去"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33750000,
+          "duration": 1625000,
+          "text": "找"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35375000,
+          "duration": 1375000,
+          "text": "些"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 36875000,
+          "duration": 5000000,
+          "text": "食物"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 44500000,
+          "duration": 1625000,
+          "text": "请"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 46125000,
+          "duration": 1250000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 47500000,
+          "duration": 2750000,
+          "text": "接着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 50250000,
+          "duration": 2250000,
+          "text": "守"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 52625000,
+          "duration": 3875000,
+          "text": "一会儿"
+        }
+      ],
+      "display": "出门前，猫头鹰妈妈告诉他，自己要去找些食物，请他接着守一会儿。",
+      "hash": "a4e976c9deb4f35b2d5a530fc89b7865ac824125911d4cc9b7ff355497376631"
+    },
+    {
+      "unit_id": "fr002_u004",
+      "speaker": "猫头鹰爸爸",
+      "speaker_id": "owl_father",
+      "source_text": "“平时看她坐着，好像很容易。”",
+      "text": "平时看她坐着，好像很容易。",
+      "start_s": 19.884083,
+      "end_s": 23.671333,
+      "pause_after_s": 0.58,
+      "source_mp3": "episodes/fr002/v001/audio/phrases/004_fr002_u004.mp3",
+      "voice": {
+        "id": "en-US-AndrewMultilingualNeural",
+        "provider": "edge-tts",
+        "rate": "-8%",
+        "pitch": "-10Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "成熟温厚，起初有点笨拙，理解后认真承诺；不刻意沙哑。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.07708333333333334,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1087080,
+          "duration": 6657500,
+          "text": "平时"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8287910,
+          "duration": 3396660,
+          "text": "看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11684580,
+          "duration": 1902080,
+          "text": "她"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13587080,
+          "duration": 2989160,
+          "text": "坐"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16576250,
+          "duration": 3125000,
+          "text": "着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22962080,
+          "duration": 5434580,
+          "text": "好像"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28532500,
+          "duration": 2717500,
+          "text": "很"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31250000,
+          "duration": 5978330,
+          "text": "容易"
+        }
+      ],
+      "display": "平时看她坐着，好像很容易。",
+      "hash": "f47314b67897563a2917a794e58a26521b2de5da2b54a3ab74599c8398faacaa"
+    },
+    {
+      "unit_id": "fr002_u005",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "他伸开翅膀，又赶紧收拢，生怕碰着蛋。圆圆停在邻近的树枝上，看见他的脑袋从巢边探出来。",
+      "text": "他伸开翅膀，又赶紧收拢，生怕碰着蛋。圆圆停在邻近的树枝上，看见他的脑袋从巢边探出来。",
+      "start_s": 24.251333,
+      "end_s": 33.172125,
+      "pause_after_s": 0.58,
+      "source_mp3": "episodes/fr002/v001/audio/phrases/005_fr002_u005.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.1085,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1500000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2625000,
+          "duration": 3625000,
+          "text": "伸开"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6375000,
+          "duration": 5000000,
+          "text": "翅膀"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13375000,
+          "duration": 1375000,
+          "text": "又"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14875000,
+          "duration": 3625000,
+          "text": "赶紧"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18625000,
+          "duration": 4750000,
+          "text": "收拢"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 25750000,
+          "duration": 4125000,
+          "text": "生怕"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30125000,
+          "duration": 2000000,
+          "text": "碰"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32125000,
+          "duration": 1250000,
+          "text": "着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33375000,
+          "duration": 2625000,
+          "text": "蛋"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 41625000,
+          "duration": 4500000,
+          "text": "圆圆"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 46250000,
+          "duration": 2000000,
+          "text": "停"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 48250000,
+          "duration": 1625000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 50125000,
+          "duration": 3500000,
+          "text": "邻近"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 53625000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 54625000,
+          "duration": 4000000,
+          "text": "树枝"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 58625000,
+          "duration": 3125000,
+          "text": "上"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 64500000,
+          "duration": 3375000,
+          "text": "看见"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 68000000,
+          "duration": 1250000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 69250000,
+          "duration": 1000000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 70375000,
+          "duration": 5125000,
+          "text": "脑袋"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 76500000,
+          "duration": 2000000,
+          "text": "从"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 78500000,
+          "duration": 4000000,
+          "text": "巢边"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 82750000,
+          "duration": 2375000,
+          "text": "探"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 85125000,
+          "duration": 3875000,
+          "text": "出来"
+        }
+      ],
+      "display": "他伸开翅膀，又赶紧收拢，生怕碰着蛋。圆圆停在邻近的树枝上，看见他的脑袋从巢边探出来。",
+      "hash": "aa392148a7e9c1e5b24fab07f228fc08c71e41b76a7bc1b85aff28cbbb159241"
+    },
+    {
+      "unit_id": "fr002_u006",
+      "speaker": "圆圆",
+      "speaker_id": "yuanyuan",
+      "source_text": "“你在找什么？”",
+      "text": "你在找什么？",
+      "start_s": 33.752125,
+      "end_s": 34.989417,
+      "pause_after_s": 0.58,
+      "source_mp3": "episodes/fr002/v001/audio/phrases/006_fr002_u006.mp3",
+      "voice": {
+        "id": "zh-TW-HsiaoChenNeural",
+        "provider": "edge-tts",
+        "rate": "-6%",
+        "pitch": "-4Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "清亮、安静、先观察再回应；疑问轻抬，不学成人训话。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.13572916666666668,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1032080,
+          "duration": 1595830,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3026660,
+          "duration": 1462910,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4622500,
+          "duration": 1994580,
+          "text": "找"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6882910,
+          "duration": 1861660,
+          "text": "什"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9010830,
+          "duration": 2659580,
+          "text": "么"
+        }
+      ],
+      "display": "你在找什么？",
+      "hash": "ea82baf0848b00e020f078b14d19df21ff7171dede46ffd39e6cdcefe68a5efb"
+    },
+    {
+      "unit_id": "fr002_u007",
+      "speaker": "猫头鹰爸爸",
+      "speaker_id": "owl_father",
+      "source_text": "“想找块软一点的地方。我左腿都麻了。”",
+      "text": "想找块软一点的地方。我左腿都麻了。",
+      "start_s": 35.569417,
+      "end_s": 40.522417,
+      "pause_after_s": 0.58,
+      "source_mp3": "episodes/fr002/v001/audio/phrases/007_fr002_u007.mp3",
+      "voice": {
+        "id": "en-US-AndrewMultilingualNeural",
+        "provider": "edge-tts",
+        "rate": "-8%",
+        "pitch": "-10Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "成熟温厚，起初有点笨拙，理解后认真承诺；不刻意沙哑。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.06752083333333334,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1087080,
+          "duration": 2173750,
+          "text": "想"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3396660,
+          "duration": 2581660,
+          "text": "找"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5978330,
+          "duration": 3532500,
+          "text": "块"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11277080,
+          "duration": 3125000,
+          "text": "软"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14402080,
+          "duration": 4076250,
+          "text": "一点"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18478330,
+          "duration": 1087080,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19565410,
+          "duration": 5298750,
+          "text": "地方"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29483750,
+          "duration": 4483750,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33967500,
+          "duration": 2989160,
+          "text": "左"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 36956660,
+          "duration": 3532500,
+          "text": "腿"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 40625000,
+          "duration": 2445830,
+          "text": "都"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 43070830,
+          "duration": 2852910,
+          "text": "麻"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 45923750,
+          "duration": 2717500,
+          "text": "了"
+        }
+      ],
+      "display": "想找块软一点的地方。我左腿都麻了。",
+      "hash": "2f4d75c8c0ca04a89b75563623bfc1abff4d508b677705ff922891ec7b57e824"
+    },
+    {
+      "unit_id": "fr002_u008",
+      "speaker": "圆圆",
+      "speaker_id": "yuanyuan",
+      "source_text": "“那两颗蛋挪到哪儿去？”",
+      "text": "那两颗蛋挪到哪儿去？",
+      "start_s": 41.102417,
+      "end_s": 43.165312,
+      "pause_after_s": 0.58,
+      "source_mp3": "episodes/fr002/v001/audio/phrases/008_fr002_u008.mp3",
+      "voice": {
+        "id": "zh-TW-HsiaoChenNeural",
+        "provider": "edge-tts",
+        "rate": "-6%",
+        "pitch": "-4Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "清亮、安静、先观察再回应；疑问轻抬，不学成人训话。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.14475,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1032080,
+          "duration": 2127500,
+          "text": "那"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3292500,
+          "duration": 1329580,
+          "text": "两"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5420410,
+          "duration": 3723330,
+          "text": "颗蛋"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9276660,
+          "duration": 1728750,
+          "text": "挪"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11271250,
+          "duration": 1595830,
+          "text": "到"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13000000,
+          "duration": 1861660,
+          "text": "哪"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14861660,
+          "duration": 1196660,
+          "text": "儿"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16457500,
+          "duration": 3191660,
+          "text": "去"
+        }
+      ],
+      "display": "那两颗蛋挪到哪儿去？",
+      "hash": "b559175a907beaedfde66b47b4979243299daf388b1f6efd6d5ef79b21583435"
+    },
+    {
+      "unit_id": "fr002_u009",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "爸爸看看圆圆，又看看身下。",
+      "text": "爸爸看看圆圆，又看看身下。",
+      "start_s": 43.745312,
+      "end_s": 46.276104,
+      "pause_after_s": 0.58,
+      "source_mp3": "episodes/fr002/v001/audio/phrases/009_fr002_u009.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.10825,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2875000,
+          "text": "爸爸"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4125000,
+          "duration": 3250000,
+          "text": "看看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7500000,
+          "duration": 5500000,
+          "text": "圆圆"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15250000,
+          "duration": 1250000,
+          "text": "又"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16500000,
+          "duration": 3125000,
+          "text": "看看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19750000,
+          "duration": 5000000,
+          "text": "身下"
+        }
+      ],
+      "display": "爸爸看看圆圆，又看看身下。",
+      "hash": "dd49d515fe840c2639658cb14969798652665859eae5e7ce833b43aff976e3f1"
+    },
+    {
+      "unit_id": "fr002_u010",
+      "speaker": "猫头鹰爸爸",
+      "speaker_id": "owl_father",
+      "source_text": "“也是。它们可没长腿。”",
+      "text": "也是。它们可没掌腿。",
+      "start_s": 46.856104,
+      "end_s": 49.67225,
+      "pause_after_s": 0.48154166666666665,
+      "source_mp3": "episodes/fr002/v003/audio/fr002_u010.mp3",
+      "voice": {
+        "id": "en-US-AndrewMultilingualNeural",
+        "provider": "edge-tts",
+        "rate": "-8%",
+        "pitch": "-10Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "成熟温厚，起初有点笨拙，理解后认真承诺；不刻意沙哑。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.08285416666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1222910,
+          "duration": 1766250,
+          "text": "也"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2989160,
+          "duration": 4483750,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11820830,
+          "duration": 2717080,
+          "text": "它们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14537910,
+          "duration": 2173750,
+          "text": "可"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16712080,
+          "duration": 3260830,
+          "text": "没"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20108750,
+          "duration": 7201250,
+          "text": "掌腿"
+        }
+      ],
+      "display": "也是。它们可没长腿。",
+      "hash": "d91239eef9c8a4d7b71bdfae76b51a1d306086d6de4138935e34898840ce62c2"
+    },
+    {
+      "unit_id": "fr002_u011",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "树叶沙沙响。别的鸟飞过去了，月亮从枝杈间露出一点，他还得留在巢里。他试着抬起左腿，刚舒服一点，右腿又酸了。",
+      "text": "树叶沙沙响。别的鸟飞过去了，月亮从枝杈间露出一点，他还得留在巢里。他试着抬起左腿，刚舒服一点，右腿又酸了。",
+      "start_s": 50.153792,
+      "end_s": 61.565083,
+      "pause_after_s": 0.32,
+      "source_mp3": "episodes/fr002/v001/audio/phrases/011_fr002_u011.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.1035625,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4625000,
+          "text": "树叶"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5875000,
+          "duration": 1875000,
+          "text": "沙"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7750000,
+          "duration": 2125000,
+          "text": "沙"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9875000,
+          "duration": 3750000,
+          "text": "响"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19250000,
+          "duration": 2875000,
+          "text": "别的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22250000,
+          "duration": 2000000,
+          "text": "鸟"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24250000,
+          "duration": 1750000,
+          "text": "飞"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26125000,
+          "duration": 3750000,
+          "text": "过去"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29875000,
+          "duration": 1625000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35125000,
+          "duration": 4000000,
+          "text": "月亮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 39375000,
+          "duration": 1625000,
+          "text": "从"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 41125000,
+          "duration": 3250000,
+          "text": "枝杈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 44375000,
+          "duration": 2125000,
+          "text": "间"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 46750000,
+          "duration": 2875000,
+          "text": "露出"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 49750000,
+          "duration": 4250000,
+          "text": "一点"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 56625000,
+          "duration": 1250000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 57875000,
+          "duration": 1500000,
+          "text": "还"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 59500000,
+          "duration": 3500000,
+          "text": "得留"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 63000000,
+          "duration": 1375000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 64500000,
+          "duration": 5125000,
+          "text": "巢里"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 75375000,
+          "duration": 1625000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 77000000,
+          "duration": 1625000,
+          "text": "试"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 78625000,
+          "duration": 1125000,
+          "text": "着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 80000000,
+          "duration": 1750000,
+          "text": "抬"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 81750000,
+          "duration": 1500000,
+          "text": "起"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 83375000,
+          "duration": 2000000,
+          "text": "左"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 85375000,
+          "duration": 3250000,
+          "text": "腿"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 91250000,
+          "duration": 2000000,
+          "text": "刚"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 93375000,
+          "duration": 2750000,
+          "text": "舒服"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 96250000,
+          "duration": 4750000,
+          "text": "一点"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 103500000,
+          "duration": 3750000,
+          "text": "右腿"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 107375000,
+          "duration": 1625000,
+          "text": "又"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 109000000,
+          "duration": 2875000,
+          "text": "酸"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 111875000,
+          "duration": 1875000,
+          "text": "了"
+        }
+      ],
+      "display": "树叶沙沙响。别的鸟飞过去了，月亮从枝杈间露出一点，他还得留在巢里。他试着抬起左腿，刚舒服一点，右腿又酸了。",
+      "hash": "2b1fd38b2bb22b4501d049910c1c3fc10b56c29654c106b9d5b2f3230d8a4900"
+    },
+    {
+      "unit_id": "fr002_u012",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "圆圆陪他聊了会儿，飞回自己的树洞。四周静下来，爸爸听见巢底有细细的摩擦声。他连忙低头，原来是自己挪动时，爪子蹭到了树枝。",
+      "text": "圆圆陪他聊了会儿，飞回自己的树洞。四周静下来，爸爸听见巢底有细细的摩擦声。他连忙低头，原来是自己挪动时，爪子蹭到了树枝。",
+      "start_s": 61.885083,
+      "end_s": 74.497521,
+      "pause_after_s": 0.58,
+      "source_mp3": "episodes/fr002/v001/audio/phrases/012_fr002_u012.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.10504166666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4000000,
+          "text": "圆圆"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5250000,
+          "duration": 1500000,
+          "text": "陪"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6750000,
+          "duration": 1375000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8250000,
+          "duration": 2375000,
+          "text": "聊"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10625000,
+          "duration": 1250000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11875000,
+          "duration": 2750000,
+          "text": "会儿"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17500000,
+          "duration": 2125000,
+          "text": "飞"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19625000,
+          "duration": 1750000,
+          "text": "回"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21625000,
+          "duration": 2500000,
+          "text": "自己"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24125000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 25125000,
+          "duration": 5125000,
+          "text": "树洞"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 36000000,
+          "duration": 4000000,
+          "text": "四周"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 40125000,
+          "duration": 2125000,
+          "text": "静"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 42250000,
+          "duration": 4500000,
+          "text": "下来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 50000000,
+          "duration": 2625000,
+          "text": "爸爸"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 52750000,
+          "duration": 5500000,
+          "text": "听见"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 59250000,
+          "duration": 3750000,
+          "text": "巢底"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 63250000,
+          "duration": 1375000,
+          "text": "有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 64750000,
+          "duration": 3750000,
+          "text": "细细"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 68500000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 69500000,
+          "duration": 6500000,
+          "text": "摩擦声"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 81750000,
+          "duration": 1625000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 83375000,
+          "duration": 3875000,
+          "text": "连忙"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 87375000,
+          "duration": 5125000,
+          "text": "低头"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 95125000,
+          "duration": 2625000,
+          "text": "原来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 97875000,
+          "duration": 1500000,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 99375000,
+          "duration": 3125000,
+          "text": "自己"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 102625000,
+          "duration": 3750000,
+          "text": "挪动"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 106375000,
+          "duration": 3375000,
+          "text": "时"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 111875000,
+          "duration": 3750000,
+          "text": "爪子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 115875000,
+          "duration": 2000000,
+          "text": "蹭"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 117875000,
+          "duration": 1500000,
+          "text": "到"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 119375000,
+          "duration": 750000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 120250000,
+          "duration": 5500000,
+          "text": "树枝"
+        }
+      ],
+      "display": "圆圆陪他聊了会儿，飞回自己的树洞。四周静下来，爸爸听见巢底有细细的摩擦声。他连忙低头，原来是自己挪动时，爪子蹭到了树枝。",
+      "hash": "6f49a8f03b871423767a90277083e873c46f0feb944e61b22bd214ae7aa86ee8"
+    },
+    {
+      "unit_id": "fr002_u013",
+      "speaker": "猫头鹰爸爸",
+      "speaker_id": "owl_father",
+      "source_text": "“吓我一跳。我还以为你们要出来了。”",
+      "text": "吓我一跳。我还以为你们要出来了。",
+      "start_s": 75.077521,
+      "end_s": 79.171375,
+      "pause_after_s": 0.58,
+      "source_mp3": "episodes/fr002/v001/audio/phrases/013_fr002_u013.mp3",
+      "voice": {
+        "id": "en-US-AndrewMultilingualNeural",
+        "provider": "edge-tts",
+        "rate": "-8%",
+        "pitch": "-10Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "成熟温厚，起初有点笨拙，理解后认真承诺；不刻意沙哑。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.0695,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1087080,
+          "duration": 2173750,
+          "text": "吓"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3260830,
+          "duration": 1358750,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4755410,
+          "duration": 2173750,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6929160,
+          "duration": 4212080,
+          "text": "跳"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16032500,
+          "duration": 1222910,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17255410,
+          "duration": 2309580,
+          "text": "还"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19701250,
+          "duration": 5706660,
+          "text": "以为"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26494580,
+          "duration": 3125000,
+          "text": "你们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29619580,
+          "duration": 2581660,
+          "text": "要"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32201250,
+          "duration": 5570410,
+          "text": "出来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37771660,
+          "duration": 2445830,
+          "text": "了"
+        }
+      ],
+      "display": "吓我一跳。我还以为你们要出来了。",
+      "hash": "3b15c8b8616fe146cafc8844a2ad7059337704aae782258e7ac51dbd2c40ce15"
+    },
+    {
+      "unit_id": "fr002_u014",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "他慢慢调整姿势，让胸前柔软的羽毛覆好两颗蛋。这一回，他终于坐稳了。",
+      "text": "他慢慢调整姿势，让胸前柔软的羽毛覆好两颗蛋。这一回，他终于坐稳了。",
+      "start_s": 79.751375,
+      "end_s": 86.863021,
+      "pause_after_s": 0.32,
+      "source_mp3": "episodes/fr002/v001/audio/phrases/014_fr002_u014.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.11297916666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1375000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2500000,
+          "duration": 3750000,
+          "text": "慢慢"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6375000,
+          "duration": 4125000,
+          "text": "调整"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10625000,
+          "duration": 5125000,
+          "text": "姿势"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18625000,
+          "duration": 1625000,
+          "text": "让"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20375000,
+          "duration": 4000000,
+          "text": "胸前"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24625000,
+          "duration": 3500000,
+          "text": "柔软"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28125000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29125000,
+          "duration": 4750000,
+          "text": "羽毛"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 34875000,
+          "duration": 2000000,
+          "text": "覆"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 36875000,
+          "duration": 2000000,
+          "text": "好"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 39000000,
+          "duration": 1875000,
+          "text": "两"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 40875000,
+          "duration": 1875000,
+          "text": "颗"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 42750000,
+          "duration": 2750000,
+          "text": "蛋"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 51125000,
+          "duration": 1875000,
+          "text": "这"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 53000000,
+          "duration": 1500000,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 54500000,
+          "duration": 3250000,
+          "text": "回"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 59625000,
+          "duration": 1375000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 61125000,
+          "duration": 3375000,
+          "text": "终于"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 64625000,
+          "duration": 4000000,
+          "text": "坐稳"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 68625000,
+          "duration": 2125000,
+          "text": "了"
+        }
+      ],
+      "display": "他慢慢调整姿势，让胸前柔软的羽毛覆好两颗蛋。这一回，他终于坐稳了。",
+      "hash": "ac5792d25b69f954c31bc7c447ebcb6ca1274afc81facc2ce080330b60531601"
+    },
+    {
+      "unit_id": "fr002_u015",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "不久，猫头鹰妈妈回来了。她落在巢边，没有立刻往里面挤。",
+      "text": "不久，猫头鹰妈妈回来了。她落在巢边，没有立刻往里面挤。",
+      "start_s": 87.183021,
+      "end_s": 92.697229,
+      "pause_after_s": 0.58,
+      "source_mp3": "episodes/fr002/v001/audio/phrases/015_fr002_u015.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.10970833333333334,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4875000,
+          "text": "不久"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8500000,
+          "duration": 4875000,
+          "text": "猫头鹰"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13500000,
+          "duration": 2875000,
+          "text": "妈妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16625000,
+          "duration": 3875000,
+          "text": "回来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20500000,
+          "duration": 2125000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28250000,
+          "duration": 1625000,
+          "text": "她"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29875000,
+          "duration": 1375000,
+          "text": "落"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31250000,
+          "duration": 1375000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32750000,
+          "duration": 5375000,
+          "text": "巢边"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 41000000,
+          "duration": 2625000,
+          "text": "没有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 43750000,
+          "duration": 3125000,
+          "text": "立刻"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 47000000,
+          "duration": 1875000,
+          "text": "往"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 48875000,
+          "duration": 3250000,
+          "text": "里面"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 52250000,
+          "duration": 2500000,
+          "text": "挤"
+        }
+      ],
+      "display": "不久，猫头鹰妈妈回来了。她落在巢边，没有立刻往里面挤。",
+      "hash": "87528c61770319159f1c471c645870685d0930d61c46845ce36eb00547b5d578"
+    },
+    {
+      "unit_id": "fr002_u016",
+      "speaker": "猫头鹰妈妈",
+      "speaker_id": "owl_mother",
+      "source_text": "“怎么样？”",
+      "text": "怎么样？",
+      "start_s": 93.277229,
+      "end_s": 94.249437,
+      "pause_after_s": 0.58,
+      "source_mp3": "episodes/fr002/v001/audio/phrases/016_fr002_u016.mp3",
+      "voice": {
+        "id": "en-US-EmmaMultilingualNeural",
+        "provider": "edge-tts",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "稳妥温暖，询问简短，交接清晰，不用训斥腔。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.06802083333333334,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 833330,
+          "duration": 8194580,
+          "text": "怎么样"
+        }
+      ],
+      "display": "怎么样？",
+      "hash": "8b5a9230671d9843655444482a2f0c2750c23a960578b63d157cf8418b5ae512"
+    },
+    {
+      "unit_id": "fr002_u017",
+      "speaker": "猫头鹰爸爸",
+      "speaker_id": "owl_father",
+      "source_text": "“它们很好。我倒有好几个地方不好。”",
+      "text": "它们很好。我倒有好几个地方不好。",
+      "start_s": 94.829437,
+      "end_s": 99.280312,
+      "pause_after_s": 0.58,
+      "source_mp3": "episodes/fr002/v001/audio/phrases/017_fr002_u017.mp3",
+      "voice": {
+        "id": "en-US-AndrewMultilingualNeural",
+        "provider": "edge-tts",
+        "rate": "-8%",
+        "pitch": "-10Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "成熟温厚，起初有点笨拙，理解后认真承诺；不刻意沙哑。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.06689583333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 951250,
+          "duration": 2173750,
+          "text": "它们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3125000,
+          "duration": 3125000,
+          "text": "很"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6250000,
+          "duration": 4483750,
+          "text": "好"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15760830,
+          "duration": 1087080,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16847910,
+          "duration": 2173750,
+          "text": "倒"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19021660,
+          "duration": 3260830,
+          "text": "有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22418330,
+          "duration": 6657500,
+          "text": "好几"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29076250,
+          "duration": 3396660,
+          "text": "个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32608750,
+          "duration": 5434580,
+          "text": "地方"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 38043330,
+          "duration": 5570830,
+          "text": "不好"
+        }
+      ],
+      "display": "它们很好。我倒有好几个地方不好。",
+      "hash": "e9f9841e662d9578117fb66cc3c9767b03b997898ee60b70a4c7ddd0ff043793"
+    },
+    {
+      "unit_id": "fr002_u018",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "他动动僵硬的腿，妈妈忍不住笑了一下。",
+      "text": "他动动僵硬的腿，妈妈忍不住笑了一下。",
+      "start_s": 99.860312,
+      "end_s": 103.087667,
+      "pause_after_s": 0.58,
+      "source_mp3": "episodes/fr002/v001/audio/phrases/018_fr002_u018.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.10608333333333334,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1625000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2625000,
+          "duration": 3625000,
+          "text": "动动"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6500000,
+          "duration": 3375000,
+          "text": "僵硬"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9875000,
+          "duration": 1000000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10875000,
+          "duration": 3125000,
+          "text": "腿"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16750000,
+          "duration": 2625000,
+          "text": "妈妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19500000,
+          "duration": 4625000,
+          "text": "忍不住"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24375000,
+          "duration": 2625000,
+          "text": "笑"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27000000,
+          "duration": 750000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27875000,
+          "duration": 3875000,
+          "text": "一下"
+        }
+      ],
+      "display": "他动动僵硬的腿，妈妈忍不住笑了一下。",
+      "hash": "2b073291f456f28b682afe6353987a2a5eb69f2cf23067cfcad66a7c797002a6"
+    },
+    {
+      "unit_id": "fr002_u019",
+      "speaker": "猫头鹰爸爸",
+      "speaker_id": "owl_father",
+      "source_text": "“你平时也是这样，一直等着？”",
+      "text": "你平时也是这样，一直等着？",
+      "start_s": 103.667667,
+      "end_s": 107.389958,
+      "pause_after_s": 0.58,
+      "source_mp3": "episodes/fr002/v001/audio/phrases/019_fr002_u019.mp3",
+      "voice": {
+        "id": "en-US-AndrewMultilingualNeural",
+        "provider": "edge-tts",
+        "rate": "-8%",
+        "pitch": "-10Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "成熟温厚，起初有点笨拙，理解后认真承诺；不刻意沙哑。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.06764583333333334,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 815410,
+          "duration": 1630410,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2445830,
+          "duration": 7472910,
+          "text": "平时"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10054160,
+          "duration": 1902080,
+          "text": "也"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11956660,
+          "duration": 2445410,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14402080,
+          "duration": 6385830,
+          "text": "这样"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24456660,
+          "duration": 5842500,
+          "text": "一直"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30434580,
+          "duration": 2717500,
+          "text": "等"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33152080,
+          "duration": 3260830,
+          "text": "着"
+        }
+      ],
+      "display": "你平时也是这样，一直等着？",
+      "hash": "1a79767e966af3925702b7e8f279654d301edf8792bbc67edb70bfc7958ccfbf"
+    },
+    {
+      "unit_id": "fr002_u020",
+      "speaker": "猫头鹰妈妈",
+      "speaker_id": "owl_mother",
+      "source_text": "“也会换姿势。不过，总要惦记着它们。”",
+      "text": "也会换姿势。不过，总要惦记着它们。",
+      "start_s": 107.969958,
+      "end_s": 112.461771,
+      "pause_after_s": 0.58,
+      "source_mp3": "episodes/fr002/v001/audio/phrases/020_fr002_u020.mp3",
+      "voice": {
+        "id": "en-US-EmmaMultilingualNeural",
+        "provider": "edge-tts",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "稳妥温暖，询问简短，交接清晰，不用训斥腔。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.07495833333333334,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 972080,
+          "duration": 1527910,
+          "text": "也"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2500000,
+          "duration": 2222080,
+          "text": "会"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4861250,
+          "duration": 2500000,
+          "text": "换"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7500000,
+          "duration": 6944580,
+          "text": "姿势"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19027910,
+          "duration": 5833330,
+          "text": "不过"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27916660,
+          "duration": 2222080,
+          "text": "总"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30138750,
+          "duration": 1666660,
+          "text": "要"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31944580,
+          "duration": 4860830,
+          "text": "惦记"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 36805410,
+          "duration": 1388750,
+          "text": "着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 38333330,
+          "duration": 6111250,
+          "text": "它们"
+        }
+      ],
+      "display": "也会换姿势。不过，总要惦记着它们。",
+      "hash": "a649cce64993d052db83070189a3907dd5b2f7641ce3f952977c3991b59df141"
+    },
+    {
+      "unit_id": "fr002_u021",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "爸爸小心地站起来。妈妈接过他的位置，把两颗蛋拢到身下。爸爸没有马上飞走，先把旁边翘起来的一根细枝拨平。",
+      "text": "爸爸小心的站起来。妈妈接过他的位置，把两颗蛋拢到身下。爸爸没有马上飞走，先把旁边翘起来的一根细枝拨平。",
+      "start_s": 113.041771,
+      "end_s": 123.6819375,
+      "pause_after_s": 0.58,
+      "source_mp3": "episodes/fr002/v003/audio/fr002_u021.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.108625,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 3000000,
+          "text": "爸爸"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4250000,
+          "duration": 3750000,
+          "text": "小心"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8000000,
+          "duration": 1000000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9125000,
+          "duration": 2375000,
+          "text": "站"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11500000,
+          "duration": 4000000,
+          "text": "起来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21125000,
+          "duration": 3000000,
+          "text": "妈妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24375000,
+          "duration": 1875000,
+          "text": "接"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26250000,
+          "duration": 1250000,
+          "text": "过"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27500000,
+          "duration": 1250000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28750000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29750000,
+          "duration": 5125000,
+          "text": "位置"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37500000,
+          "duration": 1250000,
+          "text": "把"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 38875000,
+          "duration": 2000000,
+          "text": "两"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 40875000,
+          "duration": 2750000,
+          "text": "颗"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 43750000,
+          "duration": 2125000,
+          "text": "蛋"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 45875000,
+          "duration": 3375000,
+          "text": "拢到"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 49375000,
+          "duration": 5000000,
+          "text": "身下"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 60125000,
+          "duration": 3000000,
+          "text": "爸爸"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 63375000,
+          "duration": 2125000,
+          "text": "没有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 65625000,
+          "duration": 4250000,
+          "text": "马上"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 70000000,
+          "duration": 4500000,
+          "text": "飞走"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 77625000,
+          "duration": 1625000,
+          "text": "先"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 79250000,
+          "duration": 1000000,
+          "text": "把"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 80375000,
+          "duration": 4500000,
+          "text": "旁边"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 85125000,
+          "duration": 2125000,
+          "text": "翘"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 87250000,
+          "duration": 3375000,
+          "text": "起来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 90625000,
+          "duration": 2750000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 94250000,
+          "duration": 1125000,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 95375000,
+          "duration": 1500000,
+          "text": "根"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 97125000,
+          "duration": 1875000,
+          "text": "细"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 99000000,
+          "duration": 1250000,
+          "text": "枝"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 100375000,
+          "duration": 1875000,
+          "text": "拨"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 102250000,
+          "duration": 3750000,
+          "text": "平"
+        }
+      ],
+      "display": "爸爸小心地站起来。妈妈接过他的位置，把两颗蛋拢到身下。爸爸没有马上飞走，先把旁边翘起来的一根细枝拨平。",
+      "hash": "b536657effaa353b32ab28611aea8ee427e6df6e96b35ee1f21696bdb7a36bc9"
+    },
+    {
+      "unit_id": "fr002_u022",
+      "speaker": "猫头鹰爸爸",
+      "speaker_id": "owl_father",
+      "source_text": "“明天我早点回来。你想出去的时候，就叫我。”",
+      "text": "明天我早点回来。你想出去的时候，就叫我。",
+      "start_s": 124.261937,
+      "end_s": 129.810062,
+      "pause_after_s": 0.58,
+      "source_mp3": "episodes/fr002/v001/audio/phrases/022_fr002_u022.mp3",
+      "voice": {
+        "id": "en-US-AndrewMultilingualNeural",
+        "provider": "edge-tts",
+        "rate": "-8%",
+        "pitch": "-10Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "成熟温厚，起初有点笨拙，理解后认真承诺；不刻意沙哑。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.083875,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1087080,
+          "duration": 6385830,
+          "text": "明天"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8287910,
+          "duration": 2173750,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10462080,
+          "duration": 5162910,
+          "text": "早点"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15625000,
+          "duration": 5570830,
+          "text": "回来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 25407500,
+          "duration": 1222910,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26630410,
+          "duration": 2309580,
+          "text": "想"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28940410,
+          "duration": 5434580,
+          "text": "出去"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 34375000,
+          "duration": 1087080,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35462080,
+          "duration": 6385830,
+          "text": "时候"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 45108750,
+          "duration": 2581660,
+          "text": "就"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 47690410,
+          "duration": 3260830,
+          "text": "叫"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 50951250,
+          "duration": 3804160,
+          "text": "我"
+        }
+      ],
+      "display": "明天我早点回来。你想出去的时候，就叫我。",
+      "hash": "185e5f7b5f7bc7100a0712ad881d7d1408c89c1bea4b60a273d4b078047acf57"
+    },
+    {
+      "unit_id": "fr002_u023",
+      "speaker": "猫头鹰妈妈",
+      "speaker_id": "owl_mother",
+      "source_text": "“好。可别在树外面答应一声，又飞远了。”",
+      "text": "好。可别在树外面答应一声，又飞远了。",
+      "start_s": 130.390062,
+      "end_s": 135.440354,
+      "pause_after_s": 0.58,
+      "source_mp3": "episodes/fr002/v001/audio/phrases/023_fr002_u023.mp3",
+      "voice": {
+        "id": "en-US-EmmaMultilingualNeural",
+        "provider": "edge-tts",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "稳妥温暖，询问简短，交接清晰，不用训斥腔。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.0776875,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 972080,
+          "duration": 5555410,
+          "text": "好"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10833330,
+          "duration": 1805410,
+          "text": "可"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12777910,
+          "duration": 1805410,
+          "text": "别"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14583330,
+          "duration": 2083330,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16805410,
+          "duration": 2222080,
+          "text": "树"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19027910,
+          "duration": 6111250,
+          "text": "外面"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 25972080,
+          "duration": 4166660,
+          "text": "答应"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30277910,
+          "duration": 1805410,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32083330,
+          "duration": 3888750,
+          "text": "声"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 38888750,
+          "duration": 1944580,
+          "text": "又"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 40972080,
+          "duration": 5972080,
+          "text": "飞远"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 46944580,
+          "duration": 3194580,
+          "text": "了"
+        }
+      ],
+      "display": "好。可别在树外面答应一声，又飞远了。",
+      "hash": "20e67390823b7b5bbc1fb8b6d6800b080f02d206a77e8ce9a74800270f92d9df"
+    },
+    {
+      "unit_id": "fr002_u024",
+      "speaker": "猫头鹰爸爸",
+      "speaker_id": "owl_father",
+      "source_text": "“我先进巢，你再走。”",
+      "text": "我先进巢，你再走。",
+      "start_s": 136.020354,
+      "end_s": 138.841583,
+      "pause_after_s": 0.58,
+      "source_mp3": "episodes/fr002/v001/audio/phrases/024_fr002_u024.mp3",
+      "voice": {
+        "id": "en-US-AndrewMultilingualNeural",
+        "provider": "edge-tts",
+        "rate": "-8%",
+        "pitch": "-10Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "成熟温厚，起初有点笨拙，理解后认真承诺；不刻意沙哑。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.09404166666666666,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1222910,
+          "duration": 950830,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2173750,
+          "duration": 5706660,
+          "text": "先进"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7880410,
+          "duration": 4755410,
+          "text": "巢"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16440410,
+          "duration": 2309580,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21467500,
+          "duration": 2717080,
+          "text": "再"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24184580,
+          "duration": 3396660,
+          "text": "走"
+        }
+      ],
+      "display": "我先进巢，你再走。",
+      "hash": "f53af7cc4e9367077fea4b4b3f20a8f3f0106a802f290a1ff92261d766a371a4"
+    },
+    {
+      "unit_id": "fr002_u025",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "他到近旁的枝上舒展双腿。伸左腿，伸右腿，最后连脚趾也一根根活动了一遍。",
+      "text": "他到近旁的枝上舒展双腿。伸左腿，伸右腿，最后连脚趾也一根根活动了一遍。",
+      "start_s": 139.421583,
+      "end_s": 146.987375,
+      "pause_after_s": 0.32,
+      "source_mp3": "episodes/fr002/v001/audio/phrases/025_fr002_u025.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.10858333333333334,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1500000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2500000,
+          "duration": 1625000,
+          "text": "到"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4375000,
+          "duration": 4250000,
+          "text": "近旁"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8625000,
+          "duration": 1000000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9750000,
+          "duration": 1625000,
+          "text": "枝"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11375000,
+          "duration": 2875000,
+          "text": "上"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14500000,
+          "duration": 3500000,
+          "text": "舒展"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18125000,
+          "duration": 2625000,
+          "text": "双"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20750000,
+          "duration": 3500000,
+          "text": "腿"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29875000,
+          "duration": 2875000,
+          "text": "伸"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32750000,
+          "duration": 1625000,
+          "text": "左"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 34375000,
+          "duration": 3250000,
+          "text": "腿"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 39750000,
+          "duration": 2125000,
+          "text": "伸"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 42000000,
+          "duration": 5000000,
+          "text": "右腿"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 50125000,
+          "duration": 3125000,
+          "text": "最后"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 53375000,
+          "duration": 1875000,
+          "text": "连"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 55250000,
+          "duration": 5250000,
+          "text": "脚趾"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 60750000,
+          "duration": 1250000,
+          "text": "也"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 62125000,
+          "duration": 1250000,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 63375000,
+          "duration": 3125000,
+          "text": "根根"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 66750000,
+          "duration": 3625000,
+          "text": "活动"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 70375000,
+          "duration": 750000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 71250000,
+          "duration": 1500000,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 72750000,
+          "duration": 2625000,
+          "text": "遍"
+        }
+      ],
+      "display": "他到近旁的枝上舒展双腿。伸左腿，伸右腿，最后连脚趾也一根根活动了一遍。",
+      "hash": "34a33dc0757b492a12a78167e8f9c81bdfca6ec93d96e974ac38fc42158576e6"
+    },
+    {
+      "unit_id": "fr002_u026",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "巢里传来妈妈的声音。",
+      "text": "巢里传来妈妈的声音。",
+      "start_s": 147.307375,
+      "end_s": 149.178292,
+      "pause_after_s": 0.58,
+      "source_mp3": "episodes/fr002/v001/audio/phrases/026_fr002_u026.mp3",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%",
+        "provider": "edge-tts",
+        "trait": "温暖的成年女性讲述",
+        "audition_note": "旁白声源沿用",
+        "status": "user_approved_preserved",
+        "user_approved": true
+      },
+      "trim_start_s": 0.106,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4500000,
+          "text": "巢里"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5625000,
+          "duration": 3125000,
+          "text": "传来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9000000,
+          "duration": 3000000,
+          "text": "妈妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12000000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13000000,
+          "duration": 5000000,
+          "text": "声音"
+        }
+      ],
+      "display": "巢里传来妈妈的声音。",
+      "hash": "8dccdd20c214acb3cc679aa5296827f08bc066d81e21052642e6b7d9fc67853d"
+    },
+    {
+      "unit_id": "fr002_u027",
+      "speaker": "猫头鹰妈妈",
+      "speaker_id": "owl_mother",
+      "source_text": "“舒服了吗？”",
+      "text": "舒服了吗？",
+      "start_s": 149.758292,
+      "end_s": 150.9315,
+      "pause_after_s": 0.58,
+      "source_mp3": "episodes/fr002/v001/audio/phrases/027_fr002_u027.mp3",
+      "voice": {
+        "id": "en-US-EmmaMultilingualNeural",
+        "provider": "edge-tts",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "稳妥温暖，询问简短，交接清晰，不用训斥腔。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.07808333333333334,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 972080,
+          "duration": 5000000,
+          "text": "舒服"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5972080,
+          "duration": 1527910,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7500000,
+          "duration": 3888750,
+          "text": "吗"
+        }
+      ],
+      "display": "舒服了吗？",
+      "hash": "08b12067e9d01f64b4f9293c81952d453f5c7cc5fde3779b15c7937539ffd15c"
+    },
+    {
+      "unit_id": "fr002_u028",
+      "speaker": "猫头鹰爸爸",
+      "speaker_id": "owl_father",
+      "source_text": "“舒服了。那根硌人的树枝，我也记住了。”",
+      "text": "舒服了。那根各人的树枝，我也记住了。",
+      "start_s": 151.5115,
+      "end_s": 156.45702083333333,
+      "pause_after_s": 8.205375,
+      "source_mp3": "episodes/fr002/v003/audio/fr002_u028.mp3",
+      "voice": {
+        "id": "en-US-AndrewMultilingualNeural",
+        "provider": "edge-tts",
+        "rate": "-8%",
+        "pitch": "-10Hz",
+        "volume": "+0%",
+        "status": "assistant_selected_default_for_audition",
+        "user_approved": false,
+        "trait": "成熟温厚，起初有点笨拙，理解后认真承诺；不刻意沙哑。",
+        "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+        "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+      },
+      "trim_start_s": 0.07379166666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1087080,
+          "duration": 5706250,
+          "text": "舒服"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6793330,
+          "duration": 2581660,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13722910,
+          "duration": 1630410,
+          "text": "那"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15353330,
+          "duration": 3532500,
+          "text": "根"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19429160,
+          "duration": 3940410,
+          "text": "各人"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23369580,
+          "duration": 1087080,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24592500,
+          "duration": 7880410,
+          "text": "树枝"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35462080,
+          "duration": 2989160,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 38451250,
+          "duration": 1766250,
+          "text": "也"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 40217500,
+          "duration": 5978330,
+          "text": "记住"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 46195830,
+          "duration": 2581660,
+          "text": "了"
+        }
+      ],
+      "display": "舒服了。那根硌人的树枝，我也记住了。",
+      "hash": "4be0163b9b5d3c69b329d9e9d00e92f730669a9319e9563836b22e00c9032f23"
+    }
+  ],
+  "reading_sha256": "b0dc1ffd99eaf82e5d113a066faee84258546e90056d5d258bcc17cd13fedc88",
+  "mix_sha256": "2ba52bac701ff01868f68c43349deb80fc2f8435227e8413633ad8a65e213db0"
+}

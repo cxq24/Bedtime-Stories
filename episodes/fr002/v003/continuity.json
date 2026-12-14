@@ -1,0 +1,431 @@
+{
+  "anchors": [
+    {
+      "element_id": "fr002_nest",
+      "appearance": "同一处枝杈间的紧凑编织巢，巢沿和朝向固定。",
+      "states": "始终在同一树枝分叉；两位猫头鹰交接守护。"
+    },
+    {
+      "element_id": "fr002_eggs",
+      "appearance": "始终恰好两颗相邻、完整、白色微斑蛋。",
+      "states": "全片不增减、破损或离巢；随守巢者交接改变覆盖者。"
+    },
+    {
+      "element_id": "fr002_twig",
+      "appearance": "一根细弯、略微翘起的巢边枝条。",
+      "states": "爸爸爪子轻蹭；随后由爸爸拨平，此后保持平整。"
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": 1,
+      "image": "../v001/images/S01.png",
+      "start": 0,
+      "end": 10.5,
+      "before": "爸爸在巢中，蛋相邻，细枝翘起",
+      "action": "父亲试坐，俯视两颗蛋",
+      "after": "爸爸在巢里，细枝翘起。两颗蛋留在原巢，无破损。",
+      "heads": {
+        "owl_father": [
+          204,
+          65
+        ]
+      },
+      "anchors": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ]
+    },
+    {
+      "shot_id": 2,
+      "image": "../v001/images/S01.png",
+      "start": 10.5,
+      "end": 13.52,
+      "before": "爸爸在巢里，细枝翘起。两颗蛋留在原巢，无破损。",
+      "action": "推近巢内两颗蛋",
+      "after": "爸爸在巢里，细枝翘起。两颗蛋留在原巢，无破损。",
+      "heads": {},
+      "anchors": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ]
+    },
+    {
+      "shot_id": 3,
+      "image": "../v001/images/S01.png",
+      "start": 13.52,
+      "end": 24.2,
+      "before": "爸爸在巢里，细枝翘起。两颗蛋留在原巢，无破损。",
+      "action": "回到父亲独自值守",
+      "after": "爸爸在巢里，细枝翘起。两颗蛋留在原巢，无破损。",
+      "heads": {
+        "owl_father": [
+          205,
+          65
+        ]
+      },
+      "anchors": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ]
+    },
+    {
+      "shot_id": 4,
+      "image": "../v001/images/S02.png",
+      "start": 24.2,
+      "end": 26,
+      "before": "爸爸在巢里，细枝翘起。两颗蛋留在原巢，无破损。",
+      "action": "展开右侧翅膀",
+      "after": "爸爸在巢里，细枝翘起。两颗蛋留在原巢，无破损。",
+      "heads": {},
+      "anchors": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ]
+    },
+    {
+      "shot_id": 5,
+      "image": "../v001/images/S03.png",
+      "start": 26,
+      "end": 35.56,
+      "before": "爸爸在巢里，细枝翘起。两颗蛋留在原巢，无破损。",
+      "action": "收翼护蛋，圆圆在右枝",
+      "after": "爸爸在巢里，细枝翘起。两颗蛋留在原巢，无破损。",
+      "heads": {
+        "yuanyuan": [
+          286,
+          165
+        ],
+        "owl_father": [
+          152,
+          74
+        ]
+      },
+      "anchors": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ]
+    },
+    {
+      "shot_id": 6,
+      "image": "../v001/images/S03.png",
+      "start": 35.56,
+      "end": 43.74,
+      "before": "爸爸在巢里，细枝翘起。两颗蛋留在原巢，无破损。",
+      "action": "爸爸抬爪，圆圆问起蛋",
+      "after": "爸爸在巢里，细枝翘起。两颗蛋留在原巢，无破损。",
+      "heads": {
+        "owl_father": [
+          151,
+          73
+        ],
+        "yuanyuan": [
+          286,
+          165
+        ]
+      },
+      "anchors": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ]
+    },
+    {
+      "shot_id": 7,
+      "image": "../v001/images/S05.png",
+      "start": 43.74,
+      "end": 50.14,
+      "before": "爸爸在巢里，细枝翘起。两颗蛋留在原巢，无破损。",
+      "action": "圆圆陪伴，爸爸回看两颗蛋",
+      "after": "爸爸在巢里，细枝翘起。两颗蛋留在原巢，无破损。",
+      "heads": {
+        "owl_father": [
+          190,
+          93
+        ]
+      },
+      "anchors": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ]
+    },
+    {
+      "shot_id": 8,
+      "image": "../v001/images/S04.png",
+      "start": 50.14,
+      "end": 61.84,
+      "before": "爸爸在巢里，细枝翘起。两颗蛋留在原巢，无破损。",
+      "action": "月牙与过鸟，父亲稍稍抬脚",
+      "after": "爸爸在巢里，细枝翘起。两颗蛋留在原巢，无破损。",
+      "heads": {},
+      "anchors": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ]
+    },
+    {
+      "shot_id": 9,
+      "image": "../v001/images/S05.png",
+      "start": 61.84,
+      "end": 63.64,
+      "before": "爸爸在巢里，细枝翘起。两颗蛋留在原巢，无破损。",
+      "action": "圆圆告别",
+      "after": "爸爸在巢里，细枝翘起。两颗蛋留在原巢，无破损。",
+      "heads": {},
+      "anchors": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ]
+    },
+    {
+      "shot_id": 10,
+      "image": "../v001/images/S04.png",
+      "start": 63.64,
+      "end": 70.0,
+      "before": "爸爸在巢里，细枝翘起。两颗蛋留在原巢，无破损。",
+      "action": "圆圆离场，细枝发出摩擦声",
+      "after": "爸爸在巢里，细枝翘起。两颗蛋留在原巢，无破损。",
+      "heads": {},
+      "anchors": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ]
+    },
+    {
+      "shot_id": 11,
+      "image": "../v001/images/S06.png",
+      "start": 70.0,
+      "end": 80.3,
+      "before": "爸爸在巢里，细枝翘起。两颗蛋留在原巢，无破损。",
+      "action": "低头查看爪边和两颗蛋",
+      "after": "爸爸在巢里，细枝翘起。两颗蛋留在原巢，无破损。",
+      "heads": {
+        "owl_father": [
+          172,
+          35
+        ]
+      },
+      "anchors": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ]
+    },
+    {
+      "shot_id": 12,
+      "image": "../v001/images/S07.png",
+      "start": 80.3,
+      "end": 88.49,
+      "before": "爸爸在巢里，细枝翘起。两颗蛋留在原巢，无破损。",
+      "action": "爸爸伏低护住蛋，等候妈妈",
+      "after": "爸爸覆蛋，妈妈未接班。两颗蛋留在原巢，无破损。",
+      "heads": {},
+      "anchors": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ]
+    },
+    {
+      "shot_id": 13,
+      "image": "../v001/images/S08.png",
+      "start": 88.49,
+      "end": 103.65,
+      "before": "爸爸覆蛋，妈妈未接班。两颗蛋留在原巢，无破损。",
+      "action": "爸爸在右，妈妈在左，互问近况",
+      "after": "妈妈在巢边等待。两颗蛋留在原巢，无破损。",
+      "heads": {
+        "owl_mother": [
+          110,
+          146
+        ],
+        "owl_father": [
+          226,
+          94
+        ]
+      },
+      "anchors": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ]
+    },
+    {
+      "shot_id": 14,
+      "image": "../v001/images/S09.png",
+      "start": 103.65,
+      "end": 115.0,
+      "before": "妈妈在巢边等待。两颗蛋留在原巢，无破损。",
+      "action": "反向双人景，父亲在左，母亲在右",
+      "after": "妈妈在巢边等待。两颗蛋留在原巢，无破损。",
+      "heads": {
+        "owl_mother": [
+          272,
+          135
+        ],
+        "owl_father": [
+          127,
+          103
+        ]
+      },
+      "anchors": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ]
+    },
+    {
+      "shot_id": 15,
+      "image": "../v001/images/S08.png",
+      "start": 115.0,
+      "end": 123.92,
+      "before": "妈妈在巢边等待。两颗蛋留在原巢，无破损。",
+      "action": "妈妈接班，爸爸停在巢边",
+      "after": "妈妈接班，爸爸在巢边，拨枝细节未画出。两颗蛋留在原巢，无破损。",
+      "heads": {
+        "owl_mother": [
+          110,
+          146
+        ],
+        "owl_father": [
+          228,
+          94
+        ]
+      },
+      "anchors": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ]
+    },
+    {
+      "shot_id": 16,
+      "image": "../v001/images/S08.png",
+      "start": 123.92,
+      "end": 138.94,
+      "before": "妈妈接班，爸爸在巢边，拨枝细节未画出。两颗蛋留在原巢，无破损。",
+      "action": "约好下次换班，妈妈在左",
+      "after": "妈妈接班，爸爸在巢边，拨枝细节未画出。两颗蛋留在原巢，无破损。",
+      "heads": {
+        "owl_mother": [
+          110,
+          146
+        ],
+        "owl_father": [
+          228,
+          94
+        ]
+      },
+      "anchors": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ]
+    },
+    {
+      "shot_id": 17,
+      "image": "../v001/images/S10.png",
+      "start": 138.94,
+      "end": 140.2,
+      "before": "妈妈接班，爸爸在巢边，拨枝细节未画出。两颗蛋留在原巢，无破损。",
+      "action": "爸爸离巢移向邻枝，妈妈接班",
+      "after": "妈妈守巢，爸爸移至近枝。两颗蛋留在原巢，无破损。",
+      "heads": {},
+      "anchors": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ]
+    },
+    {
+      "shot_id": 18,
+      "image": "../v001/images/S11.png",
+      "start": 140.2,
+      "end": 156.52,
+      "before": "妈妈守巢，爸爸移至近枝。两颗蛋留在原巢，无破损。",
+      "action": "爸爸到右下枝条活动脚趾，妈妈留在巢里",
+      "after": "妈妈守巢，爸爸移至近枝。两颗蛋留在原巢，无破损。",
+      "heads": {
+        "owl_mother": [
+          92,
+          103
+        ],
+        "owl_father": [
+          229,
+          150
+        ]
+      },
+      "anchors": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ]
+    },
+    {
+      "shot_id": 19,
+      "image": "../v001/images/S11.png",
+      "start": 156.52,
+      "end": 164.68,
+      "before": "妈妈守巢，爸爸移至近枝。两颗蛋留在原巢，无破损。",
+      "action": "安静拉远，巢中仍有两颗蛋",
+      "after": "妈妈守巢，爸爸移至近枝。两颗蛋留在原巢，无破损。",
+      "heads": {},
+      "anchors": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ]
+    }
+  ],
+  "version": "v003",
+  "motion_sequences": [
+    {
+      "id": "fr002_action_24_00_35_36",
+      "range_seconds": [
+        24.0,
+        35.36
+      ],
+      "sources": [
+        "episodes/fr002/v001/images/S02.png",
+        "episodes/fr002/v001/images/S10.png"
+      ],
+      "renderer": "episodes/fr002/v003/action_insert.py",
+      "states": [
+        {
+          "range_seconds": [
+            24.0,
+            28.24
+          ],
+          "before": "猫头鹰爸爸在巢内，圆圆尚未落到邻枝。",
+          "action": "爸爸展开右翅又收回护蛋；圆圆飞来并落枝，枝条缓冲回弹。",
+          "after": "两颗蛋留在巢内，爸爸仍守巢，圆圆停在邻枝。"
+        },
+        {
+          "range_seconds": [
+            28.24,
+            35.36
+          ],
+          "before": "爸爸守巢，圆圆停在邻枝。",
+          "action": "爸爸从巢沿后探头并转向圆圆；圆圆歪头发问。",
+          "after": "两颗完整白蛋仍在巢内，爸爸和圆圆保持原位。"
+        }
+      ],
+      "elements": [
+        "fr002_nest",
+        "fr002_eggs",
+        "fr002_twig"
+      ],
+      "note": "动作以官方S02/S10图层拆分和局部变形生成；画面未添加新的角色或蛋，服装与身份沿用官方参考。该动态镜头为新增层，与原轻推拉底图合成。",
+      "dissolve_back_seconds": 0.4
+    }
+  ]
+}
