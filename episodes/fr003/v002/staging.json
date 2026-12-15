@@ -1,0 +1,182 @@
+{
+  "fps": 25,
+  "canvas": [
+    540,
+    960
+  ],
+  "coordinate_space": "layer plate px; output doubles each axis",
+  "audio_origin_s": 0,
+  "background": "assets/forest_fallback.jpg",
+  "actors": {
+    "young_crow": "03_素材与参数/角色库/角色/crow/身份图/v001.png",
+    "lili": "03_素材与参数/角色库/角色/lili/身份图/v001.png",
+    "pipi": "03_素材与参数/角色库/角色/pipi/身份图/v001.png",
+    "huihui": "03_素材与参数/角色库/角色/huihui/身份图/v001.png"
+  },
+  "pivots": {
+    "body": "foot contact / center",
+    "wing": "shoulder 0.73x0.88 of cutout; rear delayed 0.13 cycles",
+    "paw": "hand contact point, 0.54x0.85",
+    "barrel": "rim/center; swaps profile when upright",
+    "branch": "foot resolves to bough elevation"
+  },
+  "beats_absolute_s": {
+    "land": 5.116541666666667,
+    "puff": 6.766541666666667,
+    "basket_nudge": 11.016541666666667,
+    "first_bean": 24.405604166666663,
+    "fly": 26.630604166666664,
+    "peck_1": 36.33779166666667,
+    "peck_2": 39.3828125,
+    "look": 42.2453125,
+    "ears": 43.2453125,
+    "peck_3": 47.87470833333334,
+    "tilt": 49.519708333333334,
+    "roll": 50.832208333333334,
+    "flight": 56.179875,
+    "high_branch": 57.442375,
+    "sieve_hold": 59.152375,
+    "impact": 61.719875,
+    "scatter": 63.084875,
+    "barrel_stop": 66.31650000000002,
+    "return": 77.7270625,
+    "lower_branch": 86.18479166666667,
+    "leaf_found": 89.72979166666666,
+    "rock_found": 92.11479166666666,
+    "pick": 96.82479166666666,
+    "raise": 100.03252083333334,
+    "help": 116.34320833333332,
+    "push": 118.28070833333332,
+    "offer": 121.82639583333334,
+    "transfer": 129.90004166666668,
+    "fold": 130.92004166666666,
+    "light_peck": 137.9555
+  },
+  "shots": [
+    {
+      "shot_id": "S01",
+      "start_frame": 0,
+      "end_frame_exclusive": 465,
+      "start_s": 0,
+      "units": [
+        "fr003_u001",
+        "fr003_u002",
+        "fr003_u003",
+        "fr003_u004"
+      ],
+      "layout": "path",
+      "action_result": "乌鸦落到矮树桩、昂胸；栗栗挪篮、解释"
+    },
+    {
+      "shot_id": "S02",
+      "start_frame": 465,
+      "end_frame_exclusive": 713,
+      "start_s": 18.604062499999998,
+      "units": [
+        "fr003_u005"
+      ],
+      "layout": "path",
+      "action_result": "皮皮手接触筛，先滚掉一颗；小乌鸦展翼飞至桶桩"
+    },
+    {
+      "shot_id": "S03",
+      "start_frame": 713,
+      "end_frame_exclusive": 1268,
+      "start_s": 28.523625,
+      "units": [
+        "fr003_u006",
+        "fr003_u007",
+        "fr003_u008",
+        "fr003_u009",
+        "fr003_u010"
+      ],
+      "layout": "stump",
+      "action_result": "倒扣桶；两次短啄回弹、一次强啄；桶先歪后滚"
+    },
+    {
+      "shot_id": "S04",
+      "start_frame": 1268,
+      "end_frame_exclusive": 1735,
+      "start_s": 50.70220833333333,
+      "units": [
+        "fr003_u010",
+        "fr003_u011",
+        "fr003_u012"
+      ],
+      "layout": "slope",
+      "action_result": "看清桶沿前进、扑上高枝、扶筛、撞篮翻倒及三豆散落"
+    },
+    {
+      "shot_id": "S05",
+      "start_frame": 1735,
+      "end_frame_exclusive": 1916,
+      "start_s": 69.396,
+      "units": [
+        "fr003_u013",
+        "fr003_u014",
+        "fr003_u015"
+      ],
+      "layout": "bough",
+      "action_result": "桶在坡底不动；从高枝和地面听说者各自回应"
+    },
+    {
+      "shot_id": "S06",
+      "start_frame": 1916,
+      "end_frame_exclusive": 2127,
+      "start_s": 76.65322916666666,
+      "units": [
+        "fr003_u016",
+        "fr003_u017",
+        "fr003_u018"
+      ],
+      "layout": "gather",
+      "action_result": "乌鸦从高处落地，看倾覆的篮，栗栗告知草里有几颗"
+    },
+    {
+      "shot_id": "S07",
+      "start_frame": 2127,
+      "end_frame_exclusive": 2446,
+      "start_s": 85.06575,
+      "units": [
+        "fr003_u019"
+      ],
+      "layout": "search",
+      "action_result": "乌鸦跳矮枝、指卷叶和石缝；兔和刺猬伸爪拾回"
+    },
+    {
+      "shot_id": "S08",
+      "start_frame": 2446,
+      "end_frame_exclusive": 2985,
+      "start_s": 97.82358333333333,
+      "units": [
+        "fr003_u020",
+        "fr003_u021",
+        "fr003_u022",
+        "fr003_u023",
+        "fr003_u024"
+      ],
+      "layout": "repair",
+      "action_result": "灰灰到场扶桶，小乌鸦坦白后伸翼，两人接触同桶并推稳"
+    },
+    {
+      "shot_id": "S09",
+      "start_frame": 2985,
+      "end_frame_exclusive": 3743,
+      "start_s": 119.40235416666667,
+      "units": [
+        "fr003_u025",
+        "fr003_u026",
+        "fr003_u027",
+        "fr003_u028",
+        "fr003_u029"
+      ],
+      "layout": "end",
+      "action_result": "栗栗递空碟，乌鸦接住后收翼，末尾轻啄拾豆后留静"
+    }
+  ],
+  "implementation": "render.py: stage, actor, props, roll",
+  "limitations": [
+    "口型为按实测词边界安排的粗略开合，不是音素对齐。",
+    "站姿采用官方身份原画的剪纸姿势，关键动作有局部独立部件，未实现完整不同机位的生理关节。"
+  ]
+}

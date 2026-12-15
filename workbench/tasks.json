@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-15",
+  "updated_on": "2026-12-16",
   "tasks": [
     {
       "id": "WMW005-v002",
@@ -934,6 +934,32 @@
         "GitHub main媒体提交2724d868已读回核对三版视频Git blob、大小和远端SHA256清单。审片状态不变，未发布平台。",
         "按用户要求移除封面“西风妈妈 · 第十集”整行，仅保留故事标题；不作整集验收。"
       ],
+      "reading_gate": true
+    },
+    {
+      "id": "FR003-v002",
+      "profile": "forest_residents",
+      "item": "FR003",
+      "version": "v002",
+      "title": "谁把大家都吓跑了？",
+      "state": "user_review",
+      "production_authorized": true,
+      "authorization_evidence": "用户本次明确要求按仓库最新剪辑规范制作《森林居民》第三集，成片和相关素材同步至 cxq24/Bedtime-Stories；不含视频平台发布。",
+      "publication_authorized": false,
+      "publication_authorization_evidence": null,
+      "created_on": "2026-12-16",
+      "updated_on": "2026-12-16",
+      "episode_dir": "episodes/fr003/v002",
+      "delivery_dir": "Outputs/2026-12-16/fr003-v002",
+      "source": "docs/story-development/forest-residents/结构化JSON/series_v001.json",
+      "evidence": [
+        "核对唯一稿源 FR003；29句524字。v001 已有静态审片版，保留旧版。",
+        "制作授权、源稿、官方角色图及已登记声线齐备，小乌鸦仍为候选声线。",
+        "按 FR002 v002 与11.36秒角色动画样片重剪，不改写原文；优先试剪敲桶、滚坡和撞篮动作。",
+        "完成27句新录与两句锁定原音，重排分层动作和实测字幕并导出三版。",
+        "三版全长解码与同一音轨验证通过；逐卡编码画面验证通过。仅审片待看，未验收或发布。"
+      ],
+      "notes": [],
       "reading_gate": true
     }
   ]
