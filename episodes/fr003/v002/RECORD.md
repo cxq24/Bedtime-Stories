@@ -30,3 +30,7 @@ python3 "$P/verify.py" "$O"
 python3 local/picturebook/gate.py "$P"
 python3 workbench/workbench.py check
 ```
+
+## GitHub 同步核对
+
+GitHub main 已核验制作提交 425b6b00cea5f86519a7cf761968bdbf5b11d715，交付目录11个文件的Git blob与字节数均与本地逐项一致。GitHub同步独立于用户验收和平台发布。
