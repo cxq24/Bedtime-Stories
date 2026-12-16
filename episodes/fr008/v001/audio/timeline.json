@@ -1,0 +1,2658 @@
+{
+  "source_path": "docs/story-development/forest-residents/结构化JSON/series_v001.json",
+  "duration_s": 143.96,
+  "fps": 25,
+  "sample_rate": 48000,
+  "reading_sha256": "efa4005c77952e89f707ecb7b7f1cb42067c44aa54e49ac5489a05904684d2a3",
+  "mix_sha256": "39cc078ea9509a67ec019d46c7ec103efa195518b016a1a8d622e3a8d9be2647",
+  "tail_s": 8.051895833333333,
+  "units": [
+    {
+      "unit_id": "fr008_u001",
+      "speaker": "皮皮",
+      "speaker_id": "pipi",
+      "source_text": "“鸟巢掉下来了？哪一棵树？”",
+      "display": "鸟巢掉下来了？哪一棵树？",
+      "text": "鸟巢掉下来了？哪一棵树？",
+      "voice": {
+        "id": "zh-CN-YunxiaNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 1.05,
+      "end_s": 3.7882083333333334,
+      "trim_start_s": 0.12677083333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4500000,
+          "text": "鸟巢"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5625000,
+          "duration": 5375000,
+          "text": "掉下来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11000000,
+          "duration": 2000000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18625000,
+          "duration": 2125000,
+          "text": "哪"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20750000,
+          "duration": 1250000,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22000000,
+          "duration": 2000000,
+          "text": "棵"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24000000,
+          "duration": 3250000,
+          "text": "树"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u001.mp3",
+      "hash": "20fde0e94ca745f74ea8af1d2b785598545ceed35051c849bc1c055be7b8515b",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr008_u002",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "团团正从树枝上往下张望。他早上听见栗栗说，林子边的新鸟巢出了点问题。",
+      "display": "团团正从树枝上往下张望。他早上听见栗栗说，林子边的新鸟巢出了点问题。",
+      "text": "团团正从树枝上往下张望。他早上听见栗栗说，林子边的新鸟巢出了点问题。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 4.348208333333333,
+      "end_s": 11.816145833333334,
+      "trim_start_s": 0.11352083333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 6000000,
+          "text": "团团"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7250000,
+          "duration": 1625000,
+          "text": "正"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8875000,
+          "duration": 1750000,
+          "text": "从"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10875000,
+          "duration": 3375000,
+          "text": "树枝"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14250000,
+          "duration": 2625000,
+          "text": "上"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17125000,
+          "duration": 3750000,
+          "text": "往下"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21000000,
+          "duration": 4875000,
+          "text": "张望"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31625000,
+          "duration": 1500000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33125000,
+          "duration": 3500000,
+          "text": "早上"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 36875000,
+          "duration": 3375000,
+          "text": "听见"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 40375000,
+          "duration": 3000000,
+          "text": "栗栗"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 43375000,
+          "duration": 3250000,
+          "text": "说"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 49750000,
+          "duration": 4875000,
+          "text": "林子边"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 54625000,
+          "duration": 750000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 55625000,
+          "duration": 2000000,
+          "text": "新"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 57625000,
+          "duration": 5750000,
+          "text": "鸟巢"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 64375000,
+          "duration": 1875000,
+          "text": "出"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 66250000,
+          "duration": 875000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 67125000,
+          "duration": 1875000,
+          "text": "点"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 69125000,
+          "duration": 5250000,
+          "text": "问题"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u002.mp3",
+      "hash": "403e9af13242542f167945b468661ce4c51c60624930f2ea5fe7b8177f11fb55",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr008_u003",
+      "speaker": "团团",
+      "speaker_id": "tuantuan",
+      "source_text": "“就是斑鸠妈妈那一家。好像整个掉下来了。”",
+      "display": "就是斑鸠妈妈那一家。好像整个掉下来了。",
+      "text": "就是斑鸠妈妈那一家。好像整个掉下来了。",
+      "voice": {
+        "id": "zh-CN-liaoning-XiaobeiNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 12.376145833333334,
+      "end_s": 16.3244375,
+      "trim_start_s": 0.11316666666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4250000,
+          "text": "就是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5500000,
+          "duration": 3750000,
+          "text": "斑鸠"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9375000,
+          "duration": 3875000,
+          "text": "妈妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13375000,
+          "duration": 875000,
+          "text": "那"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14250000,
+          "duration": 5750000,
+          "text": "一家"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23625000,
+          "duration": 4375000,
+          "text": "好像"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28125000,
+          "duration": 2375000,
+          "text": "整个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30625000,
+          "duration": 5625000,
+          "text": "掉下来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 36250000,
+          "duration": 3000000,
+          "text": "了"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u003.mp3",
+      "hash": "94398a261e969a7e89836ac841b093aac0e0f24657eb8da02ec4ba148b331325",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr008_u004",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "皮皮放下篮子，和团团一起去找栗栗。栗栗正在小路旁整理捡来的枯枝。",
+      "display": "皮皮放下篮子，和团团一起去找栗栗。栗栗正在小路旁整理捡来的枯枝。",
+      "text": "皮皮放下篮子，和团团一起去找栗栗。栗栗正在小路旁整理捡来的枯枝。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 16.8844375,
+      "end_s": 23.711895833333333,
+      "trim_start_s": 0.11102083333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 3625000,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4875000,
+          "duration": 3375000,
+          "text": "放下"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8375000,
+          "duration": 5250000,
+          "text": "篮子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16125000,
+          "duration": 1125000,
+          "text": "和"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17375000,
+          "duration": 4875000,
+          "text": "团团"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22500000,
+          "duration": 3500000,
+          "text": "一起"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26125000,
+          "duration": 1375000,
+          "text": "去"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27500000,
+          "duration": 2000000,
+          "text": "找"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29625000,
+          "duration": 4375000,
+          "text": "栗栗"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 39750000,
+          "duration": 3500000,
+          "text": "栗栗"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 43500000,
+          "duration": 2750000,
+          "text": "正在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 46375000,
+          "duration": 3500000,
+          "text": "小路"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 49875000,
+          "duration": 3875000,
+          "text": "旁"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 54750000,
+          "duration": 3500000,
+          "text": "整理"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 58500000,
+          "duration": 3250000,
+          "text": "捡来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 61750000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 62750000,
+          "duration": 5125000,
+          "text": "枯枝"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u004.mp3",
+      "hash": "86f040c7faa8770375d60a57aa2a4d5e94490f8733275d5a52cc2d0c2befcace",
+      "pause_after_s": 0.69
+    },
+    {
+      "unit_id": "fr008_u005",
+      "speaker": "栗栗",
+      "speaker_id": "lili",
+      "source_text": "“我没有说整个掉下来。我说的是，巢底像是漏了。”",
+      "display": "我没有说整个掉下来。我说的是，巢底像是漏了。",
+      "text": "我没有说整个掉下来。我说的是，巢底像是漏了。",
+      "voice": {
+        "id": "zh-CN-XiaoyiNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 24.401895833333334,
+      "end_s": 29.239479166666666,
+      "trim_start_s": 0.11304166666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1750000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2750000,
+          "duration": 2625000,
+          "text": "没有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5500000,
+          "duration": 3000000,
+          "text": "说"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9625000,
+          "duration": 3000000,
+          "text": "整个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12750000,
+          "duration": 5500000,
+          "text": "掉下来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23875000,
+          "duration": 1500000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 25375000,
+          "duration": 2000000,
+          "text": "说"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27375000,
+          "duration": 1125000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28500000,
+          "duration": 3875000,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35250000,
+          "duration": 4625000,
+          "text": "巢底"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 39875000,
+          "duration": 2125000,
+          "text": "像"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 42000000,
+          "duration": 1250000,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 43375000,
+          "duration": 2875000,
+          "text": "漏"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 46250000,
+          "duration": 1875000,
+          "text": "了"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u005.mp3",
+      "hash": "d865e1ae7e0048f073a3351b9172b2f9af8d93a13a72c541214de89afa6237be",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr008_u006",
+      "speaker": "团团",
+      "speaker_id": "tuantuan",
+      "source_text": "“漏了，不就会掉吗？”",
+      "display": "漏了，不就会掉吗？",
+      "text": "漏了，不就会掉吗？",
+      "voice": {
+        "id": "zh-CN-liaoning-XiaobeiNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 29.799479166666668,
+      "end_s": 31.5125625,
+      "trim_start_s": 0.124875,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 3125000,
+          "text": "漏"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4125000,
+          "duration": 2750000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8500000,
+          "duration": 1250000,
+          "text": "不"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9750000,
+          "duration": 1125000,
+          "text": "就"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10875000,
+          "duration": 1125000,
+          "text": "会"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12125000,
+          "duration": 1750000,
+          "text": "掉"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13875000,
+          "duration": 3000000,
+          "text": "吗"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u006.mp3",
+      "hash": "ad286d0d01adc6455eceae523f648df066f16edc8dc2c3d13fd0c9ba7f4f2a5e",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr008_u007",
+      "speaker": "栗栗",
+      "speaker_id": "lili",
+      "source_text": "“可我没看见掉。”",
+      "display": "可我没看见掉。",
+      "text": "可我没看见掉。",
+      "voice": {
+        "id": "zh-CN-XiaoyiNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 32.0725625,
+      "end_s": 33.258625,
+      "trim_start_s": 0.106375,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1750000,
+          "text": "可"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2750000,
+          "duration": 1125000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4000000,
+          "duration": 1125000,
+          "text": "没"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5250000,
+          "duration": 3875000,
+          "text": "看见"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9125000,
+          "duration": 2375000,
+          "text": "掉"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u007.mp3",
+      "hash": "91b38b7afd98e981c6cd96ca5e2203de73d02035045807b4868a8c85e3c49713",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr008_u008",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "皮皮看看他们，抱起地上一块干净的小布。",
+      "display": "皮皮看看他们，抱起地上一块干净的小布。",
+      "text": "皮皮看看他们，抱起地上一块干净的小布。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 33.818625,
+      "end_s": 37.401520833333336,
+      "trim_start_s": 0.11072916666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 3500000,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4750000,
+          "duration": 3250000,
+          "text": "看看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8125000,
+          "duration": 4250000,
+          "text": "他们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15375000,
+          "duration": 3625000,
+          "text": "抱起"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19000000,
+          "duration": 3375000,
+          "text": "地上"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22500000,
+          "duration": 3375000,
+          "text": "一块"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26125000,
+          "duration": 3250000,
+          "text": "干净"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29375000,
+          "duration": 750000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30250000,
+          "duration": 2375000,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32625000,
+          "duration": 3000000,
+          "text": "布"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u008.mp3",
+      "hash": "b3f4507ddc1396f571fc7afce22272c232556a9d3e7f269c8fa9590c3852103e",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr008_u009",
+      "speaker": "皮皮",
+      "speaker_id": "pipi",
+      "source_text": "“先去看看。真需要帮忙，再拿东西。”",
+      "display": "先去看看。真需要帮忙，再拿东西。",
+      "text": "先去看看。真需要帮忙，再拿东西。",
+      "voice": {
+        "id": "zh-CN-YunxiaNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 37.96152083333333,
+      "end_s": 41.6458125,
+      "trim_start_s": 0.12458333333333334,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2750000,
+          "text": "先"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3750000,
+          "duration": 1125000,
+          "text": "去"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5000000,
+          "duration": 4375000,
+          "text": "看看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15000000,
+          "duration": 3000000,
+          "text": "真"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18000000,
+          "duration": 3125000,
+          "text": "需要"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21250000,
+          "duration": 4625000,
+          "text": "帮忙"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27750000,
+          "duration": 2000000,
+          "text": "再"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29750000,
+          "duration": 1750000,
+          "text": "拿"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31625000,
+          "duration": 5000000,
+          "text": "东西"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u009.mp3",
+      "hash": "017f5a46d59e129ccd4153a0066750c7a2b106c79fae83af80bb84f435e3a50e",
+      "pause_after_s": 0.69
+    },
+    {
+      "unit_id": "fr008_u010",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "三个人来到树下。树枝上好端端地放着一个鸟巢，细枝交错，缝隙间透着亮光。斑鸠妈妈正坐在里面。",
+      "display": "三个人来到树下。树枝上好端端地放着一个鸟巢，细枝交错，缝隙间透着亮光。斑鸠妈妈正坐在里面。",
+      "text": "三个人来到树下。树枝上好端端地放着一个鸟巢，细枝交错，缝隙间透着亮光。斑鸠妈妈正坐在里面。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 42.3358125,
+      "end_s": 52.204875,
+      "trim_start_s": 0.1010625,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 3000000,
+          "text": "三"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4000000,
+          "duration": 1000000,
+          "text": "个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5000000,
+          "duration": 1375000,
+          "text": "人"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6625000,
+          "duration": 2875000,
+          "text": "来到"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9625000,
+          "duration": 2375000,
+          "text": "树"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12000000,
+          "duration": 3000000,
+          "text": "下"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20625000,
+          "duration": 3875000,
+          "text": "树枝"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24625000,
+          "duration": 2000000,
+          "text": "上"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26625000,
+          "duration": 5250000,
+          "text": "好端"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32000000,
+          "duration": 2875000,
+          "text": "端地"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35125000,
+          "duration": 1750000,
+          "text": "放"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 36875000,
+          "duration": 750000,
+          "text": "着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37750000,
+          "duration": 1875000,
+          "text": "一个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 39750000,
+          "duration": 5750000,
+          "text": "鸟巢"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 47875000,
+          "duration": 2000000,
+          "text": "细"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 49875000,
+          "duration": 1375000,
+          "text": "枝"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 51375000,
+          "duration": 5250000,
+          "text": "交错"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 59750000,
+          "duration": 3625000,
+          "text": "缝隙"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 63375000,
+          "duration": 2750000,
+          "text": "间"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 66375000,
+          "duration": 2000000,
+          "text": "透"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 68375000,
+          "duration": 875000,
+          "text": "着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 69375000,
+          "duration": 5000000,
+          "text": "亮光"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 80125000,
+          "duration": 3375000,
+          "text": "斑鸠"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 83625000,
+          "duration": 4500000,
+          "text": "妈妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 88375000,
+          "duration": 2125000,
+          "text": "正"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 90500000,
+          "duration": 1375000,
+          "text": "坐"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 91875000,
+          "duration": 1625000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 93625000,
+          "duration": 4625000,
+          "text": "里面"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u010.mp3",
+      "hash": "1a1807bc14a6097190b872fabcb97f8abc04bf23a0d26c5affd734032ba4975f",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr008_u011",
+      "speaker": "斑鸠妈妈",
+      "speaker_id": "dove_mother",
+      "source_text": "“你们找我吗？”",
+      "display": "你们找我吗？",
+      "text": "你们找我吗？",
+      "voice": {
+        "id": "en-US-AvaMultilingualNeural",
+        "rate": "-12%",
+        "pitch": "-4Hz",
+        "volume": "+0%"
+      },
+      "start_s": 52.764875,
+      "end_s": 53.8951875,
+      "trim_start_s": 0.06714583333333334,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 994160,
+          "duration": 2130830,
+          "text": "你们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3125000,
+          "duration": 2698750,
+          "text": "找"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5823750,
+          "duration": 1988750,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7812500,
+          "duration": 3125000,
+          "text": "吗"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u011.mp3",
+      "hash": "777fdae04b64386742750659ab4a58ff5e8d710d65398acdaebea7b44ff4c6fe",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr008_u012",
+      "speaker": "皮皮",
+      "speaker_id": "pipi",
+      "source_text": "“听说你家的巢……我们想来看看。”",
+      "display": "听说你家的巢……我们想来看看。",
+      "text": "听说你家的巢……我们想来看看。",
+      "voice": {
+        "id": "zh-CN-YunxiaNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 54.4551875,
+      "end_s": 57.03097916666667,
+      "trim_start_s": 0.11829166666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 3875000,
+          "text": "听说"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5000000,
+          "duration": 1625000,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6625000,
+          "duration": 1625000,
+          "text": "家"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8250000,
+          "duration": 1125000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9375000,
+          "duration": 3500000,
+          "text": "巢"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14875000,
+          "duration": 2500000,
+          "text": "我们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17500000,
+          "duration": 3250000,
+          "text": "想来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20875000,
+          "duration": 4500000,
+          "text": "看看"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u012.mp3",
+      "hash": "8d640d4f4d402963a6f9dd296b5f816e53a8e5f0b30abcff5a63fc13f0d9c16f",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr008_u013",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "他把那块小布往身后收了收。斑鸠妈妈低头看见，轻轻地咕了一声。",
+      "display": "他把那块小布往身后收了收。斑鸠妈妈低头看见，轻轻地咕了一声。",
+      "text": "他把那块小布往身后收了收。斑鸠妈妈低头看见，轻轻地咕了一声。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 57.59097916666666,
+      "end_s": 63.49704166666667,
+      "trim_start_s": 0.11066666666666666,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1500000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2500000,
+          "duration": 1250000,
+          "text": "把"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3875000,
+          "duration": 1375000,
+          "text": "那"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5250000,
+          "duration": 1750000,
+          "text": "块"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7125000,
+          "duration": 2000000,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9125000,
+          "duration": 1000000,
+          "text": "布"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10125000,
+          "duration": 1625000,
+          "text": "往"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11875000,
+          "duration": 4000000,
+          "text": "身后"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16125000,
+          "duration": 2375000,
+          "text": "收"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18500000,
+          "duration": 1000000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19500000,
+          "duration": 3375000,
+          "text": "收"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28500000,
+          "duration": 3375000,
+          "text": "斑鸠"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32000000,
+          "duration": 3125000,
+          "text": "妈妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35375000,
+          "duration": 3250000,
+          "text": "低头"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 38750000,
+          "duration": 5125000,
+          "text": "看见"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 46375000,
+          "duration": 3750000,
+          "text": "轻轻"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 50125000,
+          "duration": 1000000,
+          "text": "地"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 51375000,
+          "duration": 1875000,
+          "text": "咕"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 53250000,
+          "duration": 750000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 54125000,
+          "duration": 1500000,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 55625000,
+          "duration": 3000000,
+          "text": "声"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u013.mp3",
+      "hash": "304af7b78928dd79e79647feca007abcb14a579a66579fee2f0138e698ec56c2",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr008_u014",
+      "speaker": "斑鸠妈妈",
+      "speaker_id": "dove_mother",
+      "source_text": "“你们是想接什么吗？”",
+      "display": "你们是想接什么吗？",
+      "text": "你们是想接什么吗？",
+      "voice": {
+        "id": "en-US-AvaMultilingualNeural",
+        "rate": "-12%",
+        "pitch": "-4Hz",
+        "volume": "+0%"
+      },
+      "start_s": 64.05704166666666,
+      "end_s": 65.7121875,
+      "trim_start_s": 0.05775,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 852080,
+          "duration": 1988750,
+          "text": "你们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2840830,
+          "duration": 1846660,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4687500,
+          "duration": 3125000,
+          "text": "想"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7954580,
+          "duration": 1988750,
+          "text": "接"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9943330,
+          "duration": 3125000,
+          "text": "什么"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13068330,
+          "duration": 3125000,
+          "text": "吗"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u014.mp3",
+      "hash": "7e53491fd07abb02362e93eb770349e019502b90d291954abdf5177cdeed8e6f",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr008_u015",
+      "speaker": "栗栗",
+      "speaker_id": "lili",
+      "source_text": "“我早上从下面走，透过巢底看见了一点白色。我以为，那里缺了一块。”",
+      "display": "我早上从下面走，透过巢底看见了一点白色。我以为，那里缺了一块。",
+      "text": "我早上从下面走，透过巢底看见了一点白色。我以为，那里缺了一块。",
+      "voice": {
+        "id": "zh-CN-XiaoyiNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 66.2721875,
+      "end_s": 72.561375,
+      "trim_start_s": 0.10677083333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1375000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2375000,
+          "duration": 4125000,
+          "text": "早上"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6625000,
+          "duration": 1750000,
+          "text": "从"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8375000,
+          "duration": 3625000,
+          "text": "下面"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12125000,
+          "duration": 2500000,
+          "text": "走"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17750000,
+          "duration": 2750000,
+          "text": "透过"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20625000,
+          "duration": 4875000,
+          "text": "巢底"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26500000,
+          "duration": 3375000,
+          "text": "看见"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29875000,
+          "duration": 750000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30750000,
+          "duration": 2625000,
+          "text": "一点"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33500000,
+          "duration": 4875000,
+          "text": "白色"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 44000000,
+          "duration": 1500000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 45625000,
+          "duration": 4000000,
+          "text": "以为"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 52000000,
+          "duration": 3250000,
+          "text": "那里"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 55375000,
+          "duration": 2500000,
+          "text": "缺"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 57875000,
+          "duration": 750000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 58750000,
+          "duration": 3625000,
+          "text": "一块"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u015.mp3",
+      "hash": "6974c8b666bd6326a208e15b7386e7894f052eae31282448746dafb3840cad00",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr008_u016",
+      "speaker": "斑鸠妈妈",
+      "speaker_id": "dove_mother",
+      "source_text": "“那是从枝条缝里看见的蛋壳。我们的巢本来就是这个样子。我每天都检查，现在稳着呢。”",
+      "display": "那是从枝条缝里看见的蛋壳。我们的巢本来就是这个样子。我每天都检查，现在稳着呢。",
+      "text": "那是从枝条缝里看见的蛋壳。我们的巢本来就是这个样子。我每天都检查，现在稳着呢。",
+      "voice": {
+        "id": "en-US-AvaMultilingualNeural",
+        "rate": "-12%",
+        "pitch": "-4Hz",
+        "volume": "+0%"
+      },
+      "start_s": 73.121375,
+      "end_s": 82.2905,
+      "trim_start_s": 0.06777083333333334,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 994160,
+          "duration": 1278330,
+          "text": "那"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2272910,
+          "duration": 1420410,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3835410,
+          "duration": 3835410,
+          "text": "从"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8096660,
+          "duration": 4545410,
+          "text": "枝条"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12642080,
+          "duration": 2698750,
+          "text": "缝"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15340830,
+          "duration": 2840830,
+          "text": "里"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18750000,
+          "duration": 4545410,
+          "text": "看见"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23295410,
+          "duration": 994160,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24431660,
+          "duration": 6534160,
+          "text": "蛋壳"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35369160,
+          "duration": 2272910,
+          "text": "我们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37642080,
+          "duration": 852080,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 38494160,
+          "duration": 4829580,
+          "text": "巢本"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 43323750,
+          "duration": 3267080,
+          "text": "来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 47301250,
+          "duration": 1988330,
+          "text": "就"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 49289580,
+          "duration": 994160,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 50426250,
+          "duration": 2130410,
+          "text": "这个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 52556660,
+          "duration": 6250000,
+          "text": "样子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 63210410,
+          "duration": 1278330,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 64488750,
+          "duration": 4403330,
+          "text": "每天"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 69034160,
+          "duration": 1420410,
+          "text": "都"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 70454580,
+          "duration": 6960410,
+          "text": "检查"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 81107910,
+          "duration": 3693330,
+          "text": "现在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 84943330,
+          "duration": 2414580,
+          "text": "稳"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 87357910,
+          "duration": 1420410,
+          "text": "着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 88778330,
+          "duration": 2556660,
+          "text": "呢"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u016.mp3",
+      "hash": "5b2852f861849b06ec8ff7cea913ab6bd55e9296b27bbe1ad0f8de0822e23096",
+      "pause_after_s": 0.69
+    },
+    {
+      "unit_id": "fr008_u017",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "她稍稍侧过身体，巢里动了动，露出两只小脑袋。三个伙伴站在树下，没有再往前靠。",
+      "display": "她稍稍侧过身体，巢里动了动，露出两只小脑袋。三个伙伴站在树下，没有再往前靠。",
+      "text": "她稍稍侧过身体，巢里动了动，露出两只小脑袋。三个伙伴站在树下，没有再往前靠。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 82.9805,
+      "end_s": 90.72858333333333,
+      "trim_start_s": 0.11066666666666666,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1500000,
+          "text": "她"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2500000,
+          "duration": 4000000,
+          "text": "稍稍"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6750000,
+          "duration": 1750000,
+          "text": "侧"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8500000,
+          "duration": 1000000,
+          "text": "过"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9625000,
+          "duration": 5625000,
+          "text": "身体"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17125000,
+          "duration": 2500000,
+          "text": "巢"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19625000,
+          "duration": 1375000,
+          "text": "里"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21125000,
+          "duration": 1750000,
+          "text": "动"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22875000,
+          "duration": 1125000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24000000,
+          "duration": 2375000,
+          "text": "动"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29500000,
+          "duration": 2625000,
+          "text": "露出"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32250000,
+          "duration": 2125000,
+          "text": "两"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 34375000,
+          "duration": 1125000,
+          "text": "只"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35625000,
+          "duration": 2375000,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 38000000,
+          "duration": 4875000,
+          "text": "脑袋"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 48500000,
+          "duration": 2625000,
+          "text": "三"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 51125000,
+          "duration": 750000,
+          "text": "个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 52000000,
+          "duration": 3625000,
+          "text": "伙伴"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 55875000,
+          "duration": 1375000,
+          "text": "站"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 57250000,
+          "duration": 1250000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 58625000,
+          "duration": 2250000,
+          "text": "树"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 60875000,
+          "duration": 2750000,
+          "text": "下"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 66125000,
+          "duration": 2375000,
+          "text": "没有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 68625000,
+          "duration": 1375000,
+          "text": "再"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 70125000,
+          "duration": 4125000,
+          "text": "往前"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 74250000,
+          "duration": 3125000,
+          "text": "靠"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u017.mp3",
+      "hash": "3bd94030c0f3b4d60a40ece8c0cbd187b8cb48d229ac841e751f6a63b67d7f6f",
+      "pause_after_s": 0.69
+    },
+    {
+      "unit_id": "fr008_u018",
+      "speaker": "团团",
+      "speaker_id": "tuantuan",
+      "source_text": "“原来已经有小宝宝了。”",
+      "display": "原来已经有小宝宝了。",
+      "text": "原来已经有小宝宝了。",
+      "voice": {
+        "id": "zh-CN-liaoning-XiaobeiNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 91.41858333333333,
+      "end_s": 92.90304166666667,
+      "trim_start_s": 0.13375,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 3000000,
+          "text": "原来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4250000,
+          "duration": 1750000,
+          "text": "已经"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6000000,
+          "duration": 1250000,
+          "text": "有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7375000,
+          "duration": 1625000,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9000000,
+          "duration": 3250000,
+          "text": "宝宝"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12250000,
+          "duration": 2500000,
+          "text": "了"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u018.mp3",
+      "hash": "bb2b69d810f63cc4d633a54ae9755dcc6ec532fb93cf1d7a803ba43bddc9ba30",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr008_u019",
+      "speaker": "斑鸠妈妈",
+      "speaker_id": "dove_mother",
+      "source_text": "“刚出来不久。你们等我一下，它们又想吃东西了。”",
+      "display": "刚出来不久。你们等我一下，它们又想吃东西了。",
+      "text": "刚出来不久。你们等我一下，它们又想吃东西了。",
+      "voice": {
+        "id": "en-US-AvaMultilingualNeural",
+        "rate": "-12%",
+        "pitch": "-4Hz",
+        "volume": "+0%"
+      },
+      "start_s": 93.46304166666667,
+      "end_s": 98.29264583333334,
+      "trim_start_s": 0.06133333333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 852080,
+          "duration": 1846660,
+          "text": "刚"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2698750,
+          "duration": 2840830,
+          "text": "出来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5681660,
+          "duration": 6107910,
+          "text": "不久"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16193330,
+          "duration": 2414580,
+          "text": "你们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18750000,
+          "duration": 1988750,
+          "text": "等"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20738750,
+          "duration": 1136250,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22017080,
+          "duration": 6250000,
+          "text": "一下"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31392080,
+          "duration": 2556660,
+          "text": "它们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 34090830,
+          "duration": 1562500,
+          "text": "又"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35653330,
+          "duration": 2556660,
+          "text": "想"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 38352080,
+          "duration": 2272910,
+          "text": "吃"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 40625000,
+          "duration": 4545410,
+          "text": "东西"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 45170410,
+          "duration": 2698750,
+          "text": "了"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u019.mp3",
+      "hash": "6e6a9636de2a43b277004c850484b5050cb39d4053fcbd287815b5b3879a83e3",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr008_u020",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "她忙起来，皮皮和伙伴们轻手轻脚地退到小路。",
+      "display": "她忙起来，皮皮和伙伴们轻手轻脚地退到小路。",
+      "text": "她忙起来，皮皮和伙伴们轻手轻脚地退到小路。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 98.85264583333333,
+      "end_s": 103.09608333333334,
+      "trim_start_s": 0.11354166666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1500000,
+          "text": "她"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2500000,
+          "duration": 2375000,
+          "text": "忙"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4875000,
+          "duration": 3875000,
+          "text": "起来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11875000,
+          "duration": 3250000,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15375000,
+          "duration": 1125000,
+          "text": "和"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16625000,
+          "duration": 7125000,
+          "text": "伙伴们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24625000,
+          "duration": 8250000,
+          "text": "轻手轻脚"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32875000,
+          "duration": 875000,
+          "text": "地"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 34000000,
+          "duration": 3000000,
+          "text": "退到"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37125000,
+          "duration": 5125000,
+          "text": "小路"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u020.mp3",
+      "hash": "e405d8fac7497147bafbb4676e6aea1b38b32018a4327acdcefb15c87c7841de",
+      "pause_after_s": 0.69
+    },
+    {
+      "unit_id": "fr008_u021",
+      "speaker": "团团",
+      "speaker_id": "tuantuan",
+      "source_text": "“我把‘好像漏了’，说成‘整个掉了’。”",
+      "display": "我把‘好像漏了’，说成‘整个掉了’。",
+      "text": "我把‘好像漏了’，说成‘整个掉了’。",
+      "voice": {
+        "id": "zh-CN-liaoning-XiaobeiNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 103.78608333333334,
+      "end_s": 107.30627083333333,
+      "trim_start_s": 0.16883333333333334,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2125000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3125000,
+          "duration": 2750000,
+          "text": "把"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7750000,
+          "duration": 3875000,
+          "text": "好像"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11750000,
+          "duration": 2625000,
+          "text": "漏"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14375000,
+          "duration": 2375000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20125000,
+          "duration": 2375000,
+          "text": "说"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22500000,
+          "duration": 3125000,
+          "text": "成"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27875000,
+          "duration": 3125000,
+          "text": "整个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31125000,
+          "duration": 2625000,
+          "text": "掉"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33750000,
+          "duration": 1875000,
+          "text": "了"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u021.mp3",
+      "hash": "43278f3ddb671d5ae1038c090d1cd3e4aa5f799f2a7595ed42a4f378af68fd28",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr008_u022",
+      "speaker": "栗栗",
+      "speaker_id": "lili",
+      "source_text": "“我只看见缝，没有看见巢坏。”",
+      "display": "我只看见缝，没有看见巢坏。",
+      "text": "我只看见缝，没有看见巢坏。",
+      "voice": {
+        "id": "zh-CN-XiaoyiNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 107.86627083333333,
+      "end_s": 110.34641666666667,
+      "trim_start_s": 0.11135416666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1375000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2500000,
+          "duration": 1500000,
+          "text": "只"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4000000,
+          "duration": 6750000,
+          "text": "看见缝"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13125000,
+          "duration": 2500000,
+          "text": "没有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15750000,
+          "duration": 3250000,
+          "text": "看见"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19125000,
+          "duration": 5375000,
+          "text": "巢坏"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u022.mp3",
+      "hash": "96e1dc03a267f17664516c287fa82f92a1fba87ae724763664bfb42c88069dd7",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr008_u023",
+      "speaker": "皮皮",
+      "speaker_id": "pipi",
+      "source_text": "“那我们回去，把这件事说清楚吧。”",
+      "display": "那我们回去，把这件事说清楚吧。",
+      "text": "那我们回去，把这件事说清楚吧。",
+      "voice": {
+        "id": "zh-CN-YunxiaNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 110.90641666666667,
+      "end_s": 113.58347916666666,
+      "trim_start_s": 0.12429166666666666,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1625000,
+          "text": "那"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2750000,
+          "duration": 2125000,
+          "text": "我们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5000000,
+          "duration": 5625000,
+          "text": "回去"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12500000,
+          "duration": 1750000,
+          "text": "把"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14375000,
+          "duration": 1375000,
+          "text": "这"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15750000,
+          "duration": 1500000,
+          "text": "件"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17250000,
+          "duration": 1125000,
+          "text": "事"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18500000,
+          "duration": 1750000,
+          "text": "说"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20375000,
+          "duration": 4000000,
+          "text": "清楚"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24375000,
+          "duration": 2250000,
+          "text": "吧"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u023.mp3",
+      "hash": "c190e8e626f7e36433e13b766422748634e84cff6f6c3b1a6ccad2bac98dbb60",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr008_u024",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "回到路口，灰灰正提着工具篮，问他们要不要帮忙修巢。",
+      "display": "回到路口，灰灰正提着工具篮，问他们要不要帮忙修巢。",
+      "text": "回到路口，灰灰正提着工具篮，问他们要不要帮忙修巢。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 114.14347916666667,
+      "end_s": 119.22070833333333,
+      "trim_start_s": 0.12897916666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 3500000,
+          "text": "回到"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4625000,
+          "duration": 4875000,
+          "text": "路口"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12375000,
+          "duration": 3375000,
+          "text": "灰灰"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15750000,
+          "duration": 1750000,
+          "text": "正"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17625000,
+          "duration": 1625000,
+          "text": "提"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19250000,
+          "duration": 1000000,
+          "text": "着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20375000,
+          "duration": 3625000,
+          "text": "工具"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24000000,
+          "duration": 3000000,
+          "text": "篮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30250000,
+          "duration": 1500000,
+          "text": "问"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31875000,
+          "duration": 4750000,
+          "text": "他们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37500000,
+          "duration": 3750000,
+          "text": "要不要"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 41500000,
+          "duration": 3125000,
+          "text": "帮忙"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 44750000,
+          "duration": 5875000,
+          "text": "修巢"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u024.mp3",
+      "hash": "a64d27b4caf151066441fd1c731fef0449ba331f7681ebf5634f24e48f949d3b",
+      "pause_after_s": 0.69
+    },
+    {
+      "unit_id": "fr008_u025",
+      "speaker": "团团",
+      "speaker_id": "tuantuan",
+      "source_text": "“先不用！巢没有掉，小宝宝也很好。”",
+      "display": "先不用！巢没有掉，小宝宝也很好。",
+      "text": "先不用！巢没有掉，小宝宝也很好。",
+      "voice": {
+        "id": "zh-CN-liaoning-XiaobeiNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 119.91070833333333,
+      "end_s": 123.3730625,
+      "trim_start_s": 0.11689583333333334,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2625000,
+          "text": "先"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3625000,
+          "duration": 3500000,
+          "text": "不用"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10750000,
+          "duration": 2125000,
+          "text": "巢"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13000000,
+          "duration": 2625000,
+          "text": "没有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15625000,
+          "duration": 3750000,
+          "text": "掉"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22500000,
+          "duration": 2125000,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24625000,
+          "duration": 2750000,
+          "text": "宝宝"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27625000,
+          "duration": 875000,
+          "text": "也"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28625000,
+          "duration": 2875000,
+          "text": "很"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31500000,
+          "duration": 3000000,
+          "text": "好"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u025.mp3",
+      "hash": "7356dd3c5aad05eea3c36a59e6a23e65e0280d485e7224c46e73142c54cf32ab",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr008_u026",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "灰灰放下篮子，坐到树荫里。皮皮把小布铺开，垫在了自己的点心旁边。",
+      "display": "灰灰放下篮子，坐到树荫里。皮皮把小布铺开，垫在了自己的点心旁边。",
+      "text": "灰灰放下篮子，坐到树荫里。皮皮把小布铺开，垫在了自己的点心旁边。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 123.9330625,
+      "end_s": 130.5673125,
+      "trim_start_s": 0.12327083333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 3875000,
+          "text": "灰灰"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5125000,
+          "duration": 3250000,
+          "text": "放下"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8500000,
+          "duration": 5375000,
+          "text": "篮子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16125000,
+          "duration": 3250000,
+          "text": "坐到"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19375000,
+          "duration": 4500000,
+          "text": "树荫"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23875000,
+          "duration": 2125000,
+          "text": "里"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31625000,
+          "duration": 3375000,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35250000,
+          "duration": 1250000,
+          "text": "把"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 36625000,
+          "duration": 3375000,
+          "text": "小布"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 40125000,
+          "duration": 5000000,
+          "text": "铺开"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 47875000,
+          "duration": 2250000,
+          "text": "垫"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 50125000,
+          "duration": 1625000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 51750000,
+          "duration": 1000000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 53000000,
+          "duration": 2750000,
+          "text": "自己"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 55750000,
+          "duration": 1000000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 57000000,
+          "duration": 3500000,
+          "text": "点心"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 60625000,
+          "duration": 5500000,
+          "text": "旁边"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u026.mp3",
+      "hash": "1023434ad1a0c45d5e210f99b636290b9d2d829ab11c6afb670e599393395868",
+      "pause_after_s": 0.69
+    },
+    {
+      "unit_id": "fr008_u027",
+      "speaker": "皮皮",
+      "speaker_id": "pipi",
+      "source_text": "“这个今天不用去接鸟巢了。接点饼屑倒挺合适。”",
+      "display": "这个今天不用去接鸟巢了。接点饼屑倒挺合适。",
+      "text": "这个今天不用去接鸟巢了。接点饼屑倒挺合适。",
+      "voice": {
+        "id": "zh-CN-YunxiaNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 131.2573125,
+      "end_s": 135.90810416666667,
+      "trim_start_s": 0.12666666666666668,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 3125000,
+          "text": "这个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4250000,
+          "duration": 5500000,
+          "text": "今天"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10750000,
+          "duration": 3125000,
+          "text": "不用"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14000000,
+          "duration": 1250000,
+          "text": "去"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15375000,
+          "duration": 1625000,
+          "text": "接"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17000000,
+          "duration": 4500000,
+          "text": "鸟巢"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21500000,
+          "duration": 2250000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29375000,
+          "duration": 2125000,
+          "text": "接"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31500000,
+          "duration": 2125000,
+          "text": "点"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33750000,
+          "duration": 1875000,
+          "text": "饼"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35625000,
+          "duration": 1750000,
+          "text": "屑"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37500000,
+          "duration": 1625000,
+          "text": "倒"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 39125000,
+          "duration": 1875000,
+          "text": "挺"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 41125000,
+          "duration": 5250000,
+          "text": "合适"
+        }
+      ],
+      "source_mp3": "episodes/fr008/v001/audio/takes/fr008_u027.mp3",
+      "hash": "4c1921de4518c365d43c2c8323a3fe4a8a9a1163edd6819bf271615777f8bfa1",
+      "pause_after_s": 0.0
+    }
+  ],
+  "effects": []
+}
