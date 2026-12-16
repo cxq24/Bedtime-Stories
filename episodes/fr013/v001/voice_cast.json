@@ -1,0 +1,84 @@
+[
+  {
+    "id": "narrator",
+    "name": "皮皮妈妈／旁白",
+    "voice": {
+      "id": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "-2Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "温暖的成年女性讲述",
+      "audition_note": "旁白声源沿用",
+      "status": "user_approved_preserved",
+      "user_approved": true
+    },
+    "identity": {
+      "fixed": true,
+      "reference": null,
+      "anchors": "皮皮妈妈是画外讲述者；不是FR011兔妈妈，不新增出镜头像。",
+      "version": "v001",
+      "status": "offscreen_no_image_required"
+    }
+  },
+  {
+    "id": "young_worker_bee",
+    "name": "小工蜂",
+    "voice": {
+      "id": "zh-CN-XiaoyiNeural",
+      "provider": "edge-tts",
+      "rate": "-5%",
+      "pitch": "+8Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "年轻，兴奋时短句略快；害怕或疲倦时放低语气，允许说累。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/young_worker_bee/身份图/v001.png",
+        "sha256": "691c0080bdd20dcb1d78c9251f3476e9f3acfb27b070f6f17091ccb51b887daf",
+        "bytes": 2723043
+      },
+      "anchors": "小工蜂，金黄圆头胸、深棕横带腹部、两根短弯触角、两对浅透明翅、六足；幼小圆润体型，保持各视角参考中的横带位置。",
+      "version": "v001",
+      "status": "assistant_visually_reviewed_default_user_review_pending",
+      "height_relative_to_pipi": 0.06,
+      "scale_note": "本轮绘本构图的建议比例，不是原作尺寸或生物学数值；透视和特写另算。",
+      "review": "已逐张查看物种、关键特征、四视角与轮廓；用户尚未逐项验收。"
+    }
+  },
+  {
+    "id": "bee_sister",
+    "name": "蜂姐姐",
+    "voice": {
+      "id": "zh-TW-HsiaoChenNeural",
+      "provider": "edge-tts",
+      "rate": "-12%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "可靠、清楚，先问情况再回应；安慰不拖沓，不用命令口气。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/bee_sister/身份图/v001.png",
+        "sha256": "5efe30b37db664f72d973a4c4cc3eb3a48877c36fabd4474097260009e4895e5",
+        "bytes": 2843391
+      },
+      "anchors": "蜂姐姐，蜜金色绒毛与浅奶油眉绒、较修长的腹部、深棕横带、两对透明翅和六足；用本体比例与眉绒区别小工蜂，不靠衣服认人。",
+      "version": "v001",
+      "status": "assistant_visually_reviewed_default_user_review_pending",
+      "height_relative_to_pipi": 0.07,
+      "scale_note": "本轮绘本构图的建议比例，不是原作尺寸或生物学数值；透视和特写另算。",
+      "review": "已逐张查看物种、关键特征、四视角与轮廓；用户尚未逐项验收。"
+    }
+  }
+]

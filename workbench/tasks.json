@@ -1197,9 +1197,9 @@
       "item": "FR013",
       "version": "v001",
       "title": "蜜蜂的新家还没好",
-      "state": "intake",
+      "state": "user_review",
       "production_authorized": true,
-      "authorization_evidence": "用户在第三集制作期间明确指示：第三集做完继续做完整《森林居民》系列，逐集按仓库要求命名并同步同一GitHub项目。为第4–20集授权制作及仓库同步，不含平台发布或正式验收。",
+      "authorization_evidence": "用户认可第四集静态绘本规范，授权用原 Edge TTS 合成第6到20集台词，要求剩余第6到20集逐集制作及同步；不发布平台。",
       "publication_authorized": false,
       "publication_authorization_evidence": null,
       "created_on": "2026-12-16",
@@ -1207,8 +1207,14 @@
       "episode_dir": "episodes/fr013/v001",
       "delivery_dir": "Outputs/2026-12-16/fr013-v001",
       "source": "docs/story-development/forest-residents/结构化JSON/series_v001.json",
-      "evidence": [],
-      "notes": [],
+      "evidence": [
+        "16幅完整静态画；23条原声线、84张逐字拼音、30条人物对白指向。",
+        "原通用审片门与输出像素静态验证通过，3种仓库输出均完整解码与AAC逐字节相同。",
+        "私有高清审片已交付，未发布平台。"
+      ],
+      "notes": [
+        "未标用户验收，实际发音逐句听校与字典版次待验。"
+      ],
       "reading_gate": true
     },
     {
