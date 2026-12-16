@@ -1,0 +1,105 @@
+[
+  {
+    "id": "narrator",
+    "name": "皮皮妈妈／旁白",
+    "identity": {
+      "fixed": true,
+      "reference": null,
+      "anchors": "皮皮妈妈是画外讲述者；不是FR011兔妈妈，不新增出镜头像。",
+      "version": "v001",
+      "status": "offscreen_no_image_required"
+    },
+    "voice": {
+      "id": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "-2Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "温暖的成年女性讲述",
+      "audition_note": "旁白声源沿用",
+      "status": "user_approved_preserved",
+      "user_approved": true
+    }
+  },
+  {
+    "id": "mimi",
+    "name": "米米",
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/mimi/身份图/v001.png",
+        "sha256": "4702a01a1edab9d2f2982800a9d883d9a645a14e34224b6bf9297c3983822d5f",
+        "bytes": 2394599,
+        "source_path": "downloads/westwind-cast-v001/images/mimi_identity_v001.png"
+      },
+      "anchors": "灰褐小圆身体、圆耳、细尾。",
+      "version": "v001",
+      "status": "existing_identity_preserved"
+    },
+    "voice": {
+      "id": "zh-CN-shaanxi-XiaoniNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "小巧、利落的女孩感",
+      "audition_note": "陕西口音试样，需确认是否适合系列",
+      "status": "user_approved_preserved",
+      "user_approved": true
+    }
+  },
+  {
+    "id": "pipi",
+    "name": "皮皮",
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/pipi/身份图/v001.png",
+        "sha256": "6f754c72b9fa7281790bb1fce42bb18701ea055446fda2cdec7ae58b92232674",
+        "bytes": 2534286,
+        "source_path": "downloads/westwind-cast-v001/images/pipi_identity_v001.png"
+      },
+      "anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+      "version": "v001",
+      "status": "existing_identity_preserved"
+    },
+    "voice": {
+      "id": "zh-CN-YunxiaNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "清亮、好奇的男孩感",
+      "audition_note": "大陆中文优先候选",
+      "status": "user_approved_preserved",
+      "user_approved": true
+    }
+  },
+  {
+    "id": "lili",
+    "name": "栗栗",
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/lili/身份图/v001.png",
+        "sha256": "41b97e6934d4ec71687b09c479370d029743a367d90cbe990ac51344ed0e54de",
+        "bytes": 2483205,
+        "source_path": "downloads/westwind-cast-v001/images/lili_identity_v001.png"
+      },
+      "anchors": "浅棕圆脸、深棕短而圆润背刺、小黑鼻。",
+      "version": "v001",
+      "status": "existing_identity_preserved"
+    },
+    "voice": {
+      "id": "zh-CN-XiaoyiNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "清楚、认真、略柔和的女孩感",
+      "audition_note": "大陆中文优先候选",
+      "status": "user_approved_preserved",
+      "user_approved": true
+    }
+  }
+]
