@@ -1,0 +1,141 @@
+[
+  {
+    "id": "narrator",
+    "name": "皮皮妈妈／旁白",
+    "voice": {
+      "id": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "-2Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "温暖的成年女性讲述",
+      "audition_note": "旁白声源沿用",
+      "status": "user_approved_preserved",
+      "user_approved": true
+    },
+    "identity": {
+      "fixed": true,
+      "reference": null,
+      "anchors": "皮皮妈妈是画外讲述者；不是FR011兔妈妈，不新增出镜头像。",
+      "version": "v001",
+      "status": "offscreen_no_image_required"
+    }
+  },
+  {
+    "id": "snow_bunting",
+    "name": "雪鹀",
+    "voice": {
+      "id": "zh-TW-HsiaoChenNeural",
+      "provider": "edge-tts",
+      "rate": "+3%",
+      "pitch": "+6Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "年轻来客、清脆好奇，疑问自然；最后放松，不嘲笑对方。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/snow_bunting/身份图/v001.png",
+        "sha256": "826af22dd3a0923916ef5be0c9cdecd00607b113a410c3706d1009127228be78",
+        "bytes": 2730090
+      },
+      "anchors": "雪鹀，冬羽小圆鸟，白奶油色腹、暖米棕头顶和耳斑、短浅黄锥形喙、深褐黑翅配宽白翼区、短尾浅边、小棕脚。",
+      "version": "v001",
+      "status": "assistant_visually_reviewed_default_user_review_pending",
+      "height_relative_to_pipi": 0.18,
+      "scale_note": "本轮绘本构图的建议比例，不是原作尺寸或生物学数值；透视和特写另算。",
+      "review": "已逐张查看物种、关键特征、四视角与轮廓；用户尚未逐项验收。",
+      "generation": {
+        "prompt": "A professional children's bedtime watercolor picture-book character identity sheet on lightly textured warm ivory paper, matching the project's existing soft rounded plush-animal illustrations: delicate hand-painted fur or feather texture, muted warm earth colors, clean gentle contours, small dark expressive eyes, neutral alert relaxed expression (not permanently sad or sleepy), soft minimal grounding shadow, no scenery. Four consistent views of ONE character only: upper left front full body, upper right three-quarter full body, lower left full side body, lower right a large face detail. Same identity, palette, anatomy and proportions in all views. Do not crop ears, tail, feet or wings. No text, typography, watermark, logo, frames or other animals. Animal anatomy, not a human in an animal costume. Identity only, not a fixed emotion. Small winter-plumage snow bunting visitor, tiny rounded white and cream bird, warm buff crown and ear patch, short pale yellow conical seed-eating beak, small dark eyes, white belly, dark brown-black folded wings with a broad white wing panel, short dark tail with white edges and soft brown feet. Buff shoulders, gentle alert cheerful look. No clothes, no blue jay crest, no redwing markings.",
+        "source_file": "/workspace/generated_images/exec-338d6405-a785-4526-afa3-7b3f6b903333.png",
+        "reference_inputs": [],
+        "correction": null
+      }
+    }
+  },
+  {
+    "id": "tuantuan",
+    "name": "团团",
+    "voice": {
+      "id": "zh-CN-liaoning-XiaobeiNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "爽快、活泼的女孩感",
+      "audition_note": "东北口音试样，需确认是否适合系列",
+      "status": "user_approved_preserved",
+      "user_approved": true
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/tuantuan/身份图/v001.png",
+        "sha256": "27a34b5b38a1e7897039a3d3cffa4bbcc3617ddb47432b3d1e8c4f80a88e11ef",
+        "bytes": 2493418,
+        "source_path": "downloads/westwind-cast-v001/images/tuantuan_identity_v001.png"
+      },
+      "anchors": "暖棕圆脸、蓬松弯尾、奶油色胸前、小耳朵。",
+      "version": "v001",
+      "status": "existing_identity_preserved"
+    }
+  },
+  {
+    "id": "jay",
+    "name": "松鸦",
+    "voice": {
+      "id": "en-AU-WilliamMultilingualNeural",
+      "rate": "+0%",
+      "pitch": "+2Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "利落、嘴快，心虚时会迟疑的少年男声",
+      "audition_note": "多语种中文试样，口音与年龄感待听审",
+      "status": "user_approved_preserved",
+      "user_approved": true
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/jay/身份图/v001.png",
+        "sha256": "5e27f3aa10c438da88beed86788b9eb7bc4fc4625864ea67a1f70e66b9f9838a",
+        "bytes": 2412984,
+        "source_path": "downloads/westwind-cast-v001/images/jay_identity_v001.png"
+      },
+      "anchors": "少年感松鸦，灰粉褐鸟身、奶油腹部、白喉、柔和黑色颊须纹、翅上小块淡蓝黑横纹、圆短羽冠、深灰鸟喙；无衣服无人手。",
+      "version": "v001",
+      "status": "existing_identity_preserved"
+    }
+  },
+  {
+    "id": "rongrong",
+    "name": "绒绒",
+    "voice": {
+      "id": "en-US-BrianMultilingualNeural",
+      "rate": "+0%",
+      "pitch": "+2Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "厚实、憨直但不迟钝的男声",
+      "audition_note": "多语种中文试样，少年感待听审",
+      "status": "user_approved_preserved",
+      "user_approved": true
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/rongrong/身份图/v001.png",
+        "sha256": "9b52ba85b675e5186a9240b1dfc1e080d6fcaae214ad1011226b41ddcf7d2706",
+        "bytes": 2510791,
+        "source_path": "downloads/westwind-cast-v001/images/rongrong_identity_v001.png"
+      },
+      "anchors": "浅棕绒毛、圆耳、米色口鼻。",
+      "version": "v001",
+      "status": "existing_identity_preserved"
+    }
+  }
+]
