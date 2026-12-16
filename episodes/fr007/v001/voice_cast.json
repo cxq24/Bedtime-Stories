@@ -1,0 +1,108 @@
+[
+  {
+    "id": "narrator",
+    "name": "皮皮妈妈／旁白",
+    "voice": {
+      "id": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "-2Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "温暖的成年女性讲述",
+      "audition_note": "旁白声源沿用",
+      "status": "user_approved_preserved",
+      "user_approved": true
+    },
+    "identity": {
+      "fixed": true,
+      "reference": null,
+      "anchors": "皮皮妈妈是画外讲述者；不是FR011兔妈妈，不新增出镜头像。",
+      "version": "v001",
+      "status": "offscreen_no_image_required"
+    }
+  },
+  {
+    "id": "redwing_mother",
+    "name": "红翼鸟妈妈",
+    "voice": {
+      "id": "en-US-AvaMultilingualNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "温和但会着急的成年女声",
+      "audition_note": "多语种中文试样，须听审口音",
+      "status": "user_approved_preserved",
+      "user_approved": true
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/redwing_mother/身份图/v001.png",
+        "sha256": "f4de6ac31209c2cb194535206eab83b3ffdbaf0bb284330f10b281773b494e85",
+        "bytes": 2449491,
+        "source_path": "downloads/westwind-cast-v001/images/redwing_mother_identity_v001.png"
+      },
+      "anchors": "成年雌性红翼黑鹂妈妈，温暖棕褐羽毛、浅奶油腹部细褐纵纹、柔和浅眉纹、小锥形深灰鸟喙、短鸟腿和鸟爪；翅膀保持羽翼，无人手，无鲜红肩章。",
+      "version": "v001",
+      "status": "existing_identity_preserved"
+    }
+  },
+  {
+    "id": "young_crow",
+    "name": "小乌鸦",
+    "voice": {
+      "id": "zh-CN-YunxiNeural",
+      "provider": "edge-tts",
+      "rate": "+4%",
+      "pitch": "+6Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "活泼略急，自信句紧凑，承认事情时放慢并留一点犹豫。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/young_crow/身份图/v001.png",
+        "sha256": "4afc007f83fff51eb1c528e046901a042190adb3b45d1e19358c0eea304a2f88",
+        "bytes": 2783082
+      },
+      "anchors": "幼年乌鸦，炭灰黑羽毛带微弱蓝灰光泽、头顶小羽簇、短宽石墨灰鸟喙、圆润深眼、短尾；不变成猫头鹰或其他黑色动物。",
+      "version": "v001",
+      "status": "assistant_visually_reviewed_default_user_review_pending",
+      "height_relative_to_pipi": 0.38,
+      "scale_note": "本轮绘本构图的建议比例，不是原作尺寸或生物学数值；透视和特写另算。",
+      "review": "已逐张查看物种、关键特征、四视角与轮廓；用户尚未逐项验收。"
+    }
+  },
+  {
+    "id": "pipi",
+    "name": "皮皮",
+    "voice": {
+      "id": "zh-CN-YunxiaNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "清亮、好奇的男孩感",
+      "audition_note": "大陆中文优先候选",
+      "status": "user_approved_preserved",
+      "user_approved": true
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/pipi/身份图/v001.png",
+        "sha256": "6f754c72b9fa7281790bb1fce42bb18701ea055446fda2cdec7ae58b92232674",
+        "bytes": 2534286,
+        "source_path": "downloads/westwind-cast-v001/images/pipi_identity_v001.png"
+      },
+      "anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+      "version": "v001",
+      "status": "existing_identity_preserved"
+    }
+  }
+]

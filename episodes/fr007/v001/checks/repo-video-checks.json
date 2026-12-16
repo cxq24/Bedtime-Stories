@@ -1,0 +1,79 @@
+{
+  "FR007_v001.mp4": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "frames": 3396,
+    "bytes": 10946228,
+    "sha256": "9fa6af6c47877483099f70f0bcd9b4ee2178bf5e005497446289f952c2d8457c",
+    "exact_source_AAC": true,
+    "full_decode": true,
+    "downsampled_shot_mean_abs_pixel_delta_vs_private_master": [
+      0.47620949149131775,
+      0.40254050493240356,
+      0.45770832896232605,
+      0.48303818702697754,
+      0.5191203951835632,
+      0.5135011672973633,
+      0.5088657140731812,
+      0.7124537229537964,
+      0.5332870483398438,
+      0.6686516404151917,
+      0.5695775747299194,
+      0.5518807768821716,
+      0.5721064805984497
+    ],
+    "video_track_samples": 3396,
+    "decoded_visible_frames": 3395,
+    "video_track_duration_s": 135.8,
+    "container_duration_s": 135.84
+  },
+  "FR007_v001_clean.mp4": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "frames": 3396,
+    "bytes": 10647310,
+    "sha256": "f87c6b9de56d9267a0bc0f41fbdf942d0d1b09ae7b7aae721f9252c8d5b769cf",
+    "exact_source_AAC": true,
+    "full_decode": true,
+    "downsampled_shot_mean_abs_pixel_delta_vs_private_clean": [
+      0.40616318583488464,
+      0.3565393388271332,
+      0.40780672430992126,
+      0.4293749928474426,
+      0.4620659649372101,
+      0.48223957419395447,
+      0.48792824149131775,
+      0.6609780192375183,
+      0.5196585655212402,
+      0.6595312356948853,
+      0.5149074196815491,
+      0.506643533706665,
+      0.5205324292182922
+    ],
+    "video_track_samples": 3396,
+    "decoded_visible_frames": 3395,
+    "video_track_duration_s": 135.8,
+    "container_duration_s": 135.84
+  },
+  "watch.mp4": {
+    "resolution": [
+      540,
+      960
+    ],
+    "frames": 3396,
+    "bytes": 6697582,
+    "sha256": "b824361d95e906c872561624a1cb2ab8ce50cc3062f8589e986a0d08bc86d727",
+    "exact_source_AAC": true,
+    "full_decode": true,
+    "video_track_samples": 3396,
+    "decoded_visible_frames": 3395,
+    "video_track_duration_s": 135.8,
+    "container_duration_s": 135.84
+  },
+  "aac_payload_sha256": "107a0dde5db4c2725def0bdd83b5a4ad3180dc838f35708a9064c218b0fcd139",
+  "timing_note": "All three repository encodes and the private review share this same one-final-sample MP4 edit-list boundary; the ending artwork is a still and the unmodified AAC covers the full 135.84 s."
+}
