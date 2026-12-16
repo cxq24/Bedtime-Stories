@@ -16,3 +16,6 @@
     python3 local/picturebook/gate.py episodes/fr004/v003
     python3 episodes/fr004/v003/render.py --out /tmp/FR004_v003.mp4 --crf 22
     python3 episodes/fr004/v003/render.py --clean --out /tmp/FR004_v003_clean.mp4 --crf 22
+
+## 2026-12-16 同步补齐
+原封面、手机预览及工程不改，两份1080p仓库压缩副本均有4156帧、166.24秒，原AAC一致，完整解码。原样母版另行保存，不用副本替换。逐镜和逐文件校验见 [仓库压缩副本检查](checks/repository-video-supplement.json)。
