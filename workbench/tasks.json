@@ -970,7 +970,7 @@
       "item": "FR004",
       "version": "v002",
       "title": "红羽毛照够了吗？",
-      "state": "in_progress",
+      "state": "blocked",
       "production_authorized": true,
       "authorization_evidence": "用户在第三集制作期间明确指示：第三集做完继续做完整《森林居民》系列，逐集按仓库要求命名并同步同一GitHub项目。为第4–20集授权制作及仓库同步，不含平台发布或正式验收。",
       "publication_authorized": false,
@@ -983,7 +983,8 @@
       "evidence": [
         "核对唯一稿源 FR004 原文27句、锁定官方身份图、保留旧版。",
         "已核对仓库规范、授权和三名角色身份；小啄木鸟沿用角色库默认试听声线，不冒记用户确认。",
-        "按本篇新口播时轴安排水洼镜像、三次叼叶、描叶缘、展开卷叶和最后接黄叶。"
+        "按本篇新口播时轴安排水洼镜像、三次叼叶、描叶缘、展开卷叶和最后接黄叶。",
+        "此任务为历史动态方向；用户改用静态整画，第四集以已确认 FR004-v003 为准。保留历史记录，不再继续 v002。"
       ],
       "notes": [],
       "reading_gate": true
@@ -1306,6 +1307,34 @@
       "source": "docs/story-development/forest-residents/结构化JSON/series_v001.json",
       "evidence": [],
       "notes": [],
+      "reading_gate": true
+    },
+    {
+      "id": "FR004-v003",
+      "profile": "forest_residents",
+      "item": "FR004",
+      "version": "v003",
+      "title": "红羽毛照够了吗？",
+      "state": "user_review",
+      "production_authorized": true,
+      "authorization_evidence": "用户确认第四集本次静态绘本审片并明确要求同步到 cxq24/Bedtime-Stories；平台不发布。",
+      "publication_authorized": false,
+      "publication_authorization_evidence": null,
+      "created_on": "2026-12-16",
+      "updated_on": "2026-12-16",
+      "episode_dir": "episodes/fr004/v003",
+      "delivery_dir": "Outputs/2026-12-16/fr004-v003",
+      "source": "docs/story-development/forest-residents/结构化JSON/series_v001.json",
+      "evidence": [
+        "锁定官方 FR004 原稿27句，不改正文和角色。",
+        "原句、字位、角色身份图、原音、时间与静态绘本规则锁定。",
+        "完整静态水彩按实测词时换画；对白逐镜标头顶与三点，旁白无尾。",
+        "19镜4156帧；带字、无字及手机预览完整解码，原AAC字节一致。",
+        "用户确认本次审片并授权仓库同步。“撮”按用户确认 cuō 保留。正式发布级实听/字典门未验，不标正式发布。"
+      ],
+      "notes": [
+        "已准备完整v003项目、手机预览和两份已验证母版；大文件同步受上传通道限制，此提交只入仓手机预览与相关素材，母版暂待补。"
+      ],
       "reading_gate": true
     }
   ]
