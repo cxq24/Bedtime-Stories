@@ -1,0 +1,127 @@
+[
+  {
+    "id": "narrator",
+    "name": "皮皮妈妈／旁白",
+    "voice": {
+      "id": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "-2Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "温暖的成年女性讲述",
+      "audition_note": "旁白声源沿用",
+      "status": "user_approved_preserved",
+      "user_approved": true
+    },
+    "identity": {
+      "fixed": true,
+      "reference": null,
+      "anchors": "皮皮妈妈是画外讲述者；不是FR011兔妈妈，不新增出镜头像。",
+      "version": "v001",
+      "status": "offscreen_no_image_required"
+    }
+  },
+  {
+    "id": "young_bat",
+    "name": "小蝙蝠",
+    "voice": {
+      "id": "zh-CN-YunxiNeural",
+      "provider": "edge-tts",
+      "rate": "+0%",
+      "pitch": "+14Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "年轻、好奇，困时句间留空；不用含字哈欠影响吐字。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。",
+      "rejected_candidate": {
+        "id": "zh-TW-YunJheNeural",
+        "reason": "2026-12-11 新试听短句多次返回NoAudioReceived；旧已确认小乌龟声线保持不变。"
+      }
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/young_bat/身份图/v001.png",
+        "sha256": "95de578e330f1bc992d06c22f0c372c01749531538210472c2d1aea1d7638895",
+        "bytes": 2761227
+      },
+      "anchors": "小蝙蝠，较小圆润浅暖棕身形、奶油色口鼻及两侧浅颊斑、大圆耳、肉桂棕膜翼与两后足；不画獠牙或羽翼。",
+      "version": "v001",
+      "status": "assistant_visually_reviewed_default_user_review_pending",
+      "height_relative_to_pipi": 0.16,
+      "scale_note": "本轮绘本构图的建议比例，不是原作尺寸或生物学数值；透视和特写另算。",
+      "review": "已逐张查看物种、关键特征、四视角与轮廓；用户尚未逐项验收。",
+      "generation": {
+        "prompt": "A professional children's bedtime watercolor picture-book character identity sheet on lightly textured warm ivory paper, matching the project's existing soft rounded plush-animal illustrations: delicate hand-painted fur or feather texture, muted warm earth colors, clean gentle contours, small dark expressive eyes, neutral alert relaxed expression (not permanently sad or sleepy), soft minimal grounding shadow, no scenery. Four consistent views of ONE character only: upper left front full body, upper right three-quarter full body, lower left full side body, lower right a large face detail. Same identity, palette, anatomy and proportions in all views. Do not crop ears, tail, feet or wings. No text, typography, watermark, logo, frames or other animals. Animal anatomy, not a human in an animal costume. Identity only, not a fixed emotion. Small child bat, plump light warm-brown furry body, cream muzzle with two light round cheek spots, large softly rounded ears, tiny dark eyes, short rounded muzzle with no fangs. Two dark cinnamon membranous wings attached to forearms and torso, two little hind feet with rounded claws; FOUR total limbs, no extra hands or feather wings. Smaller rounder than adult bat. One open-wing three-quarter view to reveal anatomy. No clothing.",
+        "source_file": "/workspace/generated_images/exec-52ddc8eb-6b85-434a-9d18-9a799e45fdbb.png",
+        "reference_inputs": [],
+        "correction": null
+      }
+    }
+  },
+  {
+    "id": "bat_mother",
+    "name": "蝙蝠妈妈",
+    "voice": {
+      "id": "pt-BR-ThalitaMultilingualNeural",
+      "provider": "edge-tts",
+      "rate": "-10%",
+      "pitch": "-4Hz",
+      "volume": "+0%",
+      "status": "assistant_selected_default_for_audition",
+      "user_approved": false,
+      "trait": "轻稳体贴，尊重孩子的好奇，也照顾困倦；不恐吓。",
+      "selection_basis": "沿用已验证的Edge-TTS声源，参考既有角色；同篇优先避免同声源，角色固定保存各自参数。",
+      "note": "共享底层声源的不同参数不能保证变成全新音色；以实际试听判断角色区分。"
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/bat_mother/身份图/v001.png",
+        "sha256": "ae9f75ce5669556d0e2296a4f132f7d169b6ef928cc09082d71a3dce27daeef5",
+        "bytes": 2816778
+      },
+      "anchors": "蝙蝠妈妈，可可棕绒毛、浅驼色口鼻胸斑、大圆直立耳、深色小眼、两侧暖棕膜翼；前肢即翅、另两只后足，不加人类手臂。",
+      "version": "v001",
+      "status": "assistant_visually_reviewed_default_user_review_pending",
+      "height_relative_to_pipi": 0.28,
+      "scale_note": "本轮绘本构图的建议比例，不是原作尺寸或生物学数值；透视和特写另算。",
+      "review": "已逐张查看物种、关键特征、四视角与轮廓；用户尚未逐项验收。",
+      "generation": {
+        "prompt": "A professional children's bedtime watercolor picture-book character identity sheet on lightly textured warm ivory paper, matching the project's existing soft rounded plush-animal illustrations: delicate hand-painted fur or feather texture, muted warm earth colors, clean gentle contours, small dark expressive eyes, neutral alert relaxed expression (not permanently sad or sleepy), soft minimal grounding shadow, no scenery. Four consistent views of ONE character only: upper left front full body, upper right three-quarter full body, lower left full side body, lower right a large face detail. Same identity, palette, anatomy and proportions in all views. Do not crop ears, tail, feet or wings. No text, typography, watermark, logo, frames or other animals. Animal anatomy, not a human in an animal costume. Identity only, not a fixed emotion. Adult mother bat, small rounded cocoa-brown furry body, soft pale fawn muzzle and chest bib, two large rounded upright bat ears, tiny dark eyes, short rounded animal muzzle, no exposed teeth. Two folded dark warm-brown membranous wings attached to forearms and sides of the body, two little hind feet with rounded claws; correct four-limbed bat anatomy, not six limbs, not feather wings. A three-quarter view may gently open one wing to show its form. No clothes, kind capable look.",
+        "source_file": "/workspace/generated_images/exec-b91b3520-c1f9-4850-9386-95fbc907e79f.png",
+        "reference_inputs": [],
+        "correction": null
+      }
+    }
+  },
+  {
+    "id": "pipi",
+    "name": "皮皮",
+    "voice": {
+      "id": "zh-CN-YunxiaNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "provider": "edge-tts",
+      "trait": "清亮、好奇的男孩感",
+      "audition_note": "大陆中文优先候选",
+      "status": "user_approved_preserved",
+      "user_approved": true
+    },
+    "identity": {
+      "fixed": true,
+      "reference": {
+        "path": "03_素材与参数/角色库/角色/pipi/身份图/v001.png",
+        "sha256": "6f754c72b9fa7281790bb1fce42bb18701ea055446fda2cdec7ae58b92232674",
+        "bytes": 2534286,
+        "source_path": "downloads/westwind-cast-v001/images/pipi_identity_v001.png"
+      },
+      "anchors": "暖灰毛、圆脸、粉色小鼻、自然下垂长耳；身份不随活动和换装变化。",
+      "version": "v001",
+      "status": "existing_identity_preserved"
+    }
+  }
+]

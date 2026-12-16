@@ -1,0 +1,2790 @@
+{
+  "source_path": "docs/story-development/forest-residents/结构化JSON/series_v001.json",
+  "duration_s": 141.84,
+  "fps": 25,
+  "sample_rate": 48000,
+  "reading_sha256": "0384331c902b533537a8f775d4a70b0e63e45f95b33697dd78be3424f38f797e",
+  "mix_sha256": "ac8340d429fe4b28eb3678eb0a3041ea4f8965818ba2993fb69d56a4bfa15712",
+  "tail_s": 8.052750000000003,
+  "units": [
+    {
+      "unit_id": "fr012_u001",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "洞外的天边刚刚泛白，小蝙蝠还没收好翅膀。",
+      "display": "洞外的天边刚刚泛白，小蝙蝠还没收好翅膀。",
+      "text": "洞外的天边刚刚泛白，小蝙蝠还没收好翅膀。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 1.05,
+      "end_s": 5.145145833333333,
+      "trim_start_s": 0.1133125,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1875000,
+          "text": "洞"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2875000,
+          "duration": 1750000,
+          "text": "外"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4625000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5625000,
+          "duration": 4625000,
+          "text": "天边"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10500000,
+          "duration": 3250000,
+          "text": "刚刚"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13875000,
+          "duration": 5000000,
+          "text": "泛白"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21625000,
+          "duration": 1875000,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23500000,
+          "duration": 5750000,
+          "text": "蝙蝠"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29500000,
+          "duration": 1375000,
+          "text": "还"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30875000,
+          "duration": 1125000,
+          "text": "没"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32125000,
+          "duration": 3625000,
+          "text": "收好"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35875000,
+          "duration": 4750000,
+          "text": "翅膀"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u001.mp3",
+      "hash": "f3519a4d6c5fb32757e45fba9fe6e29c50abc652f2b0d4641ffd58ce4c7d774a",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr012_u002",
+      "speaker": "蝙蝠妈妈",
+      "speaker_id": "bat_mother",
+      "source_text": "“回家吧。你昨天练飞，飞了很久。”",
+      "display": "回家吧。你昨天练飞，飞了很久。",
+      "text": "回家吧。你昨天练飞，飞了很久。",
+      "voice": {
+        "id": "pt-BR-ThalitaMultilingualNeural",
+        "rate": "-10%",
+        "pitch": "-4Hz",
+        "volume": "+0%"
+      },
+      "start_s": 5.705145833333333,
+      "end_s": 9.494041666666666,
+      "trim_start_s": 0.06666666666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 694580,
+          "duration": 5694160,
+          "text": "回家"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6388750,
+          "duration": 2777910,
+          "text": "吧"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12916660,
+          "duration": 1944580,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14861250,
+          "duration": 4583330,
+          "text": "昨天"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19444580,
+          "duration": 2638750,
+          "text": "练"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22083330,
+          "duration": 3055410,
+          "text": "飞"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26944580,
+          "duration": 3194160,
+          "text": "飞"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30138750,
+          "duration": 972080,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31111250,
+          "duration": 6250000,
+          "text": "很久"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u002.mp3",
+      "hash": "10c0a354c60dd8773a49cc96a0276f1356441429d622058825b02af5e62bf0be",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr012_u003",
+      "speaker": "小蝙蝠",
+      "speaker_id": "young_bat",
+      "source_text": "“再等一下。皮皮总说白天的小路很好看，可我每次醒来，天都快黑了。”",
+      "display": "再等一下。皮皮总说白天的小路很好看，可我每次醒来，天都快黑了。",
+      "text": "再等一下。皮皮总说白天的小路很好看，可我每次醒来，天都快黑了。",
+      "voice": {
+        "id": "zh-CN-YunxiNeural",
+        "rate": "+0%",
+        "pitch": "+14Hz",
+        "volume": "+0%"
+      },
+      "start_s": 10.054041666666667,
+      "end_s": 16.36520833333333,
+      "trim_start_s": 0.18825,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2625000,
+          "text": "再"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3625000,
+          "duration": 1250000,
+          "text": "等"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5000000,
+          "duration": 4125000,
+          "text": "一下"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14875000,
+          "duration": 2625000,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17625000,
+          "duration": 1750000,
+          "text": "总"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19375000,
+          "duration": 4125000,
+          "text": "说"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24750000,
+          "duration": 3125000,
+          "text": "白天"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27875000,
+          "duration": 625000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28625000,
+          "duration": 3000000,
+          "text": "小路"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31875000,
+          "duration": 1375000,
+          "text": "很"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33250000,
+          "duration": 4375000,
+          "text": "好看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 42250000,
+          "duration": 1375000,
+          "text": "可"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 43625000,
+          "duration": 875000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 44625000,
+          "duration": 2875000,
+          "text": "每次"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 47625000,
+          "duration": 5000000,
+          "text": "醒来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 55125000,
+          "duration": 3375000,
+          "text": "天都"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 58500000,
+          "duration": 3875000,
+          "text": "快黑"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 62375000,
+          "duration": 1375000,
+          "text": "了"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u003.mp3",
+      "hash": "7b430ae198fb82615070ede4717c5f17b84906583f3cb3f781746596470e946c",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr012_u004",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "他在洞口绕了半圈，望见远处的小木桥。桥旁有一片花，夜里都合着。",
+      "display": "他在洞口绕了半圈，望见远处的小木桥。桥旁有一片花，夜里都合着。",
+      "text": "他在洞口绕了半圈，望见远处的小木桥。桥旁有一片花，夜里都合着。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 16.925208333333334,
+      "end_s": 23.397395833333334,
+      "trim_start_s": 0.11154166666666666,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1500000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2500000,
+          "duration": 1500000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4125000,
+          "duration": 3750000,
+          "text": "洞口"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8125000,
+          "duration": 1500000,
+          "text": "绕"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9625000,
+          "duration": 750000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10500000,
+          "duration": 2250000,
+          "text": "半"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12750000,
+          "duration": 3250000,
+          "text": "圈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18875000,
+          "duration": 3625000,
+          "text": "望见"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22750000,
+          "duration": 3875000,
+          "text": "远处"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26625000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27750000,
+          "duration": 2000000,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29750000,
+          "duration": 5250000,
+          "text": "木桥"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 40625000,
+          "duration": 2375000,
+          "text": "桥"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 43000000,
+          "duration": 1750000,
+          "text": "旁"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 45000000,
+          "duration": 1125000,
+          "text": "有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 46125000,
+          "duration": 3500000,
+          "text": "一片"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 49750000,
+          "duration": 2750000,
+          "text": "花"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 55000000,
+          "duration": 3250000,
+          "text": "夜里"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 58375000,
+          "duration": 1375000,
+          "text": "都"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 59875000,
+          "duration": 4500000,
+          "text": "合着"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u004.mp3",
+      "hash": "4d7b83669037504b04d46eb13e77a6fdd699176d14f6563e34ea16f8a3301757",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr012_u005",
+      "speaker": "小蝙蝠",
+      "speaker_id": "young_bat",
+      "source_text": "“我就去看看花开没有。”",
+      "display": "我就去看看花开没有。",
+      "text": "我就去看看花开没有。",
+      "voice": {
+        "id": "zh-CN-YunxiNeural",
+        "rate": "+0%",
+        "pitch": "+14Hz",
+        "volume": "+0%"
+      },
+      "start_s": 23.957395833333333,
+      "end_s": 25.445125,
+      "trim_start_s": 0.15535416666666665,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1625000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2625000,
+          "duration": 875000,
+          "text": "就"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3500000,
+          "duration": 750000,
+          "text": "去"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4375000,
+          "duration": 3500000,
+          "text": "看看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8125000,
+          "duration": 1750000,
+          "text": "花"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9875000,
+          "duration": 1375000,
+          "text": "开"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11250000,
+          "duration": 3875000,
+          "text": "没有"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u005.mp3",
+      "hash": "f537f9a1977eaaca1c90aaa162b233adf77b9f2a244192d29b5e897cd4876713",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr012_u006",
+      "speaker": "蝙蝠妈妈",
+      "speaker_id": "bat_mother",
+      "source_text": "“你困不困？”",
+      "display": "你困不困？",
+      "text": "你困不困？",
+      "voice": {
+        "id": "pt-BR-ThalitaMultilingualNeural",
+        "rate": "-10%",
+        "pitch": "-4Hz",
+        "volume": "+0%"
+      },
+      "start_s": 26.005125,
+      "end_s": 27.180479166666668,
+      "trim_start_s": 0.059395833333333335,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 694580,
+          "duration": 2222080,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2916660,
+          "duration": 3194580,
+          "text": "困"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6111250,
+          "duration": 1388750,
+          "text": "不"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7500000,
+          "duration": 3194580,
+          "text": "困"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u006.mp3",
+      "hash": "8cbb8d6ebe7af6b0ee8b21f9282b4b41a4ce1a948f0605ad2c6fdc5c9a91013b",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr012_u007",
+      "speaker": "小蝙蝠",
+      "speaker_id": "young_bat",
+      "source_text": "“现在还不——”",
+      "display": "现在还不——",
+      "text": "现在还不——",
+      "voice": {
+        "id": "zh-CN-YunxiNeural",
+        "rate": "+0%",
+        "pitch": "+14Hz",
+        "volume": "+0%"
+      },
+      "start_s": 27.740479166666667,
+      "end_s": 28.704916666666666,
+      "trim_start_s": 0.1203125,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4125000,
+          "text": "现在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5250000,
+          "duration": 1750000,
+          "text": "还"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7000000,
+          "duration": 2750000,
+          "text": "不"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u007.mp3",
+      "hash": "f7e009de14599738b21894ba6eb6dc8e52d13b014c393d7e07e2f2a489473f4f",
+      "pause_after_s": 0.69
+    },
+    {
+      "unit_id": "fr012_u008",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "一句话没说完，他打了个长长的哈欠。",
+      "display": "一句话没说完，他打了个长长的哈欠。",
+      "text": "一句话没说完，他打了个长长的哈欠。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 29.394916666666667,
+      "end_s": 32.582770833333335,
+      "trim_start_s": 0.10864583333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 5000000,
+          "text": "一句话"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6125000,
+          "duration": 1750000,
+          "text": "没"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7875000,
+          "duration": 2000000,
+          "text": "说"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9875000,
+          "duration": 3375000,
+          "text": "完"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15625000,
+          "duration": 1250000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17000000,
+          "duration": 2000000,
+          "text": "打"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19000000,
+          "duration": 750000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19750000,
+          "duration": 875000,
+          "text": "个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20875000,
+          "duration": 4500000,
+          "text": "长长"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 25375000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26375000,
+          "duration": 5125000,
+          "text": "哈欠"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u008.mp3",
+      "hash": "dc435228ddf85c3e5ce6e40c4d4bbb6a6c3d4224cb7840c2709bf4e9c7dc1f91",
+      "pause_after_s": 0.33
+    },
+    {
+      "unit_id": "fr012_u009",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "小蝙蝠还是想看。妈妈陪他飞到离洞不远的背阴树旁，让他先在枝下歇一歇。",
+      "display": "小蝙蝠还是想看。妈妈陪他飞到离洞不远的背阴树旁，让他先在枝下歇一歇。",
+      "text": "小蝙蝠还是想看。妈妈陪他飞到离洞不远的背阴树旁，让他先在枝下歇一歇。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 32.91277083333333,
+      "end_s": 40.00533333333333,
+      "trim_start_s": 0.10266666666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2750000,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3750000,
+          "duration": 4625000,
+          "text": "蝙蝠"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8625000,
+          "duration": 2750000,
+          "text": "还是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11500000,
+          "duration": 2250000,
+          "text": "想"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13750000,
+          "duration": 3125000,
+          "text": "看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22500000,
+          "duration": 4875000,
+          "text": "妈妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28375000,
+          "duration": 1625000,
+          "text": "陪"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30000000,
+          "duration": 1250000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31375000,
+          "duration": 1625000,
+          "text": "飞"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33000000,
+          "duration": 1625000,
+          "text": "到"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 34875000,
+          "duration": 6625000,
+          "text": "离洞不远"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 41500000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 42625000,
+          "duration": 3375000,
+          "text": "背阴"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 46000000,
+          "duration": 2000000,
+          "text": "树"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 48000000,
+          "duration": 3375000,
+          "text": "旁"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 54125000,
+          "duration": 1625000,
+          "text": "让"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 55750000,
+          "duration": 1125000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 57000000,
+          "duration": 2125000,
+          "text": "先"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 59125000,
+          "duration": 1375000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 60625000,
+          "duration": 1500000,
+          "text": "枝"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 62125000,
+          "duration": 2375000,
+          "text": "下"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 64500000,
+          "duration": 1625000,
+          "text": "歇"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 66250000,
+          "duration": 1375000,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 67625000,
+          "duration": 3000000,
+          "text": "歇"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u009.mp3",
+      "hash": "243fb68e1fd00c83b5188e5b094902dbfc32d9ad7f34c86925d28c7c0042dfe4",
+      "pause_after_s": 0.33
+    },
+    {
+      "unit_id": "fr012_u010",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "皮皮正好提着小篮子经过。他起得早，准备去捡昨晚落下的松果。",
+      "display": "皮皮正好提着小篮子经过。他起得早，准备去捡昨晚落下的松果。",
+      "text": "皮皮正好提着小篮子经过。他起得早，准备去捡昨晚落下的松果。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 40.33533333333333,
+      "end_s": 46.34608333333333,
+      "trim_start_s": 0.11741666666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 3750000,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5000000,
+          "duration": 4375000,
+          "text": "正好"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9500000,
+          "duration": 2875000,
+          "text": "提着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12625000,
+          "duration": 4875000,
+          "text": "小篮子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17625000,
+          "duration": 5250000,
+          "text": "经过"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28625000,
+          "duration": 1750000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30375000,
+          "duration": 1500000,
+          "text": "起"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31875000,
+          "duration": 1000000,
+          "text": "得"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33000000,
+          "duration": 3375000,
+          "text": "早"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 39125000,
+          "duration": 3375000,
+          "text": "准备"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 42625000,
+          "duration": 1875000,
+          "text": "去"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 44500000,
+          "duration": 2000000,
+          "text": "捡"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 46750000,
+          "duration": 3375000,
+          "text": "昨晚"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 50250000,
+          "duration": 3125000,
+          "text": "落下"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 53375000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 54375000,
+          "duration": 5625000,
+          "text": "松果"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u010.mp3",
+      "hash": "0c7cc3cd33fd679a3341c616bf85e726903c25f7b096ee057464aeb77fd32887",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr012_u011",
+      "speaker": "皮皮",
+      "speaker_id": "pipi",
+      "source_text": "“你今天也这么早？”",
+      "display": "你今天也这么早？",
+      "text": "你今天也这么早？",
+      "voice": {
+        "id": "zh-CN-YunxiaNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 46.906083333333335,
+      "end_s": 48.30225,
+      "trim_start_s": 0.12833333333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1750000,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2750000,
+          "duration": 3375000,
+          "text": "今天"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6250000,
+          "duration": 1500000,
+          "text": "也"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7875000,
+          "duration": 2750000,
+          "text": "这么"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10625000,
+          "duration": 3125000,
+          "text": "早"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u011.mp3",
+      "hash": "54aa4278c7c67ceccce9e23ddbedb63c02fa4d2a673b555b82e00861d19a3dc6",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr012_u012",
+      "speaker": "小蝙蝠",
+      "speaker_id": "young_bat",
+      "source_text": "“我是还没睡。”",
+      "display": "我是还没睡。",
+      "text": "我是还没睡。",
+      "voice": {
+        "id": "zh-CN-YunxiNeural",
+        "rate": "+0%",
+        "pitch": "+14Hz",
+        "volume": "+0%"
+      },
+      "start_s": 48.86225,
+      "end_s": 49.86772916666666,
+      "trim_start_s": 0.15720833333333334,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2000000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3000000,
+          "duration": 1625000,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4750000,
+          "duration": 1250000,
+          "text": "还"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6000000,
+          "duration": 1250000,
+          "text": "没"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7250000,
+          "duration": 3000000,
+          "text": "睡"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u012.mp3",
+      "hash": "0f51799a66e81f94fada0146cc0f65ca43cd91d8c861051dfdd620dc7cfe4409",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr012_u013",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "他说完，又打了个哈欠。皮皮把篮子放下来，抬头和他说话。",
+      "display": "他说完，又打了个哈欠。皮皮把篮子放下来，抬头和他说话。",
+      "text": "他说完，又打了个哈欠。皮皮把篮子放下来，抬头和他说话。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 50.427729166666666,
+      "end_s": 56.10395833333333,
+      "trim_start_s": 0.11108333333333334,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1500000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2625000,
+          "duration": 2250000,
+          "text": "说"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4875000,
+          "duration": 3125000,
+          "text": "完"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10500000,
+          "duration": 1750000,
+          "text": "又"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12375000,
+          "duration": 1875000,
+          "text": "打"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14250000,
+          "duration": 750000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15000000,
+          "duration": 750000,
+          "text": "个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15875000,
+          "duration": 5125000,
+          "text": "哈欠"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26750000,
+          "duration": 3250000,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30250000,
+          "duration": 1375000,
+          "text": "把"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31750000,
+          "duration": 3125000,
+          "text": "篮子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35000000,
+          "duration": 2375000,
+          "text": "放"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37375000,
+          "duration": 4250000,
+          "text": "下来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 43875000,
+          "duration": 4750000,
+          "text": "抬头"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 48875000,
+          "duration": 1125000,
+          "text": "和"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 50000000,
+          "duration": 1250000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 51375000,
+          "duration": 5000000,
+          "text": "说话"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u013.mp3",
+      "hash": "7f9a33fe4b6819734e709fd58e8e88c7377f8d8fc48de6a3ab8336b410b47886",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr012_u014",
+      "speaker": "小蝙蝠",
+      "speaker_id": "young_bat",
+      "source_text": "“桥旁的花开了吗？”",
+      "display": "桥旁的花开了吗？",
+      "text": "桥旁的花开了吗？",
+      "voice": {
+        "id": "zh-CN-YunxiNeural",
+        "rate": "+0%",
+        "pitch": "+14Hz",
+        "volume": "+0%"
+      },
+      "start_s": 56.66395833333333,
+      "end_s": 57.887145833333335,
+      "trim_start_s": 0.11658333333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2625000,
+          "text": "桥"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3625000,
+          "duration": 1125000,
+          "text": "旁"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4750000,
+          "duration": 750000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5625000,
+          "duration": 1875000,
+          "text": "花"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7500000,
+          "duration": 1500000,
+          "text": "开"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9000000,
+          "duration": 875000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9875000,
+          "duration": 3250000,
+          "text": "吗"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u014.mp3",
+      "hash": "bb021a636c82e71609cc8d1345b4e551ce7101a081f1b9def77804bce21e11ca",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr012_u015",
+      "speaker": "皮皮",
+      "speaker_id": "pipi",
+      "source_text": "“还没。我刚走过。”",
+      "display": "还没。我刚走过。",
+      "text": "还没。我刚走过。",
+      "voice": {
+        "id": "zh-CN-YunxiaNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 58.44714583333333,
+      "end_s": 60.5951875,
+      "trim_start_s": 0.12708333333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2875000,
+          "text": "还"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3875000,
+          "duration": 2750000,
+          "text": "没"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12250000,
+          "duration": 2000000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14250000,
+          "duration": 2125000,
+          "text": "刚"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16500000,
+          "duration": 4750000,
+          "text": "走过"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u015.mp3",
+      "hash": "47ab85a0986563af7468ec25487ab9cf03bdef6918fe3181ec75622f4ce76cef",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr012_u016",
+      "speaker": "小蝙蝠",
+      "speaker_id": "young_bat",
+      "source_text": "“那再等一会儿呢？”",
+      "display": "那再等一会儿呢？",
+      "text": "那再等一会儿呢？",
+      "voice": {
+        "id": "zh-CN-YunxiNeural",
+        "rate": "+0%",
+        "pitch": "+14Hz",
+        "volume": "+0%"
+      },
+      "start_s": 61.1551875,
+      "end_s": 62.209895833333334,
+      "trim_start_s": 0.21391666666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2375000,
+          "text": "那"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3500000,
+          "duration": 1250000,
+          "text": "再"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4750000,
+          "duration": 1250000,
+          "text": "等"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6125000,
+          "duration": 3375000,
+          "text": "一会儿"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9500000,
+          "duration": 3125000,
+          "text": "呢"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u016.mp3",
+      "hash": "49a2f987b142603c87a8678ac3a07feac31e569a5f481d2e5ccfe9f5a38dc52f",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr012_u017",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "风吹过，小蝙蝠把身体缩了缩。他昨夜飞过的树林、追着看的月亮，还有这会儿的晨风，一起变成了沉沉的困意。",
+      "display": "风吹过，小蝙蝠把身体缩了缩。他昨夜飞过的树林、追着看的月亮，还有这会儿的晨风，一起变成了沉沉的困意。",
+      "text": "风吹过，小蝙蝠把身体缩了缩。他昨夜飞过的树林、追着看的月亮，还有这会儿的晨风，一起变成了沉沉的困意。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 62.76989583333334,
+      "end_s": 72.756125,
+      "trim_start_s": 0.11410416666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2375000,
+          "text": "风"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3375000,
+          "duration": 2250000,
+          "text": "吹"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5625000,
+          "duration": 2625000,
+          "text": "过"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10875000,
+          "duration": 1875000,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12750000,
+          "duration": 4125000,
+          "text": "蝙蝠"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17125000,
+          "duration": 1250000,
+          "text": "把"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18500000,
+          "duration": 3250000,
+          "text": "身体"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22000000,
+          "duration": 2125000,
+          "text": "缩"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24125000,
+          "duration": 1000000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 25125000,
+          "duration": 3125000,
+          "text": "缩"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33875000,
+          "duration": 1625000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35500000,
+          "duration": 3875000,
+          "text": "昨夜"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 39625000,
+          "duration": 3250000,
+          "text": "飞过"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 42875000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 43875000,
+          "duration": 5875000,
+          "text": "树林"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 51375000,
+          "duration": 1875000,
+          "text": "追"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 53250000,
+          "duration": 1000000,
+          "text": "着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 54375000,
+          "duration": 2000000,
+          "text": "看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 56375000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 57375000,
+          "duration": 5000000,
+          "text": "月亮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 65125000,
+          "duration": 2625000,
+          "text": "还有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 67875000,
+          "duration": 3500000,
+          "text": "这会儿"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 71375000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 72375000,
+          "duration": 5250000,
+          "text": "晨风"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 80625000,
+          "duration": 4000000,
+          "text": "一起"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 84750000,
+          "duration": 3750000,
+          "text": "变成"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 88500000,
+          "duration": 750000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 89500000,
+          "duration": 3750000,
+          "text": "沉沉"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 93250000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 94250000,
+          "duration": 5375000,
+          "text": "困意"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u017.mp3",
+      "hash": "65ba6abb9f4037cb09c7b7917f3d8f850b78fe65619fced3b7985a4b6ba910a8",
+      "pause_after_s": 0.69
+    },
+    {
+      "unit_id": "fr012_u018",
+      "speaker": "小蝙蝠",
+      "speaker_id": "young_bat",
+      "source_text": "“我想等。可是眼皮总往下掉。”",
+      "display": "我想等。可是眼皮总往下掉。",
+      "text": "我想等。可是眼皮总往下掉。",
+      "voice": {
+        "id": "zh-CN-YunxiNeural",
+        "rate": "+0%",
+        "pitch": "+14Hz",
+        "volume": "+0%"
+      },
+      "start_s": 73.446125,
+      "end_s": 76.28239583333334,
+      "trim_start_s": 0.3272083333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 3375000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4375000,
+          "duration": 2000000,
+          "text": "想"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6375000,
+          "duration": 3375000,
+          "text": "等"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15375000,
+          "duration": 3000000,
+          "text": "可是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18500000,
+          "duration": 3750000,
+          "text": "眼皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22500000,
+          "duration": 1875000,
+          "text": "总"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24375000,
+          "duration": 3375000,
+          "text": "往下"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27750000,
+          "duration": 2750000,
+          "text": "掉"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u018.mp3",
+      "hash": "f9717325bf361ccbf8482afd3abf06b22b0a8cf84e91d1fb22cd9bcce4ef2685",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr012_u019",
+      "speaker": "蝙蝠妈妈",
+      "speaker_id": "bat_mother",
+      "source_text": "“花今天会开，明天也可能开。你想先回去，还是在这里再歇一会儿？”",
+      "display": "花今天会开，明天也可能开。你想先回去，还是在这里再歇一会儿？",
+      "text": "花今天会开，明天也可能开。你想先回去，还是在这里再歇一会儿？",
+      "voice": {
+        "id": "pt-BR-ThalitaMultilingualNeural",
+        "rate": "-10%",
+        "pitch": "-4Hz",
+        "volume": "+0%"
+      },
+      "start_s": 76.84239583333333,
+      "end_s": 84.36129166666667,
+      "trim_start_s": 0.06635416666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 694580,
+          "duration": 4027910,
+          "text": "花"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5277910,
+          "duration": 5277500,
+          "text": "今天"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10555410,
+          "duration": 1944580,
+          "text": "会"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12500000,
+          "duration": 3194580,
+          "text": "开"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18888750,
+          "duration": 5694580,
+          "text": "明天"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24583330,
+          "duration": 1666660,
+          "text": "也"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26250000,
+          "duration": 3472080,
+          "text": "可能"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29722080,
+          "duration": 3333330,
+          "text": "开"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 36805410,
+          "duration": 1805410,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 38611250,
+          "duration": 3472080,
+          "text": "想"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 42500000,
+          "duration": 3055410,
+          "text": "先"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 45555410,
+          "duration": 5555410,
+          "text": "回去"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 53611250,
+          "duration": 2916660,
+          "text": "还是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 56527910,
+          "duration": 1944160,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 58472080,
+          "duration": 5694580,
+          "text": "这里"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 64583330,
+          "duration": 2638750,
+          "text": "再"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 67222080,
+          "duration": 2500000,
+          "text": "歇"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 69722080,
+          "duration": 4861250,
+          "text": "一会儿"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u019.mp3",
+      "hash": "185371c0d91555ac2bf4f93a3716e5b38e6f04d42e628896cdf85dd8a5c39cdd",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr012_u020",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "小蝙蝠看向小桥，又看看身旁的妈妈。",
+      "display": "小蝙蝠看向小桥，又看看身旁的妈妈。",
+      "text": "小蝙蝠看向小桥，又看看身旁的妈妈。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 84.92129166666666,
+      "end_s": 88.28825,
+      "trim_start_s": 0.1055625,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2625000,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3625000,
+          "duration": 3875000,
+          "text": "蝙蝠"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7750000,
+          "duration": 1750000,
+          "text": "看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9500000,
+          "duration": 1500000,
+          "text": "向"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11125000,
+          "duration": 5750000,
+          "text": "小桥"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19000000,
+          "duration": 1125000,
+          "text": "又"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20250000,
+          "duration": 3250000,
+          "text": "看看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23750000,
+          "duration": 4000000,
+          "text": "身旁"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27750000,
+          "duration": 750000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28625000,
+          "duration": 4625000,
+          "text": "妈妈"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u020.mp3",
+      "hash": "af1bea87481ae9e9a804236d650a467c2783ca868340af354ebc71fb77361090",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr012_u021",
+      "speaker": "小蝙蝠",
+      "speaker_id": "young_bat",
+      "source_text": "“回去吧。但我还是想和皮皮一起看花。”",
+      "display": "回去吧。但我还是想和皮皮一起看花。",
+      "text": "回去吧。但我还是想和皮皮一起看花。",
+      "voice": {
+        "id": "zh-CN-YunxiNeural",
+        "rate": "+0%",
+        "pitch": "+14Hz",
+        "volume": "+0%"
+      },
+      "start_s": 88.84825,
+      "end_s": 91.919,
+      "trim_start_s": 0.20164583333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 3875000,
+          "text": "回去"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4875000,
+          "duration": 4125000,
+          "text": "吧"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14625000,
+          "duration": 1750000,
+          "text": "但"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16375000,
+          "duration": 750000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17250000,
+          "duration": 2000000,
+          "text": "还是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19375000,
+          "duration": 1375000,
+          "text": "想"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20750000,
+          "duration": 750000,
+          "text": "和"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21625000,
+          "duration": 2500000,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24375000,
+          "duration": 1750000,
+          "text": "一起"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26250000,
+          "duration": 1875000,
+          "text": "看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28125000,
+          "duration": 3500000,
+          "text": "花"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u021.mp3",
+      "hash": "7a45a4eeb4e9469a6652675dd23f9416845f380dec8544256f2a5e7820030b6a",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr012_u022",
+      "speaker": "皮皮",
+      "speaker_id": "pipi",
+      "source_text": "“你醒来的时候，我还没睡呢。傍晚我们也能见。”",
+      "display": "你醒来的时候，我还没睡呢。傍晚我们也能见。",
+      "text": "你醒来的时候，我还没睡呢。傍晚我们也能见。",
+      "voice": {
+        "id": "zh-CN-YunxiaNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 92.479,
+      "end_s": 96.88529166666666,
+      "trim_start_s": 0.12075,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1500000,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2625000,
+          "duration": 10000000,
+          "text": "醒来的时候"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14625000,
+          "duration": 2000000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16625000,
+          "duration": 1625000,
+          "text": "还"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18375000,
+          "duration": 1875000,
+          "text": "没"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20250000,
+          "duration": 2750000,
+          "text": "睡"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23000000,
+          "duration": 2125000,
+          "text": "呢"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30750000,
+          "duration": 3750000,
+          "text": "傍晚"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 34625000,
+          "duration": 2625000,
+          "text": "我们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37375000,
+          "duration": 1875000,
+          "text": "也"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 39250000,
+          "duration": 4500000,
+          "text": "能见"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u022.mp3",
+      "hash": "59713b703d7a3ffd72216b5b4219e7007e18192258e75977d677306dc933d749",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr012_u023",
+      "speaker": "小蝙蝠",
+      "speaker_id": "young_bat",
+      "source_text": "“真的？不用谁一直等到很困？”",
+      "display": "真的？不用谁一直等到很困？",
+      "text": "真的？不用谁一直等到很困？",
+      "voice": {
+        "id": "zh-CN-YunxiNeural",
+        "rate": "+0%",
+        "pitch": "+14Hz",
+        "volume": "+0%"
+      },
+      "start_s": 97.44529166666666,
+      "end_s": 100.05645833333334,
+      "trim_start_s": 0.140875,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2500000,
+          "text": "真"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3500000,
+          "duration": 2625000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11750000,
+          "duration": 3500000,
+          "text": "不用"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15250000,
+          "duration": 1875000,
+          "text": "谁"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17375000,
+          "duration": 1750000,
+          "text": "一直"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19250000,
+          "duration": 2000000,
+          "text": "等到"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21375000,
+          "duration": 1750000,
+          "text": "很"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23125000,
+          "duration": 4625000,
+          "text": "困"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u023.mp3",
+      "hash": "b85a21de5ccf8feb359176bd6f07708200549e0c541fabc016097e849ea69d48",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr012_u024",
+      "speaker": "皮皮",
+      "speaker_id": "pipi",
+      "source_text": "“不用。我晚饭后在这棵树下等你。”",
+      "display": "不用。我晚饭后在这棵树下等你。",
+      "text": "不用。我晚饭后在这棵树下等你。",
+      "voice": {
+        "id": "zh-CN-YunxiaNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 100.61645833333333,
+      "end_s": 103.94652083333334,
+      "trim_start_s": 0.12558333333333332,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4250000,
+          "text": "不用"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10875000,
+          "duration": 1625000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12625000,
+          "duration": 4250000,
+          "text": "晚饭"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16875000,
+          "duration": 2625000,
+          "text": "后"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20625000,
+          "duration": 1625000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22375000,
+          "duration": 1375000,
+          "text": "这"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23750000,
+          "duration": 1500000,
+          "text": "棵"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 25375000,
+          "duration": 1750000,
+          "text": "树"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27250000,
+          "duration": 3625000,
+          "text": "下等"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30875000,
+          "duration": 2250000,
+          "text": "你"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u024.mp3",
+      "hash": "1861c958d3021160f214d82d369d93a722f59a5f3a4306ca8efe870a717e4005",
+      "pause_after_s": 0.69
+    },
+    {
+      "unit_id": "fr012_u025",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "小蝙蝠和妈妈回到洞里。他找好挂着的位置，刚收拢翅膀，就睡着了。",
+      "display": "小蝙蝠和妈妈回到洞里。他找好挂着的位置，刚收拢翅膀，就睡着了。",
+      "text": "小蝙蝠和妈妈回到洞里。他找好挂着的位置，刚收拢翅膀，就睡着了。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 104.63652083333334,
+      "end_s": 111.29752083333334,
+      "trim_start_s": 0.10535416666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2750000,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3750000,
+          "duration": 5250000,
+          "text": "蝙蝠"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9250000,
+          "duration": 1375000,
+          "text": "和"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10750000,
+          "duration": 3125000,
+          "text": "妈妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14125000,
+          "duration": 3250000,
+          "text": "回到"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17500000,
+          "duration": 2500000,
+          "text": "洞"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20000000,
+          "duration": 2250000,
+          "text": "里"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27875000,
+          "duration": 1375000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29250000,
+          "duration": 3875000,
+          "text": "找好"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33375000,
+          "duration": 2000000,
+          "text": "挂"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35375000,
+          "duration": 1125000,
+          "text": "着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 36500000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37500000,
+          "duration": 5250000,
+          "text": "位置"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 45375000,
+          "duration": 2000000,
+          "text": "刚"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 47500000,
+          "duration": 3500000,
+          "text": "收拢"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 51125000,
+          "duration": 4750000,
+          "text": "翅膀"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 57875000,
+          "duration": 1250000,
+          "text": "就"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 59250000,
+          "duration": 5125000,
+          "text": "睡着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 64375000,
+          "duration": 2000000,
+          "text": "了"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u025.mp3",
+      "hash": "4bb90f1cc0f838fc7a4e00a9fc021894e9f5836c876b6a81aea156094f1f76ec",
+      "pause_after_s": 0.46
+    },
+    {
+      "unit_id": "fr012_u026",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "傍晚，皮皮带着小凳子坐在树下。天色一点点暗，小蝙蝠从洞口飞出来，轻轻绕了两圈。",
+      "display": "傍晚，皮皮带着小凳子坐在树下。天色一点点暗，小蝙蝠从洞口飞出来，轻轻绕了两圈。",
+      "text": "傍晚，皮皮带着小凳子坐在树下。天色一点点暗，小蝙蝠从洞口飞出来，轻轻绕了两圈。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 111.75752083333333,
+      "end_s": 120.292375,
+      "trim_start_s": 0.1140625,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 5000000,
+          "text": "傍晚"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9125000,
+          "duration": 3125000,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12500000,
+          "duration": 1500000,
+          "text": "带"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14000000,
+          "duration": 1000000,
+          "text": "着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15125000,
+          "duration": 6875000,
+          "text": "小凳子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23000000,
+          "duration": 1625000,
+          "text": "坐"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24625000,
+          "duration": 1500000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26250000,
+          "duration": 2500000,
+          "text": "树"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28750000,
+          "duration": 3000000,
+          "text": "下"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37375000,
+          "duration": 4250000,
+          "text": "天色"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 41875000,
+          "duration": 4875000,
+          "text": "一点点"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 46750000,
+          "duration": 2500000,
+          "text": "暗"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 52500000,
+          "duration": 1875000,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 54375000,
+          "duration": 4875000,
+          "text": "蝙蝠"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 59500000,
+          "duration": 1875000,
+          "text": "从"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 61500000,
+          "duration": 3500000,
+          "text": "洞口"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 65125000,
+          "duration": 2125000,
+          "text": "飞"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 67250000,
+          "duration": 3625000,
+          "text": "出来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 73125000,
+          "duration": 3625000,
+          "text": "轻轻"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 76875000,
+          "duration": 1750000,
+          "text": "绕"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 78625000,
+          "duration": 625000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 79375000,
+          "duration": 2375000,
+          "text": "两"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 81750000,
+          "duration": 3375000,
+          "text": "圈"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u026.mp3",
+      "hash": "76a92049072830722ddb3bb4ecc4a6ec84321cdf0aa2d89eb0e75866401797e2",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr012_u027",
+      "speaker": "皮皮",
+      "speaker_id": "pipi",
+      "source_text": "“这次睡够了吗？”",
+      "display": "这次睡够了吗？",
+      "text": "这次睡够了吗？",
+      "voice": {
+        "id": "zh-CN-YunxiaNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 120.852375,
+      "end_s": 122.1661875,
+      "trim_start_s": 0.13395833333333335,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2250000,
+          "text": "这"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3250000,
+          "duration": 1500000,
+          "text": "次"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4875000,
+          "duration": 2250000,
+          "text": "睡"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7125000,
+          "duration": 2250000,
+          "text": "够"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9375000,
+          "duration": 1000000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10375000,
+          "duration": 2750000,
+          "text": "吗"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u027.mp3",
+      "hash": "72b846f7df8798a036e5a11efd04b9d603158a1f698373055194919dbb0f7490",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr012_u028",
+      "speaker": "小蝙蝠",
+      "speaker_id": "young_bat",
+      "source_text": "“睡够了。你困不困？”",
+      "display": "睡够了。你困不困？",
+      "text": "睡够了。你困不困？",
+      "voice": {
+        "id": "zh-CN-YunxiNeural",
+        "rate": "+0%",
+        "pitch": "+14Hz",
+        "volume": "+0%"
+      },
+      "start_s": 122.7261875,
+      "end_s": 124.89125,
+      "trim_start_s": 0.12989583333333332,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2750000,
+          "text": "睡"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3750000,
+          "duration": 2000000,
+          "text": "够"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5750000,
+          "duration": 2250000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13625000,
+          "duration": 2000000,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15625000,
+          "duration": 1625000,
+          "text": "困"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17375000,
+          "duration": 1000000,
+          "text": "不"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18375000,
+          "duration": 3625000,
+          "text": "困"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u028.mp3",
+      "hash": "846e4929e977ec72535348174af38adf66ff5dd1d25d1fbae105db72c8910d20",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr012_u029",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "皮皮摇摇头，指给他看：小路边，一朵白花正在舒展开来。",
+      "display": "皮皮摇摇头，指给他看：小路边，一朵白花正在舒展开来。",
+      "text": "皮皮摇摇头，指给他看：小路边，一朵白花正在舒展开来。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 125.45125,
+      "end_s": 130.7556875,
+      "trim_start_s": 0.1106875,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4625000,
+          "text": "皮皮摇"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5750000,
+          "duration": 5625000,
+          "text": "摇头"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13125000,
+          "duration": 1750000,
+          "text": "指"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14875000,
+          "duration": 1375000,
+          "text": "给"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16375000,
+          "duration": 1375000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17750000,
+          "duration": 3000000,
+          "text": "看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23875000,
+          "duration": 6500000,
+          "text": "小路边"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33000000,
+          "duration": 1375000,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 34375000,
+          "duration": 1375000,
+          "text": "朵"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35875000,
+          "duration": 4750000,
+          "text": "白花"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 40875000,
+          "duration": 2875000,
+          "text": "正在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 43875000,
+          "duration": 4000000,
+          "text": "舒展"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 48000000,
+          "duration": 4625000,
+          "text": "开来"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u029.mp3",
+      "hash": "a09b54f399db06ee129b42e774006fe2aac8e09d230c26f3345bd8502fd61351",
+      "pause_after_s": 0.69
+    },
+    {
+      "unit_id": "fr012_u030",
+      "speaker": "小蝙蝠",
+      "speaker_id": "young_bat",
+      "source_text": "“这朵，是等我醒了才开的呀。”",
+      "display": "这朵，是等我醒了才开的呀。",
+      "text": "这朵，是等我醒了才开的呀。",
+      "voice": {
+        "id": "zh-CN-YunxiNeural",
+        "rate": "+0%",
+        "pitch": "+14Hz",
+        "volume": "+0%"
+      },
+      "start_s": 131.4456875,
+      "end_s": 133.78725,
+      "trim_start_s": 0.124,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2625000,
+          "text": "这"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3625000,
+          "duration": 4250000,
+          "text": "朵"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11000000,
+          "duration": 1875000,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13000000,
+          "duration": 875000,
+          "text": "等"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13875000,
+          "duration": 875000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14750000,
+          "duration": 2000000,
+          "text": "醒"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16750000,
+          "duration": 750000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17750000,
+          "duration": 1000000,
+          "text": "才"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18750000,
+          "duration": 1625000,
+          "text": "开"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20375000,
+          "duration": 750000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21125000,
+          "duration": 2625000,
+          "text": "呀"
+        }
+      ],
+      "source_mp3": "episodes/fr012/v001/audio/takes/fr012_u030.mp3",
+      "hash": "ef45e26e07c5cb6da949fb7cd2a31daf90f7bf33be0c978ac9ccf1de23a6c1f0",
+      "pause_after_s": 0.0
+    }
+  ],
+  "effects": []
+}
