@@ -1,0 +1,2716 @@
+{
+  "source_path": "docs/story-development/forest-residents/结构化JSON/series_v001.json",
+  "duration_s": 149.16,
+  "fps": 25,
+  "sample_rate": 48000,
+  "reading_sha256": "6983b4c4f6a400f7cf44f3db8efd38c967a822b1a598587c02328d881167a13e",
+  "mix_sha256": "5fdd908e45fcc0a256f29afafdca85e9a504d9d5b270a16848a909c0ee856641",
+  "tail_s": 8.040333333333336,
+  "units": [
+    {
+      "unit_id": "fr011_u001",
+      "speaker": "小兔弟弟",
+      "speaker_id": "rabbit_boy",
+      "source_text": "“妈妈，那个大大的东西在动。”",
+      "display": "妈妈，那个大大的东西在动。",
+      "text": "妈妈，那个大大的东西在动。",
+      "voice": {
+        "id": "zh-CN-YunxiNeural",
+        "rate": "-8%",
+        "pitch": "+12Hz",
+        "volume": "+0%"
+      },
+      "start_s": 1.05,
+      "end_s": 3.6160208333333332,
+      "trim_start_s": 0.15329166666666666,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 7472910,
+          "text": "妈妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12728330,
+          "duration": 2445830,
+          "text": "那个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15309580,
+          "duration": 3125000,
+          "text": "大大"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18434580,
+          "duration": 679160,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19250000,
+          "duration": 2717500,
+          "text": "东西"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22103330,
+          "duration": 1766250,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23869580,
+          "duration": 2173750,
+          "text": "动"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u001.mp3",
+      "hash": "e9eb3881e9656e0ebd3c731e6fb24abdb1e10de7520067e1cac09b0307a79b37",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr011_u002",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "小兔弟弟缩在窝里，眼睛刚睁开一点。以前，他只知道这里暖暖的，有干草的气味，还有一个熟悉的声音。",
+      "display": "小兔弟弟缩在窝里，眼睛刚睁开一点。以前，他只知道这里暖暖的，有干草的气味，还有一个熟悉的声音。",
+      "text": "小兔弟弟缩在窝里，眼睛刚睁开一点。以前，他只知道这里暖暖的，有干草的气味，还有一个熟悉的声音。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 4.176020833333333,
+      "end_s": 13.926729166666666,
+      "trim_start_s": 0.10472916666666666,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4125000,
+          "text": "小兔"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5250000,
+          "duration": 2875000,
+          "text": "弟弟"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8375000,
+          "duration": 1750000,
+          "text": "缩"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10125000,
+          "duration": 1625000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11875000,
+          "duration": 5000000,
+          "text": "窝里"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19125000,
+          "duration": 3625000,
+          "text": "眼睛"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23000000,
+          "duration": 2125000,
+          "text": "刚"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 25125000,
+          "duration": 3750000,
+          "text": "睁开"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29000000,
+          "duration": 4000000,
+          "text": "一点"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 38750000,
+          "duration": 5375000,
+          "text": "以前"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 46750000,
+          "duration": 1500000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 48250000,
+          "duration": 1750000,
+          "text": "只"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 50000000,
+          "duration": 4875000,
+          "text": "知道"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 55875000,
+          "duration": 2875000,
+          "text": "这里"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 58875000,
+          "duration": 4750000,
+          "text": "暖暖"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 63625000,
+          "duration": 2000000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 68375000,
+          "duration": 1750000,
+          "text": "有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 70125000,
+          "duration": 4000000,
+          "text": "干草"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 74125000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 75125000,
+          "duration": 4875000,
+          "text": "气味"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 82500000,
+          "duration": 2250000,
+          "text": "还有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 84875000,
+          "duration": 2000000,
+          "text": "一个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 87125000,
+          "duration": 4375000,
+          "text": "熟悉"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 91500000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 92500000,
+          "duration": 4625000,
+          "text": "声音"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u002.mp3",
+      "hash": "d861257ee03deaad6e2a70bda76b011447e7291e3572f4d563396025d0f995b4",
+      "pause_after_s": 0.33
+    },
+    {
+      "unit_id": "fr011_u003",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "今天，他看见了一团棕灰色。那团棕灰色越来越近，上面还有两个长长的影子。",
+      "display": "今天，他看见了一团棕灰色。那团棕灰色越来越近，上面还有两个长长的影子。",
+      "text": "今天，他看见了一团棕灰色。那团棕灰色越来越近，上面还有两个长长的影子。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 14.256729166666666,
+      "end_s": 21.554666666666666,
+      "trim_start_s": 0.09960416666666666,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 5625000,
+          "text": "今天"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9250000,
+          "duration": 1375000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10625000,
+          "duration": 3625000,
+          "text": "看见"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14250000,
+          "duration": 625000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15000000,
+          "duration": 1250000,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 16250000,
+          "duration": 2125000,
+          "text": "团"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18625000,
+          "duration": 6875000,
+          "text": "棕灰色"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31250000,
+          "duration": 1750000,
+          "text": "那"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33000000,
+          "duration": 2500000,
+          "text": "团"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35750000,
+          "duration": 5500000,
+          "text": "棕灰色"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 41500000,
+          "duration": 5125000,
+          "text": "越来越"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 46625000,
+          "duration": 2750000,
+          "text": "近"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 52625000,
+          "duration": 4250000,
+          "text": "上面"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 57000000,
+          "duration": 2375000,
+          "text": "还有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 59500000,
+          "duration": 1875000,
+          "text": "两"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 61375000,
+          "duration": 625000,
+          "text": "个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 62250000,
+          "duration": 4625000,
+          "text": "长长"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 66875000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 67875000,
+          "duration": 4625000,
+          "text": "影子"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u003.mp3",
+      "hash": "60e3e30f4fc1445bc7737de132fd8bc304d293c58c4107dcce1283d6c43e1230",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr011_u004",
+      "speaker": "兔妈妈",
+      "speaker_id": "rabbit_mother",
+      "source_text": "“你看见的是我呀。”",
+      "display": "你看见的是我呀。",
+      "text": "你看见的是我呀。",
+      "voice": {
+        "id": "zh-TW-HsiaoChenNeural",
+        "rate": "-8%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
+      "start_s": 22.11466666666667,
+      "end_s": 23.802229166666667,
+      "trim_start_s": 0.15816666666666668,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 1630410,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3353330,
+          "duration": 1902080,
+          "text": "看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5798750,
+          "duration": 2989160,
+          "text": "见的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8923750,
+          "duration": 1494580,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11097910,
+          "duration": 1630410,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13135830,
+          "duration": 3396660,
+          "text": "呀"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u004.mp3",
+      "hash": "464d26dc9c990dfb1c6b88337593a8df697cc92594161c9b9d22dff858e53c60",
+      "pause_after_s": 0.69
+    },
+    {
+      "unit_id": "fr011_u005",
+      "speaker": "小兔弟弟",
+      "speaker_id": "rabbit_boy",
+      "source_text": "“可妈妈是软软的。”",
+      "display": "可妈妈是软软的。",
+      "text": "可妈妈是软软的。",
+      "voice": {
+        "id": "zh-CN-YunxiNeural",
+        "rate": "-8%",
+        "pitch": "+12Hz",
+        "volume": "+0%"
+      },
+      "start_s": 24.492229166666668,
+      "end_s": 26.0244375,
+      "trim_start_s": 0.15141666666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 2717500,
+          "text": "可"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3760830,
+          "duration": 2989160,
+          "text": "妈妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7021660,
+          "duration": 1222910,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8380410,
+          "duration": 4483750,
+          "text": "软软"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12864160,
+          "duration": 2717500,
+          "text": "的"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u005.mp3",
+      "hash": "71c53fefacd2e8060b12f112717306a66fb2b86157657c7dc4ca38d2c9f65c2c",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr011_u006",
+      "speaker": "兔妈妈",
+      "speaker_id": "rabbit_mother",
+      "source_text": "“你靠过来摸一摸。”",
+      "display": "你靠过来摸一摸。",
+      "text": "你靠过来摸一摸。",
+      "voice": {
+        "id": "zh-TW-HsiaoChenNeural",
+        "rate": "-8%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
+      "start_s": 26.5844375,
+      "end_s": 28.226604166666668,
+      "trim_start_s": 0.15539583333333334,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 1630410,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3353330,
+          "duration": 1902080,
+          "text": "靠"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5527080,
+          "duration": 5298750,
+          "text": "过来摸"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11097910,
+          "duration": 4891250,
+          "text": "一摸"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u006.mp3",
+      "hash": "9dc72799ff912d69c99ac82faf327df14e26331b4943d54f996453e064bafdc6",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr011_u007",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "小兔弟弟往前拱了一点，鼻尖碰到熟悉的绒毛。他闻了闻，又把脸贴过去。",
+      "display": "小兔弟弟往前拱了一点，鼻尖碰到熟悉的绒毛。他闻了闻，又把脸贴过去。",
+      "text": "小兔弟弟往前拱了一点，鼻尖碰到熟悉的绒毛。他闻了闻，又把脸贴过去。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 28.786604166666667,
+      "end_s": 35.43027083333333,
+      "trim_start_s": 0.10570833333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4125000,
+          "text": "小兔"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5250000,
+          "duration": 2750000,
+          "text": "弟弟"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8250000,
+          "duration": 4125000,
+          "text": "往前"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12625000,
+          "duration": 1625000,
+          "text": "拱"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14250000,
+          "duration": 750000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15125000,
+          "duration": 4500000,
+          "text": "一点"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22250000,
+          "duration": 3375000,
+          "text": "鼻尖"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 25750000,
+          "duration": 3375000,
+          "text": "碰到"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29375000,
+          "duration": 3875000,
+          "text": "熟悉"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33250000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 34250000,
+          "duration": 4875000,
+          "text": "绒毛"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 44875000,
+          "duration": 1625000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 46500000,
+          "duration": 1625000,
+          "text": "闻"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 48125000,
+          "duration": 1250000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 49375000,
+          "duration": 3125000,
+          "text": "闻"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 54875000,
+          "duration": 1375000,
+          "text": "又"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 56250000,
+          "duration": 1625000,
+          "text": "把"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 57875000,
+          "duration": 1875000,
+          "text": "脸"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 60000000,
+          "duration": 2125000,
+          "text": "贴"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 62125000,
+          "duration": 4000000,
+          "text": "过去"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u007.mp3",
+      "hash": "d5003227eff30ab25ca799e609a2dcedd95e58af128301c6cc00596189f0e5ed",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr011_u008",
+      "speaker": "小兔弟弟",
+      "speaker_id": "rabbit_boy",
+      "source_text": "“真的是你。”",
+      "display": "真的是你。",
+      "text": "真的是你。",
+      "voice": {
+        "id": "zh-CN-YunxiNeural",
+        "rate": "-8%",
+        "pitch": "+12Hz",
+        "volume": "+0%"
+      },
+      "start_s": 35.990270833333334,
+      "end_s": 36.96147916666666,
+      "trim_start_s": 0.13983333333333334,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 8831660,
+          "text": "真的是你"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u008.mp3",
+      "hash": "320eb666b5733a50e5cd52b5cce7ead1ca28a290690fb259f737759224a5a545",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr011_u009",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "他重新抬起头。这次，大大的棕灰色没有那么吓人了。长长的影子，是妈妈的两只耳朵。",
+      "display": "他重新抬起头。这次，大大的棕灰色没有那么吓人了。长长的影子，是妈妈的两只耳朵。",
+      "text": "他重新抬起头。这次，大大的棕灰色没有那么吓人了。长长的影子，是妈妈的两只耳朵。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 37.521479166666666,
+      "end_s": 46.08260416666667,
+      "trim_start_s": 0.11270833333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1500000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2625000,
+          "duration": 4125000,
+          "text": "重新"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6875000,
+          "duration": 7250000,
+          "text": "抬起头"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19875000,
+          "duration": 5500000,
+          "text": "这次"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28625000,
+          "duration": 3125000,
+          "text": "大大"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31750000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32750000,
+          "duration": 7250000,
+          "text": "棕灰色"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 41000000,
+          "duration": 3000000,
+          "text": "没有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 44125000,
+          "duration": 1875000,
+          "text": "那么"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 46125000,
+          "duration": 4375000,
+          "text": "吓人"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 50500000,
+          "duration": 2000000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 58125000,
+          "duration": 4500000,
+          "text": "长长"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 62625000,
+          "duration": 750000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 63500000,
+          "duration": 5125000,
+          "text": "影子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 70875000,
+          "duration": 1375000,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 72375000,
+          "duration": 3375000,
+          "text": "妈妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 75750000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 76875000,
+          "duration": 3500000,
+          "text": "两只"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 80500000,
+          "duration": 4875000,
+          "text": "耳朵"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u009.mp3",
+      "hash": "93848e6d25a6ad6035eac31a79839869a02ed8b5bd4ec7d7377f22f612371765",
+      "pause_after_s": 0.46
+    },
+    {
+      "unit_id": "fr011_u010",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "窝边传来轻轻的沙响。皮皮送来一小把干草，停在门外，没有往里挤。",
+      "display": "窝边传来轻轻的沙响。皮皮送来一小把干草，停在门外，没有往里挤。",
+      "text": "窝边传来轻轻的沙响。皮皮送来一小把干草，停在门外，没有往里挤。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 46.54260416666666,
+      "end_s": 53.026125,
+      "trim_start_s": 0.11158333333333334,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2000000,
+          "text": "窝"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3000000,
+          "duration": 2750000,
+          "text": "边"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5875000,
+          "duration": 3375000,
+          "text": "传来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9500000,
+          "duration": 3500000,
+          "text": "轻轻"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13000000,
+          "duration": 750000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13875000,
+          "duration": 5625000,
+          "text": "沙响"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 25250000,
+          "duration": 3375000,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28750000,
+          "duration": 1750000,
+          "text": "送"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30500000,
+          "duration": 1125000,
+          "text": "来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31875000,
+          "duration": 1000000,
+          "text": "一"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32875000,
+          "duration": 1750000,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 34625000,
+          "duration": 1500000,
+          "text": "把"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 36250000,
+          "duration": 5500000,
+          "text": "干草"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 44250000,
+          "duration": 2000000,
+          "text": "停"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 46250000,
+          "duration": 1500000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 47875000,
+          "duration": 2125000,
+          "text": "门"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 50000000,
+          "duration": 2500000,
+          "text": "外"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 55125000,
+          "duration": 2375000,
+          "text": "没有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 57625000,
+          "duration": 4250000,
+          "text": "往里"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 61875000,
+          "duration": 2750000,
+          "text": "挤"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u010.mp3",
+      "hash": "e27c72db9d35d5e091db19a307fb851abebf313664d349100d577c57fd3ab489",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr011_u011",
+      "speaker": "皮皮",
+      "speaker_id": "pipi",
+      "source_text": "“他睡了吗？”",
+      "display": "他睡了吗？",
+      "text": "他睡了吗？",
+      "voice": {
+        "id": "zh-CN-YunxiaNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 53.586125,
+      "end_s": 54.5463125,
+      "trim_start_s": 0.1309375,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2000000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3000000,
+          "duration": 2625000,
+          "text": "睡"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5625000,
+          "duration": 1125000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6750000,
+          "duration": 2750000,
+          "text": "吗"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u011.mp3",
+      "hash": "dc21f9dcb58481d1f70bc0842be188ac57f3e96dc521d3f723de999225f93af2",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr011_u012",
+      "speaker": "兔妈妈",
+      "speaker_id": "rabbit_mother",
+      "source_text": "“刚醒。正在认识我呢。”",
+      "display": "刚醒。正在认识我呢。",
+      "text": "刚醒。正在认识我呢。",
+      "voice": {
+        "id": "zh-TW-HsiaoChenNeural",
+        "rate": "-8%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
+      "start_s": 55.1063125,
+      "end_s": 58.083645833333335,
+      "trim_start_s": 0.14672916666666666,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 2037910,
+          "text": "刚"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3353330,
+          "duration": 2445830,
+          "text": "醒"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15760830,
+          "duration": 4212080,
+          "text": "正在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20108750,
+          "duration": 1358750,
+          "text": "认"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21875000,
+          "duration": 1902080,
+          "text": "识"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24320830,
+          "duration": 1630410,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26494580,
+          "duration": 2581660,
+          "text": "呢"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u012.mp3",
+      "hash": "0d66944a0c13e29c1700bc5d3dc64ce06272a02a7952bac7ec8ffa1718669302",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr011_u013",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "小兔弟弟转过脑袋，门口有个亮亮的地方。那里也有两只长耳朵，可比妈妈远一些。",
+      "display": "小兔弟弟转过脑袋，门口有个亮亮的地方。那里也有两只长耳朵，可比妈妈远一些。",
+      "text": "小兔弟弟转过脑袋，门口有个亮亮的地方。那里也有两只长耳朵，可比妈妈远一些。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 58.64364583333333,
+      "end_s": 65.95433333333334,
+      "trim_start_s": 0.10570833333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 2625000,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3625000,
+          "duration": 1625000,
+          "text": "兔"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5375000,
+          "duration": 2875000,
+          "text": "弟弟"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8500000,
+          "duration": 1875000,
+          "text": "转"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10375000,
+          "duration": 1000000,
+          "text": "过"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11500000,
+          "duration": 4625000,
+          "text": "脑袋"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19375000,
+          "duration": 4750000,
+          "text": "门口"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24250000,
+          "duration": 1500000,
+          "text": "有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 25750000,
+          "duration": 625000,
+          "text": "个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26625000,
+          "duration": 4500000,
+          "text": "亮亮的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31250000,
+          "duration": 4125000,
+          "text": "地方"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 41125000,
+          "duration": 3125000,
+          "text": "那里"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 44375000,
+          "duration": 2500000,
+          "text": "也有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 47000000,
+          "duration": 2125000,
+          "text": "两"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 49125000,
+          "duration": 1000000,
+          "text": "只"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 50375000,
+          "duration": 2250000,
+          "text": "长"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 52625000,
+          "duration": 4875000,
+          "text": "耳朵"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 59625000,
+          "duration": 1625000,
+          "text": "可"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 61250000,
+          "duration": 1125000,
+          "text": "比"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 62500000,
+          "duration": 3000000,
+          "text": "妈妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 65750000,
+          "duration": 2500000,
+          "text": "远"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 68250000,
+          "duration": 4500000,
+          "text": "一些"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u013.mp3",
+      "hash": "6ae83167785b4f89a06921c2203af3088d454c11c94575d29aabf424ed43b38c",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr011_u014",
+      "speaker": "小兔弟弟",
+      "speaker_id": "rabbit_boy",
+      "source_text": "“那边还有一个妈妈？”",
+      "display": "那边还有一个妈妈？",
+      "text": "那边还有一个妈妈？",
+      "voice": {
+        "id": "zh-CN-YunxiNeural",
+        "rate": "-8%",
+        "pitch": "+12Hz",
+        "volume": "+0%"
+      },
+      "start_s": 66.51433333333334,
+      "end_s": 67.77604166666667,
+      "trim_start_s": 0.2926458333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 5162910,
+          "text": "那边"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6478330,
+          "duration": 2309580,
+          "text": "还有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8923750,
+          "duration": 1494580,
+          "text": "一个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10554160,
+          "duration": 5027080,
+          "text": "妈妈"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u014.mp3",
+      "hash": "3c44d73258cce0f19805949d1fd42f346aaaa538e6c516084cba72fc295e7635",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr011_u015",
+      "speaker": "皮皮",
+      "speaker_id": "pipi",
+      "source_text": "“我是皮皮。”",
+      "display": "我是皮皮。",
+      "text": "我是皮皮。",
+      "voice": {
+        "id": "zh-CN-YunxiaNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "start_s": 68.33604166666667,
+      "end_s": 69.35725,
+      "trim_start_s": 0.1385,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1875000,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2875000,
+          "duration": 1875000,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4875000,
+          "duration": 5000000,
+          "text": "皮皮"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u015.mp3",
+      "hash": "74f5838aaec9be141ee6065a96df37135c0c32af7b1038035772d31250f96e20",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr011_u016",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "小兔弟弟听见新声音，两只前爪在干草上动了动。他想再看仔细些，脑袋却歪到了妈妈身旁。",
+      "display": "小兔弟弟听见新声音，两只前爪在干草上动了动。他想再看仔细些，脑袋却歪到了妈妈身旁。",
+      "text": "小兔弟弟听见新声音，两只前爪在干草上动了动。他想再看仔细些，脑袋却歪到了妈妈身旁。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 69.91725,
+      "end_s": 78.7204375,
+      "trim_start_s": 0.1114375,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4375000,
+          "text": "小兔"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5500000,
+          "duration": 3750000,
+          "text": "弟弟"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9500000,
+          "duration": 3500000,
+          "text": "听见"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 13125000,
+          "duration": 2250000,
+          "text": "新"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15375000,
+          "duration": 5000000,
+          "text": "声音"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23750000,
+          "duration": 3500000,
+          "text": "两只"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27375000,
+          "duration": 4375000,
+          "text": "前爪"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32000000,
+          "duration": 1500000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33625000,
+          "duration": 4000000,
+          "text": "干草"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37625000,
+          "duration": 2375000,
+          "text": "上"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 40250000,
+          "duration": 1625000,
+          "text": "动"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 41875000,
+          "duration": 1125000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 43000000,
+          "duration": 2625000,
+          "text": "动"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 51250000,
+          "duration": 1625000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 52875000,
+          "duration": 2000000,
+          "text": "想"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 55125000,
+          "duration": 1375000,
+          "text": "再"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 56500000,
+          "duration": 2000000,
+          "text": "看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 58625000,
+          "duration": 3875000,
+          "text": "仔细"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 62500000,
+          "duration": 3000000,
+          "text": "些"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 68750000,
+          "duration": 3750000,
+          "text": "脑袋"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 72625000,
+          "duration": 1875000,
+          "text": "却"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 74500000,
+          "duration": 1875000,
+          "text": "歪"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 76500000,
+          "duration": 1625000,
+          "text": "到"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 78125000,
+          "duration": 750000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 79125000,
+          "duration": 2500000,
+          "text": "妈妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 81750000,
+          "duration": 5875000,
+          "text": "身旁"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u016.mp3",
+      "hash": "15c140252830244b84eb2e908887bf97b89ccd07e9f100c0175a62263b56aef4",
+      "pause_after_s": 0.69
+    },
+    {
+      "unit_id": "fr011_u017",
+      "speaker": "小兔弟弟",
+      "speaker_id": "rabbit_boy",
+      "source_text": "“为什么你有耳朵，他也有？”",
+      "display": "为什么你有耳朵，他也有？",
+      "text": "为什么你有耳朵，他也有？",
+      "voice": {
+        "id": "zh-CN-YunxiNeural",
+        "rate": "-8%",
+        "pitch": "+12Hz",
+        "volume": "+0%"
+      },
+      "start_s": 79.4104375,
+      "end_s": 82.1216875,
+      "trim_start_s": 0.14504166666666668,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 5842500,
+          "text": "为什么"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7837080,
+          "duration": 1222500,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9059580,
+          "duration": 1222910,
+          "text": "有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10418330,
+          "duration": 5434580,
+          "text": "耳朵"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19385830,
+          "duration": 2309580,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21695830,
+          "duration": 5706660,
+          "text": "也有"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u017.mp3",
+      "hash": "c96bb8b7d4966f076d3cabe8442e4b2cb7bc1c18340e6cebee7471e9077d0f17",
+      "pause_after_s": 0.69
+    },
+    {
+      "unit_id": "fr011_u018",
+      "speaker": "兔妈妈",
+      "speaker_id": "rabbit_mother",
+      "source_text": "“因为我们都是兔子。你也有。”",
+      "display": "因为我们都是兔子。你也有。",
+      "text": "因为我们都是兔子。你也有。",
+      "voice": {
+        "id": "zh-TW-HsiaoChenNeural",
+        "rate": "-8%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
+      "start_s": 82.8116875,
+      "end_s": 86.31902083333334,
+      "trim_start_s": 0.1535,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 1358750,
+          "text": "因"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2945830,
+          "duration": 1630410,
+          "text": "为"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4847910,
+          "duration": 1494580,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6478330,
+          "duration": 1630410,
+          "text": "们"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8380410,
+          "duration": 3532500,
+          "text": "都是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12048750,
+          "duration": 5842500,
+          "text": "兔子"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27581660,
+          "duration": 2445830,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30162910,
+          "duration": 1358750,
+          "text": "也"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 31793330,
+          "duration": 2445830,
+          "text": "有"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u018.mp3",
+      "hash": "978084325755d96dd48d52364b096d92e04777db1107660f4edafb02fc8c431c",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr011_u019",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "小兔弟弟试着扭头，可怎么转，也看不见自己的耳朵。",
+      "display": "小兔弟弟试着扭头，可怎么转，也看不见自己的耳朵。",
+      "text": "小兔弟弟试着扭头，可怎么转，也看不见自己的耳朵。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 86.87902083333333,
+      "end_s": 91.45091666666667,
+      "trim_start_s": 0.10366666666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 7125000,
+          "text": "小兔弟弟"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8375000,
+          "duration": 1625000,
+          "text": "试"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10000000,
+          "duration": 1125000,
+          "text": "着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11250000,
+          "duration": 5875000,
+          "text": "扭头"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19000000,
+          "duration": 1750000,
+          "text": "可"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 20875000,
+          "duration": 2750000,
+          "text": "怎么"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23625000,
+          "duration": 2875000,
+          "text": "转"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29500000,
+          "duration": 1250000,
+          "text": "也"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30875000,
+          "duration": 2125000,
+          "text": "看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33000000,
+          "duration": 3000000,
+          "text": "不见"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 36250000,
+          "duration": 2500000,
+          "text": "自己"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 38750000,
+          "duration": 1125000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 40000000,
+          "duration": 5375000,
+          "text": "耳朵"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u019.mp3",
+      "hash": "8ef9545add6be143e2531d9036b28bdd915610387458a3d260028e4f94ca7d31",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr011_u020",
+      "speaker": "小兔弟弟",
+      "speaker_id": "rabbit_boy",
+      "source_text": "“我的藏在哪里？”",
+      "display": "我的藏在哪里？",
+      "text": "我的藏在哪里？",
+      "voice": {
+        "id": "zh-CN-YunxiNeural",
+        "rate": "-8%",
+        "pitch": "+12Hz",
+        "volume": "+0%"
+      },
+      "start_s": 92.01091666666666,
+      "end_s": 93.12933333333334,
+      "trim_start_s": 0.289625,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 3260830,
+          "text": "我"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4304160,
+          "duration": 815410,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5255410,
+          "duration": 1902080,
+          "text": "藏"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7157500,
+          "duration": 1087080,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8380410,
+          "duration": 4891250,
+          "text": "哪里"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u020.mp3",
+      "hash": "371007ad32e2f970d719b0291184585492eea775ad85dc75bccd6c8c2e3ef5dc",
+      "pause_after_s": 0.69
+    },
+    {
+      "unit_id": "fr011_u021",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "妈妈轻轻碰了碰他的耳边。他感觉到了，耳朵跟着动了一下。",
+      "display": "妈妈轻轻碰了碰他的耳边。他感觉到了，耳朵跟着动了一下。",
+      "text": "妈妈轻轻碰了碰他的耳边。他感觉到了，耳朵跟着动了一下。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 93.81933333333333,
+      "end_s": 99.2185,
+      "trim_start_s": 0.11039583333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 3250000,
+          "text": "妈妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4500000,
+          "duration": 5000000,
+          "text": "轻轻"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9625000,
+          "duration": 2000000,
+          "text": "碰"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11625000,
+          "duration": 875000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12625000,
+          "duration": 1875000,
+          "text": "碰"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14500000,
+          "duration": 1250000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15750000,
+          "duration": 1125000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17000000,
+          "duration": 5250000,
+          "text": "耳边"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28000000,
+          "duration": 1375000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29500000,
+          "duration": 3500000,
+          "text": "感觉"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33000000,
+          "duration": 2375000,
+          "text": "到"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35375000,
+          "duration": 2375000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 40625000,
+          "duration": 3125000,
+          "text": "耳朵"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 43875000,
+          "duration": 2625000,
+          "text": "跟着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 46625000,
+          "duration": 2000000,
+          "text": "动"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 48625000,
+          "duration": 750000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 49500000,
+          "duration": 4125000,
+          "text": "一下"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u021.mp3",
+      "hash": "cd1635d768ee75b2fcd81cb20b320a08ba2e165fd65c8d41ff004a61ef6c7f8a",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr011_u022",
+      "speaker": "小兔弟弟",
+      "speaker_id": "rabbit_boy",
+      "source_text": "“在这儿！”",
+      "display": "在这儿！",
+      "text": "在这儿！",
+      "voice": {
+        "id": "zh-CN-YunxiNeural",
+        "rate": "-8%",
+        "pitch": "+12Hz",
+        "volume": "+0%"
+      },
+      "start_s": 99.7785,
+      "end_s": 100.50641666666667,
+      "trim_start_s": 0.13539583333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 2037910,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3081660,
+          "duration": 5027080,
+          "text": "这儿"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u022.mp3",
+      "hash": "bf77458f00c01dd7e0eaad2706a6e70c7e6adccf91e80bd4b99ee4166f0583f7",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr011_u023",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "皮皮把干草放好，和妈妈告别。小兔弟弟发现，门口那个有长耳朵的朋友，慢慢变小，最后看不见了。",
+      "display": "皮皮把干草放好，和妈妈告别。小兔弟弟发现，门口那个有长耳朵的朋友，慢慢变小，最后看不见了。",
+      "text": "皮皮把干草放好，和妈妈告别。小兔弟弟发现，门口那个有长耳朵的朋友，慢慢变小，最后看不见了。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 101.06641666666667,
+      "end_s": 110.3661875,
+      "trim_start_s": 0.11110416666666667,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 3375000,
+          "text": "皮皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4625000,
+          "duration": 1375000,
+          "text": "把"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6125000,
+          "duration": 3750000,
+          "text": "干草"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10000000,
+          "duration": 2125000,
+          "text": "放"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12125000,
+          "duration": 3375000,
+          "text": "好"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17750000,
+          "duration": 1375000,
+          "text": "和"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19250000,
+          "duration": 3000000,
+          "text": "妈妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22375000,
+          "duration": 5875000,
+          "text": "告别"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 34000000,
+          "duration": 4125000,
+          "text": "小兔"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 38250000,
+          "duration": 2375000,
+          "text": "弟弟"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 40750000,
+          "duration": 5000000,
+          "text": "发现"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 49125000,
+          "duration": 3625000,
+          "text": "门口"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 52875000,
+          "duration": 2375000,
+          "text": "那个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 55500000,
+          "duration": 1375000,
+          "text": "有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 57000000,
+          "duration": 2000000,
+          "text": "长"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 59000000,
+          "duration": 3000000,
+          "text": "耳朵"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 62000000,
+          "duration": 875000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 63000000,
+          "duration": 5000000,
+          "text": "朋友"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 70250000,
+          "duration": 3250000,
+          "text": "慢慢"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 73625000,
+          "duration": 2250000,
+          "text": "变"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 75875000,
+          "duration": 3250000,
+          "text": "小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 81625000,
+          "duration": 3250000,
+          "text": "最后"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 85125000,
+          "duration": 1875000,
+          "text": "看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 87000000,
+          "duration": 4000000,
+          "text": "不见"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 91000000,
+          "duration": 1875000,
+          "text": "了"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u023.mp3",
+      "hash": "afb3b103b3bc0f39647a6a268f4424e36119e5a553dba1a47962f917eb2cdad0",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr011_u024",
+      "speaker": "小兔弟弟",
+      "speaker_id": "rabbit_boy",
+      "source_text": "“他不见了。”",
+      "display": "他不见了。",
+      "text": "他不见了。",
+      "voice": {
+        "id": "zh-CN-YunxiNeural",
+        "rate": "-8%",
+        "pitch": "+12Hz",
+        "volume": "+0%"
+      },
+      "start_s": 110.9261875,
+      "end_s": 111.8603125,
+      "trim_start_s": 0.2690625,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 3396660,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4576250,
+          "duration": 3668330,
+          "text": "不见"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8244580,
+          "duration": 2853330,
+          "text": "了"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u024.mp3",
+      "hash": "bf290cb0f14e63707d85fc69a09e69411f0585c9e99e94b1eb187b81a999f0ba",
+      "pause_after_s": 0.69
+    },
+    {
+      "unit_id": "fr011_u025",
+      "speaker": "兔妈妈",
+      "speaker_id": "rabbit_mother",
+      "source_text": "“他走回家了。以后还会来看你。”",
+      "display": "他走回家了。以后还会来看你。",
+      "text": "他走回家了。以后还会来看你。",
+      "voice": {
+        "id": "zh-TW-HsiaoChenNeural",
+        "rate": "-8%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
+      "start_s": 112.5503125,
+      "end_s": 116.400625,
+      "trim_start_s": 0.147125,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 2037910,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3353330,
+          "duration": 3668330,
+          "text": "走回"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7701250,
+          "duration": 2309580,
+          "text": "家"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 10146660,
+          "duration": 2309580,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 22146660,
+          "duration": 1494580,
+          "text": "以"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24184580,
+          "duration": 2445830,
+          "text": "后"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 26902080,
+          "duration": 1902080,
+          "text": "还"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29076250,
+          "duration": 1630410,
+          "text": "会"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30842500,
+          "duration": 1630410,
+          "text": "来"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 33016250,
+          "duration": 1902080,
+          "text": "看"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35190410,
+          "duration": 2853330,
+          "text": "你"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u025.mp3",
+      "hash": "a8a0e66f36f9857ef7c246186a11a80d576c472e63406104df6841d33d96e6f3",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr011_u026",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "小兔弟弟又问了好几个问题。门为什么亮？草为什么有两种颜色？旁边那团小小的、还闭着眼睛的，是谁？",
+      "display": "小兔弟弟又问了好几个问题。门为什么亮？草为什么有两种颜色？旁边那团小小的、还闭着眼睛的，是谁？",
+      "text": "小兔弟弟又问了好几个问题。门为什么亮？草为什么有两种颜色？旁边那团小小的、还闭着眼睛的，是谁？",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 116.960625,
+      "end_s": 127.33316666666667,
+      "trim_start_s": 0.10570833333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 4000000,
+          "text": "小兔"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5125000,
+          "duration": 4875000,
+          "text": "弟弟"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 11000000,
+          "duration": 1875000,
+          "text": "又"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12875000,
+          "duration": 1375000,
+          "text": "问"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14250000,
+          "duration": 875000,
+          "text": "了"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 15375000,
+          "duration": 3375000,
+          "text": "好几"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18750000,
+          "duration": 875000,
+          "text": "个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 19750000,
+          "duration": 5125000,
+          "text": "问题"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 30625000,
+          "duration": 2000000,
+          "text": "门"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32875000,
+          "duration": 4375000,
+          "text": "为什么"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37250000,
+          "duration": 3000000,
+          "text": "亮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 45875000,
+          "duration": 2625000,
+          "text": "草"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 48500000,
+          "duration": 3875000,
+          "text": "为什么"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 52500000,
+          "duration": 1250000,
+          "text": "有"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 53875000,
+          "duration": 2125000,
+          "text": "两"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 56000000,
+          "duration": 1500000,
+          "text": "种"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 57625000,
+          "duration": 5375000,
+          "text": "颜色"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 68750000,
+          "duration": 3875000,
+          "text": "旁边"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 72750000,
+          "duration": 1125000,
+          "text": "那"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 73875000,
+          "duration": 2000000,
+          "text": "团"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 76125000,
+          "duration": 4500000,
+          "text": "小小"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 80625000,
+          "duration": 2250000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 85000000,
+          "duration": 1500000,
+          "text": "还"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 86500000,
+          "duration": 1500000,
+          "text": "闭"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 88000000,
+          "duration": 875000,
+          "text": "着"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 89000000,
+          "duration": 4625000,
+          "text": "眼睛"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 93625000,
+          "duration": 2000000,
+          "text": "的"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 98500000,
+          "duration": 1750000,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 100250000,
+          "duration": 3375000,
+          "text": "谁"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u026.mp3",
+      "hash": "a30afbcaa9a2578cda7f63862ecc17e227b7aa189a704c001e6b6930b0b435a4",
+      "pause_after_s": 0.46
+    },
+    {
+      "unit_id": "fr011_u027",
+      "speaker": "旁白",
+      "speaker_id": "narrator",
+      "source_text": "等妈妈回答最后一个问题时，他已经把头靠在她身边，眼皮慢慢合上了。",
+      "display": "等妈妈回答最后一个问题时，他已经把头靠在她身边，眼皮慢慢合上了。",
+      "text": "等妈妈回答最后一个问题时，他已经把头靠在她身边，眼皮慢慢合上了。",
+      "voice": {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      },
+      "start_s": 127.79316666666666,
+      "end_s": 133.7571875,
+      "trim_start_s": 0.11264583333333333,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1000000,
+          "duration": 1750000,
+          "text": "等"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 2750000,
+          "duration": 2625000,
+          "text": "妈妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5500000,
+          "duration": 3375000,
+          "text": "回答"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9125000,
+          "duration": 3625000,
+          "text": "最后"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12875000,
+          "duration": 1875000,
+          "text": "一个"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 14875000,
+          "duration": 3500000,
+          "text": "问题"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 18375000,
+          "duration": 3125000,
+          "text": "时"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 24000000,
+          "duration": 1375000,
+          "text": "他"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 25500000,
+          "duration": 2500000,
+          "text": "已经"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 28125000,
+          "duration": 4500000,
+          "text": "把头"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 32875000,
+          "duration": 1750000,
+          "text": "靠"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 34625000,
+          "duration": 1250000,
+          "text": "在"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 35875000,
+          "duration": 1250000,
+          "text": "她"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 37250000,
+          "duration": 5000000,
+          "text": "身边"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 44875000,
+          "duration": 3875000,
+          "text": "眼皮"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 49000000,
+          "duration": 3250000,
+          "text": "慢慢"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 52375000,
+          "duration": 5250000,
+          "text": "合上"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 57625000,
+          "duration": 1750000,
+          "text": "了"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u027.mp3",
+      "hash": "c7080082ab8d97c097d4b96a7d844f142ba4c8cc0797f908cf00ea56b5c1b40b",
+      "pause_after_s": 0.56
+    },
+    {
+      "unit_id": "fr011_u028",
+      "speaker": "兔妈妈",
+      "speaker_id": "rabbit_mother",
+      "source_text": "“那是你妹妹。等她也睁开眼，你可以告诉她，妈妈是什么样子。”",
+      "display": "那是你妹妹。等她也睁开眼，你可以告诉她，妈妈是什么样子。",
+      "text": "那是你妹妹。等她也睁开眼，你可以告诉她，妈妈是什么样子。",
+      "voice": {
+        "id": "zh-TW-HsiaoChenNeural",
+        "rate": "-8%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
+      "start_s": 134.3171875,
+      "end_s": 141.11966666666666,
+      "trim_start_s": 0.1460625,
+      "boundaries": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 2037910,
+          "text": "那"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3217500,
+          "duration": 1902080,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5391250,
+          "duration": 1358750,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7157500,
+          "duration": 4891250,
+          "text": "妹妹"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 21875000,
+          "duration": 1358750,
+          "text": "等"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 23777080,
+          "duration": 1766250,
+          "text": "她"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 25543330,
+          "duration": 1494580,
+          "text": "也"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 27445830,
+          "duration": 1222910,
+          "text": "睁"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 29483750,
+          "duration": 5434580,
+          "text": "开眼"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 38043330,
+          "duration": 1222910,
+          "text": "你"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 39945830,
+          "duration": 1766250,
+          "text": "可以"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 42391250,
+          "duration": 3804160,
+          "text": "告诉"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 46603330,
+          "duration": 3668330,
+          "text": "她"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 52853330,
+          "duration": 2037910,
+          "text": "妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 54891250,
+          "duration": 1630410,
+          "text": "妈"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 56657500,
+          "duration": 1222910,
+          "text": "是"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 58287910,
+          "duration": 3532500,
+          "text": "什么"
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 62364160,
+          "duration": 5162910,
+          "text": "样子"
+        }
+      ],
+      "source_mp3": "episodes/fr011/v001/audio/takes/fr011_u028.mp3",
+      "hash": "698a3eb9b39f398bfef62073846cb1bc5c58066d9c92d71040d4ba8b30585ce1",
+      "pause_after_s": 0.0
+    }
+  ],
+  "effects": []
+}
