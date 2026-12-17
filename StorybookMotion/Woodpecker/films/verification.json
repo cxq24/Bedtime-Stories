@@ -1,0 +1,78 @@
+{
+  "art": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "25/1",
+        "duration": "168.360000",
+        "nb_frames": "4209"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "duration": "168.360000",
+        "nb_frames": "7893"
+      }
+    ],
+    "sha256": "4120245e03844dcf6d1814649ff4da7778b9a64c71ed66b9152d3e6e10a48994",
+    "bytes": 86692072
+  },
+  "phone": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 540,
+        "height": 960,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "25/1",
+        "duration": "168.360000",
+        "nb_frames": "4209"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "duration": "168.360000",
+        "nb_frames": "7893"
+      }
+    ],
+    "sha256": "d0bc48a3d2a7ff950756ab4bdcef0fb6236ea7c926eb293161c35d0d95b04288",
+    "bytes": 20282910
+  },
+  "read": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "25/1",
+        "duration": "168.360000",
+        "nb_frames": "4209"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "duration": "168.360000",
+        "nb_frames": "7893"
+      }
+    ],
+    "sha256": "19ca05da14f241dd54d5cf010451ffdd96603e8c09d5c5bde85e8299d87dd945",
+    "bytes": 88522362
+  },
+  "checks": {
+    "duration": 168.36,
+    "story_frame_offset": 53,
+    "verified_source_files": 21,
+    "decoded_frames_per_copy": 4209,
+    "sampled_cards": 93
+  }
+}
