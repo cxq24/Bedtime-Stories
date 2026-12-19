@@ -1,5 +1,7 @@
 # Codex仓库执行约定
 
+新剪辑和模板先读[开书与翻页规范](StorybookMotion/TurningPages/README.md)。所有系列使用三秒内的逐集开场、同系列统一书装和正文翻页。开场、换画按此执行，页内角色表演按各系列单独处理。《森林居民》默认保留整幅水彩，以下分层动作要求只适用于明确的动态制作。
+
 ## 每次接手
 
 1. 先读[仓库工作台](WORKBENCH.md)，再运行 `python3 workbench/workbench.py queue --active` 和 `check`。
