@@ -1,6 +1,6 @@
 # 晚安绘本馆 · 开书与翻页剪辑规范
 
-[已确认的第二版](v2/FR004-paper-phone.mp4) · [对白随页示例代码](v2/render.py) · [第二版时间点](v2/RECORD.md) · [旧版对照](FR004-turn.mp4) · [绘本总规范](../../docs/production/PICTUREBOOK.md)
+[第一至四集完整工程](../ForestPages/README.md) · [四集开场连看](../ForestPages/openings.mp4) · [已确认的第二版](v2/FR004-paper-phone.mp4) · [对白随页示例代码](v2/render.py) · [第二版时间点](v2/RECORD.md) · [旧版对照](FR004-turn.mp4) · [绘本总规范](../../docs/production/PICTUREBOOK.md)
 
 新剪辑和模板都遵循一个约定。**一套故事用同一本书，每一集用不同的方式把孩子带进第一页。** 进入正文后，换画默认翻一张书页。旧版只供对照和复现，不批量回改。
 
