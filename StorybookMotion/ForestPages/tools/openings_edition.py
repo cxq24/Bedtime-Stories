@@ -1,7 +1,7 @@
 """First dialogue and first complete narration unit, at playback speed."""
 from pathlib import Path
 import os,subprocess as sp
-os.chdir(Path(__file__).resolve().parent)
+os.chdir(Path(__file__).resolve().parents[1])
 ins=[];fx=[];pairs=''
 for i,n in enumerate([388,346,319,377]):
     t=n/25

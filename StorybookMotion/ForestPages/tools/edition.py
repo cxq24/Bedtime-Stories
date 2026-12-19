@@ -7,7 +7,7 @@ import numpy as np, cv2 as cv
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 ep=int(sys.argv[1]); assert 2<=ep<=5
 args=sys.argv[2:];sys.argv=sys.argv[:2]
-D=Path(__file__).resolve().parent
+D=Path(__file__).resolve().parents[1]
 os.chdir(D)
 if ep==5:
     import moth as m

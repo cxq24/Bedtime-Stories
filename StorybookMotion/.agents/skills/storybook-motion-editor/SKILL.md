@@ -5,6 +5,8 @@ description: 在 Bedtime-Stories 中按系列和集号接手已改写的睡前�
 
 # 皮皮绘本剪辑
 
+单集素材、工程和样片归入 `StorybookMotion/系列目录/集号/版本/`。森林居民统一使用 `ForestPages/FRxxx/`，历史试片收在本集 legacy 下。根目录和 TurningPages 不存放单集文件。
+
 ## 接手
 
 从仓库根目录工作。先查 workbench/tasks.json 对应版本、授权与用户本次范围。读 [剪辑工作台](../../../README.md)、[交接单](../../../HANDOFF.md)、[开书和翻页](../../../TurningPages/README.md)、[剪辑验收](../../../EDITING.md)。不得仅凭已有剧本或计划推断视频已获授权。

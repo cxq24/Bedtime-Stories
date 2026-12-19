@@ -5,11 +5,11 @@ from functools import lru_cache
 import cv2 as cv, numpy as np
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 from scipy.signal import butter,sosfilt
-D=Path(__file__).resolve().parent
+D=Path(__file__).resolve().parents[1]
 os.chdir(D)
 (D/"tmp").mkdir(exist_ok=True)
 R=D.parents[1]
-sys.path.insert(0,str(D.parent/'TurningPages'))
+sys.path.insert(0,str(D/'FR004/legacy/page-tests'))
 import sample as b, book
 from curl import curl
 from paint import font
@@ -22,7 +22,7 @@ series=read(R/'docs/story-development/forest-residents/结构化JSON/series_v001
 assert series['id']==name and [q['text'] for q in series['utterances']]==[q['text'] for q in read(P/'script.snapshot.json')['utterances']]
 title=series['title']
 cues=read(P/'subtitles.ruby.json')['cues']
-A=D.parent/'Woodpecker/art'
+A=D/'FR004/legacy/watercolor/art'
 voice=[None,P/'audio/dialogue.mp3',P/'audio/dialogue.flac',P/'audio/dialogue-aac.m4a',A/'dialogue-aac.m4a'][ep]
 duration=[0,6824,4117,3743,4156][ep]; lead=51
 nframes=duration+lead

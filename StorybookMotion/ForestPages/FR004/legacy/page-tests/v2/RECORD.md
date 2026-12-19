@@ -12,7 +12,7 @@
 
 ## 复现
 
-在本目录运行 `python render.py` 和 `python verify.py`。依赖同[第一版](../RECORD.md)，需保留上级目录的 sample.py、FR004-turn.mp4 及 Woodpecker 的原素材和脚本。运行会重建本版两个视频，制作新版本请另存目录。脚本检查全片解码、音轨一致性、对白与无字页面及五个落页点。
+在本目录运行 `python render.py` 和 `python verify.py`。依赖同[第一版](../RECORD.md)，需保留上级目录的 sample.py、FR004-turn.mp4 及 相邻 watercolor 工程的原素材和脚本。运行会重建本版两个视频，制作新版本请另存目录。脚本检查全片解码、音轨一致性、对白与无字页面及五个落页点。
 
 [手机预览](FR004-paper-phone.mp4) · [高清样片](FR004-paper.mp4)
 

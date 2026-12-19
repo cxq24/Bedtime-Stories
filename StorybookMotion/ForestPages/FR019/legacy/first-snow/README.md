@@ -1,6 +1,6 @@
 # 森林居民 · 第一片雪
 
-[动画版](films/FirstSnow.mp4)　[拼音跟读版](films/FirstSnow-read.mp4)　[手机预览](films/FirstSnow-mobile.mp4)
+[返回第十九集](../../README.md) · [原工程包](FirstSnow-project.zip) · [动画版](films/FirstSnow.mp4)　[拼音跟读版](films/FirstSnow-read.mp4)　[手机预览](films/FirstSnow-mobile.mp4)
 
 竖屏 9∶16，58.60 秒，25 帧/秒。两个主版本均为 720 × 1280，手机预览为 432 × 768。可用本地播放器直接打开。此目录为独立试片，所有输入、程序与成片在目录内自足。
 

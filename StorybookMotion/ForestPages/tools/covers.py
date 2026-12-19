@@ -1,10 +1,10 @@
 from pathlib import Path
 import json
 from PIL import Image,ImageDraw,ImageFont,ImageOps
-D=Path(__file__).resolve().parent;R=D.parents[1]
+D=Path(__file__).resolve().parents[1];R=D.parents[1]
 (D/"tmp").mkdir(exist_ok=True)
 episodes=json.loads((R/'docs/story-development/forest-residents/结构化JSON/series_v001.json').read_text())['episodes']
-covers=[('episodes/fr001/v001/images/S01.jpg',('团团的','新家在哪儿？')),('episodes/fr002/v001/images/S01.png',('今晚谁来','守着蛋？')),('episodes/fr003/v003/art/03.jpg',('谁把大家','都吓跑了？')),('StorybookMotion/Woodpecker/art/02.jpg',('红羽毛','照够了吗？'))]
+covers=[('episodes/fr001/v001/images/S01.jpg',('团团的','新家在哪儿？')),('episodes/fr002/v001/images/S01.png',('今晚谁来','守着蛋？')),('episodes/fr003/v003/art/03.jpg',('谁把大家','都吓跑了？')),('StorybookMotion/ForestPages/FR004/legacy/watercolor/art/02.jpg',('红羽毛','照够了吗？'))]
 sheet=Image.new('RGB',(944,420))
 for i,(path,lines) in enumerate(covers):
     assert ''.join(lines)==episodes[i]['title']

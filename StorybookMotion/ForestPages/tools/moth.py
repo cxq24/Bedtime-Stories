@@ -5,8 +5,8 @@ import sys,math,bisect,re,json,subprocess as sp,wave
 import numpy as np,cv2 as cv
 from scipy.signal import butter,sosfilt
 from PIL import Image,ImageDraw
-D=Path(__file__).resolve().parent;R=D.parents[1]
-sys.path.insert(0,str(D.parent/'TurningPages'))
+D=Path(__file__).resolve().parents[1];R=D.parents[1]
+sys.path.insert(0,str(D/'FR004/legacy/page-tests'))
 import sample as b,book
 from paint import font
 cv.setNumThreads(1)

@@ -2,6 +2,14 @@
 
 接手已定稿的故事和素材，在此完成剪辑、模板、封面排版、成片技术检查与归档。这里是视频制作的唯一规范入口。根目录负责接单、授权、故事、资产和任务状态。仅做剪辑时无需从根目录其他 MD 推断版式。
 
+## 按系列找工程
+
+[森林居民 · FR001–FR020](ForestPages/README.md)　·　[第四集《红羽毛照够了吗？》](ForestPages/FR004/README.md)　·　[第十九集《第一片雪落下来了》](ForestPages/FR019/README.md)　·　[全部成片](../剪辑素材库/README.md)
+
+- 单集文件统一放在 `系列/集号/版本/`，早期样片和可复现的历史工程放在同集的 `legacy/`。不得在此目录按单集标题、人物或物件另开文件夹。
+- [TurningPages](TurningPages/README.md) 只维护跨系列的开书、翻页和固定页眉规范。各系列的共用脚本放在系列的 tools 下。
+- 分集 README 由 catalog.py 根据成片登记生成。已有交付保留原文件，通过单集页查找。不要把试片或旧版无字幕视频当作当前版。
+
 ## 调用剪辑 Skill
 
 使用 [storybook-motion-editor](.agents/skills/storybook-motion-editor/SKILL.md)。根目录的同名入口链接到这里。新系列先按集号取计划，已制作的旧集按实际工程取材。以下命令从仓库根目录执行，只检查和导出前期计划。
@@ -24,7 +32,7 @@ python3 StorybookMotion/.agents/skills/storybook-motion-editor/scripts/prepare.p
 
 1. 完成单集检查，使用 StorybookMotion/系列目录/篇号/版本/video.mp4。新版本同时保存 RECORD.md。可配 phone.mp4、clean.mp4、cover.png、发布文案.md、subtitles.srt、timeline.json 和 checks.json。沿用前三秒开场和固定页眉的制作规则。不要将预告、试音、无字版或局部试剪当成正片。
 2. 在 [video_catalog.json](../workbench/video_catalog.json) 找到大写篇号，把本次主片的仓库相对路径放在列表第一位。其他版本按新到旧保留。只有指定为当前交付时才更换首项。新系列须在故事库登记。先将本次交付文件加入 Git 索引，注意只添加已授权的视频。
-3. 在仓库根目录执行以下命令。先更新故事库，再生成剪辑素材库。两份目录和登记表与成片同次提交。不要手动修改生成的 Markdown。
+3. 在仓库根目录执行以下命令。先更新故事库，再生成剪辑素材库。两份目录、更新过的 ForestPages/FRxxx/README.md 和登记表与成片同次提交。不要手动修改生成的 Markdown。
 
 ```sh
 python3 .agents/skills/bedtime-story-studio/scripts/library.py build
@@ -34,7 +42,7 @@ python3 StorybookMotion/catalog.py check
 python3 .agents/skills/bedtime-story-studio/scripts/library.py check
 ```
 
-4. 检查系列页、单集页、封面与视频的对应关系。目录校验只检查链接目标与版本。推送后确认远端路径及权限，完整解码、试听和验收仍按剪辑规范执行。
+4. 检查系列页、单集页、封面与视频的对应关系。目录校验检查分集路径、链接目标和版本。推送后确认远端路径及权限，完整解码、试听和验收仍按剪辑规范执行。
 
 ## 分工与示例
 

@@ -6,7 +6,7 @@ from types import SimpleNamespace
 import numpy as np, cv2 as cv
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 HERE=Path(__file__).resolve().parent
-sys.path.insert(0,str(HERE.parents[1]))
+sys.path.insert(0,str(HERE.parents[1]/'tools'))
 args=sys.argv[1:]; sys.argv=['build.py','1']
 import build as m, curl
 from build import b, font, cues, units, lead, duration, turns, speech

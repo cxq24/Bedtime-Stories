@@ -11,7 +11,7 @@
 | 01 | episodes/fr001/v001 的 storyboard.json、images 和 audio/dialogue.mp3。依据 audio/timeline.json 的原始词边界重新断行，合并落单标点。 | 22 | 38 | 44.84 秒 |
 | 02 | episodes/fr002/v003 的字幕和 audio/dialogue.flac。按剧情取 fr002/v001/images 的 11 幅整画，守巢换人时回到对应视角。 | 14 | 34 | 25.68 秒 |
 | 03 | episodes/fr003/v003 的 art、audio/dialogue-aac.m4a 和 checks/source-stills.json。按“再问问旁边的人”衔接下一幅画。 | 12 | 26 | 77.84 秒 |
-| 04 | episodes/fr004/v003 的字幕和 render.py 页序，StorybookMotion/Woodpecker/art 的原画与 dialogue-aac.m4a。保留已确认的开书及前五次翻页时机。 | 19 | 25 | 16.84 秒 |
+| 04 | episodes/fr004/v003 的字幕和 render.py 页序，StorybookMotion/ForestPages/FR004/legacy/watercolor/art 的原画与 dialogue-aac.m4a。保留已确认的开书及前五次翻页时机。 | 19 | 25 | 16.84 秒 |
 
 每集 FR 目录附 timeline.json 和 checks.json。前者给出原画路径、每张角色卡与翻页帧号，后者记录输入音轨和输出文件的 SHA-256。开场合辑依次保留 159、172、169、171 帧，连续播放 26.84 秒。
 

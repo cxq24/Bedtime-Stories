@@ -2,7 +2,7 @@
 from pathlib import Path
 from PIL import Image,ImageDraw,ImageFont,ImageCms
 import hashlib,shutil,zipfile,json,sys
-D=Path(__file__).resolve().parent
+D=Path(__file__).resolve().parents[1]
 R=D.parents[1]
 def extra():
     dest=D/'FR005/header-v1'

@@ -2,7 +2,7 @@
 from pathlib import Path
 import subprocess as sp
 import os
-os.chdir(Path(__file__).resolve().parent)
+os.chdir(Path(__file__).resolve().parents[1])
 inputs, filters = [], []
 streams = ''
 for i,frames in enumerate([159,172,169,171]):
