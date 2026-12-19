@@ -1,6 +1,6 @@
 # FR003　谁把大家都吓跑了？
 
-[高清成片](video.mp4) · [手机预览](phone.mp4) · [封面](../cover.png) · [原有文案](../发布文案.md) · [时间线](timeline.json) · [技术复核](checks.json)
+[高清成片](video.mp4) · [手机预览](phone.mp4) · [发布封面](../publish-v1/cover.png) · [发布文案](../publish-v1/发布文案.md) · [时间线](timeline.json) · [技术复核](checks.json)
 
 用户确认第一集固定页眉后，授权重剪第二至第五集。参见[本批工程和制作说明](../../HeaderBatch.md)及[规范](../../../TurningPages/README.md)。
 

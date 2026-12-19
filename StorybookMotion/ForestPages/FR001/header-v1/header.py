@@ -296,7 +296,7 @@ def picture(f):
 def render():
     # Copy the exact AAC stream (intro, voice, foley, tail) from the first release.
     def writer(name,size,quality,rate):
-        return sp.Popen(['ffmpeg','-nostdin','-y','-v','error','-f','rawvideo','-pix_fmt','yuv420p','-s',size,'-r','25','-i','-','-i','../video.mp4','-map','0:v:0','-map','1:a:0','-c:v','libx264','-threads','3' if name=='video' else '1','-preset','veryfast','-crf',str(quality),'-maxrate',str(rate)+'k','-bufsize',str(rate*2)+'k','-g','250','-colorspace','smpte170m','-color_primaries','bt709','-color_trc','bt709','-c:a','copy','-movflags','+faststart',str(HERE/(name+'.mp4'))],stdin=sp.PIPE)
+        return sp.Popen(['ffmpeg','-nostdin','-y','-v','error','-f','rawvideo','-pix_fmt','yuv420p','-s',size,'-r','25','-i','-','-i','../initial-v1/video.mp4','-map','0:v:0','-map','1:a:0','-c:v','libx264','-threads','3' if name=='video' else '1','-preset','veryfast','-crf',str(quality),'-maxrate',str(rate)+'k','-bufsize',str(rate*2)+'k','-g','250','-colorspace','smpte170m','-color_primaries','bt709','-color_trc','bt709','-c:a','copy','-movflags','+faststart',str(HERE/(name+'.mp4'))],stdin=sp.PIPE)
     full=writer('video','1080x1920',18,2490);small=writer('phone','540x960',21,920)
     f=-lead
     while f<duration:

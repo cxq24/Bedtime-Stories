@@ -7,7 +7,7 @@ inputs, filters = [], []
 streams = ''
 for i,frames in enumerate([159,172,169,171]):
     duration=frames/25
-    inputs += ['-threads','2','-t',str(duration),'-i',f'FR00{i+1}/video.mp4']
+    inputs += ['-threads','2','-t',str(duration),'-i',f'FR00{i+1}/initial-v1/video.mp4']
     filters += [f'[{i}:v]trim=end_frame={frames},setpts=PTS-STARTPTS[v{i}]',
                 f'[{i}:a]atrim=duration={duration},asetpts=PTS-STARTPTS,afade=t=out:st={duration-.08:.2f}:d=0.08[a{i}]']
     streams += f'[v{i}][a{i}]'

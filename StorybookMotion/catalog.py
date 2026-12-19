@@ -22,6 +22,10 @@ def version(movie):
     folder = movie.parent.name
     if movie.parts[0] == 'Outputs':
         return folder.rsplit('-', 1)[-1]
+    if folder=='initial-v1':
+        return '初版翻页（无顶部旁白）'
+    if folder=='header-v2':
+        return '固定页眉 v2 · 微留白'
     if folder.startswith('header-v'):
         return '固定页眉 ' + folder.split('-')[-1]
     return '初版翻页' if movie.parent.parent.name == 'ForestPages' else folder
@@ -161,9 +165,6 @@ def pages(files, entries, series, raw, folders):
 
             cover=pick('封面_发布版v002.png','cover.png','cover.jpg','封面.jpg')
             copy=pick('发布文案.md','平台文案.md')
-            if folder.name=='header-v1' and uid in ('FR001','FR002','FR003','FR004'):
-                cover=cover or folder.parent/'cover.png'
-                copy=copy or folder.parent/'发布文案.md'
             edition=editions.get((uid,str(movie)))
             headline=None
             if edition:
@@ -209,6 +210,25 @@ def pages(files, entries, series, raw, folders):
     yield Path('README.md'),'\n'.join(home)+'\n'
 
 
+def check_downloads(files, entries):
+    # Historical direct URLs must always serve the same files as the current edition.
+    raw = subprocess.check_output(['git','ls-files','--stage','-z','--','StorybookMotion/ForestPages'],cwd=ROOT)
+    blobs = {}
+    for item in raw.decode().split('\0'):
+        if item:
+            meta, path = item.split('\t',1)
+            blobs[path] = meta.split()[1]
+    for uid in ('FR001','FR002','FR003','FR004'):
+        directory = FOREST.relative_to(ROOT)/uid
+        current = Path(entries[uid][0]).parent
+        for name in ('video.mp4','phone.mp4'):
+            direct, master = str(directory/name), str(current/name)
+            if direct not in files or master not in files or blobs[direct]!=blobs[master]:
+                raise ValueError(f'{direct} 须与当前版本 {master} 同步，检查暂存区')
+            if subprocess.run(['git','diff','--quiet','--',direct,master],cwd=ROOT).returncode:
+                raise ValueError(f'{uid} 视频还有未暂存的改动')
+
+
 def check_layout(files):
     """Check episode media in the editor tree, leaving old Outputs paths intact."""
     for filename in files:
@@ -232,6 +252,7 @@ def main():
     cfg=read(ROOT/'workbench/profiles.json')
     raw=cfg['repository'].rstrip('/')+'/raw/refs/heads/'+cfg['branch']+'/'
     index=read(INDEX)
+    check_downloads(files,index)
     folders={}
     expected=dict(pages(files,index,catalog(ROOT),raw,folders))
     extra={p.relative_to(DEST) for p in DEST.rglob('*.md')}-set(expected)

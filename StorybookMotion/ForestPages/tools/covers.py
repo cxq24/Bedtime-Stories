@@ -8,7 +8,7 @@ covers=[('episodes/fr001/v001/images/S01.jpg',('团团的','新家在哪儿？')
 sheet=Image.new('RGB',(944,420))
 for i,(path,lines) in enumerate(covers):
     assert ''.join(lines)==episodes[i]['title']
-    out=D/f'FR00{i+1}'
+    out=D/f'FR00{i+1}'/'initial-v1'
     out.mkdir(exist_ok=True)
     im=ImageOps.fit(Image.open(R/path).convert('RGB'),(1080,1920),method=Image.Resampling.LANCZOS)
     # Lower the empty ground under the artwork so the title never masks a face.

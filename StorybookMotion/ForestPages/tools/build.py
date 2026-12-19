@@ -15,7 +15,7 @@ from curl import curl
 from paint import font
 cv.setNumThreads(1)
 ep=int(sys.argv[1]); name=f'FR{ep:03}'
-folder=D/name;folder.mkdir(exist_ok=True)
+folder=D/name/'initial-v1';folder.mkdir(exist_ok=True,parents=True)
 P=R/'episodes'/name.lower()/('v001' if ep==1 else 'v003')
 def read(p):return json.loads(p.read_text())
 series=read(R/'docs/story-development/forest-residents/结构化JSON/series_v001.json')['episodes'][ep-1]

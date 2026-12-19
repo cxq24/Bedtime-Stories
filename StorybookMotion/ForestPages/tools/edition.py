@@ -303,7 +303,7 @@ def render():
         raise FileExistsError(f'Inspect existing output before rendering in {HERE}')
     # FR002–004 reuse AAC. Later chapters mix page sounds with the source reading.
     def writer(name,size,quality,rate):
-        return sp.Popen(['ffmpeg','-nostdin','-y','-v','error','-f','rawvideo','-pix_fmt','yuv420p','-s',size,'-r','25','-i','-','-i',str(HERE.parent/'video.mp4') if ep<5 else str(temp/(m.name+'.wav')),'-map','0:v:0','-map','1:a:0','-c:v','libx264','-threads','3' if name=='video' else '1','-preset','veryfast','-crf',str(quality),'-maxrate',str(rate)+'k','-bufsize',str(rate*2)+'k','-g','250','-colorspace','smpte170m','-color_primaries','bt709','-color_trc','bt709','-c:a','copy' if ep<5 else 'aac','-b:a','144k','-movflags','+faststart',str(HERE/(name+'.mp4'))],stdin=sp.PIPE)
+        return sp.Popen(['ffmpeg','-nostdin','-y','-v','error','-f','rawvideo','-pix_fmt','yuv420p','-s',size,'-r','25','-i','-','-i',str(HERE.parent/'initial-v1'/'video.mp4') if ep<5 else str(temp/(m.name+'.wav')),'-map','0:v:0','-map','1:a:0','-c:v','libx264','-threads','3' if name=='video' else '1','-preset','veryfast','-crf',str(quality),'-maxrate',str(rate)+'k','-bufsize',str(rate*2)+'k','-g','250','-colorspace','smpte170m','-color_primaries','bt709','-color_trc','bt709','-c:a','copy' if ep<5 else 'aac','-b:a','144k','-movflags','+faststart',str(HERE/(name+'.mp4'))],stdin=sp.PIPE)
     if ep>=5:m.audio()
     full=writer('video','1080x1920',18,2490);small=writer('phone','540x960',21,920)
     f=-lead

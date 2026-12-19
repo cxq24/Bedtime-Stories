@@ -4,9 +4,9 @@ import hashlib,shutil
 def digest(path):return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 def audio(fn):return hashlib.sha256(sp.check_output(['ffmpeg','-v','error','-i',str(fn),'-map','0:a','-c:a','copy','-f','adts','-'])).hexdigest()
 def verify():
-    base=audio(HERE.parent/'video.mp4') if ep<5 else audio(HERE/'video.mp4')
+    base=audio(HERE.parent/'initial-v1'/'video.mp4') if ep<5 else audio(HERE/'video.mp4')
     if ep<5:
-        original=json.loads((HERE.parent/'timeline.json').read_text())
+        original=json.loads((HERE.parent/'initial-v1'/'timeline.json').read_text())
         assert turns==[tuple(k-lead for k in p['turnBefore']) for p in original['pages'][1:]]
     data=dict(episode=m.name,title=m.title,fps=25,voiceOffset=lead,frames=duration+lead,
         headerHeight=Y,aperture=[56,A,1024,bottom],
@@ -18,7 +18,7 @@ def verify():
             row.update(action=beat[2],artKey=beat[0],sourceCrop=m.raw_crop(beat[0]))
         data.update(opening=m.hook,firstFullPage=71,sourceAudioSHA256=digest(m.voice),
                     originalUnits=len(units),originalFrames=duration)
-    result={'audioSHA256':base,'audioSource':str((m.voice if ep>=5 else HERE.parent/'video.mp4').relative_to(m.R)),
+    result={'audioSHA256':base,'audioSource':str((m.voice if ep>=5 else HERE.parent/'initial-v1'/'video.mp4').relative_to(m.R)),
             'audioCopied':ep<5,'introFrames':71,'episode':m.name,'originalTurns':ep<5,'videos':{}}
     assert all(not state(f)[0] for c in speech for f in range(c['start'],c['end']))
     assert all(m.cue_at((c['start']+c['end'])//2,c['page']) is c for c in speech)

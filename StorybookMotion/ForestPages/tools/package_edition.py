@@ -19,14 +19,16 @@ def package(out):
     out.mkdir(parents=True,exist_ok=True)
     with zipfile.ZipFile(out/'Forest-02-05.zip','w') as z:
         for i in range(2,6):
-            name=f'FR00{i}';p=D/name/'header-v1'
+            name=f'FR00{i}'
+            active=json.loads((R/'workbench/video_catalog.json').read_text())[name][0]
+            p=(R/active).parent
             check=json.loads((p/'checks.json').read_text())
             for source,target in [('phone','-mobile'),('video','-HD')]:
                 dest=out/(name+target+'.mp4')
                 shutil.copyfile(p/(source+'.mp4'),dest)
                 assert hashlib.sha256(dest.read_bytes()).hexdigest()==check['videos'][source]['sha256']
             for f in ['video.mp4','cover.png','发布文案.md']:
-                file=p/f if (p/f).exists() else p.parent/f
+                file=p/f if f=='video.mp4' else p.parent/'publish-v1'/f
                 z.write(file,name+'/'+f)
     with zipfile.ZipFile(out/'Forest-02-05.zip') as z:assert z.testzip()==None and len(z.namelist())==12
 if __name__=='__main__':

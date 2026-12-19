@@ -6,7 +6,7 @@ def sha(path):
 def audio(fn):
     return hashlib.sha256(sp.check_output(['ffmpeg','-v','error','-i',str(fn),'-map','0:a','-c:a','copy','-f','adts','-'])).hexdigest()
 def verify():
-    base=audio('../video.mp4')
+    base=audio('../initial-v1/video.mp4')
     result={}
     for name in ['phone','video']:
         path=HERE/(name+'.mp4')
@@ -19,7 +19,7 @@ def verify():
         sp.run(['ffmpeg','-v','error','-xerror','-threads','3','-i',str(path),'-f','null','-'],check=True)
         result[name]=dict(file=path.name,bytes=path.stat().st_size,sha256=sha(path),frames=int(a['nb_frames']),decoded=True)
         print(name,'decoded, original audio identical',flush=True)
-    assert len(turns)==21 and turns==[(z['turnBefore'][0]-lead,z['turnBefore'][1]-lead) for z in json.load(open('../timeline.json'))['pages'][1:]]
+    assert len(turns)==21 and turns==[(z['turnBefore'][0]-lead,z['turnBefore'][1]-lead) for z in json.load(open('../initial-v1/timeline.json'))['pages'][1:]]
     assert ''.join(e[2].replace('/','') for e in events)==''.join(u['text'] for u in units if u['speaker_id']=='narrator')
     assert ''.join(c['text'] for c in speech)==''.join(u['text'] for u in units if u['speaker_id']!='narrator')
     assert all(state(f)[0]==None for c in speech for f in range(c['start'],c['end']))
