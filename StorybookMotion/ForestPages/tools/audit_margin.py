@@ -19,12 +19,12 @@ def read_samples(path, marks, divisor):
     expr='+'.join('('+'+'.join(terms[i:i+20])+')' for i in range(0,len(terms),20))
     sw,sh=1080//divisor,1920//divisor
     vf=f'select={expr},scale={sw}:{sh}:flags=area'
-    data=sp.check_output(['ffmpeg','-nostdin','-v','error','-xerror','-threads','2','-i',str(path),
-                          '-filter_threads','1','-vf',vf,'-fps_mode','vfr','-pix_fmt','bgr24','-f','rawvideo','-',
+    data=sp.check_output(['ffmpeg','-nostdin','-v','error','-xerror','-threads','4','-i',str(path),
+                          '-filter_threads','2','-vf',vf,'-fps_mode','vfr','-pix_fmt','bgr24','-f','rawvideo','-',
                           '-map','0:a','-f','null','-'])
     return np.frombuffer(data,'uint8').reshape(len(marks),sh,sw,3)
 
-def audit(ep,proof,version='header-v2'):
+def audit(ep,proof,version='header-v6'):
     cv.setNumThreads(1)
     d=D/f'FR{ep:03}'
     src=d/'header-v1'
@@ -47,7 +47,13 @@ def audit(ep,proof,version='header-v2'):
     marks=sorted(set([24,187,frames-5]+cues+[(a+b)//2 for a,b in turns]))
     old=read_samples(src/'phone.mp4',marks,divisor)
     sha=audio(src/'video.mp4')
-    assert sha==audio(d/'initial-v1/video.mp4')
+    # FR005 onward uses the final mix with paper sounds in header-v1.
+    if ep <= 4:
+        assert sha==audio(d/'initial-v1/video.mp4')
+    assert sha==audio(src/'phone.mp4')
+    for name in ('video','phone'):
+        recorded=checks.get('videos',checks)[name]
+        assert hashlib.sha256((src/(name+'.mp4')).read_bytes()).hexdigest()==recorded['sha256']
     result=dict(episode=d.name,sourceMaster='../header-v1/video.mp4',audioSHA256=sha,
                 audioCopied=True,narrationSamples=len(nar),dialogueSamples=len(dialogue),
                 turnSamples=len(turns),fps=25,frames=frames,videos={},fullListening=False,deviceTest=False)
@@ -86,4 +92,4 @@ def audit(ep,proof,version='header-v2'):
 
 if __name__=='__main__':
     audit(int(sys.argv[1]),Path(sys.argv[2]) if len(sys.argv)>2 else None,
-          sys.argv[3] if len(sys.argv)>3 else 'header-v2')
+          sys.argv[3] if len(sys.argv)>3 else 'header-v6')

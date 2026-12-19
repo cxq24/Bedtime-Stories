@@ -2,7 +2,7 @@
 
 [全 20 集成片、封面与文案](../../剪辑素材库/森林居民/README.md) · [故事库](../../故事库/森林居民/README.md) · [系列工具](tools/)
 
-按集号进入 FR001–FR020。每集 README 提供当前正片和交付记录。第 1 集单独试用[窄边版 header-v6](FR001/header-v6/RECORD.md)，第 2–4 集保留 **header-v2**，第 5–10 集保留 **header-v1**，第 11–20 集仍指向旧版。第 1–4 集外层的 video.mp4 和 phone.mp4 是原下载地址，须与当前高清版和手机版逐字节相同。旧版视频、无字版和原时间线收在各集的 initial-v1。新集只保留版本目录和分集导航。
+按集号进入 FR001–FR020。每集 README 提供当前正片和交付记录。第 1–4 集统一使用[窄边版 header-v6](FR001/header-v6/RECORD.md)，第 5–10 集保留 header-v1，第 11–20 集仍指向旧版。第 1–4 集外层的 video.mp4 和 phone.mp4 是原下载地址，须与当前高清版和手机版逐字节相同。旧版视频、无字版和原时间线收在各集的 initial-v1。新集只保留版本目录和分集导航。
 
 **快速核对**　打开第 1–4 集任一正片，到 00:07.5 可看到页眉中的旁白。角色说话时，顶部换成本集题签，气泡留在下方书页上。更新这四集时，同步原下载地址，暂存后运行 `python3 StorybookMotion/catalog.py check` 核对。
 
@@ -10,17 +10,29 @@
 
 [第四集](FR004/README.md)包含早期水彩工程与两版翻页试片，[第十九集](FR019/README.md)包含《第一片雪》动画试片。历史试片放在对应集的 legacy 下，不能作为当前剪辑模板。
 
-**当前制作入口**　先读[固定页眉与翻页规范](../TurningPages/README.md)，看[第一集确认版](FR001/header-v1/RECORD.md)。上方按原声切换旁白和题签，下方插画满框，角色气泡随纸页卷走。
+**当前制作入口**　先读[固定页眉与翻页规范](../TurningPages/README.md)，看[第一集尺寸确认版](FR001/header-v6/RECORD.md)和[页内母版](FR001/header-v1/RECORD.md)。上方按原声切换旁白和题签，下方插画满框，角色气泡随纸页卷走。
 
 [第二至第五集固定页眉版、开场合辑及复现步骤](HeaderBatch.md)
 
 [第六至十集的开场、用图与原声](HeaderBatch.md#第六至十集)
 
+## 第 1–4 集的窄边版（当前 V6）
+
+第一集确认的书框尺寸为 954 × 1696，画布为 1080 × 1920，左上角为 (62, 164)。第 2–4 集只调整整书尺寸与位置，复用本集固定页眉母版及其最终混音。各集的 header-v6 统一表示版式，历史版本号不必补齐。新剪辑采用[相同几何参数](../TurningPages/README.md)，不要再叠一层纸边。
+
+在独立副本的本目录复现。备好本集 header-v1 下的高清、手机版、时间线与检查记录，第 1–4 集还需要 initial-v1/video.mp4 对照原声。目标版本目录需为空。以下用第 2 集举例。
+
+```sh
+mkdir -p tmp
+python3 tools/page_margin.py 2 header-v6
+python3 tools/audit_margin.py 2 tmp header-v6
+```
+
 ## 第 1–4 集的留白版（历史 v2）
 
 [第一集](FR001/header-v2/RECORD.md) · [第二集](FR002/header-v2/RECORD.md) · [第三集](FR003/header-v2/RECORD.md) · [第四集](FR004/header-v2/RECORD.md)
 
-在独立副本中以 header-v1 高清成片为输入，保留原音轨及每一帧的相对位置。新建空的目标版本目录后，在本目录执行 `python3 tools/page_margin.py 1` 和 `python3 tools/audit_margin.py 1`，数字换成对应集号。生成器拒绝覆盖成片。复核脚本还需要 initial-v1 的原片和 header-v1 的手机预览、时间线及检查记录。后续新剪辑在最终编码前应用同一留白，只缩放一次。
+在独立副本中以 header-v1 高清成片为输入，保留原音轨及每一帧的相对位置。新建空的目标版本目录后，在本目录执行 `python3 tools/page_margin.py 1 header-v2` 和 `python3 tools/audit_margin.py 1 tmp header-v2`，数字换成对应集号。生成器拒绝覆盖成片。复核脚本还需要 initial-v1 的原片和 header-v1 的手机预览、时间线及检查记录。仅供复现历史文件。
 
 ## 原声和时间线依赖
 

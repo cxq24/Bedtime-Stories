@@ -24,7 +24,7 @@ def version(movie):
         return folder.rsplit('-', 1)[-1]
     if folder=='initial-v1':
         return '初版翻页（无顶部旁白）'
-    if folder=='header-v6' and movie.parent.parent.name=='FR001':
+    if folder=='header-v6' and movie.parent.parent.parent.name=='ForestPages':
         return '固定页眉 v6 · 窄边'
     if folder=='header-v5' and movie.parent.parent.name=='FR001':
         return '固定页眉 v5 · 抖音预览微调'

@@ -10,19 +10,19 @@ import cv2 as cv
 
 D = Path(__file__).resolve().parents[1]
 
-# Origin and size in 1080 x 1920 output pixels. Keep the series default unchanged.
+# Origin and size in 1080 x 1920 output pixels. V6 is the approved ForestPages layout.
 LAYOUTS = {'header-v2': (36, 64, 1008, 1792), 'header-v3': (72, 156, 936, 1664),
            'header-v4': (144, 284, 792, 1408), 'header-v5': (90, 216, 900, 1600),
            # 4:2:0 requires an even offset. Shift one pixel toward the spine.
            'header-v6': (62, 164, 954, 1696)}
 
 def layout(ep, version):
-    if version in ('header-v3','header-v4','header-v5','header-v6') and ep != 1:
+    if version in ('header-v3','header-v4','header-v5') and ep != 1:
         raise ValueError('This layout is currently a first-episode review only')
     return LAYOUTS[version]
 
 
-def paper(path, bounds=LAYOUTS['header-v2']):
+def paper(path, bounds=LAYOUTS['header-v6']):
     left, top, width, height = bounds
     # Static uncoated cream stock with a soft contact shadow under the sheet.
     rng = np.random.default_rng(32)
@@ -81,5 +81,5 @@ def encode(ep, dest):
 if __name__=='__main__':
     cv.setNumThreads(1)
     episode = int(sys.argv[1])
-    version = sys.argv[2] if len(sys.argv)>2 else 'header-v2'
+    version = sys.argv[2] if len(sys.argv)>2 else 'header-v6'
     encode(episode, D/f'FR{episode:03}'/version)
