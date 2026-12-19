@@ -1,6 +1,6 @@
 # 西风妈妈 · 16 篇
 
-[全部系列](../README.md) · [Old Mother West Wind](https://www.gutenberg.org/files/2557/2557-h/2557-h.htm) · Thornton W. Burgess · [稿源](../../docs/story-development/mother-west-wind/%E7%BB%93%E6%9E%84%E5%8C%96JSON/series_v001.json)
+[全部系列](../README.md) · [Old Mother West Wind](https://www.gutenberg.org/files/2557/2557-h/2557-h.htm) · Thornton W. Burgess · [稿源](../../docs/story-development/mother-west-wind/%E7%BB%93%E6%9E%84%E5%8C%96JSON/series_v001.json) · [本系列成片](../../剪辑素材库/%E8%A5%BF%E9%A3%8E%E5%A6%88%E5%A6%88/README.md)
 
 | 篇号 | 题目 | 主题 | 角色 | 原篇名 |
 |---|---|---|---|---|

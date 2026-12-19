@@ -9,6 +9,24 @@
 3. 读[剪辑与验收](EDITING.md)，再看[第 2–5 集完整实例](ForestPages/HeaderBatch.md)。本集首句和关键物件决定开场，画面位置根据本集实际角色重标。以已确认的声音和插画为准。
 4. 新版存入本目录下的系列、集号、版本子目录。《森林居民》使用 `ForestPages/FRxxx/header-vN/`，新版本递增，旧工程只读。新系列使用独立目录与书装。将成片地址和检查结果回传工作台，发布需另有授权。
 
+## 交付后更新剪辑素材库
+
+[剪辑素材库](../剪辑素材库/README.md)按系列、篇号与[故事库](../故事库/README.md)配对。每集只有一个阅读入口，保留历版正片。视频、原画与工程原位保存，目录页不存第二份大文件。只登记本次有权同步的完整交付。
+
+1. 完成单集检查，使用 StorybookMotion/系列目录/篇号/版本/video.mp4。新版本同时保存 RECORD.md。可配 phone.mp4、clean.mp4、cover.png、发布文案.md、subtitles.srt、timeline.json 和 checks.json。沿用前三秒开场和固定页眉的制作规则。不要将预告、试音、无字版或局部试剪当成正片。
+2. 在 [video_catalog.json](../workbench/video_catalog.json) 找到大写篇号，把本次主片的仓库相对路径放在列表第一位。其他版本按新到旧保留。只有指定为当前交付时才更换首项。新系列须在故事库登记。先将本次交付文件加入 Git 索引，注意只添加已授权的视频。
+3. 在仓库根目录执行以下命令。先更新故事库，再生成剪辑素材库。两份目录和登记表与成片同次提交。不要手动修改生成的 Markdown。
+
+```sh
+python3 .agents/skills/bedtime-story-studio/scripts/library.py build
+git add 故事库
+python3 StorybookMotion/catalog.py build
+python3 StorybookMotion/catalog.py check
+python3 .agents/skills/bedtime-story-studio/scripts/library.py check
+```
+
+4. 检查系列页、单集页、封面与视频的对应关系。目录校验只检查链接目标与版本。推送后确认远端路径及权限，完整解码、试听和验收仍按剪辑规范执行。
+
 ## 分工与示例
 
 | 请求 | 去哪里 |

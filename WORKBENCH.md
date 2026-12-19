@@ -1,5 +1,7 @@
 # 仓库制作工作台
 
+[剪辑素材库](剪辑素材库/README.md)按系列和集号查成片。新交付后按[归档步骤](StorybookMotion/README.md#交付后更新剪辑素材库)更新两套索引。
+
 故事创作、改稿、原画和原声先读[故事与素材 Skill](.agents/skills/bedtime-story-studio/SKILL.md)。视频剪辑、模板、页眉、封面排版、导出及成片验收统一从 [StorybookMotion](StorybookMotion/README.md) 进入。
 
 ## 选书与归档

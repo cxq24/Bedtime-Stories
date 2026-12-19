@@ -1,5 +1,7 @@
 # Codex仓库执行约定
 
+新视频入库时按 [StorybookMotion 的交付流程](StorybookMotion/README.md#交付后更新剪辑素材库)更新[剪辑素材库](剪辑素材库/README.md)。按故事库系列与集号登记，成片保留原位。
+
 故事创作、改稿、原画和原声先读[故事与素材 Skill](.agents/skills/bedtime-story-studio/SKILL.md)。视频剪辑、模板、页眉、封面排版、导出及成片验收统一从 [StorybookMotion](StorybookMotion/README.md) 进入。
 
 完整制作先完成故事与素材，再按交接单进入剪辑。只剪已有素材时无需重写剧本。根目录管理授权、稿源、角色、配音与素材，剪辑规则以该目录内部文档为准。历史示例不覆盖现行规则。

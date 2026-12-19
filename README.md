@@ -2,38 +2,19 @@
 
 故事创作、改稿、原画和原声先读[故事与素材 Skill](.agents/skills/bedtime-story-studio/SKILL.md)。视频剪辑、模板、页眉、封面排版、导出及成片验收统一从 [StorybookMotion](StorybookMotion/README.md) 进入。
 
-## 找故事
+## 找故事和视频
 
-[已用故事库](故事库/README.md) · [西风妈妈](故事库/西风妈妈/README.md) · [森林居民](故事库/森林居民/README.md) · [国内外选书与查重](.agents/skills/bedtime-story-studio/references/library.md)
+| 系列 | 故事原文 | 成片、封面和文案 |
+|---|---|---|
+| 全部系列 | [故事库](故事库/README.md) | [剪辑素材库](剪辑素材库/README.md) |
+| 西风妈妈 | [逐篇阅读](故事库/西风妈妈/README.md) | [按集下载](剪辑素材库/西风妈妈/README.md) |
+| 森林居民 | [逐篇阅读](故事库/森林居民/README.md) | [按集下载](剪辑素材库/森林居民/README.md) |
 
-新系列以皮皮为主角，伙伴主演每季最多两篇。每篇围绕一个主题，安静的发现也可以独立成篇。现有角色沿用同一套形象和声音。
+新系列以皮皮为主角，伙伴主演每季最多两篇。每篇围绕一个主题，安静的发现也可以独立成篇。[国内外选书与查重](.agents/skills/bedtime-story-studio/references/library.md)
 
 ## 森林居民分集索引
 
-按 **01–20 集**找片，不必按日期翻目录。链接是实际存在的交付目录；审片或仓库同步不表示正式验收或平台发布，未入仓的版本不列为已同步。
-
-| 集数 | 故事 | 最新仓库交付 | 状态 |
-| --- | --- | --- | --- |
-| 01 | 团团的新家在哪儿？ | [固定页眉版](StorybookMotion/ForestPages/FR001/header-v1/RECORD.md) | 版式已确认 |
-| 02 | 今晚谁来守着蛋？ | [固定页眉版](StorybookMotion/ForestPages/FR002/header-v1/RECORD.md) | 已剪辑，待审阅 |
-| 03 | 谁把大家都吓跑了？ | [固定页眉版](StorybookMotion/ForestPages/FR003/header-v1/RECORD.md) | 已剪辑，待审阅 |
-| 04 | 红羽毛照够了吗？ | [固定页眉版](StorybookMotion/ForestPages/FR004/header-v1/RECORD.md) | 已剪辑，待审阅 |
-| 05 | 那根弯弯的触角 | [固定页眉版](StorybookMotion/ForestPages/FR005/header-v1/RECORD.md) | 已剪辑，待审阅 |
-| 06 | 树外真的有大鸟吗？ | [v001](Outputs/2026-12-16/fr006-v001/README.md) | 静态绘本审片 |
-| 07 | 鸟巢怎么越垫越浅？ | [v001](Outputs/2026-12-16/fr007-v001/README.md) | 静态绘本审片 |
-| 08 | 谁说鸟巢掉下来了？ | [v001](Outputs/2026-12-16/fr008-v001/README.md) | 静态绘本审片 |
-| 09 | 害怕的话，也可以说 | [v001](Outputs/2026-12-16/fr009-v001/README.md) | 静态绘本审片 |
-| 10 | 枫树怎么掉榛子？ | [v001](Outputs/2026-12-16/fr010-v001/README.md) | 静态绘本审片 |
-| 11 | 小兔弟弟第一次看见 | [v001](Outputs/2026-12-16/fr011-v001/README.md) | 静态绘本审片 |
-| 12 | 太阳出来以前 | [v001](Outputs/2026-12-16/fr012-v001/README.md) | 静态绘本审片 |
-| 13 | 蜜蜂的新家还没好 | [v001](Outputs/2026-12-16/fr013-v001/README.md) | 静态绘本审片 |
-| 14 | 春天真的听他的吗？ | [v001](Outputs/2026-12-16/fr014-v001/README.md) | 静态绘本审片 |
-| 15 | 米米今天选哪边？ | [v001](Outputs/2026-12-16/fr015-v001/README.md) | 静态绘本审片 |
-| 16 | 点点等了三声 | [v001](Outputs/2026-12-16/fr016-v001/README.md) | 静态绘本审片 |
-| 17 | 大翅膀的客人来了 | [v001](Outputs/2026-12-16/fr017-v001/README.md) | 静态绘本审片 |
-| 18 | 明早来得及说再见吗？ | [v001](Outputs/2026-12-16/fr018-v001/README.md) | 静态绘本审片 |
-| 19 | 第一片雪落下来了 | [v001](Outputs/2026-12-16/fr019-v001/README.md) | 静态绘本审片 |
-| 20 | 比大石头还大的朋友 | [v001](Outputs/2026-12-16/fr020-v001/README.md) | 静态绘本审片 |
+[打开全部分集](剪辑素材库/森林居民/README.md) · [第一集固定页眉确认版](剪辑素材库/森林居民/FR001.md) · [第 2–5 集开场合辑](StorybookMotion/ForestPages/HeaderBatch.md)
 
 ## 新会话如何开始
 

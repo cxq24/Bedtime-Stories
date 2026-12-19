@@ -77,10 +77,14 @@ def plan(data, roster):
 
 
 def pages(root):
+    registry=root/'workbench/video_catalog.json'
+    edits=read(registry) if registry.is_file() else {}
     home = ['# 皮皮和小伙伴们 · 已用故事库','',
             '选新故事前先查这里。收录表示已经改写过，不代表稿件已验收或视频已发布。按书名、作者、原章节或情节检索。新系列优先选别的原作。','',
             '正文按系列稿源逐句导出。主题供选题参考，不进入配音。[检索与更新方法](../.agents/skills/bedtime-story-studio/references/library.md)','',
             '| 系列 | 原作 | 作者 | 篇数 |','|---|---|---|---|']
+    if edits:
+        home[2:2]=['[按系列查成片和封面](../剪辑素材库/README.md)','']
     listing = []
     for book,path,src,items in catalog(root):
         name = book['name']
@@ -91,6 +95,8 @@ def pages(root):
         home.append(f'| [{name}]({quote(name)}/README.md) | {book_ref} | {author} | {len(items)} |')
         heading = ['| 篇号 | 题目 | 主题 | 角色 | 原篇名 |','|---|---|---|---|---|']
         series = [f'# {name} · {len(items)} 篇','',f'[全部系列](../README.md) · {book_ref} · {author} · [稿源](../../{quote(path)})','']+heading
+        if any(uid in edits for uid,_,_ in items):
+            series[2]+=f' · [本系列成片](../../剪辑素材库/{quote(name)}/README.md)'
         listing.extend(['',f'## {name}','']+heading)
         for uid,theme,e in items:
             story = e['title']
@@ -107,6 +113,8 @@ def pages(root):
             lines=[f'# {uid} · {story}', '',f'[全部系列](../README.md) / [{name}](README.md) · [原始稿件](../../{quote(path)})','',
                    f'**主题**　{theme}', '',f'**角色**　{cast}　｜　皮皮妈妈旁白','',
                    f'**故事梗概**　{e["synopsis"]}', '', '## 故事正文','']
+            if uid in edits:
+                lines[2]+=f' · [视频与封面](../../剪辑素材库/{quote(name)}/{uid}.md)'
             for u in e['utterances']:
                 label=u['speaker']
                 if u.get('delivery_hint'):
