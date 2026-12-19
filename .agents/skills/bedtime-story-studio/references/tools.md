@@ -1,6 +1,6 @@
 # 检查工具
 
-Python 3.9 或更新版本，无第三方依赖。脚本只读取指定材料，向标准输出写 JSON，错误返回非零。写故事不必先运行脚本。
+选书、已用故事检索和全季主演检查见[书目工具](library.md)。以下 story.py 使用 Python 3.9 或更新版本，无第三方依赖。脚本只读取指定材料，向标准输出写 JSON，错误返回非零。写故事不必先运行脚本。
 
 在 Bedtime-Stories 根目录尝试以下命令。
 
@@ -11,7 +11,14 @@ python3 "$S/scripts/story.py" init "$SRC" FR005
 python3 "$S/scripts/story.py" check "$SRC" FR005 --card "$S/examples/forest-05.json"
 ```
 
-将 init 输出另存为新的故事卡，填写年龄、孩子会问的问题、核心想法、可能的误读、消除误读的证据和睡前收束。为尝试、发现、选择、结果各填句 ID、动作和一处可见细节。available_units 仅供选句，核对时重新读取稿源。check 输出四处原文，供作者逐一确认解释是否成立。非顺叙故事可直接人工审读。
+上例为选择型。将 init 输出另存为新的故事卡，填写年龄、孩子会问的问题、核心想法、可能的误读、消除误读的证据和睡前收束。为尝试、发现、选择、结果各填句 ID、动作和一处可见细节。available_units 仅供选句，核对时重新读取稿源。check 输出四处原文，供作者逐一确认解释是否成立。非顺叙故事可直接人工审读。
+
+体验型可用下方命令。只需填写年龄、主题、睡前收束和开端、发现、回声三处证据。无需寓意、纠错或反例。示例只审读旧篇，不据此调整新系列的主角比例。
+
+```sh
+python3 "$S/scripts/story.py" init "$SRC" FR019 --kind experience
+python3 "$S/scripts/story.py" check "$SRC" FR019 --card "$S/examples/forest-19.json"
+```
 
 本地有完整第五集素材时，可进一步运行以下检查。
 

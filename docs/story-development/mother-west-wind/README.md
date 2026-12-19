@@ -20,6 +20,10 @@
 
 每个版本分别保存于`episodes/wmwNNN/vNNN/`和`Outputs/YYYY-MM-DD/wmwNNN-vNNN/`。版本变化、发音覆盖、技术检查、用户反馈和GitHub同步证据写在该单篇`RECORD.md`与交付README中；旧版保留供追溯，不在本入口重复列长时间线。
 
+## 逐篇阅读
+
+[按篇名、角色和主题查故事](../../../故事库/西风妈妈/README.md)。改稿后按[工作台](../../../WORKBENCH.md)重新生成逐篇阅读稿。
+
 ## 新会话
 
 [故事与素材 Skill](../../../.agents/skills/bedtime-story-studio/SKILL.md) · [视频剪辑入口](../../../StorybookMotion/README.md)

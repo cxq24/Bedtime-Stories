@@ -19,6 +19,10 @@ python3 docs/story-development/forest-residents/export_review.py --check
 
 本系列新增身份图、服装规则、音色参数与断句试听已与既有角色一起整理到[统一角色库](../../../03_素材与参数/角色库/README.md)。助手已设定当前默认方案；新方案的用户逐项看图听审状态独立记录，不扩展为剧本或成片验收。
 
+## 逐篇阅读
+
+[按篇名、角色和主题查故事](../../../故事库/森林居民/README.md)。改稿后按[工作台](../../../WORKBENCH.md)重新生成逐篇阅读稿。
+
 ## 新会话
 
 [故事与素材 Skill](../../../.agents/skills/bedtime-story-studio/SKILL.md) · [视频剪辑入口](../../../StorybookMotion/README.md)

@@ -2,6 +2,12 @@
 
 故事创作、改稿、原画和原声先读[故事与素材 Skill](.agents/skills/bedtime-story-studio/SKILL.md)。视频剪辑、模板、页眉、封面排版、导出及成片验收统一从 [StorybookMotion](StorybookMotion/README.md) 进入。
 
+## 找故事
+
+[已用故事库](故事库/README.md) · [西风妈妈](故事库/西风妈妈/README.md) · [森林居民](故事库/森林居民/README.md) · [国内外选书与查重](.agents/skills/bedtime-story-studio/references/library.md)
+
+新系列以皮皮为主角，伙伴主演每季最多两篇。每篇围绕一个主题，安静的发现也可以独立成篇。现有角色沿用同一套形象和声音。
+
 ## 森林居民分集索引
 
 按 **01–20 集**找片，不必按日期翻目录。链接是实际存在的交付目录；审片或仓库同步不表示正式验收或平台发布，未入仓的版本不列为已同步。

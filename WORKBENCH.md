@@ -2,6 +2,15 @@
 
 故事创作、改稿、原画和原声先读[故事与素材 Skill](.agents/skills/bedtime-story-studio/SKILL.md)。视频剪辑、模板、页眉、封面排版、导出及成片验收统一从 [StorybookMotion](StorybookMotion/README.md) 进入。
 
+## 选书与归档
+
+改写之前查[已用故事库](故事库/README.md)。新系列按[选书流程](.agents/skills/bedtime-story-studio/references/library.md)核对原作和全季主角分配。故事正文或主题更新后，运行以下命令维护只读阅读稿。
+
+```sh
+python3 .agents/skills/bedtime-story-studio/scripts/library.py build
+python3 .agents/skills/bedtime-story-studio/scripts/library.py check
+```
+
 ## 森林居民
 
 [分集索引](README.md#森林居民分集索引) · [故事与素材手册](docs/production/PICTUREBOOK.md) · [制作交接](StorybookMotion/HANDOFF.md) · [视频与实例](StorybookMotion/ForestPages/HeaderBatch.md)

@@ -35,7 +35,14 @@ def load(source, item):
     return episode, rows
 
 
-def draft(episode, rows):
+def draft(episode, rows, kind='choice'):
+    if kind == 'experience':
+        return {"episode": episode["id"], "title": episode["title"], "kind": kind,
+                "age": "", "core_idea": "", "bedtime_close": "",
+                "evidence": [{"step": name, "unit": "", "action": "", "visible_detail": ""}
+                             for name in ("opening", "discovery", "echo")],
+                "available_units": [r["id"] for r in rows]}
+    require(kind == "choice", "未知故事卡类型")
     return {"episode": episode["id"], "title": episode["title"], "age": "",
             "child_question": "", "core_idea": "", "possible_misreading": "",
             "counterexample": "", "bedtime_close": "",
@@ -45,13 +52,13 @@ def draft(episode, rows):
 
 
 def check(card, episode, rows):
-    model = draft(episode, rows)
+    model = draft(episode, rows, card.get("kind", "choice"))
     order = model["available_units"]
     require(card["episode"] == episode["id"] and card["title"] == episode["title"], "卡片与稿源不符")
-    for field in ("age", "child_question", "core_idea", "possible_misreading", "counterexample", "bedtime_close"):
+    for field in model.keys() - {"episode","title","kind","available_units","evidence"}:
         require(text(card.get(field)), f"待补内容 {field}")
     steps = card["evidence"]
-    require([s["step"] for s in steps] == [s["step"] for s in model["evidence"]], "缺少尝试、发现、选择或结果")
+    require([s["step"] for s in steps] == [s["step"] for s in model["evidence"]], "叙事节点与故事卡类型不一致")
     indexes = []
     quotes = []
     for step in steps:
@@ -60,7 +67,7 @@ def check(card, episode, rows):
         require(text(step.get("action")) and text(step.get("visible_detail")), f"{uid} 缺行动或画面证据")
         indexes.append(order.index(uid))
         quotes.append({"step": step["step"], "unit": uid, "quote": rows[indexes[-1]]["text"]})
-    require(indexes == sorted(indexes) and indexes[0] < indexes[2], "检查叙事顺序和第二次选择")
+    require(indexes == sorted(indexes) and indexes[0] < indexes[2], "检查叙事节点顺序")
     return quotes
 
 
@@ -135,6 +142,7 @@ def main():
     p.add_argument("mode", choices=["init","check"])
     p.add_argument("source", type=Path)
     p.add_argument("item")
+    p.add_argument("--kind", choices=["choice","experience"])
     p.add_argument("--card", type=Path)
     p.add_argument("--assets", type=Path)
     p.add_argument("--manifest", type=Path)
@@ -142,8 +150,9 @@ def main():
     episode, rows = load(a.source, a.item)
     if a.mode == "init":
         require(not (a.card or a.assets or a.manifest), "init 只生成空白故事卡")
-        result = draft(episode, rows)
+        result = draft(episode, rows, a.kind or "choice")
     else:
+        require(a.kind is None, "check 从卡片读取类型，--kind 只用于 init")
         require(a.card and (not a.manifest or a.assets), "check 需要 --card，使用 --manifest 时还要给出 --assets")
         result = {"id":episode["id"], "title":episode["title"], "source":str(a.source),
                   "evidence_for_review":check(read(a.card),episode,rows),
