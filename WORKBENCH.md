@@ -1,24 +1,21 @@
 # 仓库制作工作台
 
-跨系列剪辑先读[开书与翻页规范](StorybookMotion/TurningPages/README.md)。按本集设计三秒内的开场，按系列固定书封和内页，换画时翻页。
+故事创作、改稿、原画和原声先读[故事与素材 Skill](.agents/skills/bedtime-story-studio/SKILL.md)。视频剪辑、模板、页眉、封面排版、导出及成片验收统一从 [StorybookMotion](StorybookMotion/README.md) 进入。
 
-这是 Codex 在本仓库接单、续做和批量排期的唯一入口。工作台是仓库内的轻量队列和流程说明，不是独立剪辑软件，也不替代各系列的配音、绘图、渲染工具。
+## 森林居民
 
-## 森林居民静态绘本制作入口
-
-**森林居民后续制作：**以[用户认可的 FR004-v003](Outputs/2026-12-16/fr004-v003/README.md)为静态参考，根据[分集索引](README.md#森林居民分集索引)、[最新版制作规范](docs/production/PICTUREBOOK.md)相关章节和[逐字拼音规范](docs/production/SUBTITLE_SPEC.md)。采用[开书与翻页规范](StorybookMotion/TurningPages/README.md)。按本集情节在三秒内开书，随后随原声实测词时翻页换画。页内保持整幅静态水彩，不抠角色、不做角色动画或镜内运镜。对白用三个由小到大的静止圆点指向本镜说话角色，保留原配音。新绘本按[固定页眉与翻页规范](StorybookMotion/TurningPages/README.md)执行，以[《森林居民》第一集确认版](StorybookMotion/ForestPages/FR001/header-v1/RECORD.md)第 12 页为准。顶部 216 像素固定，皮皮妈妈讲述时显示一至两行汉字，其他时间显示本集标题和系列枝饰。下方插画统一满框，只有下方书页和印在页上的角色拼音气泡一起翻动。
-
-下文 FR002 动态样片和第 7 节分层动画只用于历史或明确要求动态的任务；不适用《森林居民》当前批次。遇到冲突，以用户认可的 FR004-v003 及上述静态要求为先；其余角色连续性、配音、字幕、检查和交付规范照常执行。本段不改变其它系列。
+[分集索引](README.md#森林居民分集索引) · [故事与素材手册](docs/production/PICTUREBOOK.md) · [制作交接](StorybookMotion/HANDOFF.md) · [视频与实例](StorybookMotion/ForestPages/HeaderBatch.md)
 
 ## 新会话从这里开始
 
 ```bash
 python3 workbench/workbench.py queue
-python3 workbench/workbench.py show FR002-v002
+python3 workbench/workbench.py show FR005-v001 --stage story
+python3 workbench/workbench.py show FR005-v001 --stage editing
 python3 workbench/workbench.py check
 ```
 
-上面的 FR002-v002 用于查看整集节奏和版式。角色表演另看[同集分层动作样片](Outputs/2026-12-14/fr002-motion-trial-v001/README.md)，执行[第 7 节](docs/production/PICTUREBOOK.md#7-动态水彩绘本)。实际制作时，另用 `show` 查看用户指定的任务 ID。新动态绘本先读[新会话剪辑指南](docs/production/PICTUREBOOK.md)，再按[新篇适配步骤](local/picturebook/README.md)处理本篇。
+show 不带 --stage 时显示完整任务，指定阶段时只列对应文档。实际接手时填入目标任务 ID。根据请求选择 profile 的 story_reads 或 editing_reads，完整制作依次读取两组。required_reads 仅保留共同入口。
 
 先看任务队列，再读对应 profile 的规则、剧本稿源和单集 `RECORD.md`。如任务处于审片或等待授权状态，按该状态继续；不要凭旧聊天记录或目录里“看起来最新”的文件推断进度。
 
@@ -50,4 +47,15 @@ python3 workbench/workbench.py check
 
 ## 新增绘本与返工
 
-按本书新建一个系列目录，在 profiles.json 登记唯一编号规则、JSON 和必读文件，新绘本设置 `picturebook` 为 true。每篇分配唯一 ID，返工指定新版本。先读[统一制作规范](docs/production/PICTUREBOOK.md)与[工具说明](local/picturebook/README.md)。每集按原文、口播、审音、动作分镜、分层备图、文字、动画合成顺序工作。进入审片前运行一致性检查，正式验收前须核对听审记录。当前状态只查队列，媒体证据见对应版本 RECORD。
+新系列在 profiles.json 登记唯一编号规则、稿源、分阶段入口和系列目录。每篇一个 ID，返工另建版本。故事、角色和音轨由原工程维护，视频交付按 [StorybookMotion](StorybookMotion/README.md) 的路径归档。原有队列与历史记录保持不变。
+
+## 云端准备与预检
+
+在仓库根目录运行：
+
+```sh
+bash local/setup_cloud.sh
+.venv/bin/python local/cloud_preflight.py
+```
+
+云端制作还需Edge TTS连接和可加载参考图的插画生成能力。不要将密钥或Cookie写入仓库；能力不可用时记录实际阻塞，不替换服务或声音。

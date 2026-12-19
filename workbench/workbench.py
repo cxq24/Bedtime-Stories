@@ -79,13 +79,29 @@ def cmd_queue(args):
 
 
 def cmd_show(args):
-    show_task(get_task(load_json(TASKS_FILE), args.task_id))
+    task = get_task(load_json(TASKS_FILE), args.task_id)
+    if args.stage:
+        profile = load_json(PROFILES_FILE)["profiles"][task["profile"]]
+        print(json.dumps(profile[args.stage + "_reads"], ensure_ascii=False, indent=2))
+        return
+    show_task(task)
 
 
 def check_data():
     errors = []
     profiles = load_json(PROFILES_FILE)
     data = load_json(TASKS_FILE)
+    for name, spec in profiles["profiles"].items():
+        for key in ("required_reads", "story_reads", "editing_reads"):
+            paths = spec.get(key)
+            if not isinstance(paths, list) or not paths:
+                errors.append(f"{name} 缺少 {key} 文档")
+                continue
+            for path in paths:
+                if not isinstance(path, str) or Path(path).is_absolute() or ".." in Path(path).parts:
+                    errors.append(f"{name} 文档路径无效 {path}")
+                elif path.startswith("StorybookMotion/") != (key == "editing_reads"):
+                    errors.append(f"{name} 文档阶段不符 {path}")
     allowed_states = set(profiles["states"])
     seen = set()
     for task in data.get("tasks", []):
@@ -272,6 +288,7 @@ def parser():
     q.set_defaults(func=cmd_queue)
     s = sub.add_parser("show", help="显示任务详情")
     s.add_argument("task_id")
+    s.add_argument("--stage", choices=("story", "editing"), help="只列出本阶段需要阅读的文档")
     s.set_defaults(func=cmd_show)
     c = sub.add_parser("check", help="检查任务ID、状态和授权门")
     c.set_defaults(func=cmd_check)

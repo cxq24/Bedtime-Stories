@@ -2,8 +2,6 @@
 
 当前任务状态的唯一清单是[`workbench/tasks.json`](../../workbench/tasks.json)，可用 `python3 workbench/workbench.py queue` 查看。所有历史集数的逐项过程由各自工程和交付README保存，不在本页重复复制。
 
-本次第十集返工记录：[WMW010 v004](../../episodes/wmw010/v004/RECORD.md)；审片、验收与同步状态分别以该记录及队列为准。
-
 ## 状态定义
 
 - **技术通过**：自动化检查和指定文件解码通过，不等于完整人工听看。

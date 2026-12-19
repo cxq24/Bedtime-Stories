@@ -66,7 +66,7 @@
 
 ## 当前阶段与下一步
 
-主角色声线已确认；实际剧集音轨仍需在对应剧本逐句定稿后生成。新会话先读[项目交接](../../HANDOFF.md)、[制作主控](../../CHANNEL_MASTER.md)、[状态台账](../../docs/production/EPISODE_STATUS.md)、[配音清单](../../docs/production/WEST_WIND_VOICE_CAST.md)和[绘本视频统一标准](../../docs/production/WEST_WIND_VIDEO_STANDARD.md)。之后只按用户指定篇目执行，角色试听不当作整集配音，也不推断用户已批准自动制作下一篇。
+主角色声线已确认；实际剧集音轨仍需在对应剧本逐句定稿后生成。新会话先读[仓库工作台](../../WORKBENCH.md)、[状态台账](../../docs/production/EPISODE_STATUS.md)、[配音清单](../../docs/production/WEST_WIND_VOICE_CAST.md)和[绘本视频统一标准](../../docs/production/WEST_WIND_VIDEO_STANDARD.md)。之后只按用户指定篇目执行，角色试听不当作整集配音，也不推断用户已批准自动制作下一篇。
 
 ## 文件说明
 

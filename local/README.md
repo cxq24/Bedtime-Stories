@@ -7,4 +7,4 @@
 - `cloud_preflight.py`：检查云端制作依赖、v5稿源、角色参考素材及004基准工程；不调用TTS或图片生成，不渲染视频。
 - `setup_cloud.sh`：准备云端Python和系统依赖。
 
-视频制作按`CHANNEL_MASTER.md`、`云端接手.md`及`docs/production/EPISODE_WORKFLOW.md`执行。历史单集目录中的工具快照仅用于解释对应版本，不覆盖`local/`当前工具。
+视频制作按[视频工作台](../StorybookMotion/README.md)执行。历史单集目录中的工具快照仅用于解释对应版本，不覆盖`local/`当前工具。

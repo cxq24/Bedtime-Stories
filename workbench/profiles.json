@@ -8,14 +8,24 @@
       "delivery_dir": "Outputs/{date}/{item_lower}-{version}",
       "source": "docs/story-development/mother-west-wind/结构化JSON/series_v001.json",
       "required_reads": [
+        "AGENTS.md",
+        "WORKBENCH.md"
+      ],
+      "picturebook": true,
+      "story_reads": [
+        ".agents/skills/bedtime-story-studio/SKILL.md",
         "docs/production/PICTUREBOOK.md",
         "docs/production/SUBTITLE_SPEC.md",
-        "local/picturebook/README.md",
         "03_素材与参数/角色库/README.md",
         "docs/production/WEST_WIND_VOICE_CAST.md",
         "docs/story-development/mother-west-wind/README.md"
       ],
-      "picturebook": true
+      "editing_reads": [
+        "StorybookMotion/README.md",
+        "StorybookMotion/HANDOFF.md",
+        "StorybookMotion/TurningPages/README.md",
+        "StorybookMotion/EDITING.md"
+      ]
     },
     "forest_residents": {
       "label": "《森林居民》故事绘本系列",
@@ -24,13 +34,23 @@
       "delivery_dir": "Outputs/{date}/{item_lower}-{version}",
       "source": "docs/story-development/forest-residents/结构化JSON/series_v001.json",
       "required_reads": [
+        "AGENTS.md",
+        "WORKBENCH.md"
+      ],
+      "picturebook": true,
+      "story_reads": [
+        ".agents/skills/bedtime-story-studio/SKILL.md",
         "docs/production/PICTUREBOOK.md",
         "docs/production/SUBTITLE_SPEC.md",
-        "local/picturebook/README.md",
         "03_素材与参数/角色库/README.md",
         "docs/story-development/forest-residents/README.md"
       ],
-      "picturebook": true
+      "editing_reads": [
+        "StorybookMotion/README.md",
+        "StorybookMotion/HANDOFF.md",
+        "StorybookMotion/TurningPages/README.md",
+        "StorybookMotion/EDITING.md"
+      ]
     },
     "mainline_v5": {
       "label": "原100集v5主线",
@@ -39,9 +59,19 @@
       "delivery_dir": "Outputs/{date}/{item_lower}-{version}",
       "source": "02_100集剧本/用户长稿v5/结构化JSON/{item_lower}.json",
       "required_reads": [
+        "AGENTS.md",
+        "WORKBENCH.md"
+      ],
+      "story_reads": [
+        ".agents/skills/bedtime-story-studio/SKILL.md",
         "docs/production/EPISODE_WORKFLOW.md",
-        "docs/production/EPISODE_STATUS.md",
-        "AGENTS.md"
+        "docs/production/EPISODE_STATUS.md"
+      ],
+      "editing_reads": [
+        "StorybookMotion/README.md",
+        "StorybookMotion/HANDOFF.md",
+        "StorybookMotion/TurningPages/README.md",
+        "StorybookMotion/EDITING.md"
       ]
     },
     "fable_pilot": {
@@ -51,8 +81,18 @@
       "delivery_dir": "Outputs/{date}/{item_lower}-{version}",
       "source": "02_100集剧本/寓言改编试行版/结构化JSON/{item_lower}.json",
       "required_reads": [
-        "docs/production/FABLE_PILOT_SPEC.md",
-        "AGENTS.md"
+        "AGENTS.md",
+        "WORKBENCH.md"
+      ],
+      "story_reads": [
+        ".agents/skills/bedtime-story-studio/SKILL.md",
+        "docs/production/FABLE_PILOT_SPEC.md"
+      ],
+      "editing_reads": [
+        "StorybookMotion/README.md",
+        "StorybookMotion/HANDOFF.md",
+        "StorybookMotion/TurningPages/README.md",
+        "StorybookMotion/EDITING.md"
       ]
     }
   },
