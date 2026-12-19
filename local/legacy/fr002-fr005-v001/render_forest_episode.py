@@ -1,10 +1,10 @@
-"""仅用于复现 FR002–005 v001。新制作从 WORKBENCH.md 和 local/picturebook/ 进入。"""
+"""仅用于复现 FR002–005 v001。新制作从 workbench/README.md 和 local/picturebook/ 进入。"""
 from pathlib import Path
 import argparse, json, math, re, shutil, subprocess
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 from pypinyin import lazy_pinyin, Style
 
-ROOT=Path(__file__).resolve().parents[1]
+ROOT=Path(__file__).resolve().parents[3]
 DATA=json.loads((ROOT/'docs/story-development/forest-residents/结构化JSON/series_v001.json').read_text(encoding='utf-8'))
 FPS=25; W=1080; H=1920; XFADE=.16
 FONT_ZH=ROOT/'local/fonts/NotoSansCJKsc-Regular.otf'

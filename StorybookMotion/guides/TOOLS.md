@@ -8,7 +8,7 @@
 
 ### 拿到正确的稿源
 
-先在[工作台](../../WORKBENCH.md)查本次用户明确指定的故事和版本。[系列登记](../../workbench/profiles.json)中的 `source` 指向该书 JSON。取对应的 `episodes[].id`，核对标题、`utterances[].id`、说话人及原文。每本新绘本登记独立 profile 并设 `picturebook` 为 true。返工递增版本，已交付目录只读。
+先在[工作台](../../workbench/README.md)查本次用户明确指定的故事和版本。[系列登记](../../workbench/profiles.json)中的 `source` 指向该书 JSON。取对应的 `episodes[].id`，核对标题、`utterances[].id`、说话人及原文。每本新绘本登记独立 profile 并设 `picturebook` 为 true。返工递增版本，已交付目录只读。
 
 在 Python 3.12 环境安装 `local/picturebook/requirements.txt`，确认 FFmpeg 支持 libx264、AAC、FLAC、overlay，且 ffprobe 可用。下方三个变量分别来自任务记录的 source、item 和 episode_dir，赋值后执行。仅在新工程中生成一份初稿。
 

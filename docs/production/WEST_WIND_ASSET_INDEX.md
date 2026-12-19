@@ -38,9 +38,9 @@
 
 ## 故事剧本
 
-- [16篇完整阅读稿](../story-development/mother-west-wind/全系列16篇改编审阅稿_v001.md)：按原书16章排列，含原作、改编说明、梗概、旁白与角色对白。
+- [16篇逐篇阅读](../../故事库/西风妈妈/README.md)：按原书16章排列，含原作、改编说明、梗概、旁白与角色对白。
 - [唯一可编辑JSON](../story-development/mother-west-wind/结构化JSON/series_v001.json)：16篇、347条口播单元，保留说话人、台词和表演提示。
-- [导出程序](../story-development/mother-west-wind/export_review.py)：改JSON后导出Markdown，再运行`python docs/story-development/mother-west-wind/export_review.py --check`。
+- [统一导出程序](../../.agents/skills/bedtime-story-studio/scripts/library.py)按[工作台步骤](../../workbench/README.md#选书与归档)重建和核对阅读稿。
 - 16篇正文未改；JSON只同步第一篇制作与音轨状态，Markdown由JSON导出，不把已完成配音误写成未生成音频。
 
 ## 角色声音试听（20份）

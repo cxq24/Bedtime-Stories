@@ -8,8 +8,8 @@ DEST=ROOT/'downloads/Bedtime-Stories-local.zip'
 
 def include(p):
     rel=p.relative_to(ROOT)
-    allowed={'01_制作手册','02_100集剧本','03_素材与参数','docs','episodes','local','AGENTS.md','README.md','WORKBENCH.md','workbench','PROJECT_STATE.json','本地开始.md','.gitignore'}
-    if rel.parts[:3] == ('.agents','skills','bedtime-story-studio') or (rel.parts[0]=='StorybookMotion' and p.suffix=='.md'):
+    allowed={'02_100集剧本','03_素材与参数','docs','episodes','local','AGENTS.md','README.md','workbench','.gitignore'}
+    if rel.parts[:3] == ('.agents','skills','bedtime-story-studio') or rel.parts[:3]==('StorybookMotion','.agents','skills') or (rel.parts[0]=='StorybookMotion' and p.suffix=='.md'):
         return p.suffix in {'.md','.json','.py'} and p.is_file() and not p.is_symlink()
     if rel.parts[0] not in allowed or p.suffix=='.tmp': return False
     if p.name.startswith('.env') or p.name=='.DS_Store': return False

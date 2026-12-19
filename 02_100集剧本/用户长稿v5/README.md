@@ -17,4 +17,4 @@
 
 ## 开始新集
 
-先读`WORKBENCH.md`、`docs/production/EPISODE_STATUS.md`及本集专项规范，确认用户指定的集数、现有版本和素材；再读取本目录对应JSON。片头单独配图的流程见`docs/production/STORYBOARD_SPEC.md`。配音、镜头、字幕和音床依据本集完整文本与实际录音制作，并把实际版本写入工程RECORD。
+先读`workbench/README.md`、`docs/production/MAINLINE_V5.md`及本集专项规范，确认用户指定的集数、现有版本和素材；再读取本目录对应JSON。片头单独配图的流程见`docs/production/STORYBOARD_SPEC.md`。配音、镜头、字幕和音床依据本集完整文本与实际录音制作，并把实际版本写入工程RECORD。

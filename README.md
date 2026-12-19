@@ -1,20 +1,19 @@
 # 晚安绘本馆
 
-故事创作、改稿、原画和原声先读[故事与素材 Skill](.agents/skills/bedtime-story-studio/SKILL.md)。视频剪辑、模板、页眉、封面排版、导出及成片验收统一从 [StorybookMotion](StorybookMotion/README.md) 进入。
+[**故事库**](故事库/README.md)　·　[**剪辑素材库**](剪辑素材库/README.md)　·　[**角色库**](03_素材与参数/角色库/README.md)　·　[**制作工作台**](workbench/README.md)
 
-## 找故事和视频
+按系列和集号查找故事、分镜与成片。同一集的剧本和视频沿用同一个编号。打开成片页可以查到对应封面、文案和历史版本。
 
-| 系列 | 故事原文 | 成片、封面和文案 |
+## 已有成片
+
+| 系列 | 读故事 | 找视频 |
 |---|---|---|
-| 全部系列 | [故事库](故事库/README.md) | [剪辑素材库](剪辑素材库/README.md) |
-| 西风妈妈 | [逐篇阅读](故事库/西风妈妈/README.md) | [按集下载](剪辑素材库/西风妈妈/README.md) |
-| 森林居民 | [逐篇阅读](故事库/森林居民/README.md) | [按集下载](剪辑素材库/森林居民/README.md) |
-
-新系列以皮皮为主角，伙伴主演每季最多两篇。每篇围绕一个主题，安静的发现也可以独立成篇。[国内外选书与查重](.agents/skills/bedtime-story-studio/references/library.md)
+| 西风妈妈 | [16 篇故事](故事库/西风妈妈/README.md) | [按集下载](剪辑素材库/西风妈妈/README.md) |
+| 森林居民 | [20 篇故事](故事库/森林居民/README.md) | [按集下载](剪辑素材库/森林居民/README.md) |
 
 ## 新系列 · 前期稿
 
-每篇包含故事正文、改写来源、三秒开场构想、分镜和配音表。可从首篇直接试读。当前只到稿件待审，未出图、配音或剪辑。交付成片后再登记到剪辑素材库。
+以下五套包含正文、改写来源、三秒开场构想、逐页分镜和配音表。目前待审，未生成原画、录音或成片。
 
 | 系列 | 集号 | 篇数与首篇 |
 |---|---|---|
@@ -24,24 +23,17 @@
 | [皮皮和河岸边的朋友](故事库/皮皮和河岸边的朋友/README.md) | RB001–RB010 | 10 篇 · [《坐在岸上的小船长》](故事库/皮皮和河岸边的朋友/RB001.md) |
 | [皮皮寻找幸福的旅程](故事库/皮皮寻找幸福的旅程/README.md) | BB001–BB008 | 8 篇 · [《谁把蓝色落在窗台上》](故事库/皮皮寻找幸福的旅程/BB001.md) |
 
-剪辑交接可用 [`$storybook-motion-editor`](StorybookMotion/.agents/skills/storybook-motion-editor/SKILL.md)。例如“导出 SW001 的分镜和声音计划，核对缺项，先不开剪”。
+## 制作入口
+
+| 要做的事 | 从这里开始 |
+|---|---|
+| 搜书、查重、改写和准备素材 | [故事与素材 Skill](.agents/skills/bedtime-story-studio/SKILL.md) · [故事制作手册](docs/production/PICTUREBOOK.md) |
+| 查角色形象、服装和声音 | [共用素材](03_素材与参数/README.md) · [读音与听审](docs/production/SUBTITLE_SPEC.md) |
+| 按集号导出分镜、剪片和验收 | [剪辑 Skill](StorybookMotion/.agents/skills/storybook-motion-editor/SKILL.md) · [剪辑工作台](StorybookMotion/README.md) |
+| 查稿源、授权和进度 | [系列与编号](workbench/README.md#故事系列制作流程) · [任务队列](workbench/tasks.json) |
+| 查原 100 集和独立寓言 | [v5 剧本](02_100集剧本/00_总目录.md) · [寓言试行版](02_100集剧本/寓言改编试行版/README.md) |
+| 查工程、历史交付与本地工具 | [目录说明](docs/production/DIRECTORY_SPEC.md) · [本地工具](local/README.md) · [专项规范](docs/production/README.md) |
 
 ## 森林居民分集索引
 
-[打开全部分集](剪辑素材库/森林居民/README.md) · [第一集固定页眉确认版](剪辑素材库/森林居民/FR001.md) · [第 2–5 集开场合辑](StorybookMotion/ForestPages/HeaderBatch.md)
-
-## 新会话如何开始
-
-- 写作或审稿可用 `$bedtime-story-studio`。例如“审读《森林居民》第五集，指出孩子从哪个动作能看懂主旨。给出一处可选改法，保留原稿。”
-- 已有素材时直接看[视频剪辑工作台](StorybookMotion/README.md)及[分集实例](StorybookMotion/ForestPages/HeaderBatch.md)。如需全流程制作，先按[交接单](StorybookMotion/HANDOFF.md)确认版本与材料。
-
-新制作从[仓库工作台](WORKBENCH.md)开始。每本绘本有独立的系列稿源，每一篇有自己的编号、工程和版本。制作和授权状态见[队列](workbench/tasks.json)。
-
-| 系列 | 故事稿源 |
-| --- | --- |
-| 森林居民 | [20 篇](docs/story-development/forest-residents/README.md) |
-| 西风妈妈 | [16 篇](docs/story-development/mother-west-wind/README.md) |
-| 原 100 集 | [v5 稿库](02_100集剧本/00_总目录.md) |
-| 独立寓言 | [试行版](02_100集剧本/寓言改编试行版/README.md) |
-
-[制作规范](docs/production/PICTUREBOOK.md) · [角色库](03_素材与参数/角色库/README.md) · [读音](docs/production/SUBTITLE_SPEC.md) · [剪辑与验收](StorybookMotion/EDITING.md) · [专项规范](docs/production/README.md)
+[全部分集](剪辑素材库/森林居民/README.md) · [第一集固定页眉确认版](剪辑素材库/森林居民/FR001.md) · [第 2–5 集开场合辑](StorybookMotion/ForestPages/HeaderBatch.md)

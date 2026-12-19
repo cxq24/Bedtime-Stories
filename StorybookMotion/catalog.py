@@ -110,7 +110,7 @@ def main():
     args=parser.parse_args()
     files=set(subprocess.check_output(['git','ls-files','--cached','-z'],cwd=ROOT).decode().split('\0'))
     files.difference_update(subprocess.check_output(['git','ls-files','--deleted','-z'],cwd=ROOT).decode().split('\0'))
-    cfg=read(ROOT/'PROJECT_STATE.json')
+    cfg=read(ROOT/'workbench/profiles.json')
     raw=cfg['repository'].rstrip('/')+'/raw/refs/heads/'+cfg['branch']+'/'
     index=read(INDEX)
     expected=dict(pages(files,index,catalog(ROOT),raw))

@@ -1,5 +1,7 @@
 {
   "schema_version": 1,
+  "repository": "https://github.com/cxq24/Bedtime-Stories",
+  "branch": "main",
   "profiles": {
     "west_wind": {
       "label": "《西风妈妈》绘本系列",
@@ -9,7 +11,7 @@
       "source": "docs/story-development/mother-west-wind/结构化JSON/series_v001.json",
       "required_reads": [
         "AGENTS.md",
-        "WORKBENCH.md"
+        "workbench/README.md"
       ],
       "picturebook": true,
       "story_reads": [
@@ -36,7 +38,7 @@
       "source": "docs/story-development/forest-residents/结构化JSON/series_v001.json",
       "required_reads": [
         "AGENTS.md",
-        "WORKBENCH.md"
+        "workbench/README.md"
       ],
       "picturebook": true,
       "story_reads": [
@@ -62,12 +64,12 @@
       "source": "02_100集剧本/用户长稿v5/结构化JSON/{item_lower}.json",
       "required_reads": [
         "AGENTS.md",
-        "WORKBENCH.md"
+        "workbench/README.md"
       ],
       "story_reads": [
         ".agents/skills/bedtime-story-studio/SKILL.md",
         "docs/production/EPISODE_WORKFLOW.md",
-        "docs/production/EPISODE_STATUS.md"
+        "docs/production/MAINLINE_V5.md"
       ],
       "editing_reads": [
         "StorybookMotion/.agents/skills/storybook-motion-editor/SKILL.md",
@@ -85,7 +87,7 @@
       "source": "02_100集剧本/寓言改编试行版/结构化JSON/{item_lower}.json",
       "required_reads": [
         "AGENTS.md",
-        "WORKBENCH.md"
+        "workbench/README.md"
       ],
       "story_reads": [
         ".agents/skills/bedtime-story-studio/SKILL.md",
@@ -107,7 +109,7 @@
       "source": "docs/story-development/pipi-sunset/结构化JSON/series_v001.json",
       "required_reads": [
         "AGENTS.md",
-        "WORKBENCH.md"
+        "workbench/README.md"
       ],
       "picturebook": true,
       "story_reads": [
@@ -134,7 +136,7 @@
       "source": "docs/story-development/pipi-notebook/结构化JSON/series_v001.json",
       "required_reads": [
         "AGENTS.md",
-        "WORKBENCH.md"
+        "workbench/README.md"
       ],
       "picturebook": true,
       "story_reads": [
@@ -161,7 +163,7 @@
       "source": "docs/story-development/pipi-journeys/结构化JSON/series_v001.json",
       "required_reads": [
         "AGENTS.md",
-        "WORKBENCH.md"
+        "workbench/README.md"
       ],
       "picturebook": true,
       "story_reads": [
@@ -188,7 +190,7 @@
       "source": "docs/story-development/pipi-river/结构化JSON/series_v001.json",
       "required_reads": [
         "AGENTS.md",
-        "WORKBENCH.md"
+        "workbench/README.md"
       ],
       "picturebook": true,
       "story_reads": [
@@ -215,7 +217,7 @@
       "source": "docs/story-development/pipi-bluebird/结构化JSON/series_v001.json",
       "required_reads": [
         "AGENTS.md",
-        "WORKBENCH.md"
+        "workbench/README.md"
       ],
       "picturebook": true,
       "story_reads": [

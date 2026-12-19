@@ -10,9 +10,9 @@
 
 ## 每次接手
 
-1. 先读[仓库工作台](WORKBENCH.md)，再运行 `python3 workbench/workbench.py queue --active` 和 `check`。
+1. 先读[仓库工作台](workbench/README.md)，再运行 `python3 workbench/workbench.py queue --active` 和 `check`。
 2. 只按任务的 `profile` 读取对应制作规范、稿源与已有的单集 `RECORD.md`。各制作线的编号、稿源、声音和标准互不覆盖。
-3. 当前任务状态以 `workbench/tasks.json` 为准；制作事实与证据以单集工程 `RECORD.md` 为准。导航文档和 `PROJECT_STATE.json` 只做摘要。
+3. 当前任务状态以 `workbench/tasks.json` 为准；制作事实与证据以单集工程 `RECORD.md` 为准。系列稿源和必读文件以 `workbench/profiles.json` 为准，导航文档只做摘要。
 
 ## 授权与状态
 
@@ -38,6 +38,8 @@
 - 新建或修改稿件时先确认唯一稿源，再更新阅读版；不维护两份各自变化的正文。
 
 ## 清理与维护
+
+新增内容按[目录规范](docs/production/DIRECTORY_SPEC.md)归档。不要在根目录另建工作草稿、导出副本、迁移脚本或第二套状态表。历史工程只更新失效导航，不覆盖验收事实。
 
 删除过期重复说明前，确认其中唯一信息已迁入权威规范、任务状态或对应单集记录。历史版本应由单集记录和Git提交追溯，不在多个入口反复复制长时间线。工作台脚本仅维护任务队列，不替代模型/媒体工具，也不自动声称已完成剪辑。
 

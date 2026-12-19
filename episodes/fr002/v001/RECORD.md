@@ -7,6 +7,6 @@
 - **字幕：** 90张逐字拼音卡，无角色名标题；交付 `subtitles.ruby.json`、`subtitles.srt` 和 `episode.ass`。拼音为自动生成；多音字、轻声及与音频的逐句核校待人工完成。
 - **成片：** 带气泡与拼音版 `FR002_v001.mp4`；无气泡母版 `FR002_v001_clean.mp4`。两版均为 H.264/AAC、1080×1920、25fps、48kHz，时长约 164.662 秒。
 - **技术检查：** 两个MP4均完整解码通过；ffprobe参数检查通过；镜头接触表和封面已检查。用户听审、拼音逐句人工复核及最终验收待完成。工作台状态：`user_review`。
-- **工程文件：** `series_v001.json` 为本篇稿源快照；`script.snapshot.json`、`storyboard_plan.json`、`storyboard.json`、`continuity.json`、`voice_cast.json`、`audio/`、`images/`、`fonts/`、`checks/` 保存制作输入与记录。共享合成脚本 `work/synthesize_forest_episodes.py`；共享渲染脚本 `work/render_forest_episode.py`。
+- **工程文件：** `series_v001.json` 为本篇稿源快照；`script.snapshot.json`、`storyboard_plan.json`、`storyboard.json`、`continuity.json`、`voice_cast.json`、`audio/`、`images/`、`fonts/`、`checks/` 保存制作输入与记录。共享合成脚本 `local/legacy/fr002-fr005-v001/synthesize_forest_episodes.py`；共享渲染脚本 `local/legacy/fr002-fr005-v001/render_forest_episode.py`。
 - **交付目录：** `Outputs/2026-12-13/fr002-v001/`，包括两版成片、封面、镜头总览、对白音频、发布文案草稿和说明文件。
 - **平台发布：** 未发布。

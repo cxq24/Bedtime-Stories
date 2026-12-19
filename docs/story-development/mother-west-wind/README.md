@@ -5,8 +5,6 @@
 ## 剧本稿源
 
 - 唯一可编辑稿源：[结构化JSON](结构化JSON/series_v001.json)
-- 阅读审阅稿：[全系列16篇改编审阅稿](全系列16篇改编审阅稿_v001.md)
-- 导出与一致性检查：`python3 docs/story-development/mother-west-wind/export_review.py --check`
 - 角色身份参考、声音配置及资产索引见[绘本素材索引](../../production/WEST_WIND_ASSET_INDEX.md)。
 
 ## 当前状态
@@ -22,7 +20,9 @@
 
 ## 逐篇阅读
 
-[按篇名、角色和主题查故事](../../../故事库/西风妈妈/README.md)。改稿后按[工作台](../../../WORKBENCH.md)重新生成逐篇阅读稿。
+[按篇名、角色和主题查故事](../../../故事库/西风妈妈/README.md)。改稿后按[工作台](../../../workbench/README.md)重新生成逐篇阅读稿。
+
+[初稿审阅记录](https://github.com/cxq24/Bedtime-Stories/blob/6cded910340525f09ed8d4cad8734ffec0594e6b/docs/story-development/mother-west-wind/全系列16篇改编审阅稿_v001.md)及[早期三篇试稿](https://github.com/cxq24/Bedtime-Stories/blob/6cded910340525f09ed8d4cad8734ffec0594e6b/docs/story-development/mother-west-wind/前三篇改编试稿_v001.md)只用于回查当时的取材和评审意见。现行分集、角色和声音按上方入口核对。
 
 ## 新会话
 

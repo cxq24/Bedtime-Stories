@@ -1,11 +1,11 @@
-"""仅用于复现 FR002–005 v001。新制作从 WORKBENCH.md 和 local/picturebook/ 进入。"""
+"""仅用于复现 FR002–005 v001。新制作从 workbench/README.md 和 local/picturebook/ 进入。"""
 from pathlib import Path
 import asyncio, json, os, re, subprocess
 import numpy as np
 import edge_tts
 import edge_tts.communicate as communicate
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[3]
 REPO = ROOT
 DATA = json.loads((REPO/'docs/story-development/forest-residents/结构化JSON/series_v001.json').read_text(encoding='utf-8'))
 MANIFEST = json.loads((REPO/'03_素材与参数/角色库/manifest.json').read_text(encoding='utf-8'))

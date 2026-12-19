@@ -26,4 +26,4 @@ if [ ! -d .venv ]; then
   "$BEDTIME_PYTHON" -m venv .venv
 fi
 .venv/bin/python -m pip install -r local/requirements-lock.txt
-.venv/bin/python local/cloud_preflight.py --require-no-videos
+.venv/bin/python local/cloud_preflight.py
