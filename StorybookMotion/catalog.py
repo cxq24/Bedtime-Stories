@@ -1,5 +1,7 @@
 """Index tracked deliveries without moving or copying any video files."""
 import argparse
+import posixpath
+import xml.etree.ElementTree as ET
 import json
 import re
 import subprocess
@@ -34,7 +36,67 @@ TRIALS = {
 }
 
 
-def episode_page(uid, title, theme, ver, movie, record, story, resources, files, raw):
+def source_text(path):
+    # A sparse checkout may include the index but omit the individual editions.
+    if (ROOT/path).is_file():
+        return (ROOT/path).read_text(encoding='utf8')
+    return subprocess.check_output(['git','show',f':{path}'],cwd=ROOT).decode()
+
+
+def publication_sets(files, entries):
+    editions = {}
+    seen = {}
+    dirs = {Path(f).parent for f in files if re.fullmatch(
+        r'StorybookMotion/[^/]+/[^/]+/publish-v[1-9][0-9]*/[^/]+', f)}
+    for directory in sorted(dirs):
+        uid = directory.parent.name
+        svg, cover, copy = [directory/n for n in ('cover.svg','cover.png','发布文案.md')]
+        if any(str(f) not in files for f in (svg,cover,copy)):
+            raise ValueError(f'{directory} 缺少可编辑封面、PNG 或文案')
+        root = ET.fromstring(source_text(svg))
+        movie = root.get('data-movie')
+        if not movie or movie not in entries.get(uid, []):
+            raise ValueError(f'{directory} 未关联本集已登记正片')
+        images = root.findall('.//{*}image')
+        if len(images)!=1:
+            raise ValueError(f'{svg} 应引用一幅本集原画')
+        art = images[0].get('{http://www.w3.org/1999/xlink}href','')
+        target = posixpath.normpath(str(directory/art))
+        if not art or target not in files:
+            raise ValueError(f'{svg} 原画缺失 {target}')
+        title = root.findtext('{*}title')
+        visible = ''.join(''.join(t.itertext()).strip() for t in root.findall('.//{*}text'))
+        doc = source_text(copy)
+        blocks = re.split(r'^## (.+)$',doc,flags=re.M)
+        if not title or title!=visible or blocks[0].strip()!=f'# {uid} · {title}':
+            raise ValueError(f'{directory} 封面和文案标题不一致')
+        if len(set(blocks[1::2]))!=3 or len(blocks)!=7 or (
+            uid.startswith('FR') and blocks[1::2]!=['抖音','B站','微信视频号']):
+            raise ValueError(f'{copy} 检查三平台名称')
+        bodies=set()
+        for block in blocks[2::2]:
+            lines = [s.strip() for s in block.splitlines() if s.strip()]
+            if (len(lines)<3 or lines[0]!=f'**标题**　{title}' or
+                    not re.fullmatch(r'#[^#\s]+(?: +#[^#\s]+){2,4}',lines[-1])):
+                raise ValueError(f'{copy} 检查平台标题、正文和标签')
+            bodies.add(''.join(lines[1:-1]))
+        if len(bodies)!=3:
+            raise ValueError(f'{copy} 三平台应分别写正文')
+        version_no=int(directory.name.split('-v')[1])
+        key=uid,movie
+        if key not in editions or version_no>editions[key][0]:
+            editions[key]=(version_no,title,cover,copy,target)
+    for (uid,movie),(_,title,cover,copy,target) in editions.items():
+        if entries[uid][0]!=movie:
+            continue
+        for item in (title,target):
+            if item in seen:
+                raise ValueError(f'{seen[item]} 和 {uid} 共用了发布标题或原画')
+            seen[item]=uid
+    return editions
+
+
+def episode_page(uid, title, theme, ver, movie, record, story, resources, files, raw, headline):
     directory = FOREST/uid
     links = []
     for label,path in [('视频文件页',movie), ('交付记录',record), ('故事正文',story), *resources]:
@@ -43,6 +105,8 @@ def episode_page(uid, title, theme, ver, movie, record, story, resources, files,
     lines = [GENERATED, '', f'# {uid} · {title}', '',
              f'[森林居民](../README.md) · [本集全部版本](../../../剪辑素材库/森林居民/{uid}.md)',
              '', f'**{ver}**　{theme}', '', f'[下载正片]({raw}{quote(str(movie))}) · '+' · '.join(links)]
+    if headline:
+        lines.extend(['',f'**发布标题**　{headline}'])
     if uid in TRIALS:
         lines.extend(['', '## 早期工程与试片', ''])
         for label,rel in TRIALS[uid]:
@@ -54,6 +118,7 @@ def episode_page(uid, title, theme, ver, movie, record, story, resources, files,
 
 
 def pages(files, entries, series, raw, folders):
+    editions = publication_sets(files, entries)
     home = ['# 皮皮和小伙伴们 · 剪辑素材库', '',
             '选系列后可直接下载正片。点集名查看封面、配套文件和历史版本。私有仓库请先登录有权限的 GitHub 账号。', '',
             '[查看故事库](../故事库/README.md) · [剪辑工作台](../StorybookMotion/README.md)', '',
@@ -99,6 +164,10 @@ def pages(files, entries, series, raw, folders):
             if folder.name=='header-v1' and uid in ('FR001','FR002','FR003','FR004'):
                 cover=cover or folder.parent/'cover.png'
                 copy=copy or folder.parent/'发布文案.md'
+            edition=editions.get((uid,str(movie)))
+            headline=None
+            if edition:
+                _,headline,cover,copy,_=edition
             record=pick('RECORD.md','README.md')
             if not record or any(str(p) not in files for p in (cover,copy) if p):
                 raise ValueError(f'{uid} 缺少交付说明或沿用文件')
@@ -108,13 +177,16 @@ def pages(files, entries, series, raw, folders):
             phone_link=(' · '+link('手机',phone,True)) if phone else ''
             title=cell(e['title'])
             ver=version(movie)
-            table.append(f'| {e["number"]:02d} | [{title}]({uid}.md) | {ver} | {video}{phone_link} | {link("封面",cover)} | {link("文案",copy)} |')
+            show_title=f'[{title}]({uid}.md)' + (f'<br>发布标题 · {cell(headline)}' if headline else '')
+            table.append(f'| {e["number"]:02d} | {show_title} | {ver} | {video}{phone_link} | {link("封面",cover)} | {link("文案",copy)} |')
             nav=['[全部系列](../README.md)',f'[{name}](README.md)']
             for offset,label in [(-1,'上一集'),(1,'下一集')]:
                 if 0<=i+offset<len(present):
                     nav.append(f'[{label}]({present[i+offset][0]}.md)')
             page=[f'# {uid} · {e["title"]}','',' · '.join(nav),'',f'**{ver}**　{theme}','',
                   ' · '.join([link('下载正片',movie,True),link('视频文件页',movie),link('阅读故事',story),link('交付记录',record)]),'']
+            if headline:
+                page.extend([f'**发布标题**　{headline}',''])
             if cover:
                 page.extend([f'[<img src="../../{quote(str(cover))}" width="184" alt="本集封面">](../../{quote(str(cover))})',''])
             resources=[('手机预览',phone),('无字版',clean),('封面',cover),('发布文案',copy),
@@ -125,7 +197,7 @@ def pages(files, entries, series, raw, folders):
             if name=='森林居民':
                 if not re.fullmatch(r'FR[0-9]{3}',uid):
                     raise ValueError(f'森林居民篇号无效 {uid}')
-                folders[uid]=episode_page(uid,title,theme,ver,movie,record,story,resources,files,raw)
+                folders[uid]=episode_page(uid,title,theme,ver,movie,record,story,resources,files,raw,headline)
                 page[2]+=f' · [本集工程](../../StorybookMotion/ForestPages/{uid}/README.md)'
             if len(paths)>1:
                 page.extend(['','## 历史正片','', ' · '.join(link(version(Path(p)),p) for p in paths[1:])])

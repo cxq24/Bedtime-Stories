@@ -26,6 +26,10 @@ python3 StorybookMotion/.agents/skills/storybook-motion-editor/scripts/prepare.p
 3. 读[剪辑与验收](EDITING.md)，再看[第 2–5 集完整实例](ForestPages/HeaderBatch.md)。本集首句和关键物件决定开场，画面位置根据本集实际角色重标。以已确认的声音和插画为准。
 4. 新版存入本目录下的系列、集号、版本子目录。《森林居民》使用 `ForestPages/FRxxx/header-vN/`，新版本递增，旧工程只读。新系列使用独立目录与书装。将成片地址和检查结果回传工作台，发布需另有授权。
 
+## 封面与发布文案
+
+按[现行封面规范](guides/COVER_SPEC.md)和[文案规范](../docs/production/PUBLISH_COPY_SPEC.md)逐集从剧情设计。单独更新发布物时使用 系列目录/集号/publish-vN/，仅将完整的 cover.svg、cover.png、发布文案.md 纳入索引。先暂存三件套，再执行下方 catalog.py 的 build 和 check。原有视频登记、原故事名及历史交付保留。切换正片后需重新核对匹配的封面和文案。
+
 ## 交付后更新剪辑素材库
 
 [剪辑素材库](../剪辑素材库/README.md)按系列、篇号与[故事库](../故事库/README.md)配对。每集只有一个阅读入口，保留历版正片。视频、原画与工程原位保存，目录页不存第二份大文件。只登记本次有权同步的完整交付。

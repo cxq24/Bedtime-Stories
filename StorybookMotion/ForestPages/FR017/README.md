@@ -6,4 +6,6 @@
 
 **v001**　旅途尽头最想要的欢迎
 
-[下载正片](https://github.com/cxq24/Bedtime-Stories/raw/refs/heads/main/Outputs/2026-12-16/fr017-v001/FR017_v001.mp4) · [视频文件页](../../../Outputs/2026-12-16/fr017-v001/FR017_v001.mp4) · [交付记录](../../../Outputs/2026-12-16/fr017-v001/README.md) · [故事正文](../../../%E6%95%85%E4%BA%8B%E5%BA%93/%E6%A3%AE%E6%9E%97%E5%B1%85%E6%B0%91/FR017.md) · [手机预览](../../../Outputs/2026-12-16/fr017-v001/watch.mp4) · [封面](../../../Outputs/2026-12-16/fr017-v001/cover.jpg) · [检查记录](../../../Outputs/2026-12-16/fr017-v001/SHA256SUMS.txt)
+[下载正片](https://github.com/cxq24/Bedtime-Stories/raw/refs/heads/main/Outputs/2026-12-16/fr017-v001/FR017_v001.mp4) · [视频文件页](../../../Outputs/2026-12-16/fr017-v001/FR017_v001.mp4) · [交付记录](../../../Outputs/2026-12-16/fr017-v001/README.md) · [故事正文](../../../%E6%95%85%E4%BA%8B%E5%BA%93/%E6%A3%AE%E6%9E%97%E5%B1%85%E6%B0%91/FR017.md) · [手机预览](../../../Outputs/2026-12-16/fr017-v001/watch.mp4) · [封面](../../../StorybookMotion/ForestPages/FR017/publish-v1/cover.png) · [发布文案](../../../StorybookMotion/ForestPages/FR017/publish-v1/%E5%8F%91%E5%B8%83%E6%96%87%E6%A1%88.md) · [检查记录](../../../Outputs/2026-12-16/fr017-v001/SHA256SUMS.txt)
+
+**发布标题**　大翅膀也会累吗？
