@@ -24,6 +24,8 @@ def version(movie):
         return folder.rsplit('-', 1)[-1]
     if folder=='initial-v1':
         return '初版翻页（无顶部旁白）'
+    if folder=='header-v4' and movie.parent.parent.name=='FR001':
+        return '固定页眉 v4 · 整书等比缩小'
     if folder=='header-v3' and movie.parent.parent.name=='FR001':
         return '固定页眉 v3 · 加宽纸边'
     if folder=='header-v2':

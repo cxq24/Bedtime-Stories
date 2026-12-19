@@ -2,7 +2,7 @@
 
 [全 20 集成片、封面与文案](../../剪辑素材库/森林居民/README.md) · [故事库](../../故事库/森林居民/README.md) · [系列工具](tools/)
 
-按集号进入 FR001–FR020。每集 README 提供当前正片和交付记录。第 1 集单独试用[加宽纸边版 header-v3](FR001/header-v3/RECORD.md)，第 2–4 集保留 **header-v2**，第 5–10 集保留 **header-v1**，第 11–20 集仍指向旧版。第 1–4 集外层的 video.mp4 和 phone.mp4 是原下载地址，须与当前高清版和手机版逐字节相同。旧版视频、无字版和原时间线收在各集的 initial-v1。新集只保留版本目录和分集导航。
+按集号进入 FR001–FR020。每集 README 提供当前正片和交付记录。第 1 集单独试用[整书等比缩小版 header-v4](FR001/header-v4/RECORD.md)，第 2–4 集保留 **header-v2**，第 5–10 集保留 **header-v1**，第 11–20 集仍指向旧版。第 1–4 集外层的 video.mp4 和 phone.mp4 是原下载地址，须与当前高清版和手机版逐字节相同。旧版视频、无字版和原时间线收在各集的 initial-v1。新集只保留版本目录和分集导航。
 
 **快速核对**　打开第 1–4 集任一正片，到 00:07.5 可看到页眉中的旁白。角色说话时，顶部换成本集题签，气泡留在下方书页上。更新这四集时，同步原下载地址，暂存后运行 `python3 StorybookMotion/catalog.py check` 核对。
 
@@ -16,7 +16,7 @@
 
 [第六至十集的开场、用图与原声](HeaderBatch.md#第六至十集)
 
-## 第 1–4 集的留白版
+## 第 1–4 集的留白版（历史 v2）
 
 [第一集](FR001/header-v2/RECORD.md) · [第二集](FR002/header-v2/RECORD.md) · [第三集](FR003/header-v2/RECORD.md) · [第四集](FR004/header-v2/RECORD.md)
 

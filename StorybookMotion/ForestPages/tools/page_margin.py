@@ -11,10 +11,11 @@ import cv2 as cv
 D = Path(__file__).resolve().parents[1]
 
 # Origin and size in 1080 x 1920 output pixels. Keep the series default unchanged.
-LAYOUTS = {'header-v2': (36, 64, 1008, 1792), 'header-v3': (72, 156, 936, 1664)}
+LAYOUTS = {'header-v2': (36, 64, 1008, 1792), 'header-v3': (72, 156, 936, 1664),
+           'header-v4': (144, 284, 792, 1408)}
 
 def layout(ep, version):
-    if version == 'header-v3' and ep != 1:
+    if version in ('header-v3','header-v4') and ep != 1:
         raise ValueError('This layout is currently a first-episode review only')
     return LAYOUTS[version]
 
