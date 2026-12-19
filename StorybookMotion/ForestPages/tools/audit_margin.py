@@ -6,7 +6,8 @@ import subprocess as sp
 import sys
 import cv2 as cv
 import numpy as np
-from page_margin import D
+from fractions import Fraction
+from page_margin import D, layout
 
 def audio(file):
     data=sp.check_output(['ffmpeg','-v','error','-xerror','-i',str(file),'-map','0:a','-c:a','copy','-f','adts','-'])
@@ -22,11 +23,16 @@ def read_samples(path, marks, crop):
                           '-map','0:a','-f','null','-'])
     return np.frombuffer(data,'uint8').reshape(len(marks),480,270,3)
 
-def audit(ep,proof):
+def audit(ep,proof,version='header-v2'):
     cv.setNumThreads(1)
     d=D/f'FR{ep:03}'
     src=d/'header-v1'
-    dest=d/'header-v2'
+    dest=d/version
+    left,top,width,height=layout(ep,version)
+    assert width*16==height*9 and all(v%4==0 for v in (left,top,width,height))
+    x,y,w,h=left//4,top//4,width//4,height//4
+    scale=Fraction(width,1080)
+    header=round(216*scale)
     t=json.loads((src/'timeline.json').read_text())
     checks=json.loads((src/'checks.json').read_text())
     frames=checks.get('videos',checks)['video']['frames']
@@ -53,9 +59,9 @@ def audit(ep,proof):
         assert data[:,:,:6].std(axis=0).mean()<3 and data[:,:,-6:].std(axis=0).mean()<3
         errors=[]; full=[]
         for ref,img in zip(old,data):
-            ref=cv.resize(ref,(252,448),interpolation=cv.INTER_AREA)
-            diff=cv.absdiff(ref,img[16:-16,9:-9])
-            errors.append(diff[:50].mean())
+            ref=cv.resize(ref,(w,h),interpolation=cv.INTER_AREA)
+            diff=cv.absdiff(ref,img[y:y+h,x:x+w])
+            errors.append(diff[:round(header/4)].mean())
             full.append(diff.mean())
         print(ep,kind,len(marks),round(max(errors),2),round(max(full),2),flush=True)
         assert max(errors)<12 and max(full)<8
@@ -63,8 +69,9 @@ def audit(ep,proof):
             sha256=hashlib.sha256(file.read_bytes()).hexdigest(),decoded=True,
             maxHeaderMeanError=round(max(errors),3),maxPictureMeanError=round(max(full),3),
             size=[v['width'],v['height']],seconds=float(v['duration']),audioSeconds=float(a['duration']))
-    t['masterToOutput']=dict(master=[1080,1920],scale=[14,15],offset=[36,64],pageBounds=[36,64,1044,1856],
-        headerY=[64,266],coordinates='Source geometry is in master pixels. Apply scale then offset. Times are unchanged.')
+    t['masterToOutput']=dict(master=[1080,1920],scale=[scale.numerator,scale.denominator],
+        offset=[left,top],pageBounds=[left,top,left+width,top+height],
+        headerY=[top,top+header],coordinates='Source geometry is in master pixels. Apply scale then offset. Times are unchanged.')
     for key,record in [('timeline',t),('checks',result)]:
         (dest/(key+'.json')).write_text(json.dumps(record,ensure_ascii=False,indent=2)+'\n')
     if proof:
@@ -72,4 +79,5 @@ def audit(ep,proof):
         cv.imwrite(str(proof/f'frames{ep}.jpg'),np.hstack([data[marks.index(i)] for i in selection]))
 
 if __name__=='__main__':
-    audit(int(sys.argv[1]),Path(sys.argv[2]) if len(sys.argv)>2 else None)
+    audit(int(sys.argv[1]),Path(sys.argv[2]) if len(sys.argv)>2 else None,
+          sys.argv[3] if len(sys.argv)>3 else 'header-v2')

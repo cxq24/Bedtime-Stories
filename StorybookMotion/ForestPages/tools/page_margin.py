@@ -10,7 +10,17 @@ import cv2 as cv
 
 D = Path(__file__).resolve().parents[1]
 
-def paper(path):
+# Origin and size in 1080 x 1920 output pixels. Keep the series default unchanged.
+LAYOUTS = {'header-v2': (36, 64, 1008, 1792), 'header-v3': (72, 156, 936, 1664)}
+
+def layout(ep, version):
+    if version == 'header-v3' and ep != 1:
+        raise ValueError('This layout is currently a first-episode review only')
+    return LAYOUTS[version]
+
+
+def paper(path, bounds=LAYOUTS['header-v2']):
+    left, top, width, height = bounds
     # Static uncoated cream stock with a soft contact shadow under the sheet.
     rng = np.random.default_rng(32)
     y,x = np.mgrid[:1920,:1080].astype(np.float32)
@@ -22,7 +32,7 @@ def paper(path):
         light += cv.resize(sample,(1080,1920),interpolation=cv.INTER_CUBIC)
     for dx,dy,sigma,strength in [(2,7,17,66),(1,2,3,58)]:
         shade = np.zeros_like(x)
-        shade[64+dy:1856+dy,36+dx:1044+dx] = strength
+        shade[top+dy:top+height+dy,left+dx:left+width+dx] = strength
         light -= cv.GaussianBlur(shade,(0,0),sigma)
     img = np.clip(base+light[:,:,None],0,255).astype(np.uint8)
     if not cv.imwrite(str(path),img):
@@ -40,6 +50,8 @@ def finalize(dest):
 
 
 def encode(ep, dest):
+    bounds = layout(ep, dest.name)
+    left, top, width, height = bounds
     d = D/f'FR{ep:03}'
     src = d/'header-v1/video.mp4'
     check = json.loads((src.parent/'checks.json').read_text())
@@ -48,10 +60,10 @@ def encode(ep, dest):
     dest.mkdir(exist_ok=True, parents=True)
     with tempfile.TemporaryDirectory() as tmp:
         stock = Path(tmp)/'paper.png'
-        paper(stock)
+        paper(stock, bounds)
         graph = ('[1:v]format=yuv420p,loop=loop=-1:size=1:start=0,setpts=N/(25*TB)[bg];'
-                 '[0:v]scale=1008:1792:flags=lanczos,setsar=1[page];'
-                 '[bg][page]overlay=36:64:shortest=1,split[hd][half];'
+                 f'[0:v]scale={width}:{height}:flags=lanczos,setsar=1[page];'
+                 f'[bg][page]overlay={left}:{top}:shortest=1,split[hd][half];'
                  '[half]scale=540:960:flags=lanczos[mobile]')
         cmd = ['ffmpeg','-nostdin','-v','error','-xerror','-n','-threads','2','-i',str(src),
                '-framerate','25','-i',str(stock),'-filter_complex_threads','2','-filter_complex',graph]
@@ -66,4 +78,5 @@ def encode(ep, dest):
 if __name__=='__main__':
     cv.setNumThreads(1)
     episode = int(sys.argv[1])
-    encode(episode, D/f'FR{episode:03}'/'header-v2')
+    version = sys.argv[2] if len(sys.argv)>2 else 'header-v2'
+    encode(episode, D/f'FR{episode:03}'/version)
