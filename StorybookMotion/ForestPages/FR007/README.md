@@ -4,8 +4,8 @@
 
 [森林居民](../README.md) · [本集全部版本](../../../剪辑素材库/森林居民/FR007.md)
 
-**固定页眉 v1**　多垫一层之前，看看巢底有什么
+**固定页眉 v6 · 窄边**　多垫一层之前，看看巢底有什么
 
-[下载正片](https://github.com/cxq24/Bedtime-Stories/raw/refs/heads/main/StorybookMotion/ForestPages/FR007/header-v1/video.mp4) · [视频文件页](../../../StorybookMotion/ForestPages/FR007/header-v1/video.mp4) · [交付记录](../../../StorybookMotion/ForestPages/FR007/header-v1/RECORD.md) · [故事正文](../../../%E6%95%85%E4%BA%8B%E5%BA%93/%E6%A3%AE%E6%9E%97%E5%B1%85%E6%B0%91/FR007.md) · [手机预览](../../../StorybookMotion/ForestPages/FR007/header-v1/phone.mp4) · [封面](../../../StorybookMotion/ForestPages/FR007/publish-v1/cover.png) · [发布文案](../../../StorybookMotion/ForestPages/FR007/publish-v1/%E5%8F%91%E5%B8%83%E6%96%87%E6%A1%88.md) · [时间线](../../../StorybookMotion/ForestPages/FR007/header-v1/timeline.json) · [检查记录](../../../StorybookMotion/ForestPages/FR007/header-v1/checks.json)
+[下载正片](https://github.com/cxq24/Bedtime-Stories/raw/refs/heads/main/StorybookMotion/ForestPages/FR007/header-v6/video.mp4) · [视频文件页](../../../StorybookMotion/ForestPages/FR007/header-v6/video.mp4) · [交付记录](../../../StorybookMotion/ForestPages/FR007/header-v6/RECORD.md) · [故事正文](../../../%E6%95%85%E4%BA%8B%E5%BA%93/%E6%A3%AE%E6%9E%97%E5%B1%85%E6%B0%91/FR007.md) · [手机预览](../../../StorybookMotion/ForestPages/FR007/header-v6/phone.mp4) · [封面](../../../StorybookMotion/ForestPages/FR007/publish-v1/cover.png) · [发布文案](../../../StorybookMotion/ForestPages/FR007/publish-v1/%E5%8F%91%E5%B8%83%E6%96%87%E6%A1%88.md) · [时间线](../../../StorybookMotion/ForestPages/FR007/header-v6/timeline.json) · [检查记录](../../../StorybookMotion/ForestPages/FR007/header-v6/checks.json)
 
 **发布标题**　鸟窝越垫怎么越浅？
