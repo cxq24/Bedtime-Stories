@@ -56,7 +56,7 @@ def audit(ep,proof,version='header-v2'):
         v,a=json.loads(sp.check_output(['ffprobe','-v','error','-show_streams','-of','json',str(file)]))['streams']
         assert [v['width'],v['height']]==[1080//ratio,1920//ratio]
         assert (v['codec_name'],v['avg_frame_rate'],v['pix_fmt'],int(v['nb_frames']))==('h264','25/1','yuv420p',frames)
-        if version=='header-v5':
+        if version in ('header-v5','header-v6'):
             assert v['display_aspect_ratio']=='9:16' and v['sample_aspect_ratio']=='1:1'
         assert a['codec_name']=='aac' and audio(file)==sha and abs(float(a['duration'])-frames/25)<0.08
         assert abs(float(a['start_time'])-float(v['start_time']))<0.04
