@@ -6,7 +6,7 @@
 
 ## 森林居民静态绘本制作入口
 
-**森林居民后续制作：**以[用户认可的 FR004-v003](Outputs/2026-12-16/fr004-v003/README.md)为静态参考，根据[分集索引](README.md#森林居民分集索引)、[最新版制作规范](docs/production/PICTUREBOOK.md)相关章节和[逐字拼音规范](docs/production/SUBTITLE_SPEC.md)。采用[开书与翻页规范](StorybookMotion/TurningPages/README.md)。按本集情节在三秒内开书，随后随原声实测词时翻页换画。页内保持整幅静态水彩，不抠角色、不做角色动画或镜内运镜。对白用三个由小到大的静止圆点指向本镜说话角色，皮皮妈妈画外旁白用固定无尾方框；保留原配音和逐字拼音。
+**森林居民后续制作：**以[用户认可的 FR004-v003](Outputs/2026-12-16/fr004-v003/README.md)为静态参考，根据[分集索引](README.md#森林居民分集索引)、[最新版制作规范](docs/production/PICTUREBOOK.md)相关章节和[逐字拼音规范](docs/production/SUBTITLE_SPEC.md)。采用[开书与翻页规范](StorybookMotion/TurningPages/README.md)。按本集情节在三秒内开书，随后随原声实测词时翻页换画。页内保持整幅静态水彩，不抠角色、不做角色动画或镜内运镜。对白用三个由小到大的静止圆点指向本镜说话角色，保留原配音。《森林居民》翻页版以[已确认的第二版](StorybookMotion/TurningPages/v2/FR004-paper-phone.mp4)和[开书与翻页规范](StorybookMotion/TurningPages/README.md)为准。旁白只留声音，角色对白、逐字拼音与三个圆点画在所属页上，随后整页翻动。禁止最后在屏幕上贴一层悬浮字幕。
 
 下文 FR002 动态样片和第 7 节分层动画只用于历史或明确要求动态的任务；不适用《森林居民》当前批次。遇到冲突，以用户认可的 FR004-v003 及上述静态要求为先；其余角色连续性、配音、字幕、检查和交付规范照常执行。本段不改变其它系列。
 
