@@ -1,21 +1,26 @@
-"""Render a fixed-header edition of FR002–005. Use a separate Python process per episode."""
+"""Render a fixed-header edition of FR002–010. Use a separate Python process per episode."""
 import os,sys,math,bisect,json,re,subprocess as sp
 from pathlib import Path
 from functools import lru_cache
 from types import SimpleNamespace
 import numpy as np, cv2 as cv
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
-ep=int(sys.argv[1]); assert 2<=ep<=5
+ep=int(sys.argv[1]); assert 2<=ep<=10
 args=sys.argv[2:];sys.argv=sys.argv[:2]
 D=Path(__file__).resolve().parents[1]
 os.chdir(D)
-if ep==5:
+if ep>=6:
+    import woodland as m
+elif ep==5:
     import moth as m
 else:
     import build as m
 import curl
 from paint import font
 from layouts import positions,divide,crops
+if ep>=6:
+    crops[ep]=m.crops
+    positions[ep]=m.positions
 b=m.b; lead=m.lead;duration=m.duration;turns=m.turns
 HERE=D/m.name/'header-v1';HERE.mkdir(exist_ok=True,parents=True)
 temp=D/'tmp';temp.mkdir(exist_ok=True)
@@ -36,6 +41,7 @@ def wrap(u):
     txt=plain(u);parts=re.findall(r'[^，。；！？、]+[，。；！？、]*',txt)
     for k in ['已经在巢里挪了三回。','一根细枝拨平。','一根根活动了一遍。','不同形状的落叶。','已经排成一小行。','栗栗门前的大叶子上。','今晚开放的小白花。']:
         parts=[piece for a in parts for piece in ([a[:-len(k)],k] if a.endswith(k) and len(a)>14 else [a])]
+    if ep>=6:parts=m.break_clauses(parts)
     assert ''.join(parts)==txt
     @lru_cache(None)
     def opt(i):
@@ -174,7 +180,7 @@ def project(p,x,y):
     return 56+round(x*W/136)-dx,A+round(y*H/242)-dy
 def rows(i):
     tok=cues[i]['tokens']
-    if ep==5:return cues[i]['lines']
+    if ep>=5:return cues[i]['lines']
     cut=divide.get(ep,{}).get(i)
     return [tok[:cut],tok[cut:]] if cut else cues[i]['lines']
 def position(c):return positions[ep][c['page']+1,c['speaker_id']]
@@ -284,10 +290,21 @@ def maple(im,f):
         place(im,leaf(),x,y,key(t,1.54,0,2.25,.79,3.21,.68,4.22,.52),49-207*smooth(1.54,4.22,t),.84+.16*cos(7*t),1-smooth(4.89,5.75,t),.85)
 
 def render():
-    # Copy the exact AAC stream (intro, voice, foley, tail) from the first release.
+    # Only use a fresh directory. Rerunning a verified batch must not overwrite a release.
+    if ep>=6 and any((HERE/n).exists() for n in ('phone.mp4','video.mp4','checks.json')):
+        import hashlib
+        if (HERE/'checks.json').is_file():
+            check=json.loads((HERE/'checks.json').read_text())
+            if check['episode']==m.name and all(
+                    hashlib.sha256((HERE/(key+'.mp4')).read_bytes()).hexdigest()==check['videos'][key]['sha256']
+                    for key in ('video','phone')):
+                print('Verified output already exists',m.name)
+                return
+        raise FileExistsError(f'Inspect existing output before rendering in {HERE}')
+    # FR002–004 reuse AAC. Later chapters mix page sounds with the source reading.
     def writer(name,size,quality,rate):
-        return sp.Popen(['ffmpeg','-nostdin','-y','-v','error','-f','rawvideo','-pix_fmt','yuv420p','-s',size,'-r','25','-i','-','-i',str(HERE.parent/'video.mp4') if ep!=5 else str(temp/'FR005.wav'),'-map','0:v:0','-map','1:a:0','-c:v','libx264','-threads','3' if name=='video' else '1','-preset','veryfast','-crf',str(quality),'-maxrate',str(rate)+'k','-bufsize',str(rate*2)+'k','-g','250','-colorspace','smpte170m','-color_primaries','bt709','-color_trc','bt709','-c:a','copy' if ep!=5 else 'aac','-b:a','144k','-movflags','+faststart',str(HERE/(name+'.mp4'))],stdin=sp.PIPE)
-    if ep==5:m.audio()
+        return sp.Popen(['ffmpeg','-nostdin','-y','-v','error','-f','rawvideo','-pix_fmt','yuv420p','-s',size,'-r','25','-i','-','-i',str(HERE.parent/'video.mp4') if ep<5 else str(temp/(m.name+'.wav')),'-map','0:v:0','-map','1:a:0','-c:v','libx264','-threads','3' if name=='video' else '1','-preset','veryfast','-crf',str(quality),'-maxrate',str(rate)+'k','-bufsize',str(rate*2)+'k','-g','250','-colorspace','smpte170m','-color_primaries','bt709','-color_trc','bt709','-c:a','copy' if ep<5 else 'aac','-b:a','144k','-movflags','+faststart',str(HERE/(name+'.mp4'))],stdin=sp.PIPE)
+    if ep>=5:m.audio()
     full=writer('video','1080x1920',18,2490);small=writer('phone','540x960',21,920)
     f=-lead
     while f<duration:

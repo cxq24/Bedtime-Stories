@@ -4,8 +4,8 @@ import hashlib,shutil
 def digest(path):return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 def audio(fn):return hashlib.sha256(sp.check_output(['ffmpeg','-v','error','-i',str(fn),'-map','0:a','-c:a','copy','-f','adts','-'])).hexdigest()
 def verify():
-    base=audio(HERE.parent/'video.mp4') if ep!=5 else audio(HERE/'video.mp4')
-    if ep!=5:
+    base=audio(HERE.parent/'video.mp4') if ep<5 else audio(HERE/'video.mp4')
+    if ep<5:
         original=json.loads((HERE.parent/'timeline.json').read_text())
         assert turns==[tuple(k-lead for k in p['turnBefore']) for p in original['pages'][1:]]
     data=dict(episode=m.name,title=m.title,fps=25,voiceOffset=lead,frames=duration+lead,
@@ -13,8 +13,13 @@ def verify():
         narration=[dict(unit=units[n-1]['unit_id'],start=s+lead,end=e+lead,lines=block.split('/')) for s,e,block,n in events],
         pages=[dict(page=p+1,source=str(file.relative_to(m.R)),scaledSize=viewport(p)[:2],cropOrigin=viewport(p)[2:],turnIn=[a+lead for a in turns[p-1]] if p else None) for p,file in enumerate(m.files)],
         dialogue=[dict(unit=c['unit_id'],speaker=c['speaker_id'],page=c['page']+1,start=c['start']+lead,end=c['end']+lead,tip=project(c['page'],*position(c)[2:4]),lines=[''.join(t['hanzi'] for t in r) for r in rows(idx[id(c)])],ruby=[t['pinyin'] for t in c['tokens']]) for c in speech])
-    result={'audioSHA256':base,'audioSource':str((m.voice if ep==5 else HERE.parent/'video.mp4').relative_to(m.R)),
-            'audioCopied':ep!=5,'introFrames':71,'episode':m.name,'originalTurns':ep!=5,'videos':{}}
+    if ep>=6:
+        for row,beat in zip(data['pages'],m.beats,strict=True):
+            row.update(action=beat[2],artKey=beat[0],sourceCrop=m.raw_crop(beat[0]))
+        data.update(opening=m.hook,firstFullPage=71,sourceAudioSHA256=digest(m.voice),
+                    originalUnits=len(units),originalFrames=duration)
+    result={'audioSHA256':base,'audioSource':str((m.voice if ep>=5 else HERE.parent/'video.mp4').relative_to(m.R)),
+            'audioCopied':ep<5,'introFrames':71,'episode':m.name,'originalTurns':ep<5,'videos':{}}
     assert all(not state(f)[0] for c in speech for f in range(c['start'],c['end']))
     assert all(m.cue_at((c['start']+c['end'])//2,c['page']) is c for c in speech)
     assert all(''.join(''.join(x['hanzi'] for x in r) for r in rows(idx[id(c)]))==c['text'] for c in speech)
