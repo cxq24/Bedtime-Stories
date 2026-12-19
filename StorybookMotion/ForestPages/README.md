@@ -2,6 +2,8 @@
 
 **当前制作入口**　先读[固定页眉与翻页规范](../TurningPages/README.md)，看[第一集确认版](FR001/header-v1/RECORD.md)。上方按原声切换旁白和题签，下方插画满框，角色气泡随纸页卷走。
 
+[第二至第五集固定页眉版、开场合辑及复现步骤](HeaderBatch.md)
+
 ## 历史版 01–04（仅复现旧工程）
 
 [四集开场连看，含每集第一句原声](openings.mp4) · [开书与翻页剪辑规范](../TurningPages/README.md) · [制作与验收记录](RECORD.md)

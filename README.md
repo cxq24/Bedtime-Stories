@@ -6,11 +6,11 @@
 
 | 集数 | 故事 | 最新仓库交付 | 状态 | 旧版 |
 | --- | --- | --- | --- | --- |
-| 01 | 团团的新家在哪儿？ | [v001](Outputs/2026-12-12/fr001-v001/README.md) | 已有审片版 | 无 |
-| 02 | 今晚谁来守着蛋？ | [v003](Outputs/2026-12-14/fr002-v003/README.md) | 已有审片版 | [v002](Outputs/2026-12-14/fr002-v002/README.md)、[v001](Outputs/2026-12-13/fr002-v001/README.md) |
-| 03 | 谁把大家都吓跑了？ | [v003](Outputs/2026-12-16/fr003-v003/README.md) | 静态三点对白修正版 | [v002](Outputs/2026-12-16/fr003-v002/README.md)、[v001](Outputs/2026-12-13/fr003-v001/README.md) |
-| 04 | 红羽毛照够了吗？ | [v003](Outputs/2026-12-16/fr004-v003/README.md) | 静态绘本审片 | [v001](Outputs/2026-12-13/fr004-v001/README.md) |
-| 05 | 那根弯弯的触角 | [v001](Outputs/2026-12-13/fr005-v001/README.md) | 已有审片版 | 无 |
+| 01 | 团团的新家在哪儿？ | [固定页眉版](StorybookMotion/ForestPages/FR001/header-v1/RECORD.md) | 版式已确认 | [v001](Outputs/2026-12-12/fr001-v001/README.md) |
+| 02 | 今晚谁来守着蛋？ | [固定页眉版](StorybookMotion/ForestPages/FR002/header-v1/RECORD.md) | 已剪辑，待审阅 | [v003](Outputs/2026-12-14/fr002-v003/README.md)、[v002](Outputs/2026-12-14/fr002-v002/README.md)、[v001](Outputs/2026-12-13/fr002-v001/README.md) |
+| 03 | 谁把大家都吓跑了？ | [固定页眉版](StorybookMotion/ForestPages/FR003/header-v1/RECORD.md) | 已剪辑，待审阅 | [v003](Outputs/2026-12-16/fr003-v003/README.md)、[v002](Outputs/2026-12-16/fr003-v002/README.md)、[v001](Outputs/2026-12-13/fr003-v001/README.md) |
+| 04 | 红羽毛照够了吗？ | [固定页眉版](StorybookMotion/ForestPages/FR004/header-v1/RECORD.md) | 已剪辑，待审阅 | [v003](Outputs/2026-12-16/fr004-v003/README.md)、[v001](Outputs/2026-12-13/fr004-v001/README.md) |
+| 05 | 那根弯弯的触角 | [固定页眉版](StorybookMotion/ForestPages/FR005/header-v1/RECORD.md) | 已剪辑，待审阅 | [v001](Outputs/2026-12-13/fr005-v001/README.md) |
 | 06 | 树外真的有大鸟吗？ | [v001](Outputs/2026-12-16/fr006-v001/README.md) | 静态绘本审片 | 无 |
 | 07 | 鸟巢怎么越垫越浅？ | [v001](Outputs/2026-12-16/fr007-v001/README.md) | 静态绘本审片 | 无 |
 | 08 | 谁说鸟巢掉下来了？ | [v001](Outputs/2026-12-16/fr008-v001/README.md) | 静态绘本审片 | 无 |
