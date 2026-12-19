@@ -1,4 +1,4 @@
-# 《森林居民》第二至第五集固定页眉版
+# 《森林居民》第二至第十集固定页眉版
 
 用户确认第一集 header-v1 的版式，授权将规范写入仓库，并按同一标准重剪第 2、3、4、5 集。第一集保留，其他系列与原版工程不变，无平台发布授权。
 
@@ -33,3 +33,19 @@ python3 tools/audit_edition.py 5
 ```
 
 集号可换为 2、3、4。四集均已完成后可运行 `python3 tools/openings_edition.py` 生成开场合辑。需要复现第五集封面时运行 `python3 tools/package_edition.py cover`。
+
+## 第六至十集
+
+每集沿用 v001 完整原声，统一加 51 帧片头偏移。首幅画在第 71 帧进入，原声第一句话随后响起。各集的原视频仍在剪辑素材库的单集历史正片中。
+
+| 集数 | 故事 | 时长 | 页数 | 片内线索 |
+|---|---|---|---|---|
+| 6 | [树外真的有大鸟吗？](FR006/header-v1/RECORD.md) | 2:26.40 | 12 | 洞口两圈金纹回应树外的啾声 |
+| 7 | [鸟巢怎么越垫越浅？](FR007/header-v1/RECORD.md) | 2:17.88 | 13 | 一根弯草轻落在巢沿 |
+| 8 | [谁说鸟巢掉下来了？](FR008/header-v1/RECORD.md) | 2:26.00 | 10 | 细光从树枝缝隙里透出 |
+| 9 | [害怕的话，也可以说](FR009/header-v1/RECORD.md) | 2:28.36 | 14 | 风拂枝头，金线随风折返 |
+| 10 | [枫树怎么掉榛子？](FR010/header-v1/RECORD.md) | 2:27.68 | 15 | 榛子顺着弧线落下弹起 |
+
+[woodland.py](tools/woodland.py) 读取各集 v001 下的原稿快照、阅读表、逐字拼音、audio/timeline.json、audio/dialogue.flac 和 art。第六和九集从原 render.py 静态读取分镜列表，第七集读取 visual-timing.json，第八和十集读取 beat-map.json。按本集语句、画面和说话人重排。第九集把两处短动作并入相邻页。使用 [leaf_sound.py](tools/leaf_sound.py) 叠加轻声纸响和短引子。第六集的原声已含树枝拟声，无需另加。
+
+**复查**　在 ForestPages 目录运行上文的 proof、render 和 audit_edition.py，集号可取 6 到 10。需要保留上文的原始依赖及 FR004/legacy/watercolor、FR004/legacy/page-tests 的书装代码和素材。已验证的同名成片会检查摘要后跳过渲染。要重新制作，请用独立副本及新版本目录，勿覆盖历史成片。当前平台封面和文案在各集 publish-v1 内，封面 SVG 的 data-movie 指向当前剪辑，data-prior-movie 追溯上一版。
