@@ -12,10 +12,10 @@ D = Path(__file__).resolve().parents[1]
 
 # Origin and size in 1080 x 1920 output pixels. Keep the series default unchanged.
 LAYOUTS = {'header-v2': (36, 64, 1008, 1792), 'header-v3': (72, 156, 936, 1664),
-           'header-v4': (144, 284, 792, 1408)}
+           'header-v4': (144, 284, 792, 1408), 'header-v5': (90, 216, 900, 1600)}
 
 def layout(ep, version):
-    if version in ('header-v3','header-v4') and ep != 1:
+    if version in ('header-v3','header-v4','header-v5') and ep != 1:
         raise ValueError('This layout is currently a first-episode review only')
     return LAYOUTS[version]
 
@@ -64,7 +64,7 @@ def encode(ep, dest):
         paper(stock, bounds)
         graph = ('[1:v]format=yuv420p,loop=loop=-1:size=1:start=0,setpts=N/(25*TB)[bg];'
                  f'[0:v]scale={width}:{height}:flags=lanczos,setsar=1[page];'
-                 f'[bg][page]overlay={left}:{top}:shortest=1,split[hd][half];'
+                 f'[bg][page]overlay={left}:{top}:shortest=1,setsar=1,split[hd][half];'
                  '[half]scale=540:960:flags=lanczos[mobile]')
         cmd = ['ffmpeg','-nostdin','-v','error','-xerror','-n','-threads','2','-i',str(src),
                '-framerate','25','-i',str(stock),'-filter_complex_threads','2','-filter_complex',graph]

@@ -13,15 +13,16 @@ def audio(file):
     data=sp.check_output(['ffmpeg','-v','error','-xerror','-i',str(file),'-map','0:a','-c:a','copy','-f','adts','-'])
     return hashlib.sha256(data).hexdigest()
 
-def read_samples(path, marks, crop):
+def read_samples(path, marks, divisor):
     terms=list(f'eq(n\\,{k})' for k in marks)
     # Keep expression depth below FFmpeg's parser limit for long episodes.
     expr='+'.join('('+'+'.join(terms[i:i+20])+')' for i in range(0,len(terms),20))
-    vf=f'select={expr},'+crop+'scale=270:480:flags=area'
+    sw,sh=1080//divisor,1920//divisor
+    vf=f'select={expr},scale={sw}:{sh}:flags=area'
     data=sp.check_output(['ffmpeg','-nostdin','-v','error','-xerror','-threads','2','-i',str(path),
                           '-filter_threads','1','-vf',vf,'-fps_mode','vfr','-pix_fmt','bgr24','-f','rawvideo','-',
                           '-map','0:a','-f','null','-'])
-    return np.frombuffer(data,'uint8').reshape(len(marks),480,270,3)
+    return np.frombuffer(data,'uint8').reshape(len(marks),sh,sw,3)
 
 def audit(ep,proof,version='header-v2'):
     cv.setNumThreads(1)
@@ -29,8 +30,11 @@ def audit(ep,proof,version='header-v2'):
     src=d/'header-v1'
     dest=d/version
     left,top,width,height=layout(ep,version)
-    assert width*16==height*9 and all(v%4==0 for v in (left,top,width,height))
-    x,y,w,h=left//4,top//4,width//4,height//4
+    bounds=(left,top,width,height)
+    assert width*16==height*9 and all(v%2==0 for v in bounds)
+    # Preserve the exact paper edges if they fall between quarter-resolution pixels.
+    divisor=4 if all(v%4==0 for v in bounds) else 2
+    x,y,w,h=(v//divisor for v in bounds)
     scale=Fraction(width,1080)
     header=round(216*scale)
     t=json.loads((src/'timeline.json').read_text())
@@ -41,7 +45,7 @@ def audit(ep,proof,version='header-v2'):
     turns=[p['turnIn'] for p in t['pages'][1:]]
     cues=[(s['start']+s['end'])//2 for s in nar+dialogue]
     marks=sorted(set([24,187,frames-5]+cues+[(a+b)//2 for a,b in turns]))
-    old=read_samples(src/'phone.mp4',marks,'')
+    old=read_samples(src/'phone.mp4',marks,divisor)
     sha=audio(src/'video.mp4')
     assert sha==audio(d/'initial-v1/video.mp4')
     result=dict(episode=d.name,sourceMaster='../header-v1/video.mp4',audioSHA256=sha,
@@ -52,16 +56,18 @@ def audit(ep,proof,version='header-v2'):
         v,a=json.loads(sp.check_output(['ffprobe','-v','error','-show_streams','-of','json',str(file)]))['streams']
         assert [v['width'],v['height']]==[1080//ratio,1920//ratio]
         assert (v['codec_name'],v['avg_frame_rate'],v['pix_fmt'],int(v['nb_frames']))==('h264','25/1','yuv420p',frames)
+        if version=='header-v5':
+            assert v['display_aspect_ratio']=='9:16' and v['sample_aspect_ratio']=='1:1'
         assert a['codec_name']=='aac' and audio(file)==sha and abs(float(a['duration'])-frames/25)<0.08
         assert abs(float(a['start_time'])-float(v['start_time']))<0.04
-        data=read_samples(file,marks,'')
+        data=read_samples(file,marks,divisor)
         assert data[:,:11].std(axis=0).mean()<3 and data[:,-11:].std(axis=0).mean()<3
         assert data[:,:,:6].std(axis=0).mean()<3 and data[:,:,-6:].std(axis=0).mean()<3
         errors=[]; full=[]
         for ref,img in zip(old,data):
             ref=cv.resize(ref,(w,h),interpolation=cv.INTER_AREA)
             diff=cv.absdiff(ref,img[y:y+h,x:x+w])
-            errors.append(diff[:round(header/4)].mean())
+            errors.append(diff[:round(header/divisor)].mean())
             full.append(diff.mean())
         print(ep,kind,len(marks),round(max(errors),2),round(max(full),2),flush=True)
         assert max(errors)<12 and max(full)<8
