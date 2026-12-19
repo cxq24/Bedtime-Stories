@@ -76,6 +76,32 @@ def plan(data, roster):
             '范围':'只检查传入的整季分配。逐篇复核推动故事的是谁。'}
 
 
+def production_notes(e, roster, design):
+    h=e['handoff']
+    lines=['', '## 分镜和配音准备', '',
+           '**前期稿**　待审。以下为制作提示，未出图、录音或剪辑。句段编号只用于定位，不读出。','',
+           f"**开书 0–3 秒**　{h['opening']}",'',f"**系列书装**　{design}",'',
+           f"**声音表演**　{h['performance']}",'',f"**连续性**　{h['continuity']}",'',
+           '每页选一个瞬间。竖幅水彩铺满，保全耳朵、手势和关键道具。原画不带文字、气泡、页眉和边框，给说话人附近留出对白位置。','',
+           '| 页 | 正文句段 | 在画角色 | 无字原画构图 |','|---|---|---|---|']
+    for shot in h['shots']:
+        first,last=(shot[k].split('_')[-1] for k in ('start_unit','end_unit'))
+        span=first if first==last else first+'–'+last
+        actors='、'.join(roster[c]['name'] for c in shot['on_page'])
+        lines.append(f"| {shot['id']} | {span} | {actors} | {cell(shot['action'])} |")
+    lines.extend(['','### 角色与配音表','','| 角色 | 服装版本 | 沿用音色 | 对应句段 |','|---|---|---|---|'])
+    for cid in ['narrator',*h['wardrobe']]:
+        r=roster[cid]
+        name=r['name']
+        if cid!='narrator':
+            name=f"[{name}](../../{quote(r['identity']['reference']['path'])})"
+        cues='、'.join(u['id'].split('_')[-1] for u in e['utterances'] if u['speaker_id']==cid)
+        lines.append(f"| {name} | {h['wardrobe'].get(cid,'—')} | {r['voice']['id']} | {cues or '仅出镜'} |")
+    lines.extend(['','完整语音参数从[角色库](../../03_素材与参数/角色库/manifest.json)读取。按[剪辑 Skill](../../StorybookMotion/.agents/skills/storybook-motion-editor/SKILL.md)导出交接单。定时以实际配音和词边界为准。','',
+                  '```sh',f"python3 StorybookMotion/.agents/skills/storybook-motion-editor/scripts/prepare.py {e['id']}",'```'])
+    return lines
+
+
 def pages(root):
     registry=root/'workbench/video_catalog.json'
     edits=read(registry) if registry.is_file() else {}
@@ -95,6 +121,11 @@ def pages(root):
         home.append(f'| [{name}]({quote(name)}/README.md) | {book_ref} | {author} | {len(items)} |')
         heading = ['| 篇号 | 题目 | 主题 | 角色 | 原篇名 |','|---|---|---|---|---|']
         series = [f'# {name} · {len(items)} 篇','',f'[全部系列](../README.md) · {book_ref} · {author} · [稿源](../../{quote(path)})','']+heading
+        if any(e.get('handoff') for _,_,e in items):
+            roster={r['id']:r for r in read(root/'03_素材与参数/角色库/manifest.json')['characters']}
+            design=read(root/path)['design']
+            series[2]+=f" · [系列设计](../../{quote(str(Path(path).parents[1]))}/README.md) · 含分镜与配音计划"
+            series[4]=heading[0]=heading[0].replace('原篇名','取材线索')
         if any(uid in edits for uid,_,_ in items):
             series[2]+=f' · [本系列成片](../../剪辑素材库/{quote(name)}/README.md)'
         listing.extend(['',f'## {name}','']+heading)
@@ -115,13 +146,20 @@ def pages(root):
                    f'**故事梗概**　{e["synopsis"]}', '', '## 故事正文','']
             if uid in edits:
                 lines[2]+=f' · [视频与封面](../../剪辑素材库/{quote(name)}/{uid}.md)'
+            h=e.get('handoff')
+            if h:
+                lines[2]+=' · [分镜和声音](#分镜和配音准备)'
             for u in e['utterances']:
                 label=u['speaker']
                 if u.get('delivery_hint'):
                     label+='，'+u['delivery_hint']
-                lines.extend([f'**{label}**　{u["text"]}', ''])
-            lines.extend(['## 原作与改写','',f'{by} · {ref} · 第 {chapter} 篇 *{original}*','',
+                cue=f"`{u['id'].split('_')[-1]}` " if h else ''
+                lines.extend([f'{cue}**{label}**　{u["text"]}', ''])
+            source_line=f'{by} · {ref} · 取材线索为{original}' if h else f'{by} · {ref} · 第 {chapter} 篇 *{original}*'
+            lines.extend(['## 原作与改写','',source_line,'',
                           e.get('original_synopsis',''),'',e.get('adaptation_notes','')])
+            if h:
+                lines.extend(production_notes(e,roster,design))
             yield Path(name)/(uid+'.md'), '\n'.join(lines).rstrip()+'\n'
         yield Path(name)/'README.md','\n'.join(series)+'\n'
     yield Path('README.md'),'\n'.join(home+listing)+'\n'

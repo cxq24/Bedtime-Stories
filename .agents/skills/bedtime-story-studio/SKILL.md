@@ -7,6 +7,10 @@ description: 为“皮皮和小伙伴们”跨系列搜索国内外故事集、�
 
 **皮皮是账号的主角。新系列默认每集由皮皮主演。** 一整季可酌情留一两篇给伙伴独立主演，允许零篇。每集围绕一个主题。能从故事里自然体会的道理可以保留，只想听一场雨、分享一次发现或感受有人陪伴也足够。
 
+## 交给剪辑
+
+在 Bedtime-Stories 仓库内，新系列参照 docs/story-development/pipi-sunset 的稿源。按每页最值得看的一个瞬间分镜，用 handoff.shots 关联首尾句 ID 和在画角色。登记全季主题、书装、单集开场、表演、服装及连续性。改稿后重建故事库，并从根目录运行 `python3 StorybookMotion/.agents/skills/storybook-motion-editor/scripts/prepare.py --check-all`。该命令检查 profiles 中标记 preproduction 的系列。交付时区分计划和实物。后续按单集授权和真实材料交给 storybook-motion-editor。
+
 ## 根据请求开始
 
 1. 先明确范围。在仓库内查 WORKBENCH.md、workbench/profiles.json、系列说明和单集记录。正文以系列 JSON 为准，阅读稿从它导出。纯视频任务直接读 StorybookMotion/README.md。审读和讨论不改定稿。

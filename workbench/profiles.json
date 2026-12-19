@@ -21,6 +21,7 @@
         "docs/story-development/mother-west-wind/README.md"
       ],
       "editing_reads": [
+        "StorybookMotion/.agents/skills/storybook-motion-editor/SKILL.md",
         "StorybookMotion/README.md",
         "StorybookMotion/HANDOFF.md",
         "StorybookMotion/TurningPages/README.md",
@@ -46,6 +47,7 @@
         "docs/story-development/forest-residents/README.md"
       ],
       "editing_reads": [
+        "StorybookMotion/.agents/skills/storybook-motion-editor/SKILL.md",
         "StorybookMotion/README.md",
         "StorybookMotion/HANDOFF.md",
         "StorybookMotion/TurningPages/README.md",
@@ -68,6 +70,7 @@
         "docs/production/EPISODE_STATUS.md"
       ],
       "editing_reads": [
+        "StorybookMotion/.agents/skills/storybook-motion-editor/SKILL.md",
         "StorybookMotion/README.md",
         "StorybookMotion/HANDOFF.md",
         "StorybookMotion/TurningPages/README.md",
@@ -89,11 +92,147 @@
         "docs/production/FABLE_PILOT_SPEC.md"
       ],
       "editing_reads": [
+        "StorybookMotion/.agents/skills/storybook-motion-editor/SKILL.md",
         "StorybookMotion/README.md",
         "StorybookMotion/HANDOFF.md",
         "StorybookMotion/TurningPages/README.md",
         "StorybookMotion/EDITING.md"
       ]
+    },
+    "pipi_sunset": {
+      "label": "皮皮的日落愿望",
+      "item_pattern": "^SW[0-9]{3}$",
+      "episode_dir": "episodes/{item_lower}/{version}",
+      "delivery_dir": "Outputs/{date}/{item_lower}-{version}",
+      "source": "docs/story-development/pipi-sunset/结构化JSON/series_v001.json",
+      "required_reads": [
+        "AGENTS.md",
+        "WORKBENCH.md"
+      ],
+      "picturebook": true,
+      "story_reads": [
+        ".agents/skills/bedtime-story-studio/SKILL.md",
+        "docs/production/PICTUREBOOK.md",
+        "docs/production/SUBTITLE_SPEC.md",
+        "03_素材与参数/角色库/README.md",
+        "docs/story-development/pipi-sunset/README.md"
+      ],
+      "editing_reads": [
+        "StorybookMotion/.agents/skills/storybook-motion-editor/SKILL.md",
+        "StorybookMotion/README.md",
+        "StorybookMotion/HANDOFF.md",
+        "StorybookMotion/TurningPages/README.md",
+        "StorybookMotion/EDITING.md"
+      ],
+      "preproduction": true
+    },
+    "pipi_notebook": {
+      "label": "皮皮的自然发现簿",
+      "item_pattern": "^ND[0-9]{3}$",
+      "episode_dir": "episodes/{item_lower}/{version}",
+      "delivery_dir": "Outputs/{date}/{item_lower}-{version}",
+      "source": "docs/story-development/pipi-notebook/结构化JSON/series_v001.json",
+      "required_reads": [
+        "AGENTS.md",
+        "WORKBENCH.md"
+      ],
+      "picturebook": true,
+      "story_reads": [
+        ".agents/skills/bedtime-story-studio/SKILL.md",
+        "docs/production/PICTUREBOOK.md",
+        "docs/production/SUBTITLE_SPEC.md",
+        "03_素材与参数/角色库/README.md",
+        "docs/story-development/pipi-notebook/README.md"
+      ],
+      "editing_reads": [
+        "StorybookMotion/.agents/skills/storybook-motion-editor/SKILL.md",
+        "StorybookMotion/README.md",
+        "StorybookMotion/HANDOFF.md",
+        "StorybookMotion/TurningPages/README.md",
+        "StorybookMotion/EDITING.md"
+      ],
+      "preproduction": true
+    },
+    "pipi_journeys": {
+      "label": "皮皮的奇妙旅行",
+      "item_pattern": "^JT[0-9]{3}$",
+      "episode_dir": "episodes/{item_lower}/{version}",
+      "delivery_dir": "Outputs/{date}/{item_lower}-{version}",
+      "source": "docs/story-development/pipi-journeys/结构化JSON/series_v001.json",
+      "required_reads": [
+        "AGENTS.md",
+        "WORKBENCH.md"
+      ],
+      "picturebook": true,
+      "story_reads": [
+        ".agents/skills/bedtime-story-studio/SKILL.md",
+        "docs/production/PICTUREBOOK.md",
+        "docs/production/SUBTITLE_SPEC.md",
+        "03_素材与参数/角色库/README.md",
+        "docs/story-development/pipi-journeys/README.md"
+      ],
+      "editing_reads": [
+        "StorybookMotion/.agents/skills/storybook-motion-editor/SKILL.md",
+        "StorybookMotion/README.md",
+        "StorybookMotion/HANDOFF.md",
+        "StorybookMotion/TurningPages/README.md",
+        "StorybookMotion/EDITING.md"
+      ],
+      "preproduction": true
+    },
+    "pipi_river": {
+      "label": "皮皮和河岸边的朋友",
+      "item_pattern": "^RB[0-9]{3}$",
+      "episode_dir": "episodes/{item_lower}/{version}",
+      "delivery_dir": "Outputs/{date}/{item_lower}-{version}",
+      "source": "docs/story-development/pipi-river/结构化JSON/series_v001.json",
+      "required_reads": [
+        "AGENTS.md",
+        "WORKBENCH.md"
+      ],
+      "picturebook": true,
+      "story_reads": [
+        ".agents/skills/bedtime-story-studio/SKILL.md",
+        "docs/production/PICTUREBOOK.md",
+        "docs/production/SUBTITLE_SPEC.md",
+        "03_素材与参数/角色库/README.md",
+        "docs/story-development/pipi-river/README.md"
+      ],
+      "editing_reads": [
+        "StorybookMotion/.agents/skills/storybook-motion-editor/SKILL.md",
+        "StorybookMotion/README.md",
+        "StorybookMotion/HANDOFF.md",
+        "StorybookMotion/TurningPages/README.md",
+        "StorybookMotion/EDITING.md"
+      ],
+      "preproduction": true
+    },
+    "pipi_bluebird": {
+      "label": "皮皮寻找幸福的旅程",
+      "item_pattern": "^BB[0-9]{3}$",
+      "episode_dir": "episodes/{item_lower}/{version}",
+      "delivery_dir": "Outputs/{date}/{item_lower}-{version}",
+      "source": "docs/story-development/pipi-bluebird/结构化JSON/series_v001.json",
+      "required_reads": [
+        "AGENTS.md",
+        "WORKBENCH.md"
+      ],
+      "picturebook": true,
+      "story_reads": [
+        ".agents/skills/bedtime-story-studio/SKILL.md",
+        "docs/production/PICTUREBOOK.md",
+        "docs/production/SUBTITLE_SPEC.md",
+        "03_素材与参数/角色库/README.md",
+        "docs/story-development/pipi-bluebird/README.md"
+      ],
+      "editing_reads": [
+        "StorybookMotion/.agents/skills/storybook-motion-editor/SKILL.md",
+        "StorybookMotion/README.md",
+        "StorybookMotion/HANDOFF.md",
+        "StorybookMotion/TurningPages/README.md",
+        "StorybookMotion/EDITING.md"
+      ],
+      "preproduction": true
     }
   },
   "states": [

@@ -1,0 +1,1272 @@
+{
+  "schema_version": "2.0",
+  "version": "v001",
+  "series_title": "皮皮寻找幸福的旅程",
+  "series_id": "BB",
+  "status": "script_review",
+  "source": {
+    "title": "The Blue Bird",
+    "author": "Maurice Maeterlinck",
+    "url": "https://www.gutenberg.org/ebooks/8606"
+  },
+  "design": "夜蓝天鹅绒书封，铜色窗扣，雾蓝纸背，页脚一片羽毛",
+  "continuity": "连续八站。红色挎包外袋插一根天蓝羽毛，随身乳白小本逐页记声音。首尾窗台和米米的画呼应。蓝鸟只作无对白自然意象，蓝背白腹，细黑喙，不替代松鸦。",
+  "adaptation": "从剧作的寻鸟、记忆之地、夜宫、幸福和未来之国取材。全季改为收集声音送给米米，避免恐怖与死亡场面。",
+  "episodes": [
+    {
+      "number": 1,
+      "id": "BB001",
+      "title": "谁把蓝色落在窗台上",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "栗栗"
+      ],
+      "synopsis": "为了让养病的米米听见春天，皮皮决定找一只传说中的鸟。",
+      "source": {
+        "title": "The Blue Bird",
+        "author": "Maurice Maeterlinck",
+        "url": "https://www.gutenberg.org/ebooks/8606"
+      },
+      "original_title": "第1幕",
+      "original_synopsis": "孩子们为邻家小女孩出发寻找青鸟。",
+      "adaptation_notes": "从剧作的寻鸟、记忆之地、夜宫、幸福和未来之国取材。全季改为收集声音送给米米，避免恐怖与死亡场面。",
+      "utterances": [
+        {
+          "id": "bb001_u001",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "米米病了，要在家里歇几天。她托栗栗带来一张画。画里有一扇窗，窗外有一根树枝。树枝上空空的。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb001_u002",
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“米米说，她最想念早晨被鸟儿吵醒的日子。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb001_u003",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“我知道有一只鸟，唱起歌来，连难过的人也想跟着哼。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb001_u004",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮翻出一本旧书。书里说，那只鸟蓝得跟晴天一样。可翻到最后，也没写它住在哪儿。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb001_u005",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "扑棱！一阵风吹进来。一根蓝羽毛，擦过皮皮的鼻尖，落在窗台上。他探头去看，只瞧见一根轻轻摇晃的树枝。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb001_u006",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“咱们去找找它吧。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb001_u007",
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“找到了，怎么请它来？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb001_u008",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮想了一会儿，把刚拎起来的小笼子又挂回墙上。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb001_u009",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“先请它唱唱看。兴许我也学得会。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb001_u010",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "他们出发的时候，皮皮家的窗台上响了两声，很短，很轻。可两个朋友忙着猜远山那边还有多远，一点儿也没听见。",
+          "delivery_hint": null
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "一片蓝羽滑进书封的小窗",
+        "performance": "像替朋友保守一个秘密",
+        "continuity": "连续八站。红色挎包外袋插一根天蓝羽毛，随身乳白小本逐页记声音。首尾窗台和米米的画呼应。蓝鸟只作无对白自然意象，蓝背白腹，细黑喙，不替代松鸦。 窗台一根蓝羽移到挎包，空笼挂回墙上。",
+        "wardrobe": {
+          "pipi": "day_v001",
+          "lili": "default_v001"
+        },
+        "shots": [
+          {
+            "id": "S01",
+            "start_unit": "bb001_u001",
+            "end_unit": "bb001_u002",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "绿窗边，米米的来信上画着空树枝"
+          },
+          {
+            "id": "S02",
+            "start_unit": "bb001_u003",
+            "end_unit": "bb001_u004",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "书架前翻旧书，一页画着远山"
+          },
+          {
+            "id": "S03",
+            "start_unit": "bb001_u005",
+            "end_unit": "bb001_u005",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "半开窗，蓝羽搭在窗台内沿"
+          },
+          {
+            "id": "S04",
+            "start_unit": "bb001_u006",
+            "end_unit": "bb001_u009",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "蓝羽插在红色挎包外袋，栗栗拿小本"
+          },
+          {
+            "id": "S05",
+            "start_unit": "bb001_u010",
+            "end_unit": "bb001_u010",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "两人走向林边，窗后那枝留在近景"
+          }
+        ]
+      }
+    },
+    {
+      "number": 2,
+      "id": "BB002",
+      "title": "昨天住在哪个抽屉",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "栗栗",
+        "米米"
+      ],
+      "synopsis": "寻找蓝鸟的路上，皮皮闻到了一场早已停了的雨。",
+      "source": {
+        "title": "The Blue Bird",
+        "author": "Maurice Maeterlinck",
+        "url": "https://www.gutenberg.org/ebooks/8606"
+      },
+      "original_title": "第2幕",
+      "original_synopsis": "记忆之地让往日的相聚重新出现。",
+      "adaptation_notes": "从剧作的寻鸟、记忆之地、夜宫、幸福和未来之国取材。全季改为收集声音送给米米，避免恐怖与死亡场面。",
+      "utterances": [
+        {
+          "id": "bb002_u001",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "林子尽头有一棵长满抽屉的树。最下面那只小抽屉上，画着一根蓝羽毛。皮皮拉开它。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb002_u002",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“哎，从前那场雨怎么跑到今天来了？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb002_u003",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "抽屉里躺着一块格子布，闻起来有泥土和青草的味道。栗栗一摸脑门。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb002_u004",
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“这不是咱们上次野餐时，举在头顶挡雨的桌布吗？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb002_u005",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮记得那天，三个人躲在下面，谁都不敢动。只要一动，水就顺着布角往脖子里流。后来米米先笑了。她说，他们像一只长着六只脚的大蘑菇。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb002_u006",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "雨点落在桌布上的声音，皮皮忽然也记起来了。嗒嗒，嗒。嗒嗒，嗒。他在抽屉边上敲了一遍，栗栗也跟着敲了一遍。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb002_u007",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "抽屉里没有蓝鸟。皮皮把格子布叠得方方正正，轻轻推回去。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb002_u008",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“先把这阵雨带给米米吧。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb002_u009",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "他空着两只爪子走了几步，指尖还在一下一下，轻轻地跳。",
+          "delivery_hint": null
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "旧抽屉滑出一条格子布",
+        "performance": "两短一长，雨声节拍留到末集",
+        "continuity": "连续八站。红色挎包外袋插一根天蓝羽毛，随身乳白小本逐页记声音。首尾窗台和米米的画呼应。蓝鸟只作无对白自然意象，蓝背白腹，细黑喙，不替代松鸦。 格布下三位伙伴共六只脚，现实只有树下两位。",
+        "wardrobe": {
+          "pipi": "day_v001",
+          "lili": "default_v001",
+          "mimi": "default_v001"
+        },
+        "shots": [
+          {
+            "id": "S01",
+            "start_unit": "bb002_u001",
+            "end_unit": "bb002_u002",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "红挎包露出蓝羽，大树上排列小抽屉"
+          },
+          {
+            "id": "S02",
+            "start_unit": "bb002_u003",
+            "end_unit": "bb002_u004",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "抽屉内一块湿润方格布"
+          },
+          {
+            "id": "S03",
+            "start_unit": "bb002_u005",
+            "end_unit": "bb002_u005",
+            "on_page": [
+              "pipi",
+              "lili",
+              "mimi"
+            ],
+            "action": "回忆暖边，三人挤在格布下"
+          },
+          {
+            "id": "S04",
+            "start_unit": "bb002_u006",
+            "end_unit": "bb002_u006",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "回到树下，栗栗用爪敲木沿"
+          },
+          {
+            "id": "S05",
+            "start_unit": "bb002_u007",
+            "end_unit": "bb002_u009",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "抽屉闭合，小本画下两短一长"
+          }
+        ]
+      }
+    },
+    {
+      "number": 3,
+      "id": "BB003",
+      "title": "夜晚有几扇门",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "栗栗"
+      ],
+      "synopsis": "在夜晚的回廊里，皮皮找到一个会回答自己的声音。",
+      "source": {
+        "title": "The Blue Bird",
+        "author": "Maurice Maeterlinck",
+        "url": "https://www.gutenberg.org/ebooks/8606"
+      },
+      "original_title": "第3幕",
+      "original_synopsis": "夜之宫里有许多紧闭的门。",
+      "adaptation_notes": "从剧作的寻鸟、记忆之地、夜宫、幸福和未来之国取材。全季改为收集声音送给米米，避免恐怖与死亡场面。",
+      "utterances": [
+        {
+          "id": "bb003_u001",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "夜晚有三扇小门。第一扇门后，沙啦，沙啦。第二扇门后，咕嘟，咕嘟。第三扇门后，什么动静也没有。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb003_u002",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“蓝鸟会睡在哪一间？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb003_u003",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮敲了敲第一扇。风把竹叶送到他脚边。再敲第二扇，一股小泉水从石头缝里冒出一串圆泡泡。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb003_u004",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "第三扇门一推就开。里面黑黑的，只有一条长长的石廊。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb003_u005",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“你好吗？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb003_u006",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "好吗，好吗。黑暗里竟然有好几个细细的声音。栗栗拉住了他的包带。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb003_u007",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮轻轻拍了两下爪子。那边也拍两下。他捏着鼻子学小鸭。那边的小鸭，鼻子也像捏住了似的。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb003_u008",
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“是回声！试试米米的名字。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb003_u009",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮朝里轻轻喊了一声米米。远处一声比一声轻，像有好几个朋友在跟她道晚安。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb003_u010",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮在小本子上，又记下了一个声音。",
+          "delivery_hint": null
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "三道门缝依次透出淡蓝光",
+        "performance": "回声一次轻过一次，不做鬼声",
+        "continuity": "连续八站。红色挎包外袋插一根天蓝羽毛，随身乳白小本逐页记声音。首尾窗台和米米的画呼应。蓝鸟只作无对白自然意象，蓝背白腹，细黑喙，不替代松鸦。 三扇门从左至右对应竹叶、泉眼、回声。",
+        "wardrobe": {
+          "pipi": "day_v001",
+          "lili": "default_v001"
+        },
+        "shots": [
+          {
+            "id": "S01",
+            "start_unit": "bb003_u001",
+            "end_unit": "bb003_u002",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "月下回廊三扇矮门，挎包蓝羽朝外"
+          },
+          {
+            "id": "S02",
+            "start_unit": "bb003_u003",
+            "end_unit": "bb003_u003",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "第一扇内风吹竹叶，第二扇露泉眼"
+          },
+          {
+            "id": "S03",
+            "start_unit": "bb003_u004",
+            "end_unit": "bb003_u006",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "第三扇门开一线，石廊向远处延伸"
+          },
+          {
+            "id": "S04",
+            "start_unit": "bb003_u007",
+            "end_unit": "bb003_u008",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "皮皮轻拍两下，栗栗竖起一根指头"
+          },
+          {
+            "id": "S05",
+            "start_unit": "bb003_u009",
+            "end_unit": "bb003_u010",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "两人坐在门槛上，月光照到鞋尖"
+          }
+        ]
+      }
+    },
+    {
+      "number": 4,
+      "id": "BB004",
+      "title": "树林里的慢歌",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "栗栗"
+      ],
+      "synopsis": "皮皮在林中学鸟叫，停下换气时才听到了最重要的一拍。",
+      "source": {
+        "title": "The Blue Bird",
+        "author": "Maurice Maeterlinck",
+        "url": "https://www.gutenberg.org/ebooks/8606"
+      },
+      "original_title": "第3幕",
+      "original_synopsis": "寻鸟途中，森林里的树木也有了声音。",
+      "adaptation_notes": "从剧作的寻鸟、记忆之地、夜宫、幸福和未来之国取材。全季改为收集声音送给米米，避免恐怖与死亡场面。",
+      "utterances": [
+        {
+          "id": "bb004_u001",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "清早，树林里传来一声长长的啾——",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb004_u002",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮赶紧仰起头，照着吹了一声。刚吹完，又听见两声短的。他忙把两个短音也接了上去。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb004_u003",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“啾——啾啾，啾——啾啾！”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb004_u004",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "他一口气唱了七八遍。栗栗张了好几次嘴，没找到一个说话的空当。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb004_u005",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "终于，皮皮得停下来喘口气了。咚。一颗小松果落在空木桩上。沙沙沙，一排叶子翻了个面。接着，才是那两声短短的鸟叫。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb004_u006",
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“我刚才就想告诉你，中间还有好多声音呢。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb004_u007",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "这次皮皮只吹了开头那一声，就停下来等。栗栗敲了敲木桩。风把叶子翻了过去。树梢上，谁又接了两声。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb004_u008",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "他们没有看清那只鸟是什么颜色。可皮皮记曲子的时候，特意在中间空了一段。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb004_u009",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "等唱给米米听时，这一小段，要留给她窗外的树。",
+          "delivery_hint": null
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "封面树冠分开留出一条风道",
+        "performance": "先气急，换气后空出树林的声音",
+        "continuity": "连续八站。红色挎包外袋插一根天蓝羽毛，随身乳白小本逐页记声音。首尾窗台和米米的画呼应。蓝鸟只作无对白自然意象，蓝背白腹，细黑喙，不替代松鸦。 空木桩先接住松果壳，后面两人分坐两端。",
+        "wardrobe": {
+          "pipi": "day_v001",
+          "lili": "default_v001"
+        },
+        "shots": [
+          {
+            "id": "S01",
+            "start_unit": "bb004_u001",
+            "end_unit": "bb004_u002",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "清晨两树之间，红色挎包靠树，蓝羽可见"
+          },
+          {
+            "id": "S02",
+            "start_unit": "bb004_u003",
+            "end_unit": "bb004_u004",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "皮皮鼓腮，栗栗试图插话"
+          },
+          {
+            "id": "S03",
+            "start_unit": "bb004_u005",
+            "end_unit": "bb004_u006",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "皮皮喘气，树下松果壳落在空木桩上"
+          },
+          {
+            "id": "S04",
+            "start_unit": "bb004_u007",
+            "end_unit": "bb004_u007",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "两人分坐木桩两端，手指轻敲"
+          },
+          {
+            "id": "S05",
+            "start_unit": "bb004_u008",
+            "end_unit": "bb004_u009",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "本子里两个音符之间隔着一片叶"
+          }
+        ]
+      }
+    },
+    {
+      "number": 5,
+      "id": "BB005",
+      "title": "最小的快乐坐在哪儿",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "栗栗"
+      ],
+      "synopsis": "在一桌丰盛的点心旁，皮皮找到了比一颗糖还小的快乐。",
+      "source": {
+        "title": "The Blue Bird",
+        "author": "Maurice Maeterlinck",
+        "url": "https://www.gutenberg.org/ebooks/8606"
+      },
+      "original_title": "第4幕",
+      "original_synopsis": "花园里有新鲜空气、雨天和赤脚踏露水的幸福。",
+      "adaptation_notes": "从剧作的寻鸟、记忆之地、夜宫、幸福和未来之国取材。全季改为收集声音送给米米，避免恐怖与死亡场面。",
+      "utterances": [
+        {
+          "id": "bb005_u001",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "他们走进一座花园。长桌上摆着一层又一层的蛋糕。听说，许多快乐都住在这里。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb005_u002",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“也许蓝鸟每天都来啄蛋糕屑呢。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb005_u003",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮从桌子这头找到那头，连凳子底下都看过了。没找到鸟，倒是鞋子里头，有个小小的东西一直硌着他。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb005_u004",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "他往最小的凳子上一坐，脱下鞋，倒出来一粒小沙子。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb005_u005",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“啊——”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb005_u006",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "那一声长长的、舒舒服服的叹气，把栗栗逗笑了。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb005_u007",
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“你吃到什么好东西了？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb005_u008",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮摇摇头。他把两只脚都放到软草上。草尖尖有点儿凉，脚趾缝有点儿痒。他用脚趾夹了一根草，又松开。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb005_u009",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“栗栗，你来坐坐。我好像找到一种很小很小的快乐。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb005_u010",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "离开花园时，皮皮把那一声舒服的叹气也记了下来。它在本子上只占小小一个圈。可每次读到这里，他都忍不住再叹一声。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb005_u011",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“啊——”",
+          "delivery_hint": null
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "草尖露珠滚开显出一双脚印",
+        "performance": "舒气轻松，别演成难受",
+        "continuity": "连续八站。红色挎包外袋插一根天蓝羽毛，随身乳白小本逐页记声音。首尾窗台和米米的画呼应。蓝鸟只作无对白自然意象，蓝背白腹，细黑喙，不替代松鸦。 鞋里一粒砂，倒出后留在凳边，走之前把鞋穿好。",
+        "wardrobe": {
+          "pipi": "day_v001",
+          "lili": "default_v001"
+        },
+        "shots": [
+          {
+            "id": "S01",
+            "start_unit": "bb005_u001",
+            "end_unit": "bb005_u002",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "长桌蛋糕，末端矮凳上有水珠"
+          },
+          {
+            "id": "S02",
+            "start_unit": "bb005_u003",
+            "end_unit": "bb005_u003",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "皮皮弯腰查看桌底，鞋后跟鼓起"
+          },
+          {
+            "id": "S03",
+            "start_unit": "bb005_u004",
+            "end_unit": "bb005_u007",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "矮凳边一粒砂，鞋放在干布上"
+          },
+          {
+            "id": "S04",
+            "start_unit": "bb005_u008",
+            "end_unit": "bb005_u009",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "草坪上皮皮的一双赤脚，叶上露珠粘在脚边"
+          },
+          {
+            "id": "S05",
+            "start_unit": "bb005_u010",
+            "end_unit": "bb005_u011",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "蛋糕渐远，皮皮穿好鞋，把凳子让出"
+          }
+        ]
+      }
+    },
+    {
+      "number": 6,
+      "id": "BB006",
+      "title": "还没到的明天",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "栗栗"
+      ],
+      "synopsis": "皮皮想提前听见米米明天的笑声，却听见一串还没做完的准备。",
+      "source": {
+        "title": "The Blue Bird",
+        "author": "Maurice Maeterlinck",
+        "url": "https://www.gutenberg.org/ebooks/8606"
+      },
+      "original_title": "第5幕",
+      "original_synopsis": "未来王国里，尚未到来的孩子等待启程。",
+      "adaptation_notes": "从剧作的寻鸟、记忆之地、夜宫、幸福和未来之国取材。全季改为收集声音送给米米，避免恐怖与死亡场面。",
+      "utterances": [
+        {
+          "id": "bb006_u001",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "沿着花园往前走，是一座浅蓝色的车站。明天要发生的事情，都在这儿等车。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb006_u002",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "一颗要发芽的豆子背着小包，一场要下的阵雨正在数它的雨滴。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb006_u003",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮在长凳底下找到一只小小的空盒。盒盖上，画着米米的笑脸。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb006_u004",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“一定是她明天的笑声！”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb006_u005",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "他把耳朵贴了上去，里面一点儿动静也没有。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb006_u006",
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“要是现在听过了，明天还会有吗？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb006_u007",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮想了想，把盒子合上。明天会讲什么笑话，米米会不会觉得好笑，连他自己也不知道。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb006_u008",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "他们坐到窗边，试着把六只脚的蘑菇画出来。栗栗把六只鞋全画到了同一边。皮皮一笑，笔尖一抖，又给蘑菇添了一只鞋。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb006_u009",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "明天的小车开走了。皮皮把画收进包里。至于那个空盒，他把它留在了长凳上。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb006_u010",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "笑声到底是什么样，他想明天坐在米米身边，听第一遍。",
+          "delivery_hint": null
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "一张空白车票缓缓滑出书缝",
+        "performance": "空盒处等待，笑意落在第七只鞋",
+        "continuity": "连续八站。红色挎包外袋插一根天蓝羽毛，随身乳白小本逐页记声音。首尾窗台和米米的画呼应。蓝鸟只作无对白自然意象，蓝背白腹，细黑喙，不替代松鸦。 画上六只鞋挤在同侧，再添第七只；画带走，空盒留在长凳。",
+        "wardrobe": {
+          "pipi": "day_v001",
+          "lili": "default_v001"
+        },
+        "shots": [
+          {
+            "id": "S01",
+            "start_unit": "bb006_u001",
+            "end_unit": "bb006_u002",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "淡蓝候车厅，高窗外一列小车"
+          },
+          {
+            "id": "S02",
+            "start_unit": "bb006_u003",
+            "end_unit": "bb006_u005",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "皮皮在长凳下找到一只绘着米米笑脸的小盒，蓝羽仍在挎包"
+          },
+          {
+            "id": "S03",
+            "start_unit": "bb006_u006",
+            "end_unit": "bb006_u007",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "栗栗将盒子倒过来，倒不出声音"
+          },
+          {
+            "id": "S04",
+            "start_unit": "bb006_u008",
+            "end_unit": "bb006_u008",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "窗台两个朋友排练，纸上六只脚"
+          },
+          {
+            "id": "S05",
+            "start_unit": "bb006_u009",
+            "end_unit": "bb006_u010",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "小车远去，空盒留在座位上"
+          }
+        ]
+      }
+    },
+    {
+      "number": 7,
+      "id": "BB007",
+      "title": "带不回去的蓝色",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "栗栗"
+      ],
+      "synopsis": "远行快结束时，皮皮终于遇到一只蓝色的小鸟，却决定不把它带走。",
+      "source": {
+        "title": "The Blue Bird",
+        "author": "Maurice Maeterlinck",
+        "url": "https://www.gutenberg.org/ebooks/8606"
+      },
+      "original_title": "第6幕",
+      "original_synopsis": "归来前旅伴们道别，寻找的鸟也无法长久留下。",
+      "adaptation_notes": "从剧作的寻鸟、记忆之地、夜宫、幸福和未来之国取材。全季改为收集声音送给米米，避免恐怖与死亡场面。",
+      "utterances": [
+        {
+          "id": "bb007_u001",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "回家的桥上，栗栗忽然不走了。他朝皮皮的挎包指了指，又朝栏杆指了指。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb007_u002",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "一只鸟停在那里。羽毛蓝得和包里那根一模一样。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb007_u003",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮轻轻哼起树林里那句歌。长长的一声，停一停，再来两声短的。小鸟歪着脑袋听完，跳近了一小步。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb007_u004",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“你愿意去米米窗前唱一遍吗？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb007_u005",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "小鸟没有跟来。它低头衔起一根细草，朝河对岸看。皮皮顺着它的目光望过去，柳树枝的分杈上，有一只刚搭了一半的窝。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb007_u006",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“咱们得赶回家，它也有事情要忙呢。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb007_u007",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮往后退了一步。小鸟张开翅膀，蓝色从他眼前划过去，一直落在那一小把干草里。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb007_u008",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "桥那头传来一声长长的啾。过了一会儿，又有短短的两声。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb007_u009",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮把爪子拢到嘴边，隔着一条河，好好地回了一声。",
+          "delivery_hint": null
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "窗纸上的蓝影越过空笼",
+        "performance": "询问后留白，答唱要短",
+        "continuity": "连续八站。红色挎包外袋插一根天蓝羽毛，随身乳白小本逐页记声音。首尾窗台和米米的画呼应。蓝鸟只作无对白自然意象，蓝背白腹，细黑喙，不替代松鸦。 蓝鸟衔一根草飞回半成的鸟窝，包里原来的蓝羽仍在。",
+        "wardrobe": {
+          "pipi": "day_v001",
+          "lili": "default_v001"
+        },
+        "shots": [
+          {
+            "id": "S01",
+            "start_unit": "bb007_u001",
+            "end_unit": "bb007_u002",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "归途石桥，一只蓝鸟落在栏杆外侧"
+          },
+          {
+            "id": "S02",
+            "start_unit": "bb007_u003",
+            "end_unit": "bb007_u004",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "桥头皮皮摊开掌心，留足距离"
+          },
+          {
+            "id": "S03",
+            "start_unit": "bb007_u005",
+            "end_unit": "bb007_u005",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "鸟衔草茎回望远树，树杈鸟巢"
+          },
+          {
+            "id": "S04",
+            "start_unit": "bb007_u006",
+            "end_unit": "bb007_u007",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "栗栗收起本子，皮皮让开桥栏"
+          },
+          {
+            "id": "S05",
+            "start_unit": "bb007_u008",
+            "end_unit": "bb007_u009",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "桥上最后一缕晚光，空掌合成杯形"
+          }
+        ]
+      }
+    },
+    {
+      "number": 8,
+      "id": "BB008",
+      "title": "窗外有一棵会唱歌的树",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "栗栗",
+        "米米"
+      ],
+      "synopsis": "皮皮把旅途中收集的声音送到米米窗前，还收到了一声没排练过的回答。",
+      "source": {
+        "title": "The Blue Bird",
+        "author": "Maurice Maeterlinck",
+        "url": "https://www.gutenberg.org/ebooks/8606"
+      },
+      "original_title": "第6幕",
+      "original_synopsis": "醒来以后，孩子在自己家中重新认出了那只鸟，愿意把快乐分享出去。",
+      "adaptation_notes": "从剧作的寻鸟、记忆之地、夜宫、幸福和未来之国取材。全季改为收集声音送给米米，避免恐怖与死亡场面。",
+      "utterances": [
+        {
+          "id": "bb008_u001",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "米米的窗子开着。树枝上还是空空的。皮皮站在树下，摸出小本子。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb008_u002",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“米米，你能闭一会儿眼睛吗？我带回来一棵会唱歌的树。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb008_u003",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "嗒嗒，嗒。嗒嗒，嗒。栗栗在窗台的小木盒上敲起了雨。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb008_u004",
+          "speaker_id": "mimi",
+          "speaker": "米米",
+          "text": "“是咱们那只长了六只脚的大蘑菇！”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb008_u005",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮把画举起来。米米睁开一只眼睛。看到第七只鞋，她笑得把另一只眼睛也睁开了。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb008_u006",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "接着，皮皮轻轻叫了一声米米。栗栗躲在树后，一声比一声轻地回答。米米往枕头里靠了靠，长长地叹了口气。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb008_u007",
+          "speaker_id": "mimi",
+          "speaker": "米米",
+          "text": "“啊，真舒服。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb008_u008",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "最后，皮皮吹了长长的一声。他把中间那一小段留给了树。沙沙，沙沙。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb008_u009",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "他刚想接下去，头顶上，啾，啾。两声短的，清清楚楚。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb008_u010",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "三颗脑袋一齐抬了起来。一小片蓝色，从叶子缝里一闪，飞过了屋顶。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb008_u011",
+          "speaker_id": "mimi",
+          "speaker": "米米",
+          "text": "“明早，你们还来吗？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb008_u012",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“来。明早，换你唱开头。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb008_u013",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "临睡前，米米在那幅画上添了三张小小的脸。树枝上，她特意留了一块空地方。",
+          "delivery_hint": null
+        },
+        {
+          "id": "bb008_u014",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "要是明天还有谁想来坐坐，正好。",
+          "delivery_hint": null
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "第一集空枝上重新落下一点蓝",
+        "performance": "依次回收雨点、回声、舒服的叹气和长短鸟鸣",
+        "continuity": "连续八站。红色挎包外袋插一根天蓝羽毛，随身乳白小本逐页记声音。首尾窗台和米米的画呼应。蓝鸟只作无对白自然意象，蓝背白腹，细黑喙，不替代松鸦。 按第2、3、5、4篇次序回收声音。蓝羽毛最后从包外袋移进书里。 第六篇的七只鞋画与第一篇的空枝画分开；敲雨声用米米窗边的木盒。",
+        "wardrobe": {
+          "pipi": "day_v001",
+          "lili": "default_v001",
+          "mimi": "default_v001"
+        },
+        "shots": [
+          {
+            "id": "S01",
+            "start_unit": "bb008_u001",
+            "end_unit": "bb008_u002",
+            "on_page": [
+              "pipi",
+              "lili",
+              "mimi"
+            ],
+            "action": "米米的窗子，空树枝，皮皮背着红色挎包，栗栗在树下"
+          },
+          {
+            "id": "S02",
+            "start_unit": "bb008_u003",
+            "end_unit": "bb008_u005",
+            "on_page": [
+              "pipi",
+              "lili",
+              "mimi"
+            ],
+            "action": "栗栗敲木盒，皮皮把格布图举在窗下"
+          },
+          {
+            "id": "S03",
+            "start_unit": "bb008_u006",
+            "end_unit": "bb008_u007",
+            "on_page": [
+              "pipi",
+              "lili",
+              "mimi"
+            ],
+            "action": "窗内米米捧杯，皮皮轻声呼唤"
+          },
+          {
+            "id": "S04",
+            "start_unit": "bb008_u008",
+            "end_unit": "bb008_u009",
+            "on_page": [
+              "pipi",
+              "lili",
+              "mimi"
+            ],
+            "action": "皮皮仰脸吹长音，树叶在中间翻动"
+          },
+          {
+            "id": "S05",
+            "start_unit": "bb008_u010",
+            "end_unit": "bb008_u012",
+            "on_page": [
+              "pipi",
+              "lili",
+              "mimi"
+            ],
+            "action": "枝头只留一角蓝，三人同时抬头"
+          },
+          {
+            "id": "S06",
+            "start_unit": "bb008_u013",
+            "end_unit": "bb008_u014",
+            "on_page": [
+              "mimi"
+            ],
+            "action": "窗里旧画添三位伙伴，蓝羽夹书中"
+          }
+        ]
+      }
+    }
+  ]
+}

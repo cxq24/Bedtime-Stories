@@ -2,6 +2,15 @@
 
 接手已定稿的故事和素材，在此完成剪辑、模板、封面排版、成片技术检查与归档。这里是视频制作的唯一规范入口。根目录负责接单、授权、故事、资产和任务状态。仅做剪辑时无需从根目录其他 MD 推断版式。
 
+## 调用剪辑 Skill
+
+使用 [storybook-motion-editor](.agents/skills/storybook-motion-editor/SKILL.md)。根目录的同名入口链接到这里。新系列先按集号取计划，已制作的旧集按实际工程取材。以下命令从仓库根目录执行，只检查和导出前期计划。
+
+```sh
+python3 StorybookMotion/.agents/skills/storybook-motion-editor/scripts/prepare.py --check-all
+python3 StorybookMotion/.agents/skills/storybook-motion-editor/scripts/prepare.py ND001
+```
+
 ## 新会话开始
 
 1. 按授权范围定位系列、集号、素材版本和目标版本。先读[素材交接](HANDOFF.md)。输入按文件读取，缺件注明具体路径，禁止从其他集借台词、换声或覆盖原件。

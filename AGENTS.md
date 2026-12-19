@@ -6,10 +6,12 @@
 
 完整制作先完成故事与素材，再按交接单进入剪辑。只剪已有素材时无需重写剧本。根目录管理授权、稿源、角色、配音与素材，剪辑规则以该目录内部文档为准。历史示例不覆盖现行规则。
 
+剪辑和分镜交接使用 [storybook-motion-editor](StorybookMotion/.agents/skills/storybook-motion-editor/SKILL.md)。标为 `plan_only` 的前期分镜只提供句段与画面关系，不代表原画、音频、时间戳已经齐备。
+
 ## 每次接手
 
 1. 先读[仓库工作台](WORKBENCH.md)，再运行 `python3 workbench/workbench.py queue --active` 和 `check`。
-2. 只按任务的 `profile` 读取对应制作规范、稿源与单集 `RECORD.md`。四条制作线（原100集v5、《西风妈妈》、《森林居民》、寓言试片）编号、稿源、声音和标准互不覆盖。
+2. 只按任务的 `profile` 读取对应制作规范、稿源与已有的单集 `RECORD.md`。各制作线的编号、稿源、声音和标准互不覆盖。
 3. 当前任务状态以 `workbench/tasks.json` 为准；制作事实与证据以单集工程 `RECORD.md` 为准。导航文档和 `PROJECT_STATE.json` 只做摘要。
 
 ## 授权与状态
