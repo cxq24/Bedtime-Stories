@@ -1,0 +1,5060 @@
+{
+  "schema_version": "1.0",
+  "series_title": "森林居民",
+  "version": "v002",
+  "date": "2026-12-20",
+  "status": "script_review",
+  "authorization": {
+    "scope": "用户授权森林居民及五个新系列共80篇调整开头和情节，加入皮皮妈妈晚安寄语。文稿待审，不含重剪、配音或发布。",
+    "media_production_authorized": false,
+    "media_production_scope": []
+  },
+  "source": {
+    "title": "Among the Forest People",
+    "author": "Clara Dillingham Pierson",
+    "original_copyright_year": 1898,
+    "url": "https://www.gutenberg.org/ebooks/34971",
+    "text_url": "https://www.gutenberg.org/ebooks/34971.txt.utf-8",
+    "text_sha256": "83305927222a3e736489f21cc04acfd191e79c0b206645dac43c51a6b56d79ca",
+    "note": "依据英文原作自行改写；不采用现代中文译本或插画。章节标题按所读正文记录，正文与目录中个别缩写/分词存在排印差异。"
+  },
+  "adaptation_policy": [
+    "按原书20篇顺序逐篇对应，系列名保持森林居民。",
+    "皮皮妈妈担任画外旁白，角色自己说对白。",
+    "各篇按独立故事理解；第1篇发生在皮皮与团团初识时，第9篇是松鸦较年轻时的片段，不建立跨系列严格年表。",
+    "角色身份沿用已有设定；物种能力不能因换名而改变。",
+    "新增角色的身份图、音色和断句试听集中于统一角色库，助手已设定当前默认方案，用户逐项看图听审待进行。",
+    "篇幅按故事发展确定，没有统一分钟数；不把完整事件压成道理，不统一添加入睡结尾。",
+    "本版为当前可编辑正文，Markdown 由 library.py 导出。旧版对应历史成片。"
+  ],
+  "cast": [
+    {
+      "name": "团团",
+      "status": "既有角色，沿用身份",
+      "episodes": [
+        1,
+        8,
+        10,
+        18,
+        20
+      ]
+    },
+    {
+      "name": "皮皮",
+      "status": "既有角色，沿用身份",
+      "episodes": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "name": "猫头鹰爸爸",
+      "status": "统一角色库已有身份图、默认音色与断句试听；用户看图听审待进行",
+      "episodes": [
+        2
+      ]
+    },
+    {
+      "name": "圆圆",
+      "status": "既有角色，沿用身份",
+      "episodes": [
+        2,
+        9
+      ]
+    },
+    {
+      "name": "猫头鹰妈妈",
+      "status": "统一角色库已有身份图、默认音色与断句试听；用户看图听审待进行",
+      "episodes": [
+        2
+      ]
+    },
+    {
+      "name": "小乌鸦",
+      "status": "统一角色库已有身份图、默认音色与断句试听；用户看图听审待进行",
+      "episodes": [
+        3,
+        7
+      ]
+    },
+    {
+      "name": "栗栗",
+      "status": "既有角色，沿用身份",
+      "episodes": [
+        3,
+        5,
+        8,
+        14,
+        15,
+        16,
+        18
+      ]
+    },
+    {
+      "name": "灰灰",
+      "status": "既有角色，沿用身份",
+      "episodes": [
+        3
+      ]
+    },
+    {
+      "name": "小啄木鸟",
+      "status": "统一角色库已有身份图、默认音色与断句试听；用户看图听审待进行",
+      "episodes": [
+        4
+      ]
+    },
+    {
+      "name": "米米",
+      "status": "既有角色，沿用身份",
+      "episodes": [
+        4,
+        15
+      ]
+    },
+    {
+      "name": "小棕蛾",
+      "status": "统一角色库已有身份图、默认音色与断句试听；用户看图听审待进行",
+      "episodes": [
+        5
+      ]
+    },
+    {
+      "name": "小夜蛾",
+      "status": "统一角色库已有身份图、默认音色与断句试听；用户看图听审待进行",
+      "episodes": [
+        5
+      ]
+    },
+    {
+      "name": "小工蜂",
+      "status": "统一角色库已有身份图、默认音色与断句试听；用户看图听审待进行",
+      "episodes": [
+        6,
+        13
+      ]
+    },
+    {
+      "name": "蜂姐姐",
+      "status": "统一角色库已有身份图、默认音色与断句试听；用户看图听审待进行",
+      "episodes": [
+        6,
+        13
+      ]
+    },
+    {
+      "name": "红翼鸟妈妈",
+      "status": "既有角色，沿用身份",
+      "episodes": [
+        7,
+        18
+      ]
+    },
+    {
+      "name": "斑鸠妈妈",
+      "status": "统一角色库已有身份图、默认音色与断句试听；用户看图听审待进行",
+      "episodes": [
+        8
+      ]
+    },
+    {
+      "name": "松鸦",
+      "status": "既有角色，沿用身份",
+      "episodes": [
+        9,
+        10,
+        20
+      ]
+    },
+    {
+      "name": "小兔弟弟",
+      "status": "统一角色库已有身份图、默认音色与断句试听；用户看图听审待进行",
+      "episodes": [
+        11
+      ]
+    },
+    {
+      "name": "兔妈妈",
+      "status": "统一角色库已有身份图、默认音色与断句试听；用户看图听审待进行",
+      "episodes": [
+        11
+      ]
+    },
+    {
+      "name": "蝙蝠妈妈",
+      "status": "统一角色库已有身份图、默认音色与断句试听；用户看图听审待进行",
+      "episodes": [
+        12
+      ]
+    },
+    {
+      "name": "小蝙蝠",
+      "status": "统一角色库已有身份图、默认音色与断句试听；用户看图听审待进行",
+      "episodes": [
+        12
+      ]
+    },
+    {
+      "name": "土拨鼠伯伯",
+      "status": "统一角色库已有身份图、默认音色与断句试听；用户看图听审待进行",
+      "episodes": [
+        14,
+        17
+      ]
+    },
+    {
+      "name": "点点",
+      "status": "既有角色，沿用身份",
+      "episodes": [
+        16
+      ]
+    },
+    {
+      "name": "火鸡阿姨",
+      "status": "统一角色库已有身份图、默认音色与断句试听；用户看图听审待进行",
+      "episodes": [
+        17
+      ]
+    },
+    {
+      "name": "小松鸡",
+      "status": "统一角色库已有身份图、默认音色与断句试听；用户看图听审待进行",
+      "episodes": [
+        19
+      ]
+    },
+    {
+      "name": "松鸡妈妈",
+      "status": "统一角色库已有身份图、默认音色与断句试听；用户看图听审待进行",
+      "episodes": [
+        19
+      ]
+    },
+    {
+      "name": "松鸡爸爸",
+      "status": "统一角色库已有身份图、默认音色与断句试听；用户看图听审待进行",
+      "episodes": [
+        19
+      ]
+    },
+    {
+      "name": "雪鹀",
+      "status": "统一角色库已有身份图、默认音色与断句试听；用户看图听审待进行",
+      "episodes": [
+        20
+      ]
+    },
+    {
+      "name": "绒绒",
+      "status": "既有角色，沿用身份",
+      "episodes": [
+        20
+      ]
+    }
+  ],
+  "silent_characters": [
+    {
+      "name": "小兔妹妹",
+      "episodes": [
+        11
+      ],
+      "note": "新候选，无台词；属于小兔弟弟家庭，不设定为皮皮亲属。"
+    },
+    {
+      "name": "幼火鸡群",
+      "episodes": [
+        17
+      ],
+      "note": "新群体候选，无独立对白。"
+    },
+    {
+      "name": "小红翼鸟群",
+      "episodes": [
+        18
+      ],
+      "note": "红翼鸟妈妈的幼鸟，无独立对白；具体外观和数量待分镜确认。"
+    }
+  ],
+  "episodes": [
+    {
+      "number": 1,
+      "id": "FR001",
+      "title": "团团的新家在哪儿？",
+      "original_title": "MR. RED SQUIRREL COMES TO LIVE IN THE FOREST",
+      "original_synopsis": "红松鼠从笼中逃回森林，向灰松鼠询问邻居和森林规矩，发现一些回答并不能解释自己的疑问，后来靠观察逐渐适应森林。",
+      "adaptation_level": "大幅改写",
+      "adaptation_notes": "保留新来松鼠询问邻居、逐渐熟悉森林的起点；去掉笼养逃脱、捕食关系及劝阻提问的处理，改成皮皮和团团从不同视角找路、结交朋友。本篇设在两人刚认识时。",
+      "cast": [
+        "团团",
+        "皮皮"
+      ],
+      "review_status": "v002 改稿待审，尚未重配或重剪",
+      "utterances": [
+        {
+          "speaker_id": "tuantuan",
+          "speaker": "团团",
+          "text": "“第三棵了！还是找不到我家。”",
+          "delivery_hint": null,
+          "id": "fr001_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "小松鼠团团抱着一捆干草，急得直跺脚。一只提着小篮子的兔子停了下来。",
+          "delivery_hint": null,
+          "id": "fr001_v002_u002"
+        },
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“我叫皮皮。你家树底下，有块扁石头吗？”",
+          "delivery_hint": null,
+          "id": "fr001_v002_u003"
+        },
+        {
+          "speaker_id": "tuantuan",
+          "speaker": "团团",
+          "text": "“我叫团团。我只记得门口有根弯树枝。”",
+          "delivery_hint": null,
+          "id": "fr001_v002_u004"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "今天刚搬家，团团只出去找了趟铺床的草。回来一瞧，三棵大树都像自己的家。",
+          "delivery_hint": null,
+          "id": "fr001_v002_u005"
+        },
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“咱们挨个儿想想。”",
+          "delivery_hint": null,
+          "id": "fr001_v002_u006"
+        },
+        {
+          "id": "fr001_v002_u007",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "团团放下干草，掰着爪子数。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u008",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“第一棵旁边有石头，可是没有树洞。第二棵有树洞，里面全是水。第三棵也有洞——”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr001_v002_u009",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“是你家吗？”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr001_v002_u010",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“不是。里面有人问我，为什么一直往他家里看。”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr001_v002_u011",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮放下手里的小篮子。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u012",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“我和你一起找。你刚才说，门口有根弯树枝？”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr001_v002_u013",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“对。我出门的时候，就是踩着它跳过去的。”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr001_v002_u014",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“跳到哪儿？”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr001_v002_u015",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“旁边那棵树上。”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr001_v002_u016",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮看看自己的脚，又看看头顶交错的树枝。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u017",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“原来你是从上面走的。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr001_v002_u018",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“不然呢？”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr001_v002_u019",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“我一直在下面找石头。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr001_v002_u020",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "团团也低头看看。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u021",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "从这里望过去，一丛蕨叶挡着一丛蕨叶，树根绕来绕去。他刚才在树枝间经过的小路，到了地上，竟然一点也不像了。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u022",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他把草捆往树根旁放稳，爬上一根低枝。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u023",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮站在下面等他。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u024",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“我还记得，门口能看见池塘！”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr001_v002_u025",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“我家门口也能。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr001_v002_u026",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“可我只能看见一点点。水面上有根倒下来的树枝，像一把勺子。”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr001_v002_u027",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮转过身，朝池塘的方向走了几步。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u028",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "一根枯枝从岸边伸出去，弯弯的枝头搭在水面上。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u029",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“找到你的勺子了！”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr001_v002_u030",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "团团沿着树枝挪过去，探头望了望。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u031",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“对！就是这个！可我早上看见它的时候，它在我的左边。”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr001_v002_u032",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮绕过那棵树。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u033",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "团团也跟着转了半圈。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u034",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "这回，池塘到了左边。两片宽叶子后面，露出一根弯弯的小树枝。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u035",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "团团忽然坐直了。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u036",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“我的门！”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr001_v002_u037",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他轻轻跳过去，拨开叶子。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u038",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "树洞里，浅蓝色的小毯子卷在一边。上午放好的三颗榛子，还整整齐齐地靠着洞壁。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u039",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "团团把头伸进去，又退出来，长长地松了一口气。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u040",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“都在。就是这里。”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr001_v002_u041",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“那草呢？”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr001_v002_u042",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "团团低头看看空空的爪子。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u043",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他的尾巴慢慢垂了下来。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u044",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“……又留在另一棵树下面了。”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr001_v002_u045",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮忍不住笑了，团团也笑起来。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u046",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "这一次，他们一起回去取。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u047",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮从地上走，绕过扁石头，再沿着露出地面的粗树根往前。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u048",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "团团从低枝上走，经过分叉的树杈，再转向那根能看见池塘的弯枝。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u049",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "到了放干草的地方，团团跳下来，重新抱起草捆。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u050",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“回去的时候，你走慢一点。我想认认下面的路。”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr001_v002_u051",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他们边走边看。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u052",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "原来，那块扁石头藏在蕨叶后面。原来，快到家时，有根树根会把小路分成两边。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u053",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "回到树下，团团把干草搬进洞里，一点点铺平，再展开小毯子。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u054",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮提起篮子，准备回家。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u055",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "头顶传来窸窸窣窣的声音。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u056",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "团团从门口探出脑袋，手里捏着一颗榛子。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u057",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“接着！”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr001_v002_u058",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮赶紧举起篮子。榛子落进去，轻轻响了一声。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u059",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“明天你还来吗？”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr001_v002_u060",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“来。我现在认得你家的路了。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr001_v002_u061",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "团团看看门外那根弯树枝，又往下面的小路看了看。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u062",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“那我在家等你。明天先不出门找草了。”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr001_v002_u063",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“你已经铺好床啦。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr001_v002_u064",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "团团回头望了一眼，伸爪摸摸柔软的干草。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u065",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“对呀。刚才忙着找门，都忘了试试。”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr001_v002_u066",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他说完，缩回树洞里。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u067",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "过了一小会儿，门口又露出半张脸。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr001_v002_u068",
+          "speaker": "团团",
+          "delivery_hint": "小声",
+          "text": "“皮皮，挺舒服的。”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "皮皮看见石头，团团看见树枝。宝贝，下回咱俩说不到一块儿，妈妈想先听听，你那边看见了什么呀？",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "fr001_v002_u069"
+        }
+      ],
+      "hanzi_count": 1002,
+      "synopsis": "团团新搬来，出门后找不到树洞；他与皮皮从树上和地面两种视角辨认路线，找回新家，也交到新朋友。",
+      "story_direction": {
+        "opening_type": "困境",
+        "first_frame": "团团抱草望向三棵树，皮皮指着地面，团团的目光却往上走",
+        "opening_unit": "fr001_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "fr001_v002_u069"
+      }
+    },
+    {
+      "number": 2,
+      "id": "FR002",
+      "title": "今晚谁来守着蛋？",
+      "original_title": "WHY MR GREAT HORNED OWL HATCHED THE EGGS",
+      "original_synopsis": "猫头鹰妈妈外出后没有回来，爸爸首次独自孵蛋，在疲劳中理解伴侣的辛苦；最终独力孵出并养育孩子。",
+      "adaptation_level": "大幅改写",
+      "adaptation_notes": "保留爸爸亲自孵蛋、从行动中理解照料工作的转变；将伴侣失踪和永久离别改为短时外出、按约交接，去掉以性别和身份嘲笑照料者的情节。猫头鹰爸爸、妈妈为本稿新增候选，与既有圆圆分别登记。",
+      "cast": [
+        "猫头鹰爸爸",
+        "圆圆",
+        "猫头鹰妈妈"
+      ],
+      "review_status": "v002 改稿待审，尚未重配或重剪",
+      "utterances": [
+        {
+          "speaker_id": "owl_father",
+          "speaker": "猫头鹰爸爸",
+          "text": "“哎哟！谁把我的左腿哄睡着了？”",
+          "delivery_hint": null,
+          "id": "fr002_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "猫头鹰爸爸刚想换个姿势，又轻轻坐了回去。底下还有两颗蛋呢。",
+          "delivery_hint": null,
+          "id": "fr002_v002_u002"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "天刚黑那会儿，妈妈出门找吃的，把守蛋的活儿交给了爸爸。",
+          "delivery_hint": null,
+          "id": "fr002_v002_u003"
+        },
+        {
+          "speaker_id": "owl_father",
+          "speaker": "猫头鹰爸爸",
+          "text": "“我还以为，坐着就行了。”",
+          "delivery_hint": null,
+          "id": "fr002_v002_u004"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "谁知道，换了三个姿势，还是有根树枝硌着他。",
+          "delivery_hint": null,
+          "id": "fr002_v002_u005"
+        },
+        {
+          "id": "fr002_v002_u006",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他伸开翅膀，又赶紧收拢，生怕碰着蛋。圆圆停在邻近的树枝上，看见他的脑袋从巢边探出来。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr002_v002_u007",
+          "speaker": "圆圆",
+          "delivery_hint": null,
+          "text": "“你在找什么？”",
+          "speaker_id": "yuanyuan"
+        },
+        {
+          "id": "fr002_v002_u008",
+          "speaker": "猫头鹰爸爸",
+          "delivery_hint": null,
+          "text": "“找块软地方。你看，左腿都抬不利索了。”",
+          "speaker_id": "owl_father"
+        },
+        {
+          "id": "fr002_v002_u009",
+          "speaker": "圆圆",
+          "delivery_hint": null,
+          "text": "“那两颗蛋挪到哪儿去？”",
+          "speaker_id": "yuanyuan"
+        },
+        {
+          "id": "fr002_v002_u010",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "爸爸看看圆圆，又看看身下。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr002_v002_u011",
+          "speaker": "猫头鹰爸爸",
+          "delivery_hint": null,
+          "text": "“也是。它们可没长腿。”",
+          "speaker_id": "owl_father"
+        },
+        {
+          "id": "fr002_v002_u012",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "树叶沙沙响。别的鸟飞过去了，月亮从枝杈间露出一点，他还得留在巢里。他试着抬起左腿，刚舒服一点，右腿又酸了。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr002_v002_u013",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "圆圆陪他聊了会儿，飞回自己的树洞。四周静下来，爸爸听见巢底有细细的摩擦声。他连忙低头，原来是自己挪动时，爪子蹭到了树枝。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr002_v002_u014",
+          "speaker": "猫头鹰爸爸",
+          "delivery_hint": "小声",
+          "text": "“吓我一跳。我还以为你们要出来了。”",
+          "speaker_id": "owl_father"
+        },
+        {
+          "id": "fr002_v002_u015",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他慢慢调整姿势，让胸前柔软的羽毛覆好两颗蛋。这一回，他终于坐稳了。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr002_v002_u016",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "不久，猫头鹰妈妈回来了。她落在巢边，没有立刻往里面挤。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr002_v002_u017",
+          "speaker": "猫头鹰妈妈",
+          "delivery_hint": null,
+          "text": "“怎么样？”",
+          "speaker_id": "owl_mother"
+        },
+        {
+          "id": "fr002_v002_u018",
+          "speaker": "猫头鹰爸爸",
+          "delivery_hint": null,
+          "text": "“它们很好。我倒有好几个地方不好。”",
+          "speaker_id": "owl_father"
+        },
+        {
+          "id": "fr002_v002_u019",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他动动僵硬的腿，妈妈忍不住笑了一下。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr002_v002_u020",
+          "speaker": "猫头鹰爸爸",
+          "delivery_hint": null,
+          "text": "“你平时也是这样，一直等着？”",
+          "speaker_id": "owl_father"
+        },
+        {
+          "id": "fr002_v002_u021",
+          "speaker": "猫头鹰妈妈",
+          "delivery_hint": null,
+          "text": "“也会换姿势。不过，总要惦记着它们。”",
+          "speaker_id": "owl_mother"
+        },
+        {
+          "id": "fr002_v002_u022",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "爸爸小心地站起来。妈妈接过他的位置，把两颗蛋拢到身下。爸爸没有马上飞走，先把旁边翘起来的一根细枝拨平。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr002_v002_u023",
+          "speaker": "猫头鹰爸爸",
+          "delivery_hint": null,
+          "text": "“明天我早点回来。你想出去的时候，就叫我。”",
+          "speaker_id": "owl_father"
+        },
+        {
+          "id": "fr002_v002_u024",
+          "speaker": "猫头鹰妈妈",
+          "delivery_hint": null,
+          "text": "“好。可别在树外面答应一声，又飞远了。”",
+          "speaker_id": "owl_mother"
+        },
+        {
+          "id": "fr002_v002_u025",
+          "speaker": "猫头鹰爸爸",
+          "delivery_hint": null,
+          "text": "“我先进巢，你再走。”",
+          "speaker_id": "owl_father"
+        },
+        {
+          "id": "fr002_v002_u026",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他到近旁的枝上舒展双腿。伸左腿，伸右腿，最后连脚趾也一根根活动了一遍。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr002_v002_u027",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "巢里传来妈妈的声音。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr002_v002_u028",
+          "speaker": "猫头鹰妈妈",
+          "delivery_hint": null,
+          "text": "“舒服了吗？”",
+          "speaker_id": "owl_mother"
+        },
+        {
+          "id": "fr002_v002_u029",
+          "speaker": "猫头鹰爸爸",
+          "delivery_hint": null,
+          "text": "“舒服了。那根硌人的树枝，我也记住了。”",
+          "speaker_id": "owl_father"
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "你看，爸爸自己坐过那个窝，才知道妈妈有多累。明天要是看见谁忙了好久，咱们也可以问一句，换我来，好吗？",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "fr002_v002_u030"
+        }
+      ],
+      "hanzi_count": 584,
+      "synopsis": "猫头鹰爸爸首次接班守蛋，亲自感到坐巢的辛苦；妈妈回来后，两人约好真正交接，让彼此都有休息时间。",
+      "story_direction": {
+        "opening_type": "倒叙",
+        "first_frame": "猫头鹰爸爸偏着身子护住两颗蛋，一根小枝从巢边翘起",
+        "opening_unit": "fr002_v002_u001",
+        "return_to_start": "fr002_v002_u003",
+        "goodnight_unit": "fr002_v002_u030"
+      }
+    },
+    {
+      "number": 3,
+      "id": "FR003",
+      "title": "谁把大家都吓跑了？",
+      "original_title": "THE SWAGGERING CROW",
+      "original_synopsis": "一只爱炫耀的乌鸦借识破稻草人假装勇敢，又赶走母鸡、闯入鸡舍，最后被公鸡教训，羞于回到同伴身边。",
+      "adaptation_level": "中度改写",
+      "adaptation_notes": "保留借声势炫耀、误把别人的退让当作本领的结构；去掉求偶、追打、掉羽和羞辱离群，改为敲空桶惊扰伙伴后一起找回散落物。小乌鸦为新增候选，不与已有松鸦混用。",
+      "cast": [
+        "小乌鸦",
+        "栗栗",
+        "皮皮",
+        "灰灰"
+      ],
+      "review_status": "v002 改稿待审，尚未重配或重剪",
+      "utterances": [
+        {
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“咦，敲桶的是你，怎么你也吓跑啦？”",
+          "delivery_hint": null,
+          "id": "fr003_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "高枝上，小乌鸦悄悄把脑袋探了出来。",
+          "delivery_hint": null,
+          "id": "fr003_v002_u002"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "就在刚才，他还站在树桩上，挺着胸脯呢。",
+          "delivery_hint": null,
+          "id": "fr003_v002_u003"
+        },
+        {
+          "speaker_id": "young_crow",
+          "speaker": "小乌鸦",
+          "text": "“我一开口，大家全给我让路！”",
+          "delivery_hint": null,
+          "id": "fr003_v002_u004"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "小路旁，栗栗把篮子往旁边挪了挪。",
+          "delivery_hint": null,
+          "id": "fr003_v002_u005"
+        },
+        {
+          "id": "fr003_v002_u006",
+          "speaker": "栗栗",
+          "delivery_hint": null,
+          "text": "“我是想让你先过去。你叫得太急，我以为你有事。”",
+          "speaker_id": "lili"
+        },
+        {
+          "id": "fr003_v002_u007",
+          "speaker": "小乌鸦",
+          "delivery_hint": null,
+          "text": "“那也是我的声音响。”",
+          "speaker_id": "young_crow"
+        },
+        {
+          "id": "fr003_v002_u008",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮正在树荫下挑豆子。他刚想请小乌鸦帮忙看看，有颗豆子滚到哪儿去了，小乌鸦已经飞向另一个树桩。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr003_v002_u009",
+          "speaker": "小乌鸦",
+          "delivery_hint": null,
+          "text": "“还有更响的呢！”",
+          "speaker_id": "young_crow"
+        },
+        {
+          "id": "fr003_v002_u010",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "那里倒扣着一只空木桶，是灰灰洗过、放着晾干的。小乌鸦用嘴啄了啄，咚，声音闷闷的。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr003_v002_u011",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他又啄一下。咚！栗栗往这边看，皮皮也竖起耳朵。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr003_v002_u012",
+          "speaker": "小乌鸦",
+          "delivery_hint": null,
+          "text": "“听，这一下才——”",
+          "speaker_id": "young_crow"
+        },
+        {
+          "id": "fr003_v002_u013",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他使劲敲下去。木桶一歪，从树桩边滚下来，咚咚咚，沿着小坡一路响。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr003_v002_u014",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小乌鸦扑棱一下飞上高枝。皮皮扶住筛子，栗栗的篮子却被桶碰倒了，几颗豆子钻进草缝。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr003_v002_u015",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "桶终于停了。栗栗抬头，望着树上的小乌鸦。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr003_v002_u016",
+          "speaker": "栗栗",
+          "delivery_hint": null,
+          "text": "“我还以为，只有我们吓了一跳呢。”",
+          "speaker_id": "lili"
+        },
+        {
+          "id": "fr003_v002_u017",
+          "speaker": "小乌鸦",
+          "delivery_hint": null,
+          "text": "“我哪知道，桶会朝我滚过来呀。”",
+          "speaker_id": "young_crow"
+        },
+        {
+          "id": "fr003_v002_u018",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“我们刚才也没准备好。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr003_v002_u019",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小乌鸦落下来，看看翻着的篮子。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr003_v002_u020",
+          "speaker": "小乌鸦",
+          "delivery_hint": null,
+          "text": "“豆子少了吗？”",
+          "speaker_id": "young_crow"
+        },
+        {
+          "id": "fr003_v002_u021",
+          "speaker": "栗栗",
+          "delivery_hint": null,
+          "text": "“还不知道。草里有几颗。”",
+          "speaker_id": "lili"
+        },
+        {
+          "id": "fr003_v002_u022",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小乌鸦跳上矮枝，从上面找。他看见一颗藏在卷叶下面，又看见一颗落在石缝边。皮皮和栗栗顺着他指的地方，把豆子一颗颗捡回来。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr003_v002_u023",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "灰灰听见动静，过来扶起木桶。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr003_v002_u024",
+          "speaker": "灰灰",
+          "delivery_hint": null,
+          "text": "“谁敲的？”",
+          "speaker_id": "huihui"
+        },
+        {
+          "id": "fr003_v002_u025",
+          "speaker": "小乌鸦",
+          "delivery_hint": null,
+          "text": "“我敲的。我本来想让他们听听我的本领。”",
+          "speaker_id": "young_crow"
+        },
+        {
+          "id": "fr003_v002_u026",
+          "speaker": "灰灰",
+          "delivery_hint": null,
+          "text": "“桶底的本领也不小。下次试声音，先把桶放稳，再问问旁边的人。”",
+          "speaker_id": "huihui"
+        },
+        {
+          "id": "fr003_v002_u027",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小乌鸦用翅膀扶住桶边，帮灰灰把它推回平地。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr003_v002_u028",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "等大家重新坐好，栗栗递给他一只空小碟。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr003_v002_u029",
+          "speaker": "栗栗",
+          "delivery_hint": null,
+          "text": "“你眼睛好，刚才找得很快。帮我们把挑好的豆子放这里？”",
+          "speaker_id": "lili"
+        },
+        {
+          "id": "fr003_v002_u030",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小乌鸦接住碟子，收好翅膀。这回，他没有急着叫大家看自己。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr003_v002_u031",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "过了一会儿，皮皮听见一声很轻的啄响。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr003_v002_u032",
+          "speaker": "小乌鸦",
+          "delivery_hint": "小声",
+          "text": "“这颗也滚了。我捡到了。”",
+          "speaker_id": "young_crow"
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "小乌鸦轻轻说“我捡到了”，大家都听见啦。宝贝，想和朋友一起玩，也可以凑过去问问，要我帮忙吗？",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "fr003_v002_u033"
+        }
+      ],
+      "hanzi_count": 598,
+      "synopsis": "小乌鸦把伙伴的让路当作自己声音大的本领，敲空桶却惊扰了大家；他帮忙找回散落的豆子，发现自己还可以用别的方式参与。",
+      "story_direction": {
+        "opening_type": "倒叙",
+        "first_frame": "空桶停在坡下，刚才还在逞威风的小乌鸦缩在高枝上，栗栗扶着篮子",
+        "opening_unit": "fr003_v002_u001",
+        "return_to_start": "fr003_v002_u003",
+        "goodnight_unit": "fr003_v002_u033"
+      }
+    },
+    {
+      "number": 4,
+      "id": "FR004",
+      "title": "红羽毛照够了吗？",
+      "original_title": "THE RED-HEADED WOODPECKER CHILDREN",
+      "original_synopsis": "小啄木鸟十分在意新长的羽毛，屡被劝说仍总顾着打量自己，直到听见别人的评价，才学着把注意力放到周围。",
+      "adaptation_level": "中度改写",
+      "adaptation_notes": "保留小啄木鸟太关注新羽毛、后来把注意力放到周围的转变；去掉羞辱和规定照镜次数，改为替米米寻找不同形状的落叶时，发现自己没有听清任务、也未仔细观察。允许喜欢自己的羽毛，不把欣赏外表本身写成错误。小啄木鸟为新增候选；羽色只作故事外观，不作幼鸟羽色科普。",
+      "cast": [
+        "小啄木鸟",
+        "皮皮",
+        "米米"
+      ],
+      "review_status": "v002 改稿待审，尚未重配或重剪",
+      "utterances": [
+        {
+          "speaker_id": "young_woodpecker",
+          "speaker": "小啄木鸟",
+          "text": "“三片都这么红，怎么还缺两种呀？”",
+          "delivery_hint": null,
+          "id": "fr004_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "米米把三片叶子叠起来。三片叶子一下子像是只剩一片了。",
+          "delivery_hint": null,
+          "id": "fr004_v002_u002"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "刚才，米米请皮皮帮她找几种形状不同的落叶，好给窗帘添些花样。",
+          "delivery_hint": null,
+          "id": "fr004_v002_u003"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "小啄木鸟正对着水洼照头顶的新红羽毛。他只听清了“找叶子”。",
+          "delivery_hint": null,
+          "id": "fr004_v002_u004"
+        },
+        {
+          "speaker_id": "young_woodpecker",
+          "speaker": "小啄木鸟",
+          "text": "“我也能找。我飞一圈就回来！”",
+          "delivery_hint": null,
+          "id": "fr004_v002_u005"
+        },
+        {
+          "id": "fr004_v002_u006",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他刚飞出去，又在水洼旁停下。倒影里，新羽毛被风吹开一点，他仔细理好，才衔起脚边一片红叶。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr004_v002_u007",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "送完一片，他又找一片。等第三片送回来，米米面前的叶子已经排成一小行。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr004_v002_u008",
+          "speaker": "小啄木鸟",
+          "delivery_hint": null,
+          "text": "“我就照着头顶这撮红羽毛挑的，颜色像不像？”",
+          "speaker_id": "young_woodpecker"
+        },
+        {
+          "id": "fr004_v002_u009",
+          "speaker": "米米",
+          "delivery_hint": null,
+          "text": "“颜色真好看。可你瞧，叠起来只看得见一个样子。我要的是几种不同的形状呀。”",
+          "speaker_id": "mimi"
+        },
+        {
+          "id": "fr004_v002_u010",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小啄木鸟低头看。三片叶子都是尖尖的，边上各伸出几个小角，果然很像。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr004_v002_u011",
+          "speaker": "小啄木鸟",
+          "delivery_hint": null,
+          "text": "“你刚才说过吗？”",
+          "speaker_id": "young_woodpecker"
+        },
+        {
+          "id": "fr004_v002_u012",
+          "speaker": "米米",
+          "delivery_hint": null,
+          "text": "“说过。你那时候在看水里。”",
+          "speaker_id": "mimi"
+        },
+        {
+          "id": "fr004_v002_u013",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小啄木鸟望了一眼水洼，没有急着再飞。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr004_v002_u014",
+          "speaker": "小啄木鸟",
+          "delivery_hint": null,
+          "text": "“那你再告诉我一次吧。这次我听。”",
+          "speaker_id": "young_woodpecker"
+        },
+        {
+          "id": "fr004_v002_u015",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "米米把一片叶子压在本子上，顺着边缘轻轻画。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr004_v002_u016",
+          "speaker": "米米",
+          "delivery_hint": null,
+          "text": "“这种已经有了。我还想找圆一点的，或者细长的。不用都红。”",
+          "speaker_id": "mimi"
+        },
+        {
+          "id": "fr004_v002_u017",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮拨开脚边的落叶，小啄木鸟也沿着矮枝慢慢找。一片大叶子边缘卷着，看起来窄窄的；等皮皮摊开，却是宽宽的。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr004_v002_u018",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“差点被它骗了。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr004_v002_u019",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小啄木鸟发现，原来树叶不只是颜色不同，有的边缘平，有的带着小齿，还有一片只剩半边，露出细细的叶脉。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr004_v002_u020",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "等他们回来，米米选好几片叶子，在本子上画出不同轮廓。小啄木鸟坐在旁边，终于看出自己刚才送来的三片，也有细小的不同。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr004_v002_u021",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "回去时，他们又经过水洼。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr004_v002_u022",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“现在要照照吗？”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr004_v002_u023",
+          "speaker": "小啄木鸟",
+          "delivery_hint": null,
+          "text": "“要。我想看看，刚才有没有粘上草。”",
+          "speaker_id": "young_woodpecker"
+        },
+        {
+          "id": "fr004_v002_u024",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他低头理了理羽毛，抬头时，忽然看见一片细长的黄叶，正从面前慢慢落下。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr004_v002_u025",
+          "speaker": "小啄木鸟",
+          "delivery_hint": null,
+          "text": "“米米还没有这个样子的！”",
+          "speaker_id": "young_woodpecker"
+        },
+        {
+          "id": "fr004_v002_u026",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他等叶子落到地上，轻轻衔起来。这一次，没有再去找第二片红色的。",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "米米想找的是不同的形状。下回你想帮忙，可以先问一句，你要找什么样的呀？等朋友说完，咱们再出发。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "fr004_v002_u027"
+        }
+      ],
+      "hanzi_count": 616,
+      "synopsis": "小啄木鸟忙着照新羽毛，帮米米找叶子时没有听清需要，带回三片相似红叶；重新听清并观察以后，他看见了叶片各自的形状。",
+      "story_direction": {
+        "opening_type": "倒叙",
+        "first_frame": "三片轮廓相似的红叶排在米米的本子上，小啄木鸟偏头端详",
+        "opening_unit": "fr004_v002_u001",
+        "return_to_start": "fr004_v002_u003",
+        "goodnight_unit": "fr004_v002_u027"
+      }
+    },
+    {
+      "number": 5,
+      "id": "FR005",
+      "title": "那根弯弯的触角",
+      "original_title": "THE NIGHT MOTH WITH A CROOKED FEELER",
+      "original_synopsis": "雌夜蛾曾嫌弃旧友弯曲的触角，向往更体面的交往；旧友在争斗中保护她，她因此珍惜他，原作随后写到雄蛾早逝和后代。",
+      "adaptation_level": "大幅改写",
+      "adaptation_notes": "保留对触角外形的关注及重新认识朋友的起点；取消求偶、阶层优越、斗殴、伤残证明价值与死亡，改为一次平等相处的夜间小聚。小夜蛾、小棕蛾均为新增候选，弯触角不被写成特殊能力或必须补偿的缺陷。",
+      "cast": [
+        "小棕蛾",
+        "小夜蛾",
+        "栗栗",
+        "皮皮"
+      ],
+      "review_status": "v002 改稿待审，尚未重配或重剪",
+      "utterances": [
+        {
+          "speaker_id": "night_moth",
+          "speaker": "小夜蛾",
+          "text": "“别掰！那是我的触角。”",
+          "delivery_hint": null,
+          "id": "fr005_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "大叶子上，小棕蛾伸出去的前脚停在半空。",
+          "delivery_hint": null,
+          "id": "fr005_v002_u002"
+        },
+        {
+          "speaker_id": "brown_moth",
+          "speaker": "小棕蛾",
+          "text": "“我以为你碰弯了。疼不疼呀？”",
+          "delivery_hint": null,
+          "id": "fr005_v002_u003"
+        },
+        {
+          "speaker_id": "night_moth",
+          "speaker": "小夜蛾",
+          "text": "“不疼。它一直就这么弯，像个小钩子。”",
+          "delivery_hint": null,
+          "id": "fr005_v002_u004"
+        },
+        {
+          "id": "fr005_v002_u005",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小棕蛾赶紧收回前脚。栗栗把一块小布铺在树根上，请两位新朋友等一等。皮皮还没有来，他们约好一起看今晚开放的小白花。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr005_v002_u006",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小棕蛾站到叶尖，摆了摆触角。两根直直的触角，在晚风里轻轻晃着。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr005_v002_u007",
+          "speaker": "小棕蛾",
+          "delivery_hint": null,
+          "text": "“我们要不要站到一边去？这样看着比较齐。”",
+          "speaker_id": "brown_moth"
+        },
+        {
+          "id": "fr005_v002_u008",
+          "speaker": "小夜蛾",
+          "delivery_hint": null,
+          "text": "“我想站这里。能看见花。”",
+          "speaker_id": "night_moth"
+        },
+        {
+          "id": "fr005_v002_u009",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小棕蛾看看叶尖，又看看小夜蛾，挪了过去。谁知两只挤在一起，叶子往下一沉，小夜蛾没站稳，扑地飞回树皮上。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr005_v002_u010",
+          "speaker": "小棕蛾",
+          "delivery_hint": null,
+          "text": "“我不是想挤你。”",
+          "speaker_id": "brown_moth"
+        },
+        {
+          "id": "fr005_v002_u011",
+          "speaker": "小夜蛾",
+          "delivery_hint": null,
+          "text": "“可我刚才站得好好的。”",
+          "speaker_id": "night_moth"
+        },
+        {
+          "id": "fr005_v002_u012",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "栗栗把卷起来的小布角压平，给他们留出一处宽地方。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr005_v002_u013",
+          "speaker": "栗栗",
+          "delivery_hint": null,
+          "text": "“要不要各找一个舒服的位置？花开在哪儿，都看得到。”",
+          "speaker_id": "lili"
+        },
+        {
+          "id": "fr005_v002_u014",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小棕蛾没有立刻挪过去。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr005_v002_u015",
+          "speaker": "小棕蛾",
+          "delivery_hint": null,
+          "text": "“我刚才总看着你的触角。”",
+          "speaker_id": "brown_moth"
+        },
+        {
+          "id": "fr005_v002_u016",
+          "speaker": "小夜蛾",
+          "delivery_hint": null,
+          "text": "“我知道。你还想掰它。”",
+          "speaker_id": "night_moth"
+        },
+        {
+          "id": "fr005_v002_u017",
+          "speaker": "小棕蛾",
+          "delivery_hint": null,
+          "text": "“现在不想了。那……你愿意坐我旁边吗？这次不挤。”",
+          "speaker_id": "brown_moth"
+        },
+        {
+          "id": "fr005_v002_u018",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小夜蛾飞下来，在离他一点点远的地方落好。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr005_v002_u019",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮提着小凳子来了。他刚坐下，小白花最外面的一片花瓣，慢慢松开。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr005_v002_u020",
+          "speaker": "皮皮",
+          "delivery_hint": "小声",
+          "text": "“开了。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr005_v002_u021",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "大家不再说话。一片，两片，花瓣舒展开来，里面露出细细的花心。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr005_v002_u022",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "晚风吹过，小棕蛾轻轻侧了侧身体。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr005_v002_u023",
+          "speaker": "小夜蛾",
+          "delivery_hint": null,
+          "text": "“你又在看什么？”",
+          "speaker_id": "night_moth"
+        },
+        {
+          "id": "fr005_v002_u024",
+          "speaker": "小棕蛾",
+          "delivery_hint": null,
+          "text": "“你的翅膀挡住一点。我能往前挪半步吗？”",
+          "speaker_id": "brown_moth"
+        },
+        {
+          "id": "fr005_v002_u025",
+          "speaker": "小夜蛾",
+          "delivery_hint": null,
+          "text": "“能。我也挪一下。”",
+          "speaker_id": "night_moth"
+        },
+        {
+          "id": "fr005_v002_u026",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "两只小蛾各挪了一点。这回，他们都看见了那朵花。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr005_v002_u027",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "回去时，栗栗把小布收起来。两只小蛾一前一后飞过矮树枝，一根直触角、一根弯触角的小夜蛾，停在前面等了等。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr005_v002_u028",
+          "speaker": "小夜蛾",
+          "delivery_hint": null,
+          "text": "“下次换你挑花。”",
+          "speaker_id": "night_moth"
+        },
+        {
+          "id": "fr005_v002_u029",
+          "speaker": "小棕蛾",
+          "delivery_hint": null,
+          "text": "“好。我去看看那边的花苞。”",
+          "speaker_id": "brown_moth"
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "宝贝，别人伸手想帮你，你也可以像小夜蛾那样说“别碰”。轮到咱们帮忙，也先问一问，好吗？",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "fr005_v002_u030"
+        }
+      ],
+      "hanzi_count": 533,
+      "synopsis": "小棕蛾过分关注朋友弯曲的触角，连坐在哪里也想替他安排；一次看花的小聚，让两位朋友学着直接询问彼此的需要。",
+      "story_direction": {
+        "opening_type": "边界",
+        "first_frame": "小夜蛾弯触角轻轻一抬，小棕蛾的前脚刚伸出，还没碰到",
+        "opening_unit": "fr005_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "fr005_v002_u030"
+      }
+    },
+    {
+      "number": 6,
+      "id": "FR006",
+      "title": "树外真的有大鸟吗？",
+      "original_title": "THE BEES AND THE KINGBIRD",
+      "original_synopsis": "蜂群误以为树外有捕食蜜蜂的鸟，工蜂外出后确认没有危险，雄蜂却一直借故躲藏，最后被挨饿和揭穿恐惧所教训。",
+      "adaptation_level": "大幅改写",
+      "adaptation_notes": "保留听到疑似鸟叫、众蜂担心、查明实际情况的事件；去掉以饥饿惩罚雄蜂及将蜂种分工等同懒惰的说法。改由同一工蜂角色承认害怕，较有经验的蜂姐姐先查看，避免写成不顾实际风险硬闯。蜂姐姐、小工蜂为新增候选。",
+      "cast": [
+        "小工蜂",
+        "蜂姐姐"
+      ],
+      "review_status": "v002 改稿待审，尚未重配或重剪",
+      "utterances": [
+        {
+          "speaker_id": "young_worker_bee",
+          "speaker": "小工蜂",
+          "text": "“嘘，大鸟又来了！”",
+          "delivery_hint": null,
+          "id": "fr006_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "啾——啾——。小工蜂躲在叶子底下，翅膀还在抖。",
+          "delivery_hint": null,
+          "id": "fr006_v002_u002"
+        },
+        {
+          "speaker_id": "bee_sister",
+          "speaker": "蜂姐姐",
+          "text": "“你看见它的翅膀了？”",
+          "delivery_hint": null,
+          "id": "fr006_v002_u003"
+        },
+        {
+          "speaker_id": "young_worker_bee",
+          "speaker": "小工蜂",
+          "text": "“没看见。可你听，它就在咱们头顶上。”",
+          "delivery_hint": null,
+          "id": "fr006_v002_u004"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "树外又响了两声，和刚才一模一样。",
+          "delivery_hint": null,
+          "id": "fr006_v002_u005"
+        },
+        {
+          "id": "fr006_v002_u006",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小工蜂往里面退。早上出发前，她还说自己今天能飞到最远的花丛，现在却不想出去了。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr006_v002_u007",
+          "speaker": "蜂姐姐",
+          "delivery_hint": null,
+          "text": "“先等等。我去看看洞口附近，你留在里面。”",
+          "speaker_id": "bee_sister"
+        },
+        {
+          "id": "fr006_v002_u008",
+          "speaker": "小工蜂",
+          "delivery_hint": null,
+          "text": "“我不是怕。我是……还想把这一格收拾一下。”",
+          "speaker_id": "young_worker_bee"
+        },
+        {
+          "id": "fr006_v002_u009",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "那一格早已收拾干净，连一小片碎屑都没有。蜂姐姐看了看，没有追问，从另一侧的出口飞了出去。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr006_v002_u010",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小工蜂留在树里，越听越觉得声音响。她把洞口当作大鸟的嘴，又觉得那片晃动的叶子像翅膀。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr006_v002_u011",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "没多久，蜂姐姐回来了。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr006_v002_u012",
+          "speaker": "蜂姐姐",
+          "delivery_hint": null,
+          "text": "“跟我到洞口看一眼就好。先别往外飞。”",
+          "speaker_id": "bee_sister"
+        },
+        {
+          "id": "fr006_v002_u013",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小工蜂慢慢靠过去。洞口旁，两根干枝交叠着。风一吹，上面那根蹭着下面那根，细细地响。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr006_v002_u014",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "啾——啾——。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr006_v002_u015",
+          "speaker": "小工蜂",
+          "delivery_hint": null,
+          "text": "“是它？”",
+          "speaker_id": "young_worker_bee"
+        },
+        {
+          "id": "fr006_v002_u016",
+          "speaker": "蜂姐姐",
+          "delivery_hint": null,
+          "text": "“刚才查看了附近，没有发现你说的大鸟。今天这声音，是树枝发出来的。”",
+          "speaker_id": "bee_sister"
+        },
+        {
+          "id": "fr006_v002_u017",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "风停了，声音也停了。小工蜂又等来一阵风，听见了完全一样的两声。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr006_v002_u018",
+          "speaker": "小工蜂",
+          "delivery_hint": null,
+          "text": "“我刚才真的有点怕。”",
+          "speaker_id": "young_worker_bee"
+        },
+        {
+          "id": "fr006_v002_u019",
+          "speaker": "蜂姐姐",
+          "delivery_hint": null,
+          "text": "“我也得先看清楚，才知道能不能出去。”",
+          "speaker_id": "bee_sister"
+        },
+        {
+          "id": "fr006_v002_u020",
+          "speaker": "小工蜂",
+          "delivery_hint": null,
+          "text": "“那我今天先去近处的花。远的明天再说。”",
+          "speaker_id": "young_worker_bee"
+        },
+        {
+          "id": "fr006_v002_u021",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "她们一起飞向树下那片小花。小工蜂落稳，钻进花心。等她带着花粉回来，干枝又响了。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr006_v002_u022",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "她在洞口停了一小会儿，转头看清楚，才继续往里飞。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr006_v002_u023",
+          "speaker": "小工蜂",
+          "delivery_hint": null,
+          "text": "“是那两根。我认得了。”",
+          "speaker_id": "young_worker_bee"
+        },
+        {
+          "id": "fr006_v002_u024",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "蜂姐姐给她让开位置。小工蜂把花粉卸下来，这次，没有再去收拾那一格已经很干净的小空格。",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "刚才那两声，妈妈听着也像鸟叫呢。听见陌生的声音，先待在安心的地方，叫个大人陪你一起听听。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "fr006_v002_u025"
+        }
+      ],
+      "hanzi_count": 499,
+      "synopsis": "小工蜂将干枝摩擦声当成大鸟叫声，不肯承认害怕；蜂姐姐先查看，小工蜂也学着分清听到的声音和真正看见的情况。",
+      "story_direction": {
+        "opening_type": "声音",
+        "first_frame": "叶影下小工蜂抱紧自己，蜂姐姐朝洞口倾听，暂不露干枝",
+        "opening_unit": "fr006_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "fr006_v002_u025"
+      }
+    },
+    {
+      "number": 7,
+      "id": "FR007",
+      "title": "鸟巢怎么越垫越浅？",
+      "original_title": "THE STORY OF THE COW BIRD'S EGG",
+      "original_synopsis": "金翅雀夫妇的新巢被牛鹂产入一枚大卵，丈夫提出加筑新巢底将其隔在下面；事后妻子提出更直接的办法，显出丈夫先前未听取她的想法。",
+      "adaptation_level": "大幅改写",
+      "adaptation_notes": "改动原作核心物件与后果：将寄生卵和阻止孵化改为筑巢材料中混入一颗大橡果；保留一味加垫、忽略直接办法及倾听建造者的结构。没有蛋或雏鸟时才处理巢内材料；由鸟妈妈自己完成，不让陆地伙伴上树拆巢。",
+      "cast": [
+        "红翼鸟妈妈",
+        "小乌鸦",
+        "皮皮"
+      ],
+      "review_status": "v002 改稿待审，尚未重配或重剪",
+      "utterances": [
+        {
+          "speaker_id": "redwing_mother",
+          "speaker": "红翼鸟妈妈",
+          "text": "“再垫下去，我可要坐到窝外头啦！”",
+          "delivery_hint": null,
+          "id": "fr007_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "新巢里，红翼鸟妈妈挪到左边，硌。换到右边，还是硌。",
+          "delivery_hint": null,
+          "id": "fr007_v002_u002"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "她拨开最上面的一层软草。底下有个圆鼓鼓的小包。",
+          "delivery_hint": null,
+          "id": "fr007_v002_u003"
+        },
+        {
+          "id": "fr007_v002_u004",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "今天巢里还没有蛋，她想先把里面铺舒服些。小乌鸦衔来一团干草，热心地放在旁边。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr007_v002_u005",
+          "speaker": "小乌鸦",
+          "delivery_hint": null,
+          "text": "“再垫一层，就平了。”",
+          "speaker_id": "young_crow"
+        },
+        {
+          "id": "fr007_v002_u006",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "鸟妈妈把草理开，铺上去。鼓包低了一点，巢口却离她更近了。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr007_v002_u007",
+          "speaker": "红翼鸟妈妈",
+          "delivery_hint": null,
+          "text": "“还是不对。”",
+          "speaker_id": "redwing_mother"
+        },
+        {
+          "id": "fr007_v002_u008",
+          "speaker": "小乌鸦",
+          "delivery_hint": null,
+          "text": "“那就把四周也加高！”",
+          "speaker_id": "young_crow"
+        },
+        {
+          "id": "fr007_v002_u009",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他飞出去，又送来几根细枝。皮皮路过树下，看见枝条进进出出，好奇地停住。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr007_v002_u010",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“你们在造第二层楼吗？”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr007_v002_u011",
+          "speaker": "小乌鸦",
+          "delivery_hint": null,
+          "text": "“我们在弄平一个地方。”",
+          "speaker_id": "young_crow"
+        },
+        {
+          "id": "fr007_v002_u012",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "鸟妈妈低头看看越来越厚的巢底，又看看那堆等着加上去的细枝。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr007_v002_u013",
+          "speaker": "红翼鸟妈妈",
+          "delivery_hint": null,
+          "text": "“先别送了。我要看看，下面到底是什么。”",
+          "speaker_id": "redwing_mother"
+        },
+        {
+          "id": "fr007_v002_u014",
+          "speaker": "小乌鸦",
+          "delivery_hint": null,
+          "text": "“可刚才那些草，不就白铺了？”",
+          "speaker_id": "young_crow"
+        },
+        {
+          "id": "fr007_v002_u015",
+          "speaker": "红翼鸟妈妈",
+          "delivery_hint": null,
+          "text": "“草还用得上。先掀开一点。”",
+          "speaker_id": "redwing_mother"
+        },
+        {
+          "id": "fr007_v002_u016",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "她用嘴轻轻拨开最上面的草。下面还有一层细根。她又理开细根，露出一个棕色的小尖头。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr007_v002_u017",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "一颗圆滚滚的大橡果，夹在最底下的材料里。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr007_v002_u018",
+          "speaker": "小乌鸦",
+          "delivery_hint": null,
+          "text": "“它怎么进去了？”",
+          "speaker_id": "young_crow"
+        },
+        {
+          "id": "fr007_v002_u019",
+          "speaker": "红翼鸟妈妈",
+          "delivery_hint": null,
+          "text": "“可能是我衔这团草的时候，一起带来的。现在找到它了。”",
+          "speaker_id": "redwing_mother"
+        },
+        {
+          "id": "fr007_v002_u020",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "她把橡果衔出来，放在稳稳的枝杈上，再一层层理好干草。这回，她坐下，巢底终于不顶着她了。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr007_v002_u021",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“现在舒服吗？”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr007_v002_u022",
+          "speaker": "红翼鸟妈妈",
+          "delivery_hint": null,
+          "text": "“舒服了。还多出不少草。”",
+          "speaker_id": "redwing_mother"
+        },
+        {
+          "id": "fr007_v002_u023",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小乌鸦把多余的细枝叼回一旁，没有继续往巢上放。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr007_v002_u024",
+          "speaker": "小乌鸦",
+          "delivery_hint": null,
+          "text": "“我刚才只想着，带更多东西过来帮忙。”",
+          "speaker_id": "young_crow"
+        },
+        {
+          "id": "fr007_v002_u025",
+          "speaker": "红翼鸟妈妈",
+          "delivery_hint": null,
+          "text": "“你已经帮了忙。现在我想试着坐一会儿，你陪我等一等就好。”",
+          "speaker_id": "redwing_mother"
+        },
+        {
+          "id": "fr007_v002_u026",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小乌鸦落在旁边。风吹过，巢里的草轻轻动了一下，没有再鼓起小包。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr007_v002_u027",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮准备走时，抬头看见那颗橡果还卡在枝杈间。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr007_v002_u028",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“那个要留着吗？”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr007_v002_u029",
+          "speaker": "红翼鸟妈妈",
+          "delivery_hint": null,
+          "text": "“留在外面就好。别再给我垫回来了。”",
+          "speaker_id": "redwing_mother"
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "那颗橡果，藏得可真深呀。宝贝，试了好几次都不管用的时候，咱们也停一停，看看底下藏着什么。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "fr007_v002_u030"
+        }
+      ],
+      "hanzi_count": 540,
+      "synopsis": "鸟妈妈的新巢总有个鼓包，热心帮手一味增加材料；停止加垫后，她在底层发现误带进来的橡果，取出后才终于坐稳。",
+      "story_direction": {
+        "opening_type": "反差",
+        "first_frame": "红翼鸟妈妈坐在浅巢里，一侧草垫鼓起圆包，巢沿贴着身子",
+        "opening_unit": "fr007_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "fr007_v002_u030"
+      }
+    },
+    {
+      "number": 8,
+      "id": "FR008",
+      "title": "谁说鸟巢掉下来了？",
+      "original_title": "MRS. MOURNING DOVE'S HOUSEKEEPING",
+      "original_synopsis": "邻居因斑鸠的巢看起来稀疏而议论，消息几经转述，变成蛋已掉落破碎；实际斑鸠母子平安，邻居探望后发现误会。",
+      "adaptation_level": "中度改写",
+      "adaptation_notes": "保留稀疏鸟巢引发误传、探望后得知真相的完整主线；去掉臆测幼鸟死亡的细节，改为巢底透光被传成巢掉落，呈现每次转述如何增加判断。斑鸠妈妈为新增候选，鸟巢习性只针对本故事这一家。",
+      "cast": [
+        "皮皮",
+        "团团",
+        "栗栗",
+        "斑鸠妈妈"
+      ],
+      "review_status": "v002 改稿待审，尚未重配或重剪",
+      "utterances": [
+        {
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“我什么时候说鸟巢掉下来了？”",
+          "delivery_hint": null,
+          "id": "fr008_v002_u001"
+        },
+        {
+          "speaker_id": "tuantuan",
+          "speaker": "团团",
+          "text": "“早上呀！你说斑鸠妈妈家的窝……”",
+          "delivery_hint": null,
+          "id": "fr008_v002_u002"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮把篮子放到小路边。刚才团团急着拉他来找栗栗，这会儿，两个朋友说的怎么不一样了？",
+          "delivery_hint": null,
+          "id": "fr008_v002_u003"
+        },
+        {
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“我说的是，巢底像是漏了。”",
+          "delivery_hint": null,
+          "id": "fr008_v002_u004"
+        },
+        {
+          "id": "fr008_v002_u005",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“漏了，不就会掉吗？”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr008_v002_u006",
+          "speaker": "栗栗",
+          "delivery_hint": null,
+          "text": "“可我没看见掉。”",
+          "speaker_id": "lili"
+        },
+        {
+          "id": "fr008_v002_u007",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮看看他们，抱起地上一块干净的小布。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr008_v002_u008",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“先去看看。真需要帮忙，再拿东西。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr008_v002_u009",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "三个人来到树下。树枝上好端端地放着一个鸟巢，细枝交错，缝隙间透着亮光。斑鸠妈妈正坐在里面。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr008_v002_u010",
+          "speaker": "斑鸠妈妈",
+          "delivery_hint": null,
+          "text": "“你们找我吗？”",
+          "speaker_id": "dove_mother"
+        },
+        {
+          "id": "fr008_v002_u011",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“听说你家的巢……我们想来看看。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr008_v002_u012",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他把那块小布往身后收了收。斑鸠妈妈低头看见，轻轻地咕了一声。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr008_v002_u013",
+          "speaker": "斑鸠妈妈",
+          "delivery_hint": null,
+          "text": "“你们是想接什么吗？”",
+          "speaker_id": "dove_mother"
+        },
+        {
+          "id": "fr008_v002_u014",
+          "speaker": "栗栗",
+          "delivery_hint": null,
+          "text": "“我早上从下面走，透过巢底看见了一点白色。我以为，那里缺了一块。”",
+          "speaker_id": "lili"
+        },
+        {
+          "id": "fr008_v002_u015",
+          "speaker": "斑鸠妈妈",
+          "delivery_hint": null,
+          "text": "“那是从枝条缝里看见的蛋壳。我们的巢本来就是这个样子。我每天都检查，现在稳着呢。”",
+          "speaker_id": "dove_mother"
+        },
+        {
+          "id": "fr008_v002_u016",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "她稍稍侧过身体，巢里动了动，露出两只小脑袋。三个伙伴站在树下，没有再往前靠。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr008_v002_u017",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“原来已经有小宝宝了。”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr008_v002_u018",
+          "speaker": "斑鸠妈妈",
+          "delivery_hint": null,
+          "text": "“刚出来不久。你们等我一下，它们又想吃东西了。”",
+          "speaker_id": "dove_mother"
+        },
+        {
+          "id": "fr008_v002_u019",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "她忙起来，皮皮和伙伴们轻手轻脚地退到小路。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr008_v002_u020",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“我把‘好像漏了’，说成‘整个掉了’。”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr008_v002_u021",
+          "speaker": "栗栗",
+          "delivery_hint": null,
+          "text": "“我只看见缝，没有看见巢坏。”",
+          "speaker_id": "lili"
+        },
+        {
+          "id": "fr008_v002_u022",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“那我们回去，把这件事说清楚吧。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr008_v002_u023",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "回到路口，灰灰正提着工具篮，问他们要不要帮忙修巢。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr008_v002_u024",
+          "speaker": "团团",
+          "delivery_hint": "赶紧",
+          "text": "“先不用！巢没有掉，小宝宝也很好。”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr008_v002_u025",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "灰灰放下篮子，坐到树荫里。皮皮把小布铺开，垫在了自己的点心旁边。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr008_v002_u026",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“这个今天不用去接鸟巢了。接点饼屑倒挺合适。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "你听，“好像漏了”和“掉下来了”，差了好大一截呀。没看清的时候，就把“我还不确定”也一起告诉朋友吧。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "fr008_v002_u027"
+        }
+      ],
+      "hanzi_count": 505,
+      "synopsis": "从巢底透光到鸟巢掉落，一条消息在转述中变了样；皮皮和伙伴实地探望，确认母子平安，再把消息重新说清。",
+      "story_direction": {
+        "opening_type": "误会",
+        "first_frame": "栗栗抱着枯枝连连摇头，团团从枝上探下来，皮皮拎着篮子",
+        "opening_unit": "fr008_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "fr008_v002_u027"
+      }
+    },
+    {
+      "number": 9,
+      "id": "FR009",
+      "title": "害怕的话，也可以说",
+      "original_title": "THE YOUNG BLUE JAY WHO WAS NOT BRAVE ENOUGH TO BE AFRAID",
+      "original_synopsis": "一只自夸无所畏惧的幼松鸦接近响尾蛇，陷入险境后被亲鸟救回，父母教育他真正的勇敢应包含谨慎。",
+      "adaptation_level": "大幅改写",
+      "adaptation_notes": "保留逞强、不愿承认害怕、得到帮助后学会谨慎的主线；去掉蛇以目光催眠鸟的错误描述、捕食威胁及体罚。改为年轻松鸦在有风的低枝上练习飞行；由能飞的圆圆提供同类动作示范，皮皮只在地面回应。按既有松鸦较年轻时的独立片段理解。",
+      "cast": [
+        "松鸦",
+        "圆圆",
+        "皮皮"
+      ],
+      "review_status": "v002 改稿待审，尚未重配或重剪",
+      "utterances": [
+        {
+          "speaker_id": "jay",
+          "speaker": "松鸦",
+          "text": "“我一点儿也不怕！”",
+          "delivery_hint": null,
+          "id": "fr009_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "松鸦说得响亮。可那根细枝一晃，他的脚趾头就扣得更紧了。",
+          "delivery_hint": null,
+          "id": "fr009_v002_u002"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "树下，皮皮仰起脸。圆圆站在靠近树干的地方，给他挪出一块空位。",
+          "delivery_hint": null,
+          "id": "fr009_v002_u003"
+        },
+        {
+          "id": "fr009_v002_u004",
+          "speaker": "圆圆",
+          "delivery_hint": null,
+          "text": "“这边的枝比较稳。过来吗？”",
+          "speaker_id": "yuanyuan"
+        },
+        {
+          "id": "fr009_v002_u005",
+          "speaker": "松鸦",
+          "delivery_hint": null,
+          "text": "“我在这里看得更远。”",
+          "speaker_id": "jay"
+        },
+        {
+          "id": "fr009_v002_u006",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "风往枝头一推。松鸦展开半边翅膀，又忙着收了回去。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr009_v002_u007",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“你怎么不动了？”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr009_v002_u008",
+          "speaker": "松鸦",
+          "delivery_hint": null,
+          "text": "“我在等……等你们看清我站得多好。”",
+          "speaker_id": "jay"
+        },
+        {
+          "id": "fr009_v002_u009",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "圆圆没有往细枝上挤，落在旁边粗一些的枝杈上。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr009_v002_u010",
+          "speaker": "圆圆",
+          "delivery_hint": null,
+          "text": "“你打算飞到哪里？”",
+          "speaker_id": "yuanyuan"
+        },
+        {
+          "id": "fr009_v002_u011",
+          "speaker": "松鸦",
+          "delivery_hint": null,
+          "text": "“对面。”",
+          "speaker_id": "jay"
+        },
+        {
+          "id": "fr009_v002_u012",
+          "speaker": "圆圆",
+          "delivery_hint": null,
+          "text": "“对面那片叶子也在摇。要不要先回这里？”",
+          "speaker_id": "yuanyuan"
+        },
+        {
+          "id": "fr009_v002_u013",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "松鸦看了一眼，脚爪抓得更紧。刚才那句“一点也不怕”，还像挂在他嘴边，让他不好意思改口。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr009_v002_u014",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "又一阵风穿过叶间。他低下头，终于小小地叫了一声。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr009_v002_u015",
+          "speaker": "松鸦",
+          "delivery_hint": null,
+          "text": "“我不敢松脚。”",
+          "speaker_id": "jay"
+        },
+        {
+          "id": "fr009_v002_u016",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮没有再催。圆圆往旁边让出一块空枝，先示范着飞回树干旁。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr009_v002_u017",
+          "speaker": "圆圆",
+          "delivery_hint": null,
+          "text": "“不用飞到对面。等风小一点，先回这根粗枝。我在这里。”",
+          "speaker_id": "yuanyuan"
+        },
+        {
+          "id": "fr009_v002_u018",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "松鸦看清那块位置。等叶子不再剧烈晃动，他张开翅膀，飞过短短的一段，落在圆圆留出的地方。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr009_v002_u019",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "站稳以后，他低头看了看自己的爪子。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr009_v002_u020",
+          "speaker": "松鸦",
+          "delivery_hint": null,
+          "text": "“刚才我还说不怕。”",
+          "speaker_id": "jay"
+        },
+        {
+          "id": "fr009_v002_u021",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“刚才风还没那么大。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr009_v002_u022",
+          "speaker": "松鸦",
+          "delivery_hint": null,
+          "text": "“不是。风小时，我也有一点怕。”",
+          "speaker_id": "jay"
+        },
+        {
+          "id": "fr009_v002_u023",
+          "speaker": "圆圆",
+          "delivery_hint": null,
+          "text": "“那下回早点告诉我们。想练习的话，可以一起挑地方。”",
+          "speaker_id": "yuanyuan"
+        },
+        {
+          "id": "fr009_v002_u024",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他们在树干旁待了一会儿。松鸦想再试一次，选了近处一根宽宽的枝，先看落脚处，再等风。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr009_v002_u025",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他飞过去，又飞回来，没有去碰那根细枝。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr009_v002_u026",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“这回怎么样？”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr009_v002_u027",
+          "speaker": "松鸦",
+          "delivery_hint": null,
+          "text": "“还是有一点怕。不过，我知道要落在哪里了。”",
+          "speaker_id": "jay"
+        },
+        {
+          "id": "fr009_v002_u028",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "一阵风又来了。松鸦和圆圆挨着树干站好，等它慢慢过去。",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "松鸦说“还有一点怕”的时候，脚下已经站稳了。宝贝，你也可以一边害怕，一边请人陪你试一小步。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "fr009_v002_u029"
+        }
+      ],
+      "hanzi_count": 504,
+      "synopsis": "年轻松鸦为逞强站上迎风细枝，害怕却不肯说；在圆圆帮助下回到稳处，他选择更合适的地方练习飞行。",
+      "story_direction": {
+        "opening_type": "反差",
+        "first_frame": "迎风的低枝被吹弯，松鸦嘴巴扬起，两只脚却把树枝抓得紧紧的",
+        "opening_unit": "fr009_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "fr009_v002_u029"
+      }
+    },
+    {
+      "number": 10,
+      "id": "FR010",
+      "title": "枫树怎么掉榛子？",
+      "original_title": "THE RED SQUIRRELS BEGIN HOUSEKEEPING",
+      "original_synopsis": "初来森林的红松鼠饥饿时得到另一只松鼠暗中送来的坚果，后来帮助对方保护储粮，两只松鼠结为伴侣，养育后代。",
+      "adaptation_level": "大幅改写",
+      "adaptation_notes": "保留从树上传来食物、发现暗中帮助者、后来回馈帮助的双向事件；去掉笼养恐惧、求偶和婚育，改为松鸦与团团的朋友互助。散落的储粮由风吹开盖子引起，不再靠打斗驱赶他者。",
+      "cast": [
+        "团团",
+        "松鸦"
+      ],
+      "review_status": "v002 改稿待审，尚未重配或重剪",
+      "utterances": [
+        {
+          "speaker_id": "tuantuan",
+          "speaker": "团团",
+          "text": "“枫树也会结榛子？”",
+          "delivery_hint": null,
+          "id": "fr010_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "咚，又掉下来一颗。这回，果子还戴着一顶小帽子。",
+          "delivery_hint": null,
+          "id": "fr010_v002_u002"
+        },
+        {
+          "speaker_id": "tuantuan",
+          "speaker": "团团",
+          "text": "“咦，橡果！这棵树到底结几样果子呀？”",
+          "delivery_hint": null,
+          "id": "fr010_v002_u003"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "团团忙着给新家铺床，刚吃完最后一颗榛子，正饿着呢。头顶那片大枫叶，忽然动了一下。",
+          "delivery_hint": null,
+          "id": "fr010_v002_u004"
+        },
+        {
+          "id": "fr010_v002_u005",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "叶子后面，露出一截尾巴尖。团团绕到树干另一边。松鸦还没来得及躲好，嘴里衔着一小块果仁。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr010_v002_u006",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“找到了。是你！”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr010_v002_u007",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "松鸦把果仁放在枝杈上。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr010_v002_u008",
+          "speaker": "松鸦",
+          "delivery_hint": null,
+          "text": "“我想等你吃完再下来。你抬头抬得太快了。”",
+          "speaker_id": "jay"
+        },
+        {
+          "id": "fr010_v002_u009",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“你怎么知道我饿了？”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr010_v002_u010",
+          "speaker": "松鸦",
+          "delivery_hint": null,
+          "text": "“你刚才把小篮子翻过来，连底下那点碎屑都倒出来看了。”",
+          "speaker_id": "jay"
+        },
+        {
+          "id": "fr010_v002_u011",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "团团不好意思地捧起榛子。他们在树根旁分着吃，松鸦告诉他，过了前面的矮灌木，就有一片榛树。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr010_v002_u012",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "第二天下午，团团沿着那条路回来，抱着自己找到的果子。经过松鸦的旧树洞时，忽然听见一串噼里啪啦的声音。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr010_v002_u013",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "一片盖着洞口的树皮被风掀开，里面的几颗坚果滚出来，顺着斜枝往下滑。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr010_v002_u014",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“松鸦！你的果子出来了！”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr010_v002_u015",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "松鸦正在另一边衔东西，赶回来时，一颗榛子刚滑到枝头。团团趴在粗枝上，把尾巴绕到一边，用爪子拦住它，又接住后面两颗。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr010_v002_u016",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他们把果子搬回树洞，松鸦找到更合适的树皮。团团从里面托一托，松鸦在外面试了试，盖子这次卡稳了。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr010_v002_u017",
+          "speaker": "松鸦",
+          "delivery_hint": null,
+          "text": "“幸好你路过。差点都滚下去。”",
+          "speaker_id": "jay"
+        },
+        {
+          "id": "fr010_v002_u018",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“昨天掉下来的我吃了，今天掉下来的，可得还你。”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr010_v002_u019",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "松鸦看看他，才明白过来，笑得差点又把盖子碰开。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr010_v002_u020",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "傍晚，团团拿出自己带回来的果子，留下一颗最大的，放在松鸦面前。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr010_v002_u021",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“这颗是那片榛树上找到的。不是枫树结的。”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr010_v002_u022",
+          "speaker": "松鸦",
+          "delivery_hint": null,
+          "text": "“我知道。不过，昨天那棵枫树表现也不错。”",
+          "speaker_id": "jay"
+        },
+        {
+          "id": "fr010_v002_u023",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "两位朋友坐在树枝上，剥开果壳。头顶的枫叶晃了晃，这次什么也没掉下来。",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "昨天是松鸦悄悄送果子，今天轮到团团帮忙了。有人记得你肚子饿，你也记得他的小麻烦，心里暖暖的吧？",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "fr010_v002_u024"
+        }
+      ],
+      "hanzi_count": 573,
+      "synopsis": "团团发现枫树下接连掉来坚果，找到暗中帮助自己的松鸦；次日他替松鸦拦住散落的储粮，互助从一份小心意开始。",
+      "story_direction": {
+        "opening_type": "反常",
+        "first_frame": "枫叶下团团一手捧榛子，脚边又滚来一颗带小帽的橡果",
+        "opening_unit": "fr010_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "fr010_v002_u024"
+      }
+    },
+    {
+      "number": 11,
+      "id": "FR011",
+      "title": "小兔弟弟第一次看见",
+      "original_title": "THE BIGGEST LITTLE RABBIT LEARNS TO SEE",
+      "original_synopsis": "一窝幼兔先后睁眼，最先睁眼的小兔不认识眼前的母亲，之后学习认识外界，最后在父母提醒下躲过猛禽。",
+      "adaptation_level": "中度改写",
+      "adaptation_notes": "保留幼兔初次睁眼、把熟悉声音和眼前形象联系起来、继续提问的过程；去掉嘲弄晚睁眼的同伴、阻止提问和猛禽惊险结尾。小兔弟弟与兔妈妈为独立家庭的新候选，不设定为皮皮的亲属；兔妈妈与画外讲述者皮皮妈妈是不同身份。",
+      "cast": [
+        "小兔弟弟",
+        "兔妈妈",
+        "皮皮"
+      ],
+      "review_status": "v002 改稿待审，尚未重配或重剪",
+      "utterances": [
+        {
+          "speaker_id": "rabbit_boy",
+          "speaker": "小兔弟弟",
+          "text": "“妈妈，你快看！有两根长长的东西在动！”",
+          "delivery_hint": null,
+          "id": "fr011_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "一根朝左歪了歪，另一根也跟着歪了歪。",
+          "delivery_hint": null,
+          "id": "fr011_v002_u002"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "小兔弟弟今天头一回睁开眼睛。他认得妈妈的声音，可眼前这一大团棕灰色是谁呀？",
+          "delivery_hint": null,
+          "id": "fr011_v002_u003"
+        },
+        {
+          "id": "fr011_v002_u004",
+          "speaker": "兔妈妈",
+          "delivery_hint": null,
+          "text": "“你看见的是我呀。”",
+          "speaker_id": "rabbit_mother"
+        },
+        {
+          "id": "fr011_v002_u005",
+          "speaker": "小兔弟弟",
+          "delivery_hint": null,
+          "text": "“可妈妈是软软的。”",
+          "speaker_id": "rabbit_boy"
+        },
+        {
+          "id": "fr011_v002_u006",
+          "speaker": "兔妈妈",
+          "delivery_hint": null,
+          "text": "“你靠过来摸一摸。”",
+          "speaker_id": "rabbit_mother"
+        },
+        {
+          "id": "fr011_v002_u007",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小兔弟弟往前拱了一点，鼻尖碰到熟悉的绒毛。他闻了闻，又把脸贴过去。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr011_v002_u008",
+          "speaker": "小兔弟弟",
+          "delivery_hint": null,
+          "text": "“真的是你。”",
+          "speaker_id": "rabbit_boy"
+        },
+        {
+          "id": "fr011_v002_u009",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他重新抬起头。这次，大大的棕灰色没有那么吓人了。长长的影子，是妈妈的两只耳朵。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr011_v002_u010",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "窝边传来轻轻的沙响。皮皮送来一小把干草，停在门外，没有往里挤。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr011_v002_u011",
+          "speaker": "皮皮",
+          "delivery_hint": "小声",
+          "text": "“他睡了吗？”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr011_v002_u012",
+          "speaker": "兔妈妈",
+          "delivery_hint": null,
+          "text": "“刚醒。正在认识我呢。”",
+          "speaker_id": "rabbit_mother"
+        },
+        {
+          "id": "fr011_v002_u013",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小兔弟弟转过脑袋，门口有个亮亮的地方。那里也有两只长耳朵，可比妈妈远一些。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr011_v002_u014",
+          "speaker": "小兔弟弟",
+          "delivery_hint": null,
+          "text": "“那边还有一个妈妈？”",
+          "speaker_id": "rabbit_boy"
+        },
+        {
+          "id": "fr011_v002_u015",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“我是皮皮。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr011_v002_u016",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小兔弟弟听见新声音，两只前爪在干草上动了动。他想再看仔细些，脑袋却歪到了妈妈身旁。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr011_v002_u017",
+          "speaker": "小兔弟弟",
+          "delivery_hint": null,
+          "text": "“为什么你有耳朵，他也有？”",
+          "speaker_id": "rabbit_boy"
+        },
+        {
+          "id": "fr011_v002_u018",
+          "speaker": "兔妈妈",
+          "delivery_hint": null,
+          "text": "“因为我们都是兔子。你也有。”",
+          "speaker_id": "rabbit_mother"
+        },
+        {
+          "id": "fr011_v002_u019",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小兔弟弟试着扭头，可怎么转，也看不见自己的耳朵。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr011_v002_u020",
+          "speaker": "小兔弟弟",
+          "delivery_hint": null,
+          "text": "“我的藏在哪里？”",
+          "speaker_id": "rabbit_boy"
+        },
+        {
+          "id": "fr011_v002_u021",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "妈妈轻轻碰了碰他的耳边。他感觉到了，耳朵跟着动了一下。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr011_v002_u022",
+          "speaker": "小兔弟弟",
+          "delivery_hint": null,
+          "text": "“在这儿！”",
+          "speaker_id": "rabbit_boy"
+        },
+        {
+          "id": "fr011_v002_u023",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮把干草放好，和妈妈告别。小兔弟弟发现，门口那个有长耳朵的朋友，慢慢变小，最后看不见了。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr011_v002_u024",
+          "speaker": "小兔弟弟",
+          "delivery_hint": null,
+          "text": "“他不见了。”",
+          "speaker_id": "rabbit_boy"
+        },
+        {
+          "id": "fr011_v002_u025",
+          "speaker": "兔妈妈",
+          "delivery_hint": null,
+          "text": "“他走回家了。以后还会来看你。”",
+          "speaker_id": "rabbit_mother"
+        },
+        {
+          "id": "fr011_v002_u026",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小兔弟弟又问了好几个问题。门为什么亮？草为什么有两种颜色？旁边那团小小的、还闭着眼睛的，是谁？",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr011_v002_u027",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "等妈妈回答最后一个问题时，他已经把头靠在她身边，眼皮慢慢合上了。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr011_v002_u028",
+          "speaker": "兔妈妈",
+          "delivery_hint": "小声",
+          "text": "“那是你妹妹。等她也睁开眼，你可以告诉她，妈妈是什么样子。”",
+          "speaker_id": "rabbit_mother"
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "宝宝，你闭上眼睛，还认得妈妈的声音吗？小兔弟弟也是先听了好久好久，才头一回看见妈妈的耳朵呢。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "fr011_v002_u029"
+        }
+      ],
+      "hanzi_count": 539,
+      "synopsis": "小兔弟弟第一次睁眼，不认识眼前的妈妈；他把声音、气味和新看到的样子联系起来，慢慢认识窝里的世界。",
+      "story_direction": {
+        "opening_type": "感官",
+        "first_frame": "从窝里向外看，小兔弟弟刚睁开眼，两道长耳朵的影子落在干草上",
+        "opening_unit": "fr011_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "fr011_v002_u029"
+      }
+    },
+    {
+      "number": 12,
+      "id": "FR012",
+      "title": "太阳出来以前",
+      "original_title": "THE LITTLE BAT WHO WOULDN'T GO TO BED",
+      "original_synopsis": "小蝙蝠因想见白天的世界而不肯随家人休息，父母让他独自外出；他白天不适、被动物围观嘲笑，独自在树上等夜晚并责怪父母。",
+      "adaptation_level": "大幅改写",
+      "adaptation_notes": "保留想认识白天朋友、因活动一夜而疲倦的动机；取消放任遇险、围观羞辱及将蝙蝠写成白天失明的描述。妈妈接应，皮皮配合其作息，另约黄昏见面。小蝙蝠和蝙蝠妈妈为新增候选。",
+      "cast": [
+        "蝙蝠妈妈",
+        "小蝙蝠",
+        "皮皮"
+      ],
+      "review_status": "v002 改稿待审，尚未重配或重剪",
+      "utterances": [
+        {
+          "speaker_id": "young_bat",
+          "speaker": "小蝙蝠",
+          "text": "“花儿，能不能早一点醒呀？”",
+          "delivery_hint": null,
+          "id": "fr012_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "桥边的花一朵也没开。倒是小蝙蝠的嘴巴，张得大大的。哈——",
+          "delivery_hint": null,
+          "id": "fr012_v002_u002"
+        },
+        {
+          "speaker_id": "bat_mother",
+          "speaker": "蝙蝠妈妈",
+          "text": "“天亮了，咱们该睡啦。”",
+          "delivery_hint": null,
+          "id": "fr012_v002_u003"
+        },
+        {
+          "speaker_id": "young_bat",
+          "speaker": "小蝙蝠",
+          "text": "“可皮皮说，那条开满花的小路特别好看。等我睡醒，花儿又睡了。”",
+          "delivery_hint": null,
+          "id": "fr012_v002_u004"
+        },
+        {
+          "id": "fr012_v002_u005",
+          "speaker": "小蝙蝠",
+          "delivery_hint": null,
+          "text": "“我就去看看花开没有。”",
+          "speaker_id": "young_bat"
+        },
+        {
+          "id": "fr012_v002_u006",
+          "speaker": "蝙蝠妈妈",
+          "delivery_hint": null,
+          "text": "“你困不困？”",
+          "speaker_id": "bat_mother"
+        },
+        {
+          "id": "fr012_v002_u007",
+          "speaker": "小蝙蝠",
+          "delivery_hint": null,
+          "text": "“现在还不——”",
+          "speaker_id": "young_bat"
+        },
+        {
+          "id": "fr012_v002_u008",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "一句话没说完，他打了个长长的哈欠。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr012_v002_u009",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小蝙蝠还是想看。妈妈陪他飞到离洞不远的背阴树旁，让他先在枝下歇一歇。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr012_v002_u010",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮正好提着小篮子经过。他起得早，准备去捡昨晚落下的松果。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr012_v002_u011",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“你今天也这么早？”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr012_v002_u012",
+          "speaker": "小蝙蝠",
+          "delivery_hint": null,
+          "text": "“我是还没睡。”",
+          "speaker_id": "young_bat"
+        },
+        {
+          "id": "fr012_v002_u013",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他说完，又打了个哈欠。皮皮把篮子放下来，抬头和他说话。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr012_v002_u014",
+          "speaker": "小蝙蝠",
+          "delivery_hint": null,
+          "text": "“桥旁的花开了吗？”",
+          "speaker_id": "young_bat"
+        },
+        {
+          "id": "fr012_v002_u015",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“还没。我刚走过。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr012_v002_u016",
+          "speaker": "小蝙蝠",
+          "delivery_hint": null,
+          "text": "“那再等一会儿呢？”",
+          "speaker_id": "young_bat"
+        },
+        {
+          "id": "fr012_v002_u017",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "风吹过，小蝙蝠把身体缩了缩。他昨夜飞过的树林、追着看的月亮，还有这会儿的晨风，一起变成了沉沉的困意。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr012_v002_u018",
+          "speaker": "小蝙蝠",
+          "delivery_hint": "小声",
+          "text": "“我想等。可是眼皮总往下掉。”",
+          "speaker_id": "young_bat"
+        },
+        {
+          "id": "fr012_v002_u019",
+          "speaker": "蝙蝠妈妈",
+          "delivery_hint": null,
+          "text": "“花今天会开，明天也可能开。你想先回去，还是在这里再歇一会儿？”",
+          "speaker_id": "bat_mother"
+        },
+        {
+          "id": "fr012_v002_u020",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小蝙蝠看向小桥，又看看身旁的妈妈。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr012_v002_u021",
+          "speaker": "小蝙蝠",
+          "delivery_hint": null,
+          "text": "“回去吧。但我还是想和皮皮一起看花。”",
+          "speaker_id": "young_bat"
+        },
+        {
+          "id": "fr012_v002_u022",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“你醒来的时候，我还没睡呢。傍晚我们也能见。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr012_v002_u023",
+          "speaker": "小蝙蝠",
+          "delivery_hint": null,
+          "text": "“真的？不用谁一直等到很困？”",
+          "speaker_id": "young_bat"
+        },
+        {
+          "id": "fr012_v002_u024",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“不用。我晚饭后在这棵树下等你。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr012_v002_u025",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小蝙蝠和妈妈回到洞里。他找好挂着的位置，刚收拢翅膀，就睡着了。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr012_v002_u026",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "傍晚，皮皮带着小凳子坐在树下。天色一点点暗，小蝙蝠从洞口飞出来，轻轻绕了两圈。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr012_v002_u027",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“这次睡够了吗？”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr012_v002_u028",
+          "speaker": "小蝙蝠",
+          "delivery_hint": null,
+          "text": "“睡够了。你困不困？”",
+          "speaker_id": "young_bat"
+        },
+        {
+          "id": "fr012_v002_u029",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮摇摇头，指给他看：小路边，一朵白花正在舒展开来。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr012_v002_u030",
+          "speaker": "小蝙蝠",
+          "delivery_hint": null,
+          "text": "“这朵，是等我醒了才开的呀。”",
+          "speaker_id": "young_bat"
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "一个要睡了，一个才起床。幸好还有黄昏呀。想见的朋友碰不上，咱们也可以另约一个两个人都舒服的时候。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "fr012_v002_u031"
+        }
+      ],
+      "hanzi_count": 513,
+      "synopsis": "小蝙蝠想熬着看白天，却已经困得打哈欠；皮皮和他另约黄昏见面，两位朋友终于能在都清醒的时候看花。",
+      "story_direction": {
+        "opening_type": "愿望",
+        "first_frame": "小蝙蝠在微亮的洞口打哈欠，远处桥畔花苞紧合",
+        "opening_unit": "fr012_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "fr012_v002_u031"
+      }
+    },
+    {
+      "number": 13,
+      "id": "FR013",
+      "title": "蜜蜂的新家还没好",
+      "original_title": "A SWARM LEAVES THE BEE TREE",
+      "original_synopsis": "蜂群拥挤，老蜂王带部分工蜂迁居，建造新巢；年轻工蜂厌倦不断的劳动，蜂王以工作职责解释生活，劝她用更勤奋的态度做事。",
+      "adaptation_level": "大幅改写",
+      "adaptation_notes": "保留分群迁居、建巢任务多、年轻工蜂感到疲倦的事件；不保留蜂王伤害新蜂王、雄蜂应被赶走及永远工作才快乐的说法。改为拆分任务、表达疲劳、有人接替后休息。蜜蜂建巢由蜂群完成，外部伙伴不介入巢内。",
+      "cast": [
+        "小工蜂",
+        "蜂姐姐"
+      ],
+      "review_status": "v002 改稿待审，尚未重配或重剪",
+      "utterances": [
+        {
+          "speaker_id": "young_worker_bee",
+          "speaker": "小工蜂",
+          "text": "“我刚搬走最后一片，怎么又有一片？”",
+          "delivery_hint": null,
+          "id": "fr013_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "一小片木屑打着转儿，落在她脚边。",
+          "delivery_hint": null,
+          "id": "fr013_v002_u002"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "搬进新树洞以后，大家忙着补缝、筑巢。小工蜂连新巢长什么样都还没顾上看。",
+          "delivery_hint": null,
+          "id": "fr013_v002_u003"
+        },
+        {
+          "id": "fr013_v002_u004",
+          "speaker": "蜂姐姐",
+          "delivery_hint": null,
+          "text": "“你刚才做了什么？”",
+          "speaker_id": "bee_sister"
+        },
+        {
+          "id": "fr013_v002_u005",
+          "speaker": "小工蜂",
+          "delivery_hint": null,
+          "text": "“搬碎屑。昨天也是搬碎屑。我以为今天就能看看新巢了。”",
+          "speaker_id": "young_worker_bee"
+        },
+        {
+          "id": "fr013_v002_u006",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "她说着，把同一片碎木屑翻来翻去。木屑没有被搬走，她的触角倒垂下来了。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr013_v002_u007",
+          "speaker": "蜂姐姐",
+          "delivery_hint": null,
+          "text": "“你的翅膀也放低了。累了吗？”",
+          "speaker_id": "bee_sister"
+        },
+        {
+          "id": "fr013_v002_u008",
+          "speaker": "小工蜂",
+          "delivery_hint": null,
+          "text": "“有一点。我还以为，只有我嫌事情多。”",
+          "speaker_id": "young_worker_bee"
+        },
+        {
+          "id": "fr013_v002_u009",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "蜂姐姐在她旁边落下。洞里传来轻轻的振翅声，另一只工蜂正把新采的东西带回来。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr013_v002_u010",
+          "speaker": "蜂姐姐",
+          "delivery_hint": null,
+          "text": "“搬家时事情是多。你先告诉接班的同伴，哪里清完了，再去歇一会儿。”",
+          "speaker_id": "bee_sister"
+        },
+        {
+          "id": "fr013_v002_u011",
+          "speaker": "小工蜂",
+          "delivery_hint": null,
+          "text": "“不搬了也行？”",
+          "speaker_id": "young_worker_bee"
+        },
+        {
+          "id": "fr013_v002_u012",
+          "speaker": "蜂姐姐",
+          "delivery_hint": null,
+          "text": "“先有人接上。回来也不用一口气清完整个洞。”",
+          "speaker_id": "bee_sister"
+        },
+        {
+          "id": "fr013_v002_u013",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小工蜂把清过的洞壁指给同伴看，说明那片卡住的薄木片还没取下来。她靠在干净的一角，慢慢放松。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr013_v002_u014",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "歇过一阵，她起身去看新巢。薄薄的巢壁已经连起一小排格子。刚才觉得怎么也做不完的地方，原来真的在一点点变化。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr013_v002_u015",
+          "speaker": "小工蜂",
+          "delivery_hint": null,
+          "text": "“我能做一件有头有尾的吗？比如，把这块地方清完。”",
+          "speaker_id": "young_worker_bee"
+        },
+        {
+          "id": "fr013_v002_u016",
+          "speaker": "蜂姐姐",
+          "delivery_hint": null,
+          "text": "“可以。只到那条纹路，后面留给下一位。”",
+          "speaker_id": "bee_sister"
+        },
+        {
+          "id": "fr013_v002_u017",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小工蜂选了一片不大的洞壁，把松动的碎屑一点点搬开。快到纹路时，她发现一条细缝，外面的亮光正好透进来。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr013_v002_u018",
+          "speaker": "小工蜂",
+          "delivery_hint": null,
+          "text": "“这里还漏着。”",
+          "speaker_id": "young_worker_bee"
+        },
+        {
+          "id": "fr013_v002_u019",
+          "speaker": "蜂姐姐",
+          "delivery_hint": null,
+          "text": "“我去请修补的同伴来看。你把位置留出来就行。”",
+          "speaker_id": "bee_sister"
+        },
+        {
+          "id": "fr013_v002_u020",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小工蜂没有继续往里面挤。她退开，让带着材料的同伴过来，自己把最后一片碎屑送到洞外。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr013_v002_u021",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "天暗下来，新家还没有全部收拾好。不过，小工蜂负责的那小块地方已经干干净净。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr013_v002_u022",
+          "speaker": "小工蜂",
+          "delivery_hint": null,
+          "text": "“明天从这里接着看，就知道我们又做了多少。”",
+          "speaker_id": "young_worker_bee"
+        },
+        {
+          "id": "fr013_v002_u023",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "她说完，停在同伴身旁休息。这次，她没有一边歇着，一边偷偷惦记那片木屑。",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "那片木屑，等一等也行呀。小工蜂能歇一歇，你也能。今天做好的那一点点，妈妈看见啦。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "fr013_v002_u024"
+        }
+      ],
+      "hanzi_count": 572,
+      "synopsis": "蜂群迁居后，年轻工蜂被做不完的活弄得疲惫；她学着交接、休息，再承担一小块有明确边界的工作。",
+      "story_direction": {
+        "opening_type": "委屈",
+        "first_frame": "一小片木屑横在洞口，小工蜂的触角垂在两边，蜂姐姐俯身",
+        "opening_unit": "fr013_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "fr013_v002_u024"
+      }
+    },
+    {
+      "number": 14,
+      "id": "FR014",
+      "title": "春天真的听他的吗？",
+      "original_title": "THE HAUGHTY GROUND HOG",
+      "original_synopsis": "骄傲的土拨鼠以祖父传说夸称家族能凭影子决定春天早晚；幼兔追问判断日期和出错时怎么办，他借故结束谈话。",
+      "adaptation_level": "中度改写",
+      "adaptation_notes": "保留凭影子预测季节的传说、孩子认真追问而暴露说法漏洞；改为承认传说不能控制天气，观察具体变化。土拨鼠伯伯是新增候选，不将既有獾灰灰改成土拨鼠，也不把此传说当自然规律。",
+      "cast": [
+        "土拨鼠伯伯",
+        "皮皮",
+        "栗栗"
+      ],
+      "review_status": "v002 改稿待审，尚未重配或重剪",
+      "utterances": [
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“伯伯，春天真的听你的吗？”",
+          "delivery_hint": null,
+          "id": "fr014_v002_u001"
+        },
+        {
+          "speaker_id": "groundhog_uncle",
+          "speaker": "土拨鼠伯伯",
+          "text": "“我只要瞧一眼自己的影子，就知道春天来不来。”",
+          "delivery_hint": null,
+          "id": "fr014_v002_u002"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮在小本子上画了一长一短两道影子。栗栗守着树下最后那块雪，等着看嫩草。",
+          "delivery_hint": null,
+          "id": "fr014_v002_u003"
+        },
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“那影子长，是来，还是不来？”",
+          "delivery_hint": null,
+          "id": "fr014_v002_u004"
+        },
+        {
+          "id": "fr014_v002_u005",
+          "speaker": "土拨鼠伯伯",
+          "delivery_hint": null,
+          "text": "“这可有讲究。我爷爷就很会看。”",
+          "speaker_id": "groundhog_uncle"
+        },
+        {
+          "id": "fr014_v002_u006",
+          "speaker": "栗栗",
+          "delivery_hint": null,
+          "text": "“那你呢？”",
+          "speaker_id": "lili"
+        },
+        {
+          "id": "fr014_v002_u007",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "伯伯清清嗓子，走到洞口。太阳从云后露出来，地上出现一道短短的影子。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr014_v002_u008",
+          "speaker": "土拨鼠伯伯",
+          "delivery_hint": null,
+          "text": "“我看，今天可以把小垫子搬出来晒了。”",
+          "speaker_id": "groundhog_uncle"
+        },
+        {
+          "id": "fr014_v002_u009",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮和栗栗帮他把垫子铺在干地上。没多久，云又遮过来。风一吹，栗栗把背心拢紧，皮皮也摸摸凉凉的鼻尖。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr014_v002_u010",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“春天是不是又回去了？”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr014_v002_u011",
+          "speaker": "土拨鼠伯伯",
+          "delivery_hint": null,
+          "text": "“不会这么快吧。”",
+          "speaker_id": "groundhog_uncle"
+        },
+        {
+          "id": "fr014_v002_u012",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "三个人一起看地面。影子不见了，垫子还摊在那里，边角被风卷起。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr014_v002_u013",
+          "speaker": "栗栗",
+          "delivery_hint": null,
+          "text": "“那要按现在这个影子，还是刚才那个？”",
+          "speaker_id": "lili"
+        },
+        {
+          "id": "fr014_v002_u014",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "伯伯没有立刻回答。他先把垫子抱回洞口，给皮皮和栗栗各让出一点地方。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr014_v002_u015",
+          "speaker": "土拨鼠伯伯",
+          "delivery_hint": null,
+          "text": "“我爷爷讲过一个看影子的故事。我很爱听，讲着讲着，就像自己真能叫春天来一样。”",
+          "speaker_id": "groundhog_uncle"
+        },
+        {
+          "id": "fr014_v002_u016",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“原来是故事。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr014_v002_u017",
+          "speaker": "土拨鼠伯伯",
+          "delivery_hint": null,
+          "text": "“嗯。太阳和云，可不会来问我该怎么做。”",
+          "speaker_id": "groundhog_uncle"
+        },
+        {
+          "id": "fr014_v002_u018",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "栗栗摸摸洞口的土。表面干了，底下还是凉的。皮皮在灌木枝上找，发现一颗比上次鼓一些的小芽。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr014_v002_u019",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“这个可以记在本子里吗？”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr014_v002_u020",
+          "speaker": "土拨鼠伯伯",
+          "delivery_hint": null,
+          "text": "“这个你真看见了，可以记。”",
+          "speaker_id": "groundhog_uncle"
+        },
+        {
+          "id": "fr014_v002_u021",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他们把日期写下来，又画了那颗小芽。接下来的几天，有一天暖，有一天冷，小芽却慢慢露出一点绿色。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr014_v002_u022",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "等到伯伯终于能坐在外面晒垫子，皮皮又来问他。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr014_v002_u023",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“今天看影子了吗？”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr014_v002_u024",
+          "speaker": "土拨鼠伯伯",
+          "delivery_hint": null,
+          "text": "“看了。影子在垫子上。”",
+          "speaker_id": "groundhog_uncle"
+        },
+        {
+          "id": "fr014_v002_u025",
+          "speaker": "栗栗",
+          "delivery_hint": null,
+          "text": "“那春天呢？”",
+          "speaker_id": "lili"
+        },
+        {
+          "id": "fr014_v002_u026",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "伯伯指指小路边。几根嫩草已经从松软的土里探了出来。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr014_v002_u027",
+          "speaker": "土拨鼠伯伯",
+          "delivery_hint": null,
+          "text": "“这次不用问我，你们自己也找得到了。”",
+          "speaker_id": "groundhog_uncle"
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "伯伯的影子没能告诉咱们答案，草尖儿倒先探出头了。明天牵着妈妈的手，咱们也去找找，季节留下了什么小记号。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "fr014_v002_u028"
+        }
+      ],
+      "hanzi_count": 535,
+      "synopsis": "土拨鼠伯伯把家传影子故事讲成能决定春天的本领；天气变化后，他承认说大了，和伙伴一起记录真实的春日迹象。",
+      "story_direction": {
+        "opening_type": "质疑",
+        "first_frame": "土拨鼠伯伯站在洞边，皮皮翻开本子，栗栗盯着地上一小片残雪",
+        "opening_unit": "fr014_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "fr014_v002_u028"
+      }
+    },
+    {
+      "number": 15,
+      "id": "FR015",
+      "title": "米米今天选哪边？",
+      "original_title": "THE UNDECIDED RATTLESNAKE",
+      "original_synopsis": "总由丈夫替自己决定事情的响尾蛇，在伴侣失踪后反复征求搬家的意见、不断改换地点，后来又让求婚者以打斗替自己决定婚事。",
+      "adaptation_level": "大幅改写",
+      "adaptation_notes": "仅保留反复征求意见、搬迁时难以确定自身需要的结构，重写角色与全篇事件；去掉伴侣失踪、婚恋、打斗及把替人决定写成幸福的结局。改由米米选择缝补篮的位置，朋友提供信息，最终由她决定并允许调整。",
+      "cast": [
+        "米米",
+        "皮皮",
+        "栗栗"
+      ],
+      "review_status": "v002 改稿待审，尚未重配或重剪",
+      "utterances": [
+        {
+          "speaker_id": "mimi",
+          "speaker": "米米",
+          "text": "“坐这边，看不清。坐那边，布又会飞！”",
+          "delivery_hint": null,
+          "id": "fr015_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "米米抱着缝补篮，站在柜子和窗户中间。窗帘上的小洞还没补，篮子倒来来回回跑了好几趟。",
+          "delivery_hint": null,
+          "id": "fr015_v002_u002"
+        },
+        {
+          "speaker_id": "mimi",
+          "speaker": "米米",
+          "text": "“皮皮，你替我选吧。”",
+          "delivery_hint": null,
+          "id": "fr015_v002_u003"
+        },
+        {
+          "id": "fr015_v002_u004",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“窗边亮。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr015_v002_u005",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "米米把篮子搬到窗边。栗栗来送纽扣，看见一阵风把桌上的布吹起来。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr015_v002_u006",
+          "speaker": "栗栗",
+          "delivery_hint": null,
+          "text": "“柜子旁没风，东西不容易掉。”",
+          "speaker_id": "lili"
+        },
+        {
+          "id": "fr015_v002_u007",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "米米又把篮子搬过去。刚坐下，她就站起来，往窗边望。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr015_v002_u008",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“不舒服吗？”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr015_v002_u009",
+          "speaker": "米米",
+          "delivery_hint": null,
+          "text": "“有一点暗。可是栗栗说这里好。”",
+          "speaker_id": "mimi"
+        },
+        {
+          "id": "fr015_v002_u010",
+          "speaker": "栗栗",
+          "delivery_hint": null,
+          "text": "“我说的是没风，不知道你想做什么。”",
+          "speaker_id": "lili"
+        },
+        {
+          "id": "fr015_v002_u011",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "米米把那块窗帘展开。小洞藏在浅浅的花纹里，光线一暗，就不容易找。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr015_v002_u012",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮想帮她搬回来，米米却抱住篮子。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr015_v002_u013",
+          "speaker": "米米",
+          "delivery_hint": null,
+          "text": "“等一等。搬过去，风又会吹。”",
+          "speaker_id": "mimi"
+        },
+        {
+          "id": "fr015_v002_u014",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "三个人站在屋子中间。米米看看两处位置，忽然把篮子放到了地上。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr015_v002_u015",
+          "speaker": "米米",
+          "delivery_hint": null,
+          "text": "“我来试。你们先别告诉我哪边好。”",
+          "speaker_id": "mimi"
+        },
+        {
+          "id": "fr015_v002_u016",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "她拿着布到窗边，找得到小洞；又到柜子旁，布不乱动，却看不清针脚。她走回窗边，把桌面收干净，找来两颗圆滑的小石子，压住布的两端。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr015_v002_u017",
+          "speaker": "米米",
+          "delivery_hint": null,
+          "text": "“现在亮，也不会全吹起来。”",
+          "speaker_id": "mimi"
+        },
+        {
+          "id": "fr015_v002_u018",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“那篮子放这儿？”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr015_v002_u019",
+          "speaker": "米米",
+          "delivery_hint": null,
+          "text": "“嗯，今天放这里。”",
+          "speaker_id": "mimi"
+        },
+        {
+          "id": "fr015_v002_u020",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "她坐下来，缝了几针。皮皮和栗栗在旁边把纽扣按大小分开，没有再忙着替她挑位置。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr015_v002_u021",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "过了一会儿，窗边的阳光斜过来，照得米米眯起眼。她停下手，伸个懒腰，把小桌子往旁边挪了一点。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr015_v002_u022",
+          "speaker": "栗栗",
+          "delivery_hint": null,
+          "text": "“又换了吗？”",
+          "speaker_id": "lili"
+        },
+        {
+          "id": "fr015_v002_u023",
+          "speaker": "米米",
+          "delivery_hint": null,
+          "text": "“太阳走过来了。我也挪一点。”",
+          "speaker_id": "mimi"
+        },
+        {
+          "id": "fr015_v002_u024",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮帮她扶稳桌腿。米米重新坐下，顺着刚才的针脚继续缝。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr015_v002_u025",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "窗帘补好时，篮子还在窗边，位置却和早上不完全一样。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr015_v002_u026",
+          "speaker": "米米",
+          "delivery_hint": null,
+          "text": "“明天我要挑线团，可能去柜子旁。线团不用这么亮，也看得清。”",
+          "speaker_id": "mimi"
+        },
+        {
+          "id": "fr015_v002_u027",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“那明天再试。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr015_v002_u028",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "米米点点头，把针收进针盒。这一回，她没有再问谁来替她选。",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "米米今天要看清小针脚，明天要挑线团。你看，今天挑好的地方，明天也能换。你可以试过了再拿主意。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "fr015_v002_u029"
+        }
+      ],
+      "hanzi_count": 546,
+      "synopsis": "米米听从不同建议，反复搬动缝补篮；亲自试过光线和风以后，她找到当天适合的位置，也给明天留出调整的余地。",
+      "story_direction": {
+        "opening_type": "两难",
+        "first_frame": "米米停在亮窗与背风柜子之间，篮里待补的窗帘角被吹起",
+        "opening_unit": "fr015_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "fr015_v002_u029"
+      }
+    },
+    {
+      "number": 16,
+      "id": "FR016",
+      "title": "点点等了三声",
+      "original_title": "THE QUARRELSOME MOLE",
+      "original_synopsis": "新来的鼹鼠总将别人的未回应和不同意见理解成冒犯，还因住处已被占而争斗；邻居逐渐不愿接近，他却始终把原因归给别人。",
+      "adaptation_level": "中度改写",
+      "adaptation_notes": "保留因未得到回应而误会邻居、需要看清对方实际情况的结构；不用既有点点承接永久好斗的标签，写作一次可澄清的误会，去掉争斗和邻居共同排斥。点点在本篇已有家，不被改写为刚来森林的新角色。",
+      "cast": [
+        "点点",
+        "皮皮",
+        "栗栗"
+      ],
+      "review_status": "v002 改稿待审，尚未重配或重剪",
+      "utterances": [
+        {
+          "speaker_id": "diandian",
+          "speaker": "点点",
+          "text": "“栗栗是不是不想见我了？”",
+          "delivery_hint": null,
+          "id": "fr016_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "点点盖好篮子里的小茶杯，转身就碰见了皮皮。",
+          "delivery_hint": null,
+          "id": "fr016_v002_u002"
+        },
+        {
+          "speaker_id": "diandian",
+          "speaker": "点点",
+          "text": "“我叫了三声，一声都没回。”",
+          "delivery_hint": null,
+          "id": "fr016_v002_u003"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "窗户开着，栗栗的小鞋也在门口。点点带来一起喝茶的小饼，一块都没动。",
+          "delivery_hint": null,
+          "id": "fr016_v002_u004"
+        },
+        {
+          "id": "fr016_v002_u005",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“我也来找他。我们敲敲门？”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr016_v002_u006",
+          "speaker": "点点",
+          "delivery_hint": null,
+          "text": "“我刚才叫得够响了。”",
+          "speaker_id": "diandian"
+        },
+        {
+          "id": "fr016_v002_u007",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮轻轻敲了两下，还是没有声音。他没有推门，绕到小路一侧，看见一只水桶放在矮篱笆旁。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr016_v002_u008",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "篱笆后面，栗栗正弯腰收拾一块翻倒的小花盆，水沿着泥地慢慢流。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr016_v002_u009",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“栗栗，你在这里！”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr016_v002_u010",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "栗栗抬起头，手里还托着湿泥。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr016_v002_u011",
+          "speaker": "栗栗",
+          "delivery_hint": null,
+          "text": "“刚才水桶碰倒了花盆。我怕泥全冲走，赶紧把它扶起来。”",
+          "speaker_id": "lili"
+        },
+        {
+          "id": "fr016_v002_u012",
+          "speaker": "点点",
+          "delivery_hint": null,
+          "text": "“那我叫你呢？”",
+          "speaker_id": "diandian"
+        },
+        {
+          "id": "fr016_v002_u013",
+          "speaker": "栗栗",
+          "delivery_hint": null,
+          "text": "“是你呀？我听见有声音，可这里哗啦啦的，没听清。还以为是小路另一头。”",
+          "speaker_id": "lili"
+        },
+        {
+          "id": "fr016_v002_u014",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "点点低头看篮子。栗栗指指手上的泥，想站起来，花盆里的小苗又歪了。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr016_v002_u015",
+          "speaker": "栗栗",
+          "delivery_hint": null,
+          "text": "“先等我把这个扶好，行吗？”",
+          "speaker_id": "lili"
+        },
+        {
+          "id": "fr016_v002_u016",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "点点把篮子放到干地上，取出一只空茶杯，递到篱笆边。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr016_v002_u017",
+          "speaker": "点点",
+          "delivery_hint": null,
+          "text": "“这只先接一点水。别再流进花盆里。”",
+          "speaker_id": "diandian"
+        },
+        {
+          "id": "fr016_v002_u018",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮扶住桶，栗栗把小苗摆正。等盆放稳，三个人的脚边都沾了一点泥。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr016_v002_u019",
+          "speaker": "点点",
+          "delivery_hint": null,
+          "text": "“我以为你听见了，故意不理我。”",
+          "speaker_id": "diandian"
+        },
+        {
+          "id": "fr016_v002_u020",
+          "speaker": "栗栗",
+          "delivery_hint": null,
+          "text": "“听见了我会答应。今天是真没听清。”",
+          "speaker_id": "lili"
+        },
+        {
+          "id": "fr016_v002_u021",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "点点把篮子上的小布掀开。里面的小饼还带着一点暖气。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr016_v002_u022",
+          "speaker": "点点",
+          "delivery_hint": null,
+          "text": "“那……现在想喝茶吗？”",
+          "speaker_id": "diandian"
+        },
+        {
+          "id": "fr016_v002_u023",
+          "speaker": "栗栗",
+          "delivery_hint": null,
+          "text": "“想。让我先洗手。”",
+          "speaker_id": "lili"
+        },
+        {
+          "id": "fr016_v002_u024",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "过了一会儿，点点坐在树下，看栗栗从屋后走出来，便叫了一声。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr016_v002_u025",
+          "speaker": "点点",
+          "delivery_hint": null,
+          "text": "“栗栗？”",
+          "speaker_id": "diandian"
+        },
+        {
+          "id": "fr016_v002_u026",
+          "speaker": "栗栗",
+          "delivery_hint": null,
+          "text": "“听见啦！”",
+          "speaker_id": "lili"
+        },
+        {
+          "id": "fr016_v002_u027",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "栗栗一路应着走过来。点点把第三只杯子摆好，没有再把小布盖回篮子上。",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "你瞧，栗栗那会儿正忙着扶花盆呢。等不到回答，心里会有点酸。先别急着猜，等一会儿，再问问他。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "fr016_v002_u028"
+        }
+      ],
+      "hanzi_count": 485,
+      "synopsis": "点点把栗栗未回应理解成不想见自己，后来发现对方正忙着扶花盆；澄清以后，原本的茶会终于坐到了一起。",
+      "story_direction": {
+        "opening_type": "误会",
+        "first_frame": "点点将杯子往篮里收，栗栗的鞋还在门口，皮皮循着他的视线看去",
+        "opening_unit": "fr016_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "fr016_v002_u028"
+      }
+    },
+    {
+      "number": 17,
+      "id": "FR017",
+      "title": "大翅膀的客人来了",
+      "original_title": "THE WILD TURKEYS COME",
+      "original_synopsis": "野火鸡群渡河到来，幼兔央求困倦的土拨鼠陪同迎接，期间幼兔幻想模仿飞行；土拨鼠虽疲倦仍礼貌接待客人，使来客感到温暖。",
+      "adaptation_level": "中度改写",
+      "adaptation_notes": "保留新客渡河、孩子好奇、困倦邻居仍欢迎来客的事件；去掉从高处学飞和原作火鸡父亲伤害幼鸟的谈话。由皮皮在地面观察，土拨鼠伯伯协助按客人需要接待，不以体态和身世建立优越感。火鸡阿姨为新增候选，其余幼鸟由旁白描述。",
+      "cast": [
+        "皮皮",
+        "土拨鼠伯伯",
+        "火鸡阿姨"
+      ],
+      "review_status": "v002 改稿待审，尚未重配或重剪",
+      "utterances": [
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“咦，我的欢迎队伍，还没排好呢！”",
+          "delivery_hint": null,
+          "id": "fr017_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "小客人已经一屁股坐在了草地上。",
+          "delivery_hint": null,
+          "id": "fr017_v002_u002"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "这天早上，河对岸冒出一排大翅膀。皮皮抱着一把落叶，站在离河边远远的平地上。",
+          "delivery_hint": null,
+          "id": "fr017_v002_u003"
+        },
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“伯伯，他们要飞过来吗？”",
+          "delivery_hint": null,
+          "id": "fr017_v002_u004"
+        },
+        {
+          "speaker_id": "groundhog_uncle",
+          "speaker": "土拨鼠伯伯",
+          "text": "“早……哦，晚上好。看样子是，咱们先让出块空地方。”",
+          "delivery_hint": null,
+          "id": "fr017_v002_u005"
+        },
+        {
+          "id": "fr017_v002_u006",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "先飞来的火鸡落在草地上，收起翅膀，身后又陆续落下几只。有一只小的落得稍远，在草间跑了几步，赶上前面的同伴。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr017_v002_u007",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮看得连耳朵都忘了动。他张开两只胳膊，试着摆了一下。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr017_v002_u008",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“翅膀有这么宽呢。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr017_v002_u009",
+          "speaker": "土拨鼠伯伯",
+          "delivery_hint": null,
+          "text": "“你的胳膊先收好。客人要走过来了。”",
+          "speaker_id": "groundhog_uncle"
+        },
+        {
+          "id": "fr017_v002_u010",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮赶紧把落叶往怀里拢。他本来想拿叶子摆成一条漂亮的线，欢迎新朋友，现在却发现，他们的脚步比自己想的大得多。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr017_v002_u011",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "火鸡阿姨停在面前，身后的小鸟们围拢过来。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr017_v002_u012",
+          "speaker": "土拨鼠伯伯",
+          "delivery_hint": null,
+          "text": "“一路辛苦。想在这里歇脚吗？”",
+          "speaker_id": "groundhog_uncle"
+        },
+        {
+          "id": "fr017_v002_u013",
+          "speaker": "火鸡阿姨",
+          "delivery_hint": null,
+          "text": "“想找块背风的地方。小家伙们刚过河，腿还没站稳。”",
+          "speaker_id": "turkey_aunt"
+        },
+        {
+          "id": "fr017_v002_u014",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "伯伯指指灌木旁的空地。那里没有挡路的枝条，也不需要再靠近河岸。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr017_v002_u015",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮赶紧跑过去，把自己放在路上的小篮子挪开。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr017_v002_u016",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“这里可以坐。我刚才还想让你们排成一队，从叶子中间过。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr017_v002_u017",
+          "speaker": "火鸡阿姨",
+          "delivery_hint": null,
+          "text": "“那得慢慢过。我们这一家，走起来可不太整齐。”",
+          "speaker_id": "turkey_aunt"
+        },
+        {
+          "id": "fr017_v002_u018",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "一只幼鸟踩到自己的落羽，停下来转了半圈。皮皮看见，忍不住笑，火鸡阿姨也跟着轻轻叫了两声。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr017_v002_u019",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "那只小火鸡一屁股坐在了草地上。皮皮手里的落叶还没来得及排成队呢。大家也跟着坐下。伯伯聊着聊着，眼皮慢慢合了起来。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr017_v002_u020",
+          "speaker": "皮皮",
+          "delivery_hint": "小声",
+          "text": "“你要不要先回家睡？”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr017_v002_u021",
+          "speaker": "土拨鼠伯伯",
+          "delivery_hint": null,
+          "text": "“是得歇会儿。我刚才把早上说成晚上了没有？”",
+          "speaker_id": "groundhog_uncle"
+        },
+        {
+          "id": "fr017_v002_u022",
+          "speaker": "火鸡阿姨",
+          "delivery_hint": null,
+          "text": "“说了。不过，你给我们找对了地方。”",
+          "speaker_id": "turkey_aunt"
+        },
+        {
+          "id": "fr017_v002_u023",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮把那把落叶放在一旁，不再忙着摆队伍。他坐到客人身边，看小火鸡把一根羽毛理回去。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr017_v002_u024",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“原来你们飞过河，也会想先坐一下。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr017_v002_u025",
+          "speaker": "火鸡阿姨",
+          "delivery_hint": null,
+          "text": "“当然。翅膀大，飞完也会累呀。”",
+          "speaker_id": "turkey_aunt"
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "飞了那么远，小火鸡最想要的是一块能歇脚的草地。客人来了，咱们也可以先轻轻问一声，累不累呀？",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "fr017_v002_u026"
+        }
+      ],
+      "hanzi_count": 596,
+      "synopsis": "野火鸡群渡河，皮皮忙着设想漂亮的欢迎方式；真正见面后，他和土拨鼠伯伯先为旅途疲惫的客人找到了歇脚处。",
+      "story_direction": {
+        "opening_type": "倒叙",
+        "first_frame": "落叶在皮皮怀里排成扇面，刚落地的小火鸡在草间收拢大翅膀",
+        "opening_unit": "fr017_v002_u001",
+        "return_to_start": "fr017_v002_u003",
+        "goodnight_unit": "fr017_v002_u026"
+      }
+    },
+    {
+      "number": 18,
+      "id": "FR018",
+      "title": "明早来得及说再见吗？",
+      "original_title": "THE TRAVELLERS GO SOUTH",
+      "original_synopsis": "秋天到来，候鸟换羽、准备迁徙；留居者观察季节变化与朋友出发，在初霜后发现迁徙者已经离开，感到思念。",
+      "adaptation_level": "中度改写",
+      "adaptation_notes": "保留秋季准备、出发时机与留下者的想念；将主要迁徙角色收敛为故事中红翼鸟妈妈这一家，提前说再见，删除牛鹂旧怨及将留鸟固定写成无情的评价。不把本篇某一家迁徙写成所有鸟相同的习性。",
+      "cast": [
+        "红翼鸟妈妈",
+        "皮皮",
+        "栗栗",
+        "团团"
+      ],
+      "review_status": "v002 改稿待审，尚未重配或重剪",
+      "utterances": [
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“这么早就走啦？”",
+          "delivery_hint": null,
+          "id": "fr018_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "清早，芦苇边一声鸟叫也没有。皮皮捏着那片红叶，想起了昨天。",
+          "delivery_hint": null,
+          "id": "fr018_v002_u002"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "昨天，这儿可热闹了。小鸟们挤在枝头，红翼鸟妈妈告诉皮皮，他们一家要去南边过冬。",
+          "delivery_hint": null,
+          "id": "fr018_v002_u003"
+        },
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“什么时候走？我想来送你们。”",
+          "delivery_hint": null,
+          "id": "fr018_v002_u004"
+        },
+        {
+          "speaker_id": "redwing_mother",
+          "speaker": "红翼鸟妈妈",
+          "text": "“合适的时候就走。我们会早早出发。”",
+          "delivery_hint": null,
+          "id": "fr018_v002_u005"
+        },
+        {
+          "id": "fr018_v002_u006",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮跑回去，把消息告诉栗栗和团团。他想明早带点东西来，给朋友们送行。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr018_v002_u007",
+          "speaker": "栗栗",
+          "delivery_hint": null,
+          "text": "“多早？”",
+          "speaker_id": "lili"
+        },
+        {
+          "id": "fr018_v002_u008",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“很早。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr018_v002_u009",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“你起床时，他们可能已经飞远了。”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr018_v002_u010",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "皮皮想了想，把已经包好的小布包重新打开。里面有颗大榛子，还有一块饼。带着这么多东西飞，也不方便。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr018_v002_u011",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“那我们今天就去。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr018_v002_u012",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "傍晚，三个伙伴沿着小路走到芦苇边。他们没有带行李，只找了一块平稳的干地方坐下。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr018_v002_u013",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小鸟们在近处的枝间练习起落，红翼鸟妈妈陪在旁边。等她歇下，皮皮才轻声叫她。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr018_v002_u014",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“我们想现在说再见。怕明早来不及。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr018_v002_u015",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "鸟妈妈停在近旁。栗栗问起远路上的休息，团团想知道，回来时还认不认得这一片树林。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr018_v002_u016",
+          "speaker": "红翼鸟妈妈",
+          "delivery_hint": null,
+          "text": "“这棵分叉的树，我记得。那边池塘转弯的地方，也记得。”",
+          "speaker_id": "redwing_mother"
+        },
+        {
+          "id": "fr018_v002_u017",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“到时候我也许长高一点。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr018_v002_u018",
+          "speaker": "红翼鸟妈妈",
+          "delivery_hint": null,
+          "text": "“那你叫我一声，我就知道了。”",
+          "speaker_id": "redwing_mother"
+        },
+        {
+          "id": "fr018_v002_u019",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "于是，第二天清早，等皮皮握着红叶赶到芦苇边，朋友们果然已经出发了。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr018_v002_u020",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他站了一会儿，朝南边挥挥手。栗栗和团团随后走来，把他夹在中间。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr018_v002_u021",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“昨天说到了。”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr018_v002_u022",
+          "speaker": "皮皮",
+          "delivery_hint": null,
+          "text": "“嗯，他们听见了。”",
+          "speaker_id": "pipi"
+        },
+        {
+          "id": "fr018_v002_u023",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "三个人沿着小路回家。皮皮把昨天捡的红叶夹进小本子，旁边画了一棵分叉的树。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr018_v002_u024",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "这一页，他想留到朋友回来的时候，再打开给他们看。",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "昨天说的那声再见，朋友们都听见啦。要是怕明天来不及，今晚就可以告诉他，我会想你的。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "fr018_v002_u025"
+        }
+      ],
+      "hanzi_count": 502,
+      "synopsis": "红翼鸟妈妈一家准备南行，皮皮怕清早来不及送行，便提前带伙伴说再见；朋友出发后，他留下一页等春天再看的记录。",
+      "story_direction": {
+        "opening_type": "倒叙",
+        "first_frame": "一早芦苇空空，皮皮握着红叶望向分叉的树",
+        "opening_unit": "fr018_v002_u001",
+        "return_to_start": "fr018_v002_u003",
+        "goodnight_unit": "fr018_v002_u025"
+      }
+    },
+    {
+      "number": 19,
+      "id": "FR019",
+      "title": "第一片雪落下来了",
+      "original_title": "THE RUFFED GROUSE'S STORY",
+      "original_synopsis": "幼松鸡第一次遇雪，在父母带领下找庇护，避过猎人，了解冬季脚部变化；一家依偎，父亲讲述当年以鼓翅声结识母亲的故事。",
+      "adaptation_level": "中度改写",
+      "adaptation_notes": "保留初雪困惑、找背风处、家人依偎与鼓翅声的线索；删除猎人追捕，不扩写求偶，改为回忆春天的声音和小松鸡的模仿。不把文学中的身体预报天气说法当作知识。松鸡爸爸、妈妈、小松鸡为新增候选；脚部特征不作未经核实的教学。",
+      "cast": [
+        "小松鸡",
+        "松鸡妈妈",
+        "松鸡爸爸"
+      ],
+      "review_status": "v002 改稿待审，尚未重配或重剪",
+      "utterances": [
+        {
+          "speaker_id": "grouse_chick",
+          "speaker": "小松鸡",
+          "text": "“妈妈，我这片怎么不见了？”",
+          "delivery_hint": null,
+          "id": "fr019_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "同样小小的两片白，一片躺在草叶上，一片落在小松鸡的鼻子上。",
+          "delivery_hint": null,
+          "id": "fr019_v002_u002"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "等他低头找，鼻尖上只剩下一滴凉凉的水。",
+          "delivery_hint": null,
+          "id": "fr019_v002_u003"
+        },
+        {
+          "speaker_id": "grouse_mother",
+          "speaker": "松鸡妈妈",
+          "text": "“是雪呀。你的小鼻子暖，把它暖化了。”",
+          "delivery_hint": null,
+          "id": "fr019_v002_u004"
+        },
+        {
+          "id": "fr019_v002_u005",
+          "speaker": "小松鸡",
+          "delivery_hint": null,
+          "text": "“它们一直落，会把路盖住吗？”",
+          "speaker_id": "grouse_chick"
+        },
+        {
+          "id": "fr019_v002_u006",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "爸爸走到近处的灌木边，看了看枝叶下的空地，回头叫大家过去。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr019_v002_u007",
+          "speaker": "松鸡爸爸",
+          "delivery_hint": null,
+          "text": "“先到这边。风小一些。”",
+          "speaker_id": "grouse_father"
+        },
+        {
+          "id": "fr019_v002_u008",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小松鸡跟着走了几步，回头看自己的脚印。一个，两个，身后还有一串大一些的，是妈妈的。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr019_v002_u009",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他故意把脚落进一个大脚印，腿往前伸得太远，身子摇了一下。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr019_v002_u010",
+          "speaker": "松鸡妈妈",
+          "delivery_hint": null,
+          "text": "“走自己的就好，我在后面。”",
+          "speaker_id": "grouse_mother"
+        },
+        {
+          "id": "fr019_v002_u011",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "到了灌木下，雪被上面的枝叶挡住一些，地上还有干叶。小松鸡钻到父母中间，听见外面细细的沙响。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr019_v002_u012",
+          "speaker": "小松鸡",
+          "delivery_hint": null,
+          "text": "“雪落下来，有一点点声音。”",
+          "speaker_id": "grouse_chick"
+        },
+        {
+          "id": "fr019_v002_u013",
+          "speaker": "松鸡爸爸",
+          "delivery_hint": null,
+          "text": "“落在干叶上，就听得见。”",
+          "speaker_id": "grouse_father"
+        },
+        {
+          "id": "fr019_v002_u014",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他们安静了一会儿。远处有根枝条轻轻弹回去，咚。小松鸡忽然想起，春天时也听过这样的低低声音。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr019_v002_u015",
+          "speaker": "小松鸡",
+          "delivery_hint": null,
+          "text": "“爸爸，你还会打鼓吗？”",
+          "speaker_id": "grouse_chick"
+        },
+        {
+          "id": "fr019_v002_u016",
+          "speaker": "松鸡爸爸",
+          "delivery_hint": null,
+          "text": "“会。不过，我可没藏一面鼓。”",
+          "speaker_id": "grouse_father"
+        },
+        {
+          "id": "fr019_v002_u017",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他走到旁边的空地，摆好身体，拍动翅膀。一阵低低的响声传来，越来越密，又慢慢停住。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr019_v002_u018",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小松鸡看得眼睛都亮了。他也抬起翅膀，用力摆两下，声音却轻得像抖落了一片叶子。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr019_v002_u019",
+          "speaker": "小松鸡",
+          "delivery_hint": null,
+          "text": "“我的鼓，是不是太小？”",
+          "speaker_id": "grouse_chick"
+        },
+        {
+          "id": "fr019_v002_u020",
+          "speaker": "松鸡妈妈",
+          "delivery_hint": null,
+          "text": "“你还小呢。而且刚才那两下，我听见了。”",
+          "speaker_id": "grouse_mother"
+        },
+        {
+          "id": "fr019_v002_u021",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小松鸡又试了试。这次，他碰到了身旁的细叶，叶上积的一点雪，扑簌簌落到爸爸头顶。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr019_v002_u022",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "爸爸停了一下，慢慢抖掉雪。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr019_v002_u023",
+          "speaker": "松鸡爸爸",
+          "delivery_hint": null,
+          "text": "“这一下，可比我刚才的响。”",
+          "speaker_id": "grouse_father"
+        },
+        {
+          "id": "fr019_v002_u024",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "小松鸡缩回翅膀，忍不住笑。天渐渐暗下来，他们重新挨紧，爸爸把身体往迎风的一侧挪了挪。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr019_v002_u025",
+          "speaker": "小松鸡",
+          "delivery_hint": "小声",
+          "text": "“明天还能看见脚印吗？”",
+          "speaker_id": "grouse_chick"
+        },
+        {
+          "id": "fr019_v002_u026",
+          "speaker": "松鸡妈妈",
+          "delivery_hint": null,
+          "text": "“也许会被新雪盖上。明天我们再去看。”",
+          "speaker_id": "grouse_mother"
+        },
+        {
+          "id": "fr019_v002_u027",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "灌木外，雪还在落。小松鸡把脑袋靠进柔软的羽毛间，听着那一点点沙响，慢慢安静下来。",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "还记得小松鸡身后那串大脚印吗？头一回遇见陌生的事，牵着妈妈的手，咱们慢慢看。听，雪还在轻轻地下呢。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "fr019_v002_u028"
+        }
+      ],
+      "hanzi_count": 584,
+      "synopsis": "小松鸡第一次看雪，在父母陪伴下找背风处，观察脚印，模仿鼓翅声；陌生的初雪逐渐变成一家安静相处的傍晚。",
+      "story_direction": {
+        "opening_type": "发现",
+        "first_frame": "小松鸡鼻尖上一滴水，身旁草叶上留着一片白雪，妈妈在近旁",
+        "opening_unit": "fr019_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "fr019_v002_u028"
+      }
+    },
+    {
+      "number": 20,
+      "id": "FR020",
+      "title": "比大石头还大的朋友",
+      "original_title": "A MILD DAY IN WINTER",
+      "original_synopsis": "冬日回暖，北方来客谈起家乡的大动物；松鸦为炫耀本地而谎称土拨鼠比巨石还大，众人附和，直到土拨鼠出现，谎言被揭穿并引起争吵。",
+      "adaptation_level": "中度改写",
+      "adaptation_notes": "保留冬季来客、夸大本地朋友体型、本人出现使说法露馅的反转；改用既有绒绒，不贬低正常体态，取消互相推责和打斗。承认夸大之后，以具体相处认识彼此。雪鹀为新增冬季来客候选，不泛称所有北方鸟都同样迁徙。",
+      "cast": [
+        "松鸦",
+        "雪鹀",
+        "团团",
+        "绒绒"
+      ],
+      "review_status": "v002 改稿待审，尚未重配或重剪",
+      "utterances": [
+        {
+          "speaker_id": "snow_bunting",
+          "speaker": "雪鹀",
+          "text": "“比这块大石头还大？那他怎么进门呀？”",
+          "delivery_hint": null,
+          "id": "fr020_v002_u001"
+        },
+        {
+          "speaker_id": "jay",
+          "speaker": "松鸦",
+          "text": "“我说的可是真的！他就住在林子里。”",
+          "delivery_hint": null,
+          "id": "fr020_v002_u002"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "雪鹀从低枝上往下瞧。那块石头，连团团也得分两步才爬得上去。",
+          "delivery_hint": null,
+          "id": "fr020_v002_u003"
+        },
+        {
+          "speaker_id": "jay",
+          "speaker": "松鸦",
+          "text": "“他叫绒绒。”",
+          "delivery_hint": null,
+          "id": "fr020_v002_u004"
+        },
+        {
+          "id": "fr020_v002_u005",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "团团正整理晒干的果壳，听见名字，抬起头。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr020_v002_u006",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“绒绒是挺高的。”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr020_v002_u007",
+          "speaker": "松鸦",
+          "delivery_hint": null,
+          "text": "“看，我没说错吧。”",
+          "speaker_id": "jay"
+        },
+        {
+          "id": "fr020_v002_u008",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "今天难得暖和，雪鹀和大家聊起远方的家。他说见过在雪地里行走的大动物，松鸦听着听着，也想讲一件让客人吃惊的事。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr020_v002_u009",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "他本来只想说，绒绒比团团高许多；话说出口，却成了比石头还大。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr020_v002_u010",
+          "speaker": "雪鹀",
+          "delivery_hint": null,
+          "text": "“那他走过来，地会不会响？”",
+          "speaker_id": "snow_bunting"
+        },
+        {
+          "id": "fr020_v002_u011",
+          "speaker": "松鸦",
+          "delivery_hint": null,
+          "text": "“有时候……会吧。”",
+          "speaker_id": "jay"
+        },
+        {
+          "id": "fr020_v002_u012",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "团团皱起眉。就在这时，绒绒提着小篮子，从灌木后面走来。篮子把手缠住一小段枯藤，他停下，低头解了好一会儿。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr020_v002_u013",
+          "speaker": "雪鹀",
+          "delivery_hint": "小声",
+          "text": "“那位是谁？”",
+          "speaker_id": "snow_bunting"
+        },
+        {
+          "id": "fr020_v002_u014",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“绒绒。”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr020_v002_u015",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "雪鹀看看绒绒，又看看大石头。绒绒刚走到石旁，正好抬起头，朝大家打招呼。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr020_v002_u016",
+          "speaker": "绒绒",
+          "delivery_hint": null,
+          "text": "“你们在比什么？”",
+          "speaker_id": "rongrong"
+        },
+        {
+          "id": "fr020_v002_u017",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "松鸦缩了缩脖子，没有接话。团团把果壳放下。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr020_v002_u018",
+          "speaker": "团团",
+          "delivery_hint": null,
+          "text": "“我们刚才说到你。我只说你比我高，可他说你比石头还大。”",
+          "speaker_id": "tuantuan"
+        },
+        {
+          "id": "fr020_v002_u019",
+          "speaker": "绒绒",
+          "delivery_hint": "转过身",
+          "text": "“这块？那我的小屋可住不下我。”",
+          "speaker_id": "rongrong"
+        },
+        {
+          "id": "fr020_v002_u020",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "雪鹀忍不住笑了一声，又看向松鸦。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr020_v002_u021",
+          "speaker": "雪鹀",
+          "delivery_hint": null,
+          "text": "“你是不是没想过，我今天就会见到他？”",
+          "speaker_id": "snow_bunting"
+        },
+        {
+          "id": "fr020_v002_u022",
+          "speaker": "松鸦",
+          "delivery_hint": null,
+          "text": "“嗯。我想让你觉得，我们这里也有很了不起的东西。”",
+          "speaker_id": "jay"
+        },
+        {
+          "id": "fr020_v002_u023",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "绒绒把篮子放在雪少的平地上，里面是一包晒好的草籽，准备送给树旁的小鸟。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr020_v002_u024",
+          "speaker": "绒绒",
+          "delivery_hint": null,
+          "text": "“先别忙着说我多大。谁帮我解开这个结？刚才藤解开了，布包又打不开。”",
+          "speaker_id": "rongrong"
+        },
+        {
+          "id": "fr020_v002_u025",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "团团按住一边，松鸦用嘴轻轻挑松绳结。雪鹀跳到近处，看见布里露出细细的草籽。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr020_v002_u026",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "包打开了，大家在暖暖的树根旁坐下。绒绒靠着大石头，正好挡住一阵小风。",
+          "speaker_id": "narrator"
+        },
+        {
+          "id": "fr020_v002_u027",
+          "speaker": "雪鹀",
+          "delivery_hint": null,
+          "text": "“他没有石头大。”",
+          "speaker_id": "snow_bunting"
+        },
+        {
+          "id": "fr020_v002_u028",
+          "speaker": "松鸦",
+          "delivery_hint": null,
+          "text": "“我说大了。”",
+          "speaker_id": "jay"
+        },
+        {
+          "id": "fr020_v002_u029",
+          "speaker": "雪鹀",
+          "delivery_hint": null,
+          "text": "“不过，这里坐着挺好。”",
+          "speaker_id": "snow_bunting"
+        },
+        {
+          "id": "fr020_v002_u030",
+          "speaker": "旁白",
+          "delivery_hint": null,
+          "text": "绒绒往旁边挪了一点，给团团留出位置。树上的积雪化成一滴水，慢慢落在空果壳里，轻轻地响了一声。",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "宝贝，绒绒有多高，妈妈倒没记牢。我记得，他往旁边挪了挪，给朋友腾出了一个位置。这样介绍他，多好呀。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "fr020_v002_u031"
+        }
+      ],
+      "hanzi_count": 590,
+      "synopsis": "松鸦为让远方来客吃惊，夸称绒绒比巨石大；绒绒现身后，他承认夸大，大家从一包草籽和一次小合作开始真正认识。",
+      "story_direction": {
+        "opening_type": "悬念",
+        "first_frame": "雪鹀仰头打量覆雪的巨石，松鸦伸开翅膀比画，暂不出现绒绒",
+        "opening_unit": "fr020_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "fr020_v002_u031"
+      }
+    }
+  ],
+  "character_library": "03_素材与参数/角色库/manifest.json",
+  "revision": {
+    "date": "2026-12-20",
+    "previous": "series_v001.json",
+    "scope": "用户授权森林居民及五个新系列共80篇调整开头和情节，加入皮皮妈妈晚安寄语。文稿待审，不含重剪、配音或发布。"
+  }
+}

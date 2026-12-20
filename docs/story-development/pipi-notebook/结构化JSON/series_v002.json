@@ -1,0 +1,2863 @@
+{
+  "schema_version": "2.0",
+  "version": "v002",
+  "series_title": "皮皮的自然发现簿",
+  "series_id": "ND",
+  "status": "script_review",
+  "source": {
+    "title": "梦溪笔谈",
+    "author": "沈括",
+    "url": "https://zh.wikisource.org/wiki/夢溪筆談"
+  },
+  "design": "草绿亚麻封皮、铅笔状书签，米白页背淡方格，页脚压一枚小叶",
+  "continuity": "圆角绿皮观察簿，右下角一枚小叶，米白纸与短铅笔。记录以图为主，观察和猜测分开。末集用完最后一页。",
+  "adaptation": "取观察和器物记载，故事与儿童演示为新编。保留现象，古人猜想不直接当成现代科学结论。",
+  "episodes": [
+    {
+      "number": 1,
+      "id": "ND001",
+      "title": "彩虹在喝水吗",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "栗栗"
+      ],
+      "synopsis": "同一条小溪两岸，皮皮和栗栗看见了不同的天空。",
+      "source": {
+        "title": "梦溪笔谈",
+        "author": "沈括",
+        "url": "https://zh.wikisource.org/wiki/夢溪筆談/卷21"
+      },
+      "original_title": "卷21 · 观虹",
+      "original_synopsis": "两个人隔涧换方向看虹，观察者的位置会影响所见。",
+      "adaptation_notes": "取观察和器物记载，故事与儿童演示为新编。保留现象，古人猜想不直接当成现代科学结论。",
+      "utterances": [
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“栗栗，彩虹要喝到你的鞋子啦！”",
+          "delivery_hint": null,
+          "id": "nd001_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "雨刚停。皮皮站在溪水这头，看见一道弯弯的彩虹。远远望去，彩虹的一头正好落在栗栗的脚边。",
+          "delivery_hint": null,
+          "id": "nd001_v002_u002"
+        },
+        {
+          "id": "nd001_v002_u003",
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“我这儿只有两只湿鞋子呀。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd001_v002_u004",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "栗栗左看看，右看看。皮皮急了，在新买的绿皮簿子上使劲画了一道彩虹，举过头顶。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd001_v002_u005",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "他们沿着小石桥，跑到对方刚才站的地方。这一回，栗栗先叫了起来。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd001_v002_u006",
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“皮皮，它在喝你的鞋子！”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd001_v002_u007",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮眼前却只有亮闪闪的溪水。他看看自己的影子，赶紧转过身，背对着太阳。远处的细雨里，一道浅浅的彩虹又露出来了。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd001_v002_u008",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "栗栗也跑到桥上。两个朋友肩挨肩，朝同一个方向望去。彩虹越来越淡，终于看不见了。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd001_v002_u009",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮在画上添了两双湿鞋子，还有一个容易忘记的小太阳，画在他们身后。",
+          "delivery_hint": null
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "皮皮和栗栗换了位置，眼前的彩虹也变了。下次雨后，咱们让太阳待在背后，一起找找前面的细雨里有没有颜色。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "nd001_v002_u010"
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "雨后皮皮背向夕阳指着对岸，彩虹下栗栗低头看鞋尖。首句随画入，不加前置书封。",
+        "performance": "第一声像看到了稀奇事，两次叫鞋子相呼应",
+        "continuity": "圆角绿皮观察簿，右下角一枚小叶，米白纸与短铅笔。记录以图为主，观察和猜测分开。末集用完最后一页。 夕阳在西，细雨在东。换岸镜头切换主观视角，不把虹画成插进水里的实体。 以石桥为中轴，湿鞋跟着各自主人的脚换岸。",
+        "wardrobe": {
+          "pipi": "rain_v001",
+          "lili": "rain_v001"
+        },
+        "shots": [
+          {
+            "start_unit": "nd001_v002_u001",
+            "end_unit": "nd001_v002_u002",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "雨后皮皮背向夕阳指着对岸，彩虹下栗栗低头看鞋尖",
+            "id": "S01"
+          },
+          {
+            "start_unit": "nd001_v002_u003",
+            "end_unit": "nd001_v002_u004",
+            "on_page": [
+              "lili"
+            ],
+            "action": "东岸栗栗面对西边，只有亮水",
+            "id": "S02"
+          },
+          {
+            "start_unit": "nd001_v002_u005",
+            "end_unit": "nd001_v002_u006",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "石桥远景，两人错身换岸",
+            "id": "S03"
+          },
+          {
+            "start_unit": "nd001_v002_u007",
+            "end_unit": "nd001_v002_u007",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "皮皮转身看东，栗栗招手",
+            "id": "S04"
+          },
+          {
+            "start_unit": "nd001_v002_u008",
+            "end_unit": "nd001_v002_u010",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "桥上两人背向夕阳，簿子摊开",
+            "id": "S05"
+          }
+        ]
+      },
+      "story_direction": {
+        "opening_type": "发现",
+        "first_frame": "雨后皮皮背向夕阳指着对岸，彩虹下栗栗低头看鞋尖",
+        "opening_unit": "nd001_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "nd001_v002_u010"
+      }
+    },
+    {
+      "number": 2,
+      "id": "ND002",
+      "title": "会找方向的小鱼",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "山羊老师"
+      ],
+      "synopsis": "皮皮把指南针当作认得家的小鱼，绕过厨房才看出端倪。",
+      "source": {
+        "title": "梦溪笔谈",
+        "author": "沈括",
+        "url": "https://zh.wikisource.org/wiki/夢溪筆談/卷24"
+      },
+      "original_title": "卷24 · 磁针",
+      "original_synopsis": "沈括比较了磁针的几种支承方式，并注意到方向有偏差。",
+      "adaptation_notes": "取观察和器物记载，故事与儿童演示为新编。保留现象，古人猜想不直接当成现代科学结论。",
+      "utterances": [
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“老师，这条小鱼认得我家！”",
+          "delivery_hint": null,
+          "id": "nd002_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "山羊老师借给皮皮一个小圆盒。玻璃底下，小鱼的红尾巴不偏不倚，正指着皮皮家的厨房。",
+          "delivery_hint": null,
+          "id": "nd002_v002_u002"
+        },
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“要是我走远了，它也能带我回家吗？”",
+          "delivery_hint": null,
+          "id": "nd002_v002_u003"
+        },
+        {
+          "id": "nd002_v002_u004",
+          "speaker_id": "goat_teacher",
+          "speaker": "山羊老师",
+          "text": "“咱们带它去厨房的另一边走走？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd002_v002_u005",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮捧平圆盒，穿过菜园，绕过厨房。现在，厨房在他身后了。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd002_v002_u006",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "红的那头却连弯也没拐，一直指着前面的树林。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd002_v002_u007",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“哎，走过啦！”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd002_v002_u008",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮把盒子掉了个头。小鱼晃了晃，又游了回去。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd002_v002_u009",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "山羊老师说，圆盒里藏着一根会转的小磁针。这只圆盒里，红尾巴指向北边。白色的鱼嘴呢？",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd002_v002_u010",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮绕着树桩走了一圈，白色那端一直朝着南边。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd002_v002_u011",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "晚饭前，他给小鱼画了两张图。第一张里，厨房在鱼尾巴那边。第二张里，厨房在鱼嘴巴那边。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd002_v002_u012",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“幸好没让它带路。要不然，我的晚饭得在山那边吃啦。”",
+          "delivery_hint": null
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "这条小鱼记住的是北边，厨房可没跟着它跑。宝贝，有个猜想的时候，换个地方再试一回，说不定就看出门道啦。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "nd002_v002_u013"
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "皮皮托平玻璃圆盒，里面一尾小鱼模样的指针朝着厨房。首句随画入，不加前置书封。",
+        "performance": "把小磁针当成朋友说话",
+        "continuity": "圆角绿皮观察簿，右下角一枚小叶，米白纸与短铅笔。记录以图为主，观察和猜测分开。末集用完最后一页。 小鱼红尾指北、白嘴指南，越过厨房后改变的是厨房和人的相对位置。",
+        "wardrobe": {
+          "pipi": "day_v001",
+          "goat_teacher": "default_v001"
+        },
+        "shots": [
+          {
+            "start_unit": "nd002_v002_u001",
+            "end_unit": "nd002_v002_u003",
+            "on_page": [
+              "pipi",
+              "goat_teacher"
+            ],
+            "action": "皮皮托平玻璃圆盒，里面一尾小鱼模样的指针朝着厨房",
+            "id": "S01"
+          },
+          {
+            "start_unit": "nd002_v002_u004",
+            "end_unit": "nd002_v002_u005",
+            "on_page": [
+              "pipi",
+              "goat_teacher"
+            ],
+            "action": "树下石台，厨房在北面",
+            "id": "S02"
+          },
+          {
+            "start_unit": "nd002_v002_u006",
+            "end_unit": "nd002_v002_u008",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "屋后小路，红端朝前方树林",
+            "id": "S03"
+          },
+          {
+            "start_unit": "nd002_v002_u009",
+            "end_unit": "nd002_v002_u010",
+            "on_page": [
+              "pipi",
+              "goat_teacher"
+            ],
+            "action": "树桩上俯视，红端与北方远山同向",
+            "id": "S04"
+          },
+          {
+            "start_unit": "nd002_v002_u011",
+            "end_unit": "nd002_v002_u013",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "绿簿摊在厨房窗台，红端朝远山",
+            "id": "S05"
+          }
+        ]
+      },
+      "story_direction": {
+        "opening_type": "猜想",
+        "first_frame": "皮皮托平玻璃圆盒，里面一尾小鱼模样的指针朝着厨房",
+        "opening_unit": "nd002_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "nd002_v002_u013"
+      }
+    },
+    {
+      "number": 3,
+      "id": "ND003",
+      "title": "小木塔打哆嗦",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "米米"
+      ],
+      "synopsis": "皮皮给塔加了沉屋顶，还是没能让米米的铃铛安静下来。",
+      "source": {
+        "title": "梦溪笔谈",
+        "author": "沈括",
+        "url": "https://zh.wikisource.org/wiki/夢溪筆談/卷18"
+      },
+      "original_title": "卷18 · 梵天寺木塔",
+      "original_synopsis": "木塔容易晃动，喻皓建议逐层铺板钉牢。",
+      "adaptation_notes": "取观察和器物记载，故事与儿童演示为新编。保留现象，古人猜想不直接当成现代科学结论。",
+      "utterances": [
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "叮铃！",
+          "delivery_hint": null,
+          "id": "nd003_v002_u001"
+        },
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“怎么又到吃点心的时候了？”",
+          "delivery_hint": null,
+          "id": "nd003_v002_u002"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "米米才从桌边走过，新搭的报时塔就摇起来。说好了，只有点心上桌才摇铃的。",
+          "delivery_hint": null,
+          "id": "nd003_v002_u003"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮打了个喷嚏。叮铃，又来啦！",
+          "delivery_hint": null,
+          "id": "nd003_v002_u004"
+        },
+        {
+          "id": "nd003_v002_u005",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“准是脑袋太轻了。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd003_v002_u006",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮给塔戴上一顶厚厚的木帽子。桌子轻轻一动，木塔摇得更厉害了。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd003_v002_u007",
+          "speaker_id": "mimi",
+          "speaker": "米米",
+          "text": "“再响下去，点心就要吃光啦！”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd003_v002_u008",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮摘下帽子，从塔顶往下瞧。三层都是空框框。他用爪尖一推，正正方方的框框就歪成了斜的。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd003_v002_u009",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“咦，咱们的塔忘了装地板。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd003_v002_u010",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "他们找出三块大小刚好的薄木板，一层一块，用积木扣把板子和四边扣在一起。皮皮再推，四个角紧紧拉住了彼此。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd003_v002_u011",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "米米走过来，走过去。皮皮也试着打了个喷嚏。小铃铛一声不响。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd003_v002_u012",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“怎么还不报时？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd003_v002_u013",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "米米指了指已经摆上桌的点心，伸出小爪子。叮铃！",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd003_v002_u014",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "这一声，正好。",
+          "delivery_hint": null
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "皮皮给木塔戴了厚帽子，塔却晃得更厉害。等每层的四个角都连好了，铃铛才肯歇一歇。你猜对了吗，宝贝？",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "nd003_v002_u015"
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "皮皮扶着三层方框小塔，米米才迈出一步，塔顶的小铃便斜了。首句随画入，不加前置书封。",
+        "performance": "铃声轻拟，最后一响稍停",
+        "continuity": "圆角绿皮观察簿，右下角一枚小叶，米白纸与短铅笔。记录以图为主，观察和猜测分开。末集用完最后一页。 三层木框一只铃，试过的厚木帽必须取下，再加三块薄板。",
+        "wardrobe": {
+          "pipi": "day_v001",
+          "mimi": "default_v001"
+        },
+        "shots": [
+          {
+            "start_unit": "nd003_v002_u001",
+            "end_unit": "nd003_v002_u004",
+            "on_page": [
+              "pipi",
+              "mimi"
+            ],
+            "action": "皮皮扶着三层方框小塔，米米才迈出一步，塔顶的小铃便斜了",
+            "id": "S01"
+          },
+          {
+            "start_unit": "nd003_v002_u005",
+            "end_unit": "nd003_v002_u007",
+            "on_page": [
+              "pipi",
+              "mimi"
+            ],
+            "action": "皮皮给塔顶添一块厚积木",
+            "id": "S02"
+          },
+          {
+            "start_unit": "nd003_v002_u008",
+            "end_unit": "nd003_v002_u008",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "俯看空方框，一角被推歪",
+            "id": "S03"
+          },
+          {
+            "start_unit": "nd003_v002_u009",
+            "end_unit": "nd003_v002_u010",
+            "on_page": [
+              "pipi",
+              "mimi"
+            ],
+            "action": "每层嵌入方板，卡扣扣紧",
+            "id": "S04"
+          },
+          {
+            "start_unit": "nd003_v002_u011",
+            "end_unit": "nd003_v002_u015",
+            "on_page": [
+              "pipi",
+              "mimi"
+            ],
+            "action": "稳塔旁一盘饼，米米伸爪拨铃",
+            "id": "S05"
+          }
+        ]
+      },
+      "story_direction": {
+        "opening_type": "声音",
+        "first_frame": "皮皮扶着三层方框小塔，米米才迈出一步，塔顶的小铃便斜了",
+        "opening_unit": "nd003_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "nd003_v002_u015"
+      }
+    },
+    {
+      "number": 4,
+      "id": "ND004",
+      "title": "月亮少了一口吗",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "栗栗",
+        "山羊老师"
+      ],
+      "synopsis": "皮皮借一只白球，给栗栗变出不同形状的月亮。",
+      "source": {
+        "title": "梦溪笔谈",
+        "author": "沈括",
+        "url": "https://zh.wikisource.org/wiki/夢溪筆談/卷07"
+      },
+      "original_title": "卷7 · 日月之形",
+      "original_synopsis": "借一个一面涂白的球，说明从不同方向看见的亮面。",
+      "adaptation_notes": "取观察和器物记载，故事与儿童演示为新编。保留现象，古人猜想不直接当成现代科学结论。",
+      "utterances": [
+        {
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“皮皮，哪天的月亮让你给吃啦？”",
+          "delivery_hint": null,
+          "id": "nd004_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "发现簿上，前一弯月亮细得像瓜皮，后一弯厚得像片瓜。中间少了一张。",
+          "delivery_hint": null,
+          "id": "nd004_v002_u002"
+        },
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“那天云太厚了。我没瞧见。”",
+          "delivery_hint": null,
+          "id": "nd004_v002_u003"
+        },
+        {
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“那，躲在云后面的月亮，是什么样子呀？”",
+          "delivery_hint": null,
+          "id": "nd004_v002_u004"
+        },
+        {
+          "id": "nd004_v002_u005",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮也想知道。山羊老师拿来白球和小灯。灯当太阳，白球当月亮。屋里暗下来，球朝着灯的那一半亮了。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd004_v002_u006",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮捏着球柄，慢慢把球移到身旁。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd004_v002_u007",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“栗栗，快看，半块月饼！”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd004_v002_u008",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "他把球举到斜前方，能看见的亮面越来越细，成了一小弯。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd004_v002_u009",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "栗栗伸爪摸了摸暗下去的那边。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd004_v002_u010",
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“这一半也在呢。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd004_v002_u011",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "窗外的月亮，也有被太阳照亮的地方。它绕着我们住的地球转，我们看到的亮面就跟着变了。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd004_v002_u012",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮在那片空白里画了一弯比瓜皮胖一点儿的月亮。想想又给它添上虚线。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd004_v002_u013",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“这张是我猜的。下次天晴，我想亲眼看看。”",
+          "delivery_hint": null
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "妈妈喜欢皮皮画的那道虚线。它悄悄告诉咱们，这一笔是猜的。没看见的地方，留个小问号也很好呀。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "nd004_v002_u014"
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "发现簿两幅月亮之间空着一格，栗栗指着空格，屋檐外悬着弯月。首句随画入，不加前置书封。",
+        "performance": "从提问转为恍然，猜想留余地",
+        "continuity": "圆角绿皮观察簿，右下角一枚小叶，米白纸与短铅笔。记录以图为主，观察和猜测分开。末集用完最后一页。 小灯不动，展示细弯时球移向灯的一侧，暗面始终存在。",
+        "wardrobe": {
+          "pipi": "day_v001",
+          "lili": "default_v001",
+          "goat_teacher": "default_v001"
+        },
+        "shots": [
+          {
+            "start_unit": "nd004_v002_u001",
+            "end_unit": "nd004_v002_u004",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "发现簿两幅月亮之间空着一格，栗栗指着空格，屋檐外悬着弯月",
+            "id": "S01"
+          },
+          {
+            "start_unit": "nd004_v002_u005",
+            "end_unit": "nd004_v002_u005",
+            "on_page": [
+              "pipi",
+              "goat_teacher"
+            ],
+            "action": "暗屋，山羊老师把灯放桌边",
+            "id": "S02"
+          },
+          {
+            "start_unit": "nd004_v002_u006",
+            "end_unit": "nd004_v002_u008",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "从皮皮背后看，白球亮半边",
+            "id": "S03"
+          },
+          {
+            "start_unit": "nd004_v002_u009",
+            "end_unit": "nd004_v002_u011",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "栗栗的爪尖轻触白球暗面，保留完整轮廓和一弯亮边",
+            "id": "S04"
+          },
+          {
+            "start_unit": "nd004_v002_u012",
+            "end_unit": "nd004_v002_u014",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "绿簿两月之间用虚线画猜想",
+            "id": "S05"
+          }
+        ]
+      },
+      "story_direction": {
+        "opening_type": "谜题",
+        "first_frame": "发现簿两幅月亮之间空着一格，栗栗指着空格，屋檐外悬着弯月",
+        "opening_unit": "nd004_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "nd004_v002_u014"
+      }
+    },
+    {
+      "number": 5,
+      "id": "ND005",
+      "title": "一块小镜子装下了谁",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "栗栗"
+      ],
+      "synopsis": "为了给栗栗选一份礼物，皮皮试了两面同样大的镜子。",
+      "source": {
+        "title": "梦溪笔谈",
+        "author": "沈括",
+        "url": "https://zh.wikisource.org/wiki/夢溪筆談/卷19"
+      },
+      "original_title": "卷19 · 古鉴",
+      "original_synopsis": "小凸镜能在较小的镜面里容下更宽的景物。",
+      "adaptation_notes": "取观察和器物记载，故事与儿童演示为新编。保留现象，古人猜想不直接当成现代科学结论。",
+      "utterances": [
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“一样大的镜子，怎么这面装不下我呀？”",
+          "delivery_hint": null,
+          "id": "nd005_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮想送栗栗一面镜子。他把两面小圆镜并排立好，在桌前站定，先往平平的那面瞧。",
+          "delivery_hint": null,
+          "id": "nd005_v002_u002"
+        },
+        {
+          "id": "nd005_v002_u003",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“这一面里，我的耳朵去哪儿了？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd005_v002_u004",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮踮起脚尖，耳朵跑得更远了。他矮下身子，总算看见耳朵，鼻尖又没了。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd005_v002_u005",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "他挪到另一面镜子前。同样远的地方，这回长耳朵、小鼻子，一样不少。旁边还多了一张笑眯眯的脸。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd005_v002_u006",
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“猜猜我是谁？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd005_v002_u007",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮侧过脸，从桌面那么低的地方看过去。一面平平的，另一面的肚皮向外鼓，像一滴快要滚下来的水珠。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd005_v002_u008",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“怪不得！这面装得下更多地方，咱们也变小了。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd005_v002_u009",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "栗栗选了鼓肚皮的那面，把两张脸都照了进去。皮皮留下平的那面。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd005_v002_u010",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "等他凑近一瞧，才发现自己鼻尖上，粘着一小粒早饭时的芝麻。",
+          "delivery_hint": null
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "鼓鼓的小镜子能照进两张笑脸，平镜子连芝麻都看得清。想挑哪一个，得先想想，你最想看见什么呀？",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "nd005_v002_u011"
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "旧货铺两面等大的小圆镜并排摆着，皮皮在平镜里只见鼻尖和脸颊。首句随画入，不加前置书封。",
+        "performance": "耳朵消失处调皮，芝麻轻落",
+        "continuity": "圆角绿皮观察簿，右下角一枚小叶，米白纸与短铅笔。记录以图为主，观察和猜测分开。末集用完最后一页。 两面圆镜口径一致，固定距离展示映像大小。",
+        "wardrobe": {
+          "pipi": "day_v001",
+          "lili": "default_v001"
+        },
+        "shots": [
+          {
+            "start_unit": "nd005_v002_u001",
+            "end_unit": "nd005_v002_u002",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "旧货铺两面等大的小圆镜并排摆着，皮皮在平镜里只见鼻尖和脸颊",
+            "id": "S01"
+          },
+          {
+            "start_unit": "nd005_v002_u003",
+            "end_unit": "nd005_v002_u004",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "平镜正面仅见脸颊和鼻尖",
+            "id": "S02"
+          },
+          {
+            "start_unit": "nd005_v002_u005",
+            "end_unit": "nd005_v002_u006",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "凸面镜内映出全脸与身后栗栗",
+            "id": "S03"
+          },
+          {
+            "start_unit": "nd005_v002_u007",
+            "end_unit": "nd005_v002_u008",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "平视镜子边缘，凸面高起",
+            "id": "S04"
+          },
+          {
+            "start_unit": "nd005_v002_u009",
+            "end_unit": "nd005_v002_u011",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "栗栗持凸镜，皮皮举平镜",
+            "id": "S05"
+          }
+        ]
+      },
+      "story_direction": {
+        "opening_type": "反常",
+        "first_frame": "旧货铺两面等大的小圆镜并排摆着，皮皮在平镜里只见鼻尖和脸颊",
+        "opening_unit": "nd005_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "nd005_v002_u011"
+      }
+    },
+    {
+      "number": 6,
+      "id": "ND006",
+      "title": "往哪边印的小脚丫",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "栗栗"
+      ],
+      "synopsis": "皮皮给地图盖脚印，发现走向小屋的脚丫全在离家出走。",
+      "source": {
+        "title": "梦溪笔谈",
+        "author": "沈括",
+        "url": "https://zh.wikisource.org/wiki/夢溪筆談/卷18"
+      },
+      "original_title": "卷18 · 活版",
+      "original_synopsis": "毕昇的活字可以拆开，重新排列使用。",
+      "adaptation_notes": "取观察和器物记载，故事与儿童演示为新编。保留现象，古人猜想不直接当成现代科学结论。",
+      "utterances": [
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“咦？我的客人全走反啦？”",
+          "delivery_hint": null,
+          "id": "nd006_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "小地图上，皮皮家在右边。他特意挑了脚尖朝右的印章，蘸上蓝色颜料，一口气盖了一整排。",
+          "delivery_hint": null,
+          "id": "nd006_v002_u002"
+        },
+        {
+          "id": "nd006_v002_u003",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“我明明是请大家来我家喝汤的呀。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd006_v002_u004",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "每一双蓝脚丫，都从家门口走向了树林。皮皮又盖了一遍。第二排也要走。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd006_v002_u005",
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“我给你拦住它们！”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd006_v002_u006",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "栗栗把爪子往纸上一按，掌心沾了一只蓝脚丫。他翻过爪子让皮皮看。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd006_v002_u007",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“咦，到了你手里，它又回来啦。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd006_v002_u008",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮把印章翻过去，再翻回来，盯着脚尖看了好一会儿。这回他挑了另一枚，脚尖向左。先往旧纸上一盖。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd006_v002_u009",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "小脚丫果然朝右走了。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd006_v002_u010",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "他在每张图上印了一排朝家的蓝脚印，又用黄颜色给每张图添了另一排。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd006_v002_u011",
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“怎么又往外跑？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd006_v002_u012",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“吃完晚饭，天就黑了。那是送你回家的路。”",
+          "delivery_hint": null
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "蓝脚丫领朋友来，黄脚丫送朋友回家。你瞧，皮皮弄明白了方向，刚才印反的那条路，也有了用处。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "nd006_v002_u013"
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "一排蓝脚印背对小屋，皮皮手里的软印章却指着右边。首句随画入，不加前置书封。",
+        "performance": "左和右各读清，回家那句温暖",
+        "continuity": "圆角绿皮观察簿，右下角一枚小叶，米白纸与短铅笔。记录以图为主，观察和猜测分开。末集用完最后一页。 软章正面朝右，翻向纸面后印迹向左，两章分开放。",
+        "wardrobe": {
+          "pipi": "day_v001",
+          "lili": "default_v001"
+        },
+        "shots": [
+          {
+            "start_unit": "nd006_v002_u001",
+            "end_unit": "nd006_v002_u002",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "一排蓝脚印背对小屋，皮皮手里的软印章却指着右边",
+            "id": "S01"
+          },
+          {
+            "start_unit": "nd006_v002_u003",
+            "end_unit": "nd006_v002_u004",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "纸上脚尖全部朝左，右侧小屋",
+            "id": "S02"
+          },
+          {
+            "start_unit": "nd006_v002_u005",
+            "end_unit": "nd006_v002_u007",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "栗栗掌心沾一点颜料",
+            "id": "S03"
+          },
+          {
+            "start_unit": "nd006_v002_u008",
+            "end_unit": "nd006_v002_u009",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "两枚反向软章，废纸上并排试印",
+            "id": "S04"
+          },
+          {
+            "start_unit": "nd006_v002_u010",
+            "end_unit": "nd006_v002_u013",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "一张地图两色往返，汤碗旁晾干",
+            "id": "S05"
+          }
+        ]
+      },
+      "story_direction": {
+        "opening_type": "反常",
+        "first_frame": "一排蓝脚印背对小屋，皮皮手里的软印章却指着右边",
+        "opening_unit": "nd006_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "nd006_v002_u013"
+      }
+    },
+    {
+      "number": 7,
+      "id": "ND007",
+      "title": "风把时间吹快了",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "团团"
+      ],
+      "synopsis": "皮皮和团团守着晾晒的种子，说好风车转一百圈就换班。风停了，怎样让两人等得一样久？",
+      "source": {
+        "title": "梦溪笔谈",
+        "author": "沈括",
+        "url": "https://zh.wikisource.org/wiki/夢溪筆談/卷07"
+      },
+      "original_title": "卷7 · 刻漏",
+      "original_synopsis": "古人用漏壶计时，沈括曾反复校核。",
+      "adaptation_notes": "取观察和器物记载，故事与儿童演示为新编。保留现象，古人猜想不直接当成现代科学结论。",
+      "utterances": [
+        {
+          "speaker_id": "tuantuan",
+          "speaker": "团团",
+          "text": "“才六圈？你那一百圈，怎么转得那么快呀？”",
+          "delivery_hint": null,
+          "id": "nd007_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "风车不动了，檐下的水却还在滴答滴答。",
+          "delivery_hint": null,
+          "id": "nd007_v002_u002"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "早上，团团和皮皮说好，轮流守着院子里晾晒的种子。怎么知道该换班呢？团团指了指风车。",
+          "delivery_hint": null,
+          "id": "nd007_v002_u003"
+        },
+        {
+          "id": "nd007_v002_u004",
+          "speaker_id": "tuantuan",
+          "speaker": "团团",
+          "text": "“它转一百圈，我就来接你。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd007_v002_u005",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮指着檐下慢慢滴水的瓶子。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd007_v002_u006",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“那我也做个记号。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd007_v002_u007",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "呼噜呼噜，一阵大风跑过院子。还没等皮皮坐热小板凳，团团已经数到了一百。皮皮在接水杯上，贴了一条细细的蓝线。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd007_v002_u008",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "换团团坐下了。皮皮把水倒回瓶子，装到原来那么满。风车慢悠悠转了六圈，就不动了。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd007_v002_u009",
+          "speaker_id": "tuantuan",
+          "speaker": "团团",
+          "text": "“我已经等了这么久，怎么还轮不到你呀？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd007_v002_u010",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "滴答，滴答。水已经接到蓝线那儿，风车还是停在第六圈。皮皮伸出一根爪子，本来想偷偷拨它一下，想想又收了回来。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd007_v002_u011",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "他把团团叫下来，自己坐上去。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd007_v002_u012",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“以后，水到蓝线就换班。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd007_v002_u013",
+          "speaker_id": "tuantuan",
+          "speaker": "团团",
+          "text": "“那我的风车呢？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd007_v002_u014",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“让它专管一件大事。看，风又回来了！”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd007_v002_u015",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "院子里的种子沙沙响了起来。",
+          "delivery_hint": null
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "风会跑，也会歇。还好有那条蓝线。宝贝，轮流玩的时候，咱们也找个两个人都觉得公平的办法吧。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "nd007_v002_u016"
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "团团守在停住的风车下，水已滴到蓝线，皮皮伸出的爪子停在半空。首句随画入，回到起因时再翻页。",
+        "performance": "数到六以后多等一拍",
+        "continuity": "圆角绿皮观察簿，右下角一枚小叶，米白纸与短铅笔。记录以图为主，观察和猜测分开。末集用完最后一页。 相同容器、出水口、起始水位，不把简易滴水器说成精确时钟。 接杯只有一条蓝线，贴上后不移位。",
+        "wardrobe": {
+          "pipi": "day_v001",
+          "tuantuan": "default_v001"
+        },
+        "shots": [
+          {
+            "start_unit": "nd007_v002_u001",
+            "end_unit": "nd007_v002_u002",
+            "on_page": [
+              "pipi",
+              "tuantuan"
+            ],
+            "action": "团团守在停住的风车下，水已滴到蓝线，皮皮伸出的爪子停在半空",
+            "id": "S01"
+          },
+          {
+            "start_unit": "nd007_v002_u003",
+            "end_unit": "nd007_v002_u006",
+            "on_page": [
+              "pipi",
+              "tuantuan"
+            ],
+            "action": "院中风车，檐下滴水瓶，干接杯",
+            "id": "S02"
+          },
+          {
+            "start_unit": "nd007_v002_u007",
+            "end_unit": "nd007_v002_u007",
+            "on_page": [
+              "pipi",
+              "tuantuan"
+            ],
+            "action": "风车飞转，皮皮在接杯水面处贴上一条蓝线",
+            "id": "S03"
+          },
+          {
+            "start_unit": "nd007_v002_u008",
+            "end_unit": "nd007_v002_u009",
+            "on_page": [
+              "pipi",
+              "tuantuan"
+            ],
+            "action": "重置水位，同一接杯，风车静止",
+            "id": "S04"
+          },
+          {
+            "start_unit": "nd007_v002_u010",
+            "end_unit": "nd007_v002_u010",
+            "on_page": [
+              "pipi",
+              "tuantuan"
+            ],
+            "action": "接杯水面越过蓝线，团团探头",
+            "id": "S05"
+          },
+          {
+            "start_unit": "nd007_v002_u011",
+            "end_unit": "nd007_v002_u016",
+            "on_page": [
+              "pipi",
+              "tuantuan"
+            ],
+            "action": "两人交接板凳，纸风车转向",
+            "id": "S06"
+          }
+        ]
+      },
+      "story_direction": {
+        "opening_type": "倒叙",
+        "first_frame": "团团守在停住的风车下，水已滴到蓝线，皮皮伸出的爪子停在半空",
+        "opening_unit": "nd007_v002_u001",
+        "return_to_start": "nd007_v002_u003",
+        "goodnight_unit": "nd007_v002_u016"
+      }
+    },
+    {
+      "number": 8,
+      "id": "ND008",
+      "title": "同一天的两朵花",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "山羊老师"
+      ],
+      "synopsis": "同一天，两棵梨树的日子却像是差了好几天。",
+      "source": {
+        "title": "梦溪笔谈",
+        "author": "沈括",
+        "url": "https://zh.wikisource.org/wiki/夢溪筆談/卷26"
+      },
+      "original_title": "卷26 · 物候早晚",
+      "original_synopsis": "同种植物因地势和气候而有早晚之别。",
+      "adaptation_notes": "取观察和器物记载，故事与儿童演示为新编。保留现象，古人猜想不直接当成现代科学结论。",
+      "utterances": [
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“咦，刚才还开的花，怎么又变回花苞了？”",
+          "delivery_hint": null,
+          "id": "nd008_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "今天一早，山脚下那棵梨树开了第一朵白花。皮皮把它画进发现簿，跟着山羊老师往山上走。",
+          "delivery_hint": null,
+          "id": "nd008_v002_u002"
+        },
+        {
+          "id": "nd008_v002_u003",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "半山腰也有一棵梨树。皮皮举起画比了比，愣住了。枝头的小拳头，个个都攥得紧紧的。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd008_v002_u004",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“老师，咱们是不是走回前几天啦？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd008_v002_u005",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "山羊老师笑着摊开手。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd008_v002_u006",
+          "speaker_id": "goat_teacher",
+          "speaker": "山羊老师",
+          "text": "“今天的风摸上去怎么样？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd008_v002_u007",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮这才觉得鼻尖凉凉的。山脚的雪早化完了，这里大石头背后，还藏着薄薄的一层。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd008_v002_u008",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮本来要把那朵白花擦掉，想了想，往旁边又画了一个花苞。山脚暖些，山上凉些，难怪同一天，两棵树各忙各的。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd008_v002_u009",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "几天后，他们又走了一趟。山脚下起了花瓣雨。半山腰呢？",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd008_v002_u010",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮翻到那一页，在小拳头旁边，慢慢添上了五片雪白的花瓣。",
+          "delivery_hint": null
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "同一天，暖和的山脚开了花，凉一点的山腰还要等几天。宝贝，你也有自己的时候，不用跟谁比着开花。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "nd008_v002_u011"
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "皮皮举起白花图对着半山腰的梨枝，枝头还是紧闭的花苞。首句随画入，回到起因时再翻页。",
+        "performance": "问是否回到前几天时当真",
+        "continuity": "圆角绿皮观察簿，右下角一枚小叶，米白纸与短铅笔。记录以图为主，观察和猜测分开。末集用完最后一页。 同一页左边山脚、右边山坡，重访时只给右侧补花瓣。",
+        "wardrobe": {
+          "pipi": "day_v001",
+          "goat_teacher": "default_v001"
+        },
+        "shots": [
+          {
+            "start_unit": "nd008_v002_u001",
+            "end_unit": "nd008_v002_u001",
+            "on_page": [
+              "pipi",
+              "goat_teacher"
+            ],
+            "action": "皮皮举起白花图对着半山腰的梨枝，枝头还是紧闭的花苞",
+            "id": "S01"
+          },
+          {
+            "start_unit": "nd008_v002_u002",
+            "end_unit": "nd008_v002_u002",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "山脚白花开，皮皮在簿上画圆",
+            "id": "S02"
+          },
+          {
+            "start_unit": "nd008_v002_u003",
+            "end_unit": "nd008_v002_u004",
+            "on_page": [
+              "pipi",
+              "goat_teacher"
+            ],
+            "action": "山间背阴处，梨枝只有花苞",
+            "id": "S03"
+          },
+          {
+            "start_unit": "nd008_v002_u005",
+            "end_unit": "nd008_v002_u007",
+            "on_page": [
+              "pipi",
+              "goat_teacher"
+            ],
+            "action": "两人呵气，石旁残雪",
+            "id": "S04"
+          },
+          {
+            "start_unit": "nd008_v002_u008",
+            "end_unit": "nd008_v002_u008",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "同页两个位置，盛花与花苞",
+            "id": "S05"
+          },
+          {
+            "start_unit": "nd008_v002_u009",
+            "end_unit": "nd008_v002_u011",
+            "on_page": [
+              "pipi",
+              "goat_teacher"
+            ],
+            "action": "几天后山坡重访，首朵梨花舒开",
+            "id": "S06"
+          }
+        ]
+      },
+      "story_direction": {
+        "opening_type": "倒叙",
+        "first_frame": "皮皮举起白花图对着半山腰的梨枝，枝头还是紧闭的花苞",
+        "opening_unit": "nd008_v002_u001",
+        "return_to_start": "nd008_v002_u002",
+        "goodnight_unit": "nd008_v002_u011"
+      }
+    },
+    {
+      "number": 9,
+      "id": "ND009",
+      "title": "谁把山藏起来了",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "山羊老师",
+        "栗栗"
+      ],
+      "synopsis": "画山的皮皮等了一路，走进谷底才发现三座山峰藏在哪里。",
+      "source": {
+        "title": "梦溪笔谈",
+        "author": "沈括",
+        "url": "https://zh.wikisource.org/wiki/夢溪筆談/卷24"
+      },
+      "original_title": "卷24 · 雁荡山",
+      "original_synopsis": "雁荡山谷内外所见不同，水流冲刷又能改变地貌。",
+      "adaptation_notes": "取观察和器物记载，故事与儿童演示为新编。保留现象，古人猜想不直接当成现代科学结论。",
+      "utterances": [
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“老师，说好的三座山，怎么一座也没了？”",
+          "delivery_hint": null,
+          "id": "nd009_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮特地留了一整页，想画三座长得像竹笋的石峰。眼前却只有平平的一道岭。山羊老师指了指往下走的小路。",
+          "delivery_hint": null,
+          "id": "nd009_v002_u002"
+        },
+        {
+          "id": "nd009_v002_u003",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“要看高高的山，怎么还往下走？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd009_v002_u004",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "脚下的路越走越低。起先跟皮皮差不多高的松树梢，这会儿已经到了头顶上。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd009_v002_u005",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "绕过最后一道弯，皮皮差点儿把帽子仰掉了。一座，两座，三座！长长的石笋，从山谷底下一直伸进云里。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd009_v002_u006",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“原来你们在这儿！”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd009_v002_u007",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "歇脚时，皮皮请老师竖起两本书，把一支短铅笔立在中间。隔着书看，什么也没有。把眼睛挪到两本书之间，铅笔尖高得很呢。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd009_v002_u008",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮把那张画的两边轻轻往里一折。晚上，栗栗来翻他的发现簿。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd009_v002_u009",
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“咦，这页怎么空着？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd009_v002_u010",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“往里走。对，把鼻尖再往里伸一点。”",
+          "delivery_hint": null
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "皮皮沿着小路往下走，反倒看全了高高的山。看不见的时候，咱们也可以换个安全的地方，再瞧一眼呀。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "nd009_v002_u011"
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "皮皮捧着留白的发现簿，越过护栏望向平缓山岭，老师指向下坡小路。首句随画入，不加前置书封。",
+        "performance": "铅笔尖处放轻，给栗栗时间找",
+        "continuity": "圆角绿皮观察簿，右下角一枚小叶，米白纸与短铅笔。记录以图为主，观察和猜测分开。末集用完最后一页。 三座山峰和两侧山壁分层，俯看与仰看保持地形一致。",
+        "wardrobe": {
+          "pipi": "day_v001",
+          "goat_teacher": "default_v001",
+          "lili": "default_v001"
+        },
+        "shots": [
+          {
+            "start_unit": "nd009_v002_u001",
+            "end_unit": "nd009_v002_u002",
+            "on_page": [
+              "pipi",
+              "goat_teacher"
+            ],
+            "action": "皮皮捧着留白的发现簿，越过护栏望向平缓山岭，老师指向下坡小路",
+            "id": "S01"
+          },
+          {
+            "start_unit": "nd009_v002_u003",
+            "end_unit": "nd009_v002_u004",
+            "on_page": [
+              "pipi",
+              "goat_teacher"
+            ],
+            "action": "沿护栏小径下行，树梢渐高",
+            "id": "S02"
+          },
+          {
+            "start_unit": "nd009_v002_u005",
+            "end_unit": "nd009_v002_u006",
+            "on_page": [
+              "pipi",
+              "goat_teacher"
+            ],
+            "action": "谷底仰角，三峰在两侧山壁间",
+            "id": "S03"
+          },
+          {
+            "start_unit": "nd009_v002_u007",
+            "end_unit": "nd009_v002_u007",
+            "on_page": [
+              "pipi",
+              "goat_teacher"
+            ],
+            "action": "老师拿两本合上的书，中间夹短铅笔",
+            "id": "S04"
+          },
+          {
+            "start_unit": "nd009_v002_u008",
+            "end_unit": "nd009_v002_u011",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "纸页左右折起，三峰画在中缝",
+            "id": "S05"
+          }
+        ]
+      },
+      "story_direction": {
+        "opening_type": "寻踪",
+        "first_frame": "皮皮捧着留白的发现簿，越过护栏望向平缓山岭，老师指向下坡小路",
+        "opening_unit": "nd009_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "nd009_v002_u011"
+      }
+    },
+    {
+      "number": 10,
+      "id": "ND010",
+      "title": "雨给沙山画的小路",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "栗栗"
+      ],
+      "synopsis": "一场小雨把沙山划开，皮皮照着水流给玩具村重新选址。",
+      "source": {
+        "title": "梦溪笔谈",
+        "author": "沈括",
+        "url": "https://zh.wikisource.org/wiki/夢溪筆談/卷24"
+      },
+      "original_title": "卷24 · 雁荡山",
+      "original_synopsis": "雁荡山谷内外所见不同，水流冲刷又能改变地貌。",
+      "adaptation_notes": "取观察和器物记载，故事与儿童演示为新编。保留现象，古人猜想不直接当成现代科学结论。",
+      "utterances": [
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“栗栗，昨晚谁来给咱们修路了？”",
+          "delivery_hint": null,
+          "id": "nd010_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "昨晚睡前，皮皮的沙山下只有六间松果小屋。早上一看，一条弯弯的小路从山顶通到了村口。",
+          "delivery_hint": null,
+          "id": "nd010_v002_u002"
+        },
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“会不会有人推着小车来过？”",
+          "delivery_hint": null,
+          "id": "nd010_v002_u003"
+        },
+        {
+          "id": "nd010_v002_u004",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "栗栗沿着小路往上找。一直找到山顶，也没找到半个车轮印。再往下看，路口堆着一摊细沙，像一把打开的小扇子。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd010_v002_u005",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "屋檐上正好滴下一滴雨，打在山顶。皮皮赶紧拿来小水壶，往同一个地方滴了几滴。水聚到一起，顺着小沟往下淌，推着一粒粒沙子跑。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd010_v002_u006",
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“哎呀，我家门口要变成沙滩啦！”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd010_v002_u007",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮停了手。他发现水总爱往低处去。于是，他把六间小屋搬到了高高的平地上。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd010_v002_u008",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "他们给弯弯的小路起了新名字，叫雨水河。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd010_v002_u009",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "天又下起了毛毛雨。两个朋友趴在窗边，等着看明天早晨，这条河要把沙滩送到哪里。",
+          "delivery_hint": null
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "原来是雨水一路推着沙子跑呀。宝贝，你看见的小水沟，尽头也有那样一把小沙扇吗？等雨停了，咱们一起找。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "nd010_v002_u010"
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "六间松果小屋前多出一道弯沟，皮皮蹲下来沿着沟找车印。首句随画入，不加前置书封。",
+        "performance": "随水流由慢到快，最后落回窗边",
+        "continuity": "圆角绿皮观察簿，右下角一枚小叶，米白纸与短铅笔。记录以图为主，观察和猜测分开。末集用完最后一页。 六间松果屋从低处搬上高地，旧址不留重复房屋。",
+        "wardrobe": {
+          "pipi": "day_v001",
+          "lili": "default_v001"
+        },
+        "shots": [
+          {
+            "start_unit": "nd010_v002_u001",
+            "end_unit": "nd010_v002_u003",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "六间松果小屋前多出一道弯沟，皮皮蹲下来沿着沟找车印",
+            "id": "S01"
+          },
+          {
+            "start_unit": "nd010_v002_u004",
+            "end_unit": "nd010_v002_u004",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "浅沟尽头一扇细沙",
+            "id": "S02"
+          },
+          {
+            "start_unit": "nd010_v002_u005",
+            "end_unit": "nd010_v002_u005",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "小壶从山顶滴水，沙粒随流",
+            "id": "S03"
+          },
+          {
+            "start_unit": "nd010_v002_u006",
+            "end_unit": "nd010_v002_u007",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "坡脚小屋歪了一间，水拐进洼地",
+            "id": "S04"
+          },
+          {
+            "start_unit": "nd010_v002_u008",
+            "end_unit": "nd010_v002_u010",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "远景小村旁一条浅谷，松果六间",
+            "id": "S05"
+          }
+        ]
+      },
+      "story_direction": {
+        "opening_type": "谜题",
+        "first_frame": "六间松果小屋前多出一道弯沟，皮皮蹲下来沿着沟找车印",
+        "opening_unit": "nd010_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "nd010_v002_u010"
+      }
+    },
+    {
+      "number": 11,
+      "id": "ND011",
+      "title": "大脚一步，小脚几步",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "团团"
+      ],
+      "synopsis": "两个伙伴都量对了，送来的地毯却短了一大截。",
+      "source": {
+        "title": "梦溪笔谈",
+        "author": "沈括",
+        "url": "https://zh.wikisource.org/wiki/夢溪筆談/卷18"
+      },
+      "original_title": "卷18 · 测量",
+      "original_synopsis": "借绳木等工具测量高低与远近。",
+      "adaptation_notes": "取观察和器物记载，故事与儿童演示为新编。保留现象，古人猜想不直接当成现代科学结论。",
+      "utterances": [
+        {
+          "speaker_id": "tuantuan",
+          "speaker": "团团",
+          "text": "“明明量了八个脚掌，怎么还短这么多？”",
+          "delivery_hint": null,
+          "id": "nd011_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "蓝毯子铺开了。皮皮光着脚站在毯子头上，离床还差一大截。",
+          "delivery_hint": null,
+          "id": "nd011_v002_u002"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "早上，皮皮想给团团的树屋铺条毯子。他从门槛量到床边，脚跟紧挨着脚尖。",
+          "delivery_hint": null,
+          "id": "nd011_v002_u003"
+        },
+        {
+          "id": "nd011_v002_u004",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“正好八个脚掌长！”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd011_v002_u005",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "团团在楼上答应了一声。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd011_v002_u006",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "下午，团团送来一条软绵绵的蓝毯子。从门口铺过去，怎么拽也够不着床脚。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd011_v002_u007",
+          "speaker_id": "tuantuan",
+          "speaker": "团团",
+          "text": "“可我用我的脚掌量了两遍呀！”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd011_v002_u008",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮刚要再数一遍，团团也伸出了脚。两只脚丫排在一起。一只长，一只短。皮皮笑了，笑得脚趾头都蜷起来了。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd011_v002_u009",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "这回他取来一根棉绳，请团团按住一头。另一头拉到床脚，用木夹子夹住。团团把绳子带回去，给蓝毯子接了一段黄色的边。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd011_v002_u010",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "晚上，团团试着光脚走回床边。八步走完，还有好几步软绵绵的路。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd011_v002_u011",
+          "speaker_id": "tuantuan",
+          "speaker": "团团",
+          "text": "“多出来的这几步，我最喜欢。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd011_v002_u012",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮也脱了鞋，走了一回。",
+          "delivery_hint": null
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "你的脚丫和妈妈的脚丫，一样长吗？难怪两个八不一样。像皮皮和团团那样，用同一根绳子量，就好商量啦。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "nd011_v002_u013"
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "团团按住门口的蓝毯，皮皮蹲在另一头，离床脚还差一截。首句随画入，回到起因时再翻页。",
+        "performance": "脚掌和步数读清，黄边处放松",
+        "continuity": "圆角绿皮观察簿，右下角一枚小叶，米白纸与短铅笔。记录以图为主，观察和猜测分开。末集用完最后一页。 绳夹标出床脚距离，蓝毯添上黄边后再量。",
+        "wardrobe": {
+          "pipi": "day_v001",
+          "tuantuan": "default_v001"
+        },
+        "shots": [
+          {
+            "start_unit": "nd011_v002_u001",
+            "end_unit": "nd011_v002_u002",
+            "on_page": [
+              "pipi",
+              "tuantuan"
+            ],
+            "action": "团团按住门口的蓝毯，皮皮蹲在另一头，离床脚还差一截",
+            "id": "S01"
+          },
+          {
+            "start_unit": "nd011_v002_u003",
+            "end_unit": "nd011_v002_u005",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "树屋地面，皮皮脚跟贴脚尖",
+            "id": "S02"
+          },
+          {
+            "start_unit": "nd011_v002_u006",
+            "end_unit": "nd011_v002_u007",
+            "on_page": [
+              "pipi",
+              "tuantuan"
+            ],
+            "action": "地毯从门口铺开，床脚还远",
+            "id": "S03"
+          },
+          {
+            "start_unit": "nd011_v002_u008",
+            "end_unit": "nd011_v002_u008",
+            "on_page": [
+              "pipi",
+              "tuantuan"
+            ],
+            "action": "毯边两只脚并排，一长一短",
+            "id": "S04"
+          },
+          {
+            "start_unit": "nd011_v002_u009",
+            "end_unit": "nd011_v002_u009",
+            "on_page": [
+              "pipi",
+              "tuantuan"
+            ],
+            "action": "细绳从门到床，一头夹小夹",
+            "id": "S05"
+          },
+          {
+            "start_unit": "nd011_v002_u010",
+            "end_unit": "nd011_v002_u013",
+            "on_page": [
+              "pipi",
+              "tuantuan"
+            ],
+            "action": "蓝毯黄边正贴床脚",
+            "id": "S06"
+          }
+        ]
+      },
+      "story_direction": {
+        "opening_type": "倒叙",
+        "first_frame": "团团按住门口的蓝毯，皮皮蹲在另一头，离床脚还差一截",
+        "opening_unit": "nd011_v002_u001",
+        "return_to_start": "nd011_v002_u003",
+        "goodnight_unit": "nd011_v002_u013"
+      }
+    },
+    {
+      "number": 12,
+      "id": "ND012",
+      "title": "星星在绕谁转",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "圆圆"
+      ],
+      "synopsis": "皮皮连续几晚从同一扇窗观察北边的星空。",
+      "source": {
+        "title": "梦溪笔谈",
+        "author": "沈括",
+        "url": "https://zh.wikisource.org/wiki/夢溪筆談/卷07"
+      },
+      "original_title": "卷7 · 观星定位",
+      "original_synopsis": "观星时用能看见的恒星标记位置。",
+      "adaptation_notes": "取观察和器物记载，故事与儿童演示为新编。保留现象，古人猜想不直接当成现代科学结论。",
+      "utterances": [
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“圆圆，你说星星会走路，它怎么还在原地呀？”",
+          "delivery_hint": null,
+          "id": "nd012_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮搬着矮凳坐在朝北的窗前，从一数到一百，连那把星星做的大勺子也没挪窝。",
+          "delivery_hint": null,
+          "id": "nd012_v002_u002"
+        },
+        {
+          "id": "nd012_v002_u003",
+          "speaker_id": "yuanyuan",
+          "speaker": "圆圆",
+          "text": "“你先给它们画张小像吧。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd012_v002_u004",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮把下巴搁在窗框的小缺口上，画下远处的松树，再画出北边像勺子的七颗星。旁边还有一颗不太亮的星。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd012_v002_u005",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "他去洗了澡，听完故事，再把下巴搁回原处。松树还好好地站着，勺子却斜了一点儿。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd012_v002_u006",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“刚才谁碰我的画啦？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd012_v002_u007",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "第二天，他们又画了两张。把松树对准，纸一叠，勺柄上的小点儿分开了。倒是旁边那颗星，前后几乎挨在一起。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd012_v002_u008",
+          "speaker_id": "yuanyuan",
+          "speaker": "圆圆",
+          "text": "“那颗几乎没挪地方的，就是北极星。咱们住的地球不停地转，才看着像是星星在绕圈呢。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd012_v002_u009",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮坐在小凳上，试着想象自己连同窗子、松树，还有整个小屋，都在一起慢慢地转。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd012_v002_u010",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "他打了个哈欠。今晚，就坐着这间小屋去睡觉吧。",
+          "delivery_hint": null
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "咱们坐着的小屋也跟着地球慢慢转呢。宝贝，有些变化要隔一会儿才看得出来。星星不着急，咱们也不着急。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "nd012_v002_u011"
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "朝北窗框的缺口前，皮皮托着下巴望向松树梢上的北斗七星。首句随画入，不加前置书封。",
+        "performance": "观星用夜间音量，结尾像摇篮曲",
+        "continuity": "圆角绿皮观察簿，右下角一枚小叶，米白纸与短铅笔。记录以图为主，观察和猜测分开。末集用完最后一页。 北向、同一窗框定位，北极星近乎不动。 薄纸保持同方向叠放，星群转动不改变星间相对距离。",
+        "wardrobe": {
+          "pipi": "day_v001",
+          "yuanyuan": "default_v001"
+        },
+        "shots": [
+          {
+            "start_unit": "nd012_v002_u001",
+            "end_unit": "nd012_v002_u002",
+            "on_page": [
+              "pipi",
+              "yuanyuan"
+            ],
+            "action": "朝北窗框的缺口前，皮皮托着下巴望向松树梢上的北斗七星",
+            "id": "S01"
+          },
+          {
+            "start_unit": "nd012_v002_u003",
+            "end_unit": "nd012_v002_u004",
+            "on_page": [
+              "pipi",
+              "yuanyuan"
+            ],
+            "action": "窗框缺口对齐远松尖，纸上星斗",
+            "id": "S02"
+          },
+          {
+            "start_unit": "nd012_v002_u005",
+            "end_unit": "nd012_v002_u006",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "同窗同位置，勺柄角度已变",
+            "id": "S03"
+          },
+          {
+            "start_unit": "nd012_v002_u007",
+            "end_unit": "nd012_v002_u008",
+            "on_page": [
+              "pipi",
+              "yuanyuan"
+            ],
+            "action": "两张薄纸叠看，靠近中心的点近乎重合",
+            "id": "S04"
+          },
+          {
+            "start_unit": "nd012_v002_u009",
+            "end_unit": "nd012_v002_u011",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "窗下矮凳，星图摊着",
+            "id": "S05"
+          }
+        ]
+      },
+      "story_direction": {
+        "opening_type": "质疑",
+        "first_frame": "朝北窗框的缺口前，皮皮托着下巴望向松树梢上的北斗七星",
+        "opening_unit": "nd012_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "nd012_v002_u011"
+      }
+    },
+    {
+      "number": 13,
+      "id": "ND013",
+      "title": "把雨请进纸上",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "栗栗"
+      ],
+      "synopsis": "为赶上两种天气，皮皮做了一张能换图案的请帖。",
+      "source": {
+        "title": "梦溪笔谈",
+        "author": "沈括",
+        "url": "https://zh.wikisource.org/wiki/夢溪筆談/卷18"
+      },
+      "original_title": "卷18 · 活版",
+      "original_synopsis": "毕昇的活字可以拆开，重新排列使用。",
+      "adaptation_notes": "取观察和器物记载，故事与儿童演示为新编。保留现象，古人猜想不直接当成现代科学结论。",
+      "utterances": [
+        {
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“明天下雨的话，你请来的太阳还来吗？”",
+          "delivery_hint": null,
+          "id": "nd013_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮低头看着刚印好的野餐请帖。一棵松树，一轮太阳，晴天在松树下见。可桌上还剩五张白纸呢。",
+          "delivery_hint": null,
+          "id": "nd013_v002_u002"
+        },
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“那我给雨也留个位置？”",
+          "delivery_hint": null,
+          "id": "nd013_v002_u003"
+        },
+        {
+          "id": "nd013_v002_u004",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "栗栗指指窗外。云正一大团一大团地往这边挤。皮皮舍不得把整棵松树擦掉。树又没做错什么。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd013_v002_u005",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "他拿来一只浅浅的小木框，刚好卡住两枚印章。把右边的太阳取出来，换成小雨点。他拿了张旧纸试印。咚，纸上的松树淋雨了。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd013_v002_u006",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“下雨了，我们得有个屋顶。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd013_v002_u007",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "这回皮皮换掉左边的松树，换上一间小木屋。他在请帖下边印上木屋和雨点，正好和上面的松树、太阳排成两行。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd013_v002_u008",
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“我看懂啦，晴天树下，雨天屋里！”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd013_v002_u009",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "六张小请帖排着队晾干。窗外忽然滴答了一声。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd013_v002_u010",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮挑出最后一张，给木屋的窗子里添了一盏黄黄的小灯。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd013_v002_u011",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“这张留给咱们。下雨天看着也暖和。”",
+          "delivery_hint": null
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "皮皮给晴天留了松树，给雨天留了小木屋。天气变了，约好的快乐还在。宝贝，咱们也可以多想一个小办法。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "nd013_v002_u012"
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "只印好一张晴天请帖，栗栗指着窗外的云，皮皮手里还攥着太阳章。首句随画入，不加前置书封。",
+        "performance": "两个天气选项要能听清",
+        "continuity": "圆角绿皮观察簿，右下角一枚小叶，米白纸与短铅笔。记录以图为主，观察和猜测分开。末集用完最后一页。 木框每次装两枚章，晴天配松树、雨天配木屋。",
+        "wardrobe": {
+          "pipi": "day_v001",
+          "lili": "default_v001"
+        },
+        "shots": [
+          {
+            "start_unit": "nd013_v002_u001",
+            "end_unit": "nd013_v002_u003",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "只印好一张晴天请帖，栗栗指着窗外的云，皮皮手里还攥着太阳章",
+            "id": "S01"
+          },
+          {
+            "start_unit": "nd013_v002_u004",
+            "end_unit": "nd013_v002_u004",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "窗外积云，桌边只印一张",
+            "id": "S02"
+          },
+          {
+            "start_unit": "nd013_v002_u005",
+            "end_unit": "nd013_v002_u005",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "木框中抽出太阳章，松树不动",
+            "id": "S03"
+          },
+          {
+            "start_unit": "nd013_v002_u006",
+            "end_unit": "nd013_v002_u008",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "左右两行，树和小屋各配一个天气",
+            "id": "S04"
+          },
+          {
+            "start_unit": "nd013_v002_u009",
+            "end_unit": "nd013_v002_u012",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "六张双行请帖铺满桌面",
+            "id": "S05"
+          }
+        ]
+      },
+      "story_direction": {
+        "opening_type": "两难",
+        "first_frame": "只印好一张晴天请帖，栗栗指着窗外的云，皮皮手里还攥着太阳章",
+        "opening_unit": "nd013_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "nd013_v002_u012"
+      }
+    },
+    {
+      "number": 14,
+      "id": "ND014",
+      "title": "墙上的鱼从哪里来",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "山羊老师"
+      ],
+      "synopsis": "一面背后刻花的铜镜，让皮皮追着墙上的鱼找了半天。",
+      "source": {
+        "title": "梦溪笔谈",
+        "author": "沈括",
+        "url": "https://zh.wikisource.org/wiki/夢溪筆談/卷19"
+      },
+      "original_title": "卷19 · 透光鉴",
+      "original_synopsis": "特别的铜镜能把与镜背相应的纹样反射在墙上。",
+      "adaptation_notes": "取观察和器物记载，故事与儿童演示为新编。保留现象，古人猜想不直接当成现代科学结论。",
+      "utterances": [
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“老师，鱼游到墙上去啦！”",
+          "delivery_hint": null,
+          "id": "nd014_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "没有水，也没有鱼缸。那条小鱼一摆尾巴，竟然又往天花板上游了一小截。",
+          "delivery_hint": null,
+          "id": "nd014_v002_u002"
+        },
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“要是我挡住它的路呢？”",
+          "delivery_hint": null,
+          "id": "nd014_v002_u003"
+        },
+        {
+          "id": "nd014_v002_u004",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮追着鱼走，抬起爪子。墙上的鱼肚子少了一块，变成了他的爪子影。顺着亮光，他找到老师手里的一面铜镜。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd014_v002_u005",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "镜子背后，恰好也有一条鱼。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd014_v002_u006",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“是从背面漏过去的吗？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd014_v002_u007",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "老师用黑布把镜背包严，亮面仍朝着窗外。墙上的鱼一点也没少。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd014_v002_u008",
+          "speaker_id": "goat_teacher",
+          "speaker": "山羊老师",
+          "text": "“这面镜子很特别。亮面有很小很小的起伏，反到墙上的光，有些地方挤，有些地方稀。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd014_v002_u009",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "老师又拿来一面普通镜子。它只映出一团圆光。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd014_v002_u010",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮请老师慢慢转动手腕，让小鱼靠近那团圆光。他在发现簿上，给圆光添了两片叶子。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd014_v002_u011",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“现在，小鱼也有一朵睡莲遮太阳了。”",
+          "delivery_hint": null
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "皮皮伸出爪子，小鱼的肚子上就多了一块影子。顺着那道光，咱们才找到了铜镜。一个小发现，还能带出下一个呢。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "nd014_v002_u012"
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "白墙高处浮着鱼形光斑，皮皮举起爪子，老师手里的铜镜暂不入画。首句随画入，不加前置书封。",
+        "performance": "先追鱼，再静听解释",
+        "continuity": "圆角绿皮观察簿，右下角一枚小叶，米白纸与短铅笔。记录以图为主，观察和猜测分开。末集用完最后一页。 不让孩子对眼反光。镜背花纹与光斑对应，不作普通镜子穿光解释。 特殊铜镜与普通平镜分开，只有特殊铜镜的光斑显鱼纹。",
+        "wardrobe": {
+          "pipi": "day_v001",
+          "goat_teacher": "default_v001"
+        },
+        "shots": [
+          {
+            "start_unit": "nd014_v002_u001",
+            "end_unit": "nd014_v002_u003",
+            "on_page": [
+              "pipi",
+              "goat_teacher"
+            ],
+            "action": "白墙高处浮着鱼形光斑，皮皮举起爪子，老师手里的铜镜暂不入画",
+            "id": "S01"
+          },
+          {
+            "start_unit": "nd014_v002_u004",
+            "end_unit": "nd014_v002_u004",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "皮皮用爪挡住一段光，出现掌影",
+            "id": "S02"
+          },
+          {
+            "start_unit": "nd014_v002_u005",
+            "end_unit": "nd014_v002_u007",
+            "on_page": [
+              "pipi",
+              "goat_teacher"
+            ],
+            "action": "桌面镜背浮雕鱼，另有一面平镜",
+            "id": "S03"
+          },
+          {
+            "start_unit": "nd014_v002_u008",
+            "end_unit": "nd014_v002_u009",
+            "on_page": [
+              "pipi",
+              "goat_teacher"
+            ],
+            "action": "两圆光斑并置，仅一面有纹",
+            "id": "S04"
+          },
+          {
+            "start_unit": "nd014_v002_u010",
+            "end_unit": "nd014_v002_u012",
+            "on_page": [
+              "pipi",
+              "goat_teacher"
+            ],
+            "action": "两面光落在墙低处，鱼游近圆斑",
+            "id": "S05"
+          }
+        ]
+      },
+      "story_direction": {
+        "opening_type": "奇景",
+        "first_frame": "白墙高处浮着鱼形光斑，皮皮举起爪子，老师手里的铜镜暂不入画",
+        "opening_unit": "nd014_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "nd014_v002_u012"
+      }
+    },
+    {
+      "number": 15,
+      "id": "ND015",
+      "title": "纸桥为什么要弯腰",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "栗栗"
+      ],
+      "synopsis": "一座薄纸桥塌了，皮皮从折扇上借来一个主意。",
+      "source": {
+        "title": "梦溪笔谈",
+        "author": "沈括",
+        "url": "https://zh.wikisource.org/wiki/夢溪筆談/卷18"
+      },
+      "original_title": "卷18 · 木经",
+      "original_synopsis": "谈木构各部分的尺度与组合。",
+      "adaptation_notes": "取观察和器物记载，故事与儿童演示为新编。保留现象，古人猜想不直接当成现代科学结论。",
+      "utterances": [
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“糟啦，豆子全下河游泳了！”",
+          "delivery_hint": null,
+          "id": "nd015_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "两只盒子当桥墩，一张纸当桥。小车的前轮才压上去，桥就弯了腰。豆子骨碌碌，滚了一地毯。",
+          "delivery_hint": null,
+          "id": "nd015_v002_u002"
+        },
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“只有这一张纸，怎么让它挺起腰来呢？”",
+          "delivery_hint": null,
+          "id": "nd015_v002_u003"
+        },
+        {
+          "id": "nd015_v002_u004",
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“再给你一张纸？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd015_v002_u005",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮摇摇头。他把纸铺平，只放上三颗豆子，纸的中间还是往下凹。最后一张彩纸已经让栗栗折成扇子了。栗栗把扇子一合，往桌边一搁。扇子的一半伸在桌外，却没有软软地垂下来。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd015_v002_u006",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮把桥捡回来，学着折扇子的样子，折起一道山峰，又折出一条小沟。再一道山峰，再一条沟。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd015_v002_u007",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“这回让山峰从这边，一直通到对岸。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd015_v002_u008",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "桥面窄了不少，车轮已经放不下了。皮皮把刚才那三颗豆子放进三条沟里。咦，这回，桥几乎没弯腰！他轻轻一拨，一颗豆子就滚到了对岸。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd015_v002_u009",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "栗栗在那头摆好三只小杯子。皮皮在这头排好豆子。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd015_v002_u010",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "咕噜，叮。咕噜，叮。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd015_v002_u011",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "最后一颗豆子也到了对岸，栗栗有点儿舍不得拆桥。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd015_v002_u012",
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“咱们再从那边运回来，好不好？”",
+          "delivery_hint": null
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "还是那张纸，折出一道道小山沟，就托住了豆子。宝贝，下回遇到难题，咱们也试试把手里的东西变个样。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "nd015_v002_u013"
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "玩具车前轮压弯平纸，豆子顺着桥面滚到两只盒子间的地毯上。首句随画入，不加前置书封。",
+        "performance": "先有轻轻的豆子响，再问能否重来",
+        "continuity": "圆角绿皮观察簿，右下角一枚小叶，米白纸与短铅笔。记录以图为主，观察和猜测分开。末集用完最后一页。 纸褶平行跨距。比较同一桥在相同豆子重量下的下弯程度。 两木盒间距不动，用同三颗豆子比较折叠前后。",
+        "wardrobe": {
+          "pipi": "day_v001",
+          "lili": "default_v001"
+        },
+        "shots": [
+          {
+            "start_unit": "nd015_v002_u001",
+            "end_unit": "nd015_v002_u003",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "玩具车前轮压弯平纸，豆子顺着桥面滚到两只盒子间的地毯上",
+            "id": "S01"
+          },
+          {
+            "start_unit": "nd015_v002_u004",
+            "end_unit": "nd015_v002_u005",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "栗栗搁下折扇，皮皮低头看三颗豆子把平纸压弯",
+            "id": "S02"
+          },
+          {
+            "start_unit": "nd015_v002_u006",
+            "end_unit": "nd015_v002_u007",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "原纸沿车行方向折长褶",
+            "id": "S03"
+          },
+          {
+            "start_unit": "nd015_v002_u008",
+            "end_unit": "nd015_v002_u008",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "折桥缩窄，三颗同样的豆子各占一条沟，纸桥几乎平直",
+            "id": "S04"
+          },
+          {
+            "start_unit": "nd015_v002_u009",
+            "end_unit": "nd015_v002_u013",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "三道纸沟尽头各接一只杯子",
+            "id": "S05"
+          }
+        ]
+      },
+      "story_direction": {
+        "opening_type": "意外",
+        "first_frame": "玩具车前轮压弯平纸，豆子顺着桥面滚到两只盒子间的地毯上",
+        "opening_unit": "nd015_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "nd015_v002_u013"
+      }
+    },
+    {
+      "number": 16,
+      "id": "ND016",
+      "title": "发现簿的最后一页",
+      "lead_id": "pipi",
+      "cast": [
+        "皮皮",
+        "栗栗"
+      ],
+      "synopsis": "皮皮想在最后一页画下一颗每晚都来的星，却等来了一只小虫。",
+      "source": {
+        "title": "梦溪笔谈",
+        "author": "沈括",
+        "url": "https://zh.wikisource.org/wiki/夢溪筆談/卷07"
+      },
+      "original_title": "卷7 · 观星定位",
+      "original_synopsis": "观星时用能看见的恒星标记位置。",
+      "adaptation_notes": "取观察和器物记载，故事与儿童演示为新编。保留现象，古人猜想不直接当成现代科学结论。",
+      "utterances": [
+        {
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“这颗星星，怎么跟我一样高？”",
+          "delivery_hint": null,
+          "id": "nd016_v002_u001"
+        },
+        {
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "篱笆上头，一点黄光一闪，又一闪。发现簿只剩最后一页，皮皮一直舍不得用。今晚，他决定把它留给这颗小星星。",
+          "delivery_hint": null,
+          "id": "nd016_v002_u002"
+        },
+        {
+          "id": "nd016_v002_u003",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "他照老办法，把下巴搁进窗框的小缺口。笔尖刚点下去，那颗星忽然飞到梨树底下。又一闪，钻进了草丛。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd016_v002_u004",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮轻手轻脚来到门廊，把手里的小灯关掉。等眼睛习惯了黑暗，他才看清，叶子上停着一只小虫。小虫的肚子后头，亮了一下。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd016_v002_u005",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“原来是你呀，萤火虫。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd016_v002_u006",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "一丛草亮了，隔着小路，另一丛草也亮了。刚才那只又亮了一下。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd016_v002_u007",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "皮皮没有去捉。他坐在台阶上，猜它们在说什么。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd016_v002_u008",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "回到屋里，他在最后一页点了两点黄。中间空着好大一块地方。",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd016_v002_u009",
+          "speaker_id": "lili",
+          "speaker": "栗栗",
+          "text": "“这里要画什么？”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd016_v002_u010",
+          "speaker_id": "pipi",
+          "speaker": "皮皮",
+          "text": "“等我听懂它们说的悄悄话，再告诉你。”",
+          "delivery_hint": null
+        },
+        {
+          "id": "nd016_v002_u011",
+          "speaker_id": "narrator",
+          "speaker": "旁白",
+          "text": "他合上本子，窗外又轻轻亮了一下。",
+          "delivery_hint": null
+        },
+        {
+          "speaker": "旁白",
+          "speaker_id": "narrator",
+          "text": "两点小小的黄光，中间留着一个大大的问题。今晚想不明白也没关系呀。把本子合上，明天还有好多事等着咱们发现呢。",
+          "delivery_hint": "贴近孩子，轻声慢说",
+          "role": "goodnight",
+          "id": "nd016_v002_u012"
+        }
+      ],
+      "handoff": {
+        "status": "plan_only",
+        "opening": "篱笆上方一颗亮点贴近草尖，皮皮摊开发现簿，笔尖停在最后一页。首句随画入，不加前置书封。",
+        "performance": "一闪一停，最后一句像约定",
+        "continuity": "圆角绿皮观察簿，右下角一枚小叶，米白纸与短铅笔。记录以图为主，观察和猜测分开。末集用完最后一页。 草间两个小光点错开闪亮，最后只在本子上画两个点。",
+        "wardrobe": {
+          "pipi": "day_v001",
+          "lili": "default_v001"
+        },
+        "shots": [
+          {
+            "start_unit": "nd016_v002_u001",
+            "end_unit": "nd016_v002_u002",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "篱笆上方一颗亮点贴近草尖，皮皮摊开发现簿，笔尖停在最后一页",
+            "id": "S01"
+          },
+          {
+            "start_unit": "nd016_v002_u003",
+            "end_unit": "nd016_v002_u003",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "窗框比对，亮点移到树下",
+            "id": "S02"
+          },
+          {
+            "start_unit": "nd016_v002_u004",
+            "end_unit": "nd016_v002_u005",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "门廊暗处，小光停在叶上",
+            "id": "S03"
+          },
+          {
+            "start_unit": "nd016_v002_u006",
+            "end_unit": "nd016_v002_u007",
+            "on_page": [
+              "pipi"
+            ],
+            "action": "暗草间另一点亮起，两虫相隔一段",
+            "id": "S04"
+          },
+          {
+            "start_unit": "nd016_v002_u008",
+            "end_unit": "nd016_v002_u012",
+            "on_page": [
+              "pipi",
+              "lili"
+            ],
+            "action": "簿上两个黄点，中间留白",
+            "id": "S05"
+          }
+        ]
+      },
+      "story_direction": {
+        "opening_type": "悬念",
+        "first_frame": "篱笆上方一颗亮点贴近草尖，皮皮摊开发现簿，笔尖停在最后一页",
+        "opening_unit": "nd016_v002_u001",
+        "return_to_start": null,
+        "goodnight_unit": "nd016_v002_u012"
+      }
+    }
+  ],
+  "revision": {
+    "date": "2026-12-20",
+    "previous": "series_v001.json",
+    "scope": "用户授权森林居民及五个新系列共80篇调整开头和情节，加入皮皮妈妈晚安寄语。文稿待审，不含重剪、配音或发布。"
+  }
+}

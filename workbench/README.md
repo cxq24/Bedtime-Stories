@@ -1,5 +1,7 @@
 # 仓库制作工作台
 
+**V7 故事稿**　森林居民和五个皮皮系列的当前正文在各系列的 series_v002.json。任务编号里的版本指制作任务，旧成片按原记录回查。重制时另建任务，保留旧声轨、时间轴和验收记录。
+
 [剪辑素材库](../剪辑素材库/README.md)按系列和集号查成片。新交付后按[归档步骤](../StorybookMotion/README.md#交付后更新剪辑素材库)更新两套索引。
 
 故事创作、改稿、原画和原声先读[故事与素材 Skill](../.agents/skills/bedtime-story-studio/SKILL.md)。视频剪辑、模板、页眉、封面排版、导出及成片验收统一从 [StorybookMotion](../StorybookMotion/README.md) 进入。
@@ -45,14 +47,14 @@ show 不带 --stage 时显示完整任务，指定阶段时只列对应文档。
 | profile | 用途 | 主要规则/稿源 |
 | --- | --- | --- |
 | `west_wind` | 《西风妈妈》16篇绘本系列，编号 WMW001–WMW016 | `docs/production/PICTUREBOOK.md`、`docs/production/WEST_WIND_VOICE_CAST.md`、`docs/story-development/mother-west-wind/结构化JSON/series_v001.json` |
-| `forest_residents` | 《森林居民》20篇绘本系列，编号 FR001–FR020 | `docs/production/PICTUREBOOK.md`、`docs/production/SUBTITLE_SPEC.md`、`docs/story-development/forest-residents/结构化JSON/series_v001.json` |
+| `forest_residents` | 《森林居民》20篇绘本系列，编号 FR001–FR020 | `docs/production/PICTUREBOOK.md`、`docs/production/SUBTITLE_SPEC.md`、`docs/story-development/forest-residents/结构化JSON/series_v002.json` |
 | `mainline_v5` | 原100集绘本主线，编号 ep001–ep100 | `docs/production/EPISODE_WORKFLOW.md`、`02_100集剧本/用户长稿v5/结构化JSON/epNNN.json`、`docs/production/MAINLINE_V5.md` |
 | `fable_pilot` | 独立寓言试行系列 | `docs/production/FABLE_PILOT_SPEC.md`、`02_100集剧本/寓言改编试行版/结构化JSON/` |
-| `pipi_sunset` | 《皮皮的日落愿望》14 篇，编号 SW001–SW014 | [系列设计](../docs/story-development/pipi-sunset/README.md) · [稿源](../docs/story-development/pipi-sunset/结构化JSON/series_v001.json) |
-| `pipi_notebook` | 《皮皮的自然发现簿》16 篇，编号 ND001–ND016 | [系列设计](../docs/story-development/pipi-notebook/README.md) · [稿源](../docs/story-development/pipi-notebook/结构化JSON/series_v001.json) |
-| `pipi_journeys` | 《皮皮的奇妙旅行》12 篇，编号 JT001–JT012 | [系列设计](../docs/story-development/pipi-journeys/README.md) · [稿源](../docs/story-development/pipi-journeys/结构化JSON/series_v001.json) |
-| `pipi_river` | 《皮皮和河岸边的朋友》10 篇，编号 RB001–RB010 | [系列设计](../docs/story-development/pipi-river/README.md) · [稿源](../docs/story-development/pipi-river/结构化JSON/series_v001.json) |
-| `pipi_bluebird` | 《皮皮寻找幸福的旅程》8 篇，编号 BB001–BB008 | [系列设计](../docs/story-development/pipi-bluebird/README.md) · [稿源](../docs/story-development/pipi-bluebird/结构化JSON/series_v001.json) |
+| `pipi_sunset` | 《皮皮的日落愿望》14 篇，编号 SW001–SW014 | [系列设计](../docs/story-development/pipi-sunset/README.md) · [稿源](../docs/story-development/pipi-sunset/结构化JSON/series_v002.json) |
+| `pipi_notebook` | 《皮皮的自然发现簿》16 篇，编号 ND001–ND016 | [系列设计](../docs/story-development/pipi-notebook/README.md) · [稿源](../docs/story-development/pipi-notebook/结构化JSON/series_v002.json) |
+| `pipi_journeys` | 《皮皮的奇妙旅行》12 篇，编号 JT001–JT012 | [系列设计](../docs/story-development/pipi-journeys/README.md) · [稿源](../docs/story-development/pipi-journeys/结构化JSON/series_v002.json) |
+| `pipi_river` | 《皮皮和河岸边的朋友》10 篇，编号 RB001–RB010 | [系列设计](../docs/story-development/pipi-river/README.md) · [稿源](../docs/story-development/pipi-river/结构化JSON/series_v002.json) |
+| `pipi_bluebird` | 《皮皮寻找幸福的旅程》8 篇，编号 BB001–BB008 | [系列设计](../docs/story-development/pipi-bluebird/README.md) · [稿源](../docs/story-development/pipi-bluebird/结构化JSON/series_v002.json) |
 
 各系列编号和标准互不覆盖。`workbench/profiles.json` 记录目录路由与必读规则；一集的真实过程和产物清单以对应工程目录里的 `RECORD.md` 为准。
 

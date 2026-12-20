@@ -1,6 +1,8 @@
 # 皮皮寻找幸福的旅程 · 8 篇
 
-[全部系列](../README.md) · [The Blue Bird](https://www.gutenberg.org/ebooks/8606) · Maurice Maeterlinck · [稿源](../../docs/story-development/pipi-bluebird/%E7%BB%93%E6%9E%84%E5%8C%96JSON/series_v001.json) · [系列设计](../../docs/story-development/pipi-bluebird/README.md) · 含分镜与配音计划
+[全部系列](../README.md) · [The Blue Bird](https://www.gutenberg.org/ebooks/8606) · Maurice Maeterlinck · [稿源](../../docs/story-development/pipi-bluebird/%E7%BB%93%E6%9E%84%E5%8C%96JSON/series_v002.json) · [系列设计](../../docs/story-development/pipi-bluebird/README.md) · 含分镜与配音计划
+
+**V7 改稿待审**　每篇含首帧和皮皮妈妈的晚安悄悄话。已有成片仍为旧稿版本。
 
 | 篇号 | 题目 | 主题 | 角色 | 取材线索 |
 |---|---|---|---|---|

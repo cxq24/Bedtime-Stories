@@ -1,6 +1,8 @@
 # 皮皮的日落愿望 · 14 篇
 
-[全部系列](../README.md) · [Five Children and It](https://www.gutenberg.org/ebooks/778) · E. Nesbit · [稿源](../../docs/story-development/pipi-sunset/%E7%BB%93%E6%9E%84%E5%8C%96JSON/series_v001.json) · [系列设计](../../docs/story-development/pipi-sunset/README.md) · 含分镜与配音计划
+[全部系列](../README.md) · [Five Children and It](https://www.gutenberg.org/ebooks/778) · E. Nesbit · [稿源](../../docs/story-development/pipi-sunset/%E7%BB%93%E6%9E%84%E5%8C%96JSON/series_v002.json) · [系列设计](../../docs/story-development/pipi-sunset/README.md) · 含分镜与配音计划
+
+**V7 改稿待审**　每篇含首帧和皮皮妈妈的晚安悄悄话。已有成片仍为旧稿版本。
 
 | 篇号 | 题目 | 主题 | 角色 | 取材线索 |
 |---|---|---|---|---|
@@ -15,6 +17,6 @@
 | SW009 | [一口袋寂静](SW009.md) | 喜欢的声音 | 皮皮、栗栗 | 第1章 |
 | SW010 | [口袋里的夏天](SW010.md) | 留不住的季节 | 皮皮、米米 | 第1章 |
 | SW011 | [不困的那一天](SW011.md) | 先睡着的耳朵 | 皮皮、栗栗 | 第1章 |
-| SW012 | [今天让栗栗赢](SW012.md) | 一起玩才有的悬念 | 皮皮、栗栗 | 第1章 |
+| SW012 | [今天让栗栗赢](SW012.md) | 自己投中的半个也值得庆祝 | 皮皮、栗栗 | 第1章 |
 | SW013 | [等雪的盒子](SW013.md) | 留住一起玩过的那天 | 皮皮、栗栗、米米 | 第1章 |
 | SW014 | [最后一格金光](SW014.md) | 有一件事想亲手做 | 皮皮、栗栗 | 第11章 |

@@ -7,6 +7,10 @@ description: 在 Bedtime-Stories 中按系列和集号接手已改写的睡前�
 
 单集素材、工程和样片归入 `StorybookMotion/系列目录/集号/版本/`。森林居民统一使用 `ForestPages/FRxxx/`，历史试片收在本集 legacy 下。根目录和 TurningPages 不存放单集文件。
 
+## V7 文稿的开场与收尾
+
+以 story_direction 为准，保留现行书框尺寸。首帧展示本集疑问，配音从第一句开始，开书动作与故事同时进行，勿另插片头。倒叙到 return_to_start 换页，回到同一幕时推进情节。末页延续故事，goodnight_unit 由皮皮妈妈在画外轻声接住，照常上页眉字幕，留出尾音再合书。小标题不读，不加角色气泡。新版不可套用旧音轨时码，须另获制作授权和实际新配音。
+
 ## 接手
 
 从仓库根目录工作。先查 workbench/tasks.json 对应版本、授权与用户本次范围。读 [剪辑工作台](../../../README.md)、[交接单](../../../HANDOFF.md)、[开书和翻页](../../../TurningPages/README.md)、[剪辑验收](../../../EDITING.md)。不得仅凭已有剧本或计划推断视频已获授权。

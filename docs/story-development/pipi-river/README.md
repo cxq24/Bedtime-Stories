@@ -1,6 +1,8 @@
 # 皮皮和河岸边的朋友
 
-[全 10 篇阅读和分镜](../../../故事库/皮皮和河岸边的朋友/README.md) · [可编辑稿源](结构化JSON/series_v001.json) · [原作](https://www.gutenberg.org/ebooks/289) · [交接与检查](../../../StorybookMotion/README.md)
+**V7 故事稿**　新版待审。story_direction 记录首帧、开场方式、倒叙回接点和皮皮妈妈的最后一句。晚安寄语计入配音正文。保留[上一版稿源](结构化JSON/series_v001.json)供追溯。本次未录音或重剪。
+
+[全 10 篇阅读和分镜](../../../故事库/皮皮和河岸边的朋友/README.md) · [可编辑稿源](结构化JSON/series_v002.json) · [原作](https://www.gutenberg.org/ebooks/289) · [交接与检查](../../../StorybookMotion/README.md)
 
 **当前范围**　分集改写、原画设计和分镜待审。皮皮主演，皮皮妈妈画外旁白。未生成媒体，未授权剪辑、发布。
 

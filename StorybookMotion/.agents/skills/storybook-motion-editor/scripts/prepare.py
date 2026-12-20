@@ -59,8 +59,16 @@ def prepare(series, ep, cast):
                           units=ids[start:end+1], image=None))
         pos = end+1
     require(pos==len(units) and people==seen, f'{uid} 句子或登场角色未覆盖')
+    d=ep.get('story_direction')
+    if series.get('revision') or d:
+        require(d and d['opening_unit']==ids[0] and d['goodnight_unit']==ids[-1]
+                and units[-1]['speaker_id']=='narrator' and units[-1].get('role')=='goodnight',
+                f'{uid} 开场或皮皮妈妈寄语错位')
+        if d['opening_type']=='倒叙':
+            require(d['return_to_start'] in [s['start_unit'] for s in h['shots'][1:]], f'{uid} 倒叙缺回接页')
     return dict(id=uid, title=ep['title'], series=series['series_title'], version=series['version'],
                 stage='plan_only', synopsis=ep['synopsis'], lead_id=ep['lead_id'],
+                story_direction=ep.get('story_direction'),
                 design=series['design'], opening=h['opening'], performance=h['performance'],
                 continuity=h['continuity'], cast=actors, units=units, shots=pages,
                 still_required=['无字原画及连续性审校','定稿配音与真实词时','读音卡及听审','剪辑授权'])

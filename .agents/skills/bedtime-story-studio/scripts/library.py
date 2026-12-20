@@ -45,6 +45,16 @@ def catalog(root):
                 raise ValueError(f'{uid} 缺主题、原文或说话人')
             if len({u['id'] for u in units}) != len(units):
                 raise ValueError(f'{uid} 重复句 ID')
+            if data.get('revision') or 'story_direction' in e:
+                d=e.get('story_direction') or {}
+                ids=[u['id'] for u in units]
+                rewind=d.get('return_to_start')
+                if (not d.get('first_frame') or not d.get('opening_type') or d.get('opening_unit')!=ids[0]
+                        or (d['opening_type']=='倒叙')!=bool(rewind) or (rewind and rewind not in ids[1:-1])):
+                    raise ValueError(f'{uid} 首帧、开场或倒叙回接点缺失')
+                if (len(ids)<3 or d.get('goodnight_unit')!=ids[-1] or units[-1].get('speaker_id')!='narrator'
+                        or units[-1]['speaker']!='旁白' or [u['id'] for u in units if u.get('role')=='goodnight']!=ids[-1:]):
+                    raise ValueError(f'{uid} 末句须为皮皮妈妈唯一的晚安寄语')
             items.append((uid, theme, e))
         if not items or set(book['themes'])!={i[0] for i in items}:
             raise ValueError(f'{name} 主题与集号不一致')
@@ -80,7 +90,7 @@ def production_notes(e, roster, design):
     h=e['handoff']
     lines=['', '## 分镜和配音准备', '',
            '**前期稿**　待审。以下为制作提示，未出图、录音或剪辑。句段编号只用于定位，不读出。','',
-           f"**开书 0–3 秒**　{h['opening']}",'',f"**系列书装**　{design}",'',
+           f"**首帧与开场**　{h['opening']}",'',f"**系列书装**　{design}",'',
            f"**声音表演**　{h['performance']}",'',f"**连续性**　{h['continuity']}",'',
            '每页选一个瞬间。竖幅水彩铺满，保全耳朵、手势和关键道具。原画不带文字、气泡、页眉和边框，给说话人附近留出对白位置。','',
            '| 页 | 正文句段 | 在画角色 | 无字原画构图 |','|---|---|---|---|']
@@ -128,6 +138,8 @@ def pages(root):
             series[4]=heading[0]=heading[0].replace('原篇名','取材线索')
         if any(uid in edits for uid,_,_ in items):
             series[2]+=f' · [本系列成片](../../剪辑素材库/{quote(name)}/README.md)'
+        if any(e.get('story_direction') for _,_,e in items):
+            series[4:4]=['**V7 改稿待审**　每篇含首帧和皮皮妈妈的晚安悄悄话。已有成片仍为旧稿版本。','']
         listing.extend(['',f'## {name}','']+heading)
         for uid,theme,e in items:
             story = e['title']
@@ -149,11 +161,22 @@ def pages(root):
             h=e.get('handoff')
             if h:
                 lines[2]+=' · [分镜和声音](#分镜和配音准备)'
+            direction=e.get('story_direction')
+            if direction:
+                lines[2]=lines[2].replace('原始稿件','本版稿源').replace('视频与封面','历史视频与封面')
+                note='V7 改稿待审。首句随画入，制作提示与小标题不读。'
+                if direction['return_to_start']:
+                    cue=direction['return_to_start'].split('_')[-1]
+                    note+=f' 从 {cue} 回到事情的起点。'
+                lines[-2:-2]=[f"**{direction['opening_type']} · 首帧**　{direction['first_frame']}。",'',note,'']
             for u in e['utterances']:
                 label=u['speaker']
+                if u.get('role')=='goodnight':
+                    lines.extend(['## 皮皮妈妈的晚安悄悄话',''])
+                    label='皮皮妈妈'
                 if u.get('delivery_hint'):
                     label+='，'+u['delivery_hint']
-                cue=f"`{u['id'].split('_')[-1]}` " if h else ''
+                cue=f"`{u['id'].split('_')[-1]}` " if h or direction else ''
                 lines.extend([f'{cue}**{label}**　{u["text"]}', ''])
             source_line=f'{by} · {ref} · 取材线索为{original}' if h else f'{by} · {ref} · 第 {chapter} 篇 *{original}*'
             lines.extend(['## 原作与改写','',source_line,'',

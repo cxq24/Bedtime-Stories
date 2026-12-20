@@ -1,6 +1,8 @@
 # 皮皮和河岸边的朋友 · 10 篇
 
-[全部系列](../README.md) · [The Wind in the Willows](https://www.gutenberg.org/ebooks/289) · Kenneth Grahame · [稿源](../../docs/story-development/pipi-river/%E7%BB%93%E6%9E%84%E5%8C%96JSON/series_v001.json) · [系列设计](../../docs/story-development/pipi-river/README.md) · 含分镜与配音计划
+[全部系列](../README.md) · [The Wind in the Willows](https://www.gutenberg.org/ebooks/289) · Kenneth Grahame · [稿源](../../docs/story-development/pipi-river/%E7%BB%93%E6%9E%84%E5%8C%96JSON/series_v002.json) · [系列设计](../../docs/story-development/pipi-river/README.md) · 含分镜与配音计划
+
+**V7 改稿待审**　每篇含首帧和皮皮妈妈的晚安悄悄话。已有成片仍为旧稿版本。
 
 | 篇号 | 题目 | 主题 | 角色 | 取材线索 |
 |---|---|---|---|---|

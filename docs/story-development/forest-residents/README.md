@@ -1,8 +1,10 @@
 # 森林居民
 
+**V7 故事稿**　新版待审。story_direction 记录首帧、开场方式、倒叙回接点和皮皮妈妈的最后一句。晚安寄语计入配音正文。保留[上一版稿源](结构化JSON/series_v001.json)供追溯。本次未录音或重剪。
+
 依据 Clara Dillingham Pierson 的 *Among the Forest People* 原书20篇顺序改写，独立于《西风妈妈》WMW编号及原100集编号。本目录的FR001—FR020仅为稿件定位，不占用既有视频集号。
 
-- [唯一可编辑稿源](结构化JSON/series_v001.json)
+- [唯一可编辑稿源](结构化JSON/series_v002.json)
 - [英文原作](https://www.gutenberg.org/ebooks/34971)
 
 每篇单独登记制作与同步范围，见[工作台](../../../workbench/README.md)。按[故事与素材手册](../../production/PICTUREBOOK.md)制作。

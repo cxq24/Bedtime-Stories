@@ -1,6 +1,8 @@
 # 皮皮的奇妙旅行 · 12 篇
 
-[全部系列](../README.md) · [镜花缘](https://zh.wikisource.org/wiki/鏡花緣) · 李汝珍 · [稿源](../../docs/story-development/pipi-journeys/%E7%BB%93%E6%9E%84%E5%8C%96JSON/series_v001.json) · [系列设计](../../docs/story-development/pipi-journeys/README.md) · 含分镜与配音计划
+[全部系列](../README.md) · [镜花缘](https://zh.wikisource.org/wiki/鏡花緣) · 李汝珍 · [稿源](../../docs/story-development/pipi-journeys/%E7%BB%93%E6%9E%84%E5%8C%96JSON/series_v002.json) · [系列设计](../../docs/story-development/pipi-journeys/README.md) · 含分镜与配音计划
+
+**V7 改稿待审**　每篇含首帧和皮皮妈妈的晚安悄悄话。已有成片仍为旧稿版本。
 
 | 篇号 | 题目 | 主题 | 角色 | 取材线索 |
 |---|---|---|---|---|
