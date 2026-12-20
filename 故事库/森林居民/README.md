@@ -2,7 +2,7 @@
 
 [全部系列](../README.md) · [Among the Forest People](https://www.gutenberg.org/ebooks/34971) · Clara Dillingham Pierson · [稿源](../../docs/story-development/forest-residents/%E7%BB%93%E6%9E%84%E5%8C%96JSON/series_v002.json) · [本系列成片](../../剪辑素材库/%E6%A3%AE%E6%9E%97%E5%B1%85%E6%B0%91/README.md)
 
-**V7 改稿待审**　每篇含首帧和皮皮妈妈的晚安悄悄话。已有成片仍为旧稿版本。
+**V7.1 改稿待审**　每篇含首帧和皮皮妈妈的故事寄语。已有成片仍为旧稿版本。
 
 | 篇号 | 题目 | 主题 | 角色 | 原篇名 |
 |---|---|---|---|---|

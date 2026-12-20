@@ -2,7 +2,7 @@
 
 [全部系列](../README.md) · [梦溪笔谈](https://zh.wikisource.org/wiki/夢溪筆談) · 沈括 · [稿源](../../docs/story-development/pipi-notebook/%E7%BB%93%E6%9E%84%E5%8C%96JSON/series_v002.json) · [系列设计](../../docs/story-development/pipi-notebook/README.md) · 含分镜与配音计划
 
-**V7 改稿待审**　每篇含首帧和皮皮妈妈的晚安悄悄话。已有成片仍为旧稿版本。
+**V7.1 改稿待审**　每篇含首帧和皮皮妈妈的故事寄语。已有成片仍为旧稿版本。
 
 | 篇号 | 题目 | 主题 | 角色 | 取材线索 |
 |---|---|---|---|---|

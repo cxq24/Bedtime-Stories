@@ -54,7 +54,7 @@ def catalog(root):
                     raise ValueError(f'{uid} 首帧、开场或倒叙回接点缺失')
                 if (len(ids)<3 or d.get('goodnight_unit')!=ids[-1] or units[-1].get('speaker_id')!='narrator'
                         or units[-1]['speaker']!='旁白' or [u['id'] for u in units if u.get('role')=='goodnight']!=ids[-1:]):
-                    raise ValueError(f'{uid} 末句须为皮皮妈妈唯一的晚安寄语')
+                    raise ValueError(f'{uid} 末句须为皮皮妈妈唯一的故事寄语')
             items.append((uid, theme, e))
         if not items or set(book['themes'])!={i[0] for i in items}:
             raise ValueError(f'{name} 主题与集号不一致')
@@ -139,7 +139,7 @@ def pages(root):
         if any(uid in edits for uid,_,_ in items):
             series[2]+=f' · [本系列成片](../../剪辑素材库/{quote(name)}/README.md)'
         if any(e.get('story_direction') for _,_,e in items):
-            series[4:4]=['**V7 改稿待审**　每篇含首帧和皮皮妈妈的晚安悄悄话。已有成片仍为旧稿版本。','']
+            series[4:4]=['**V7.1 改稿待审**　每篇含首帧和皮皮妈妈的故事寄语。已有成片仍为旧稿版本。','']
         listing.extend(['',f'## {name}','']+heading)
         for uid,theme,e in items:
             story = e['title']
@@ -164,7 +164,7 @@ def pages(root):
             direction=e.get('story_direction')
             if direction:
                 lines[2]=lines[2].replace('原始稿件','本版稿源').replace('视频与封面','历史视频与封面')
-                note='V7 改稿待审。首句随画入，制作提示与小标题不读。'
+                note='V7.1 改稿待审。首句随画入，制作提示与小标题不读。'
                 if direction['return_to_start']:
                     cue=direction['return_to_start'].split('_')[-1]
                     note+=f' 从 {cue} 回到事情的起点。'
@@ -172,7 +172,7 @@ def pages(root):
             for u in e['utterances']:
                 label=u['speaker']
                 if u.get('role')=='goodnight':
-                    lines.extend(['## 皮皮妈妈的晚安悄悄话',''])
+                    lines.extend(['## 皮皮妈妈的故事寄语',''])
                     label='皮皮妈妈'
                 if u.get('delivery_hint'):
                     label+='，'+u['delivery_hint']

@@ -1,6 +1,6 @@
 # 森林居民 · 翻页绘本
 
-**版本提示**　故事库的 V7 文稿含新开场与晚安寄语。本目录已交付的影片、配音及工程仍对应[历史正文](../../docs/story-development/forest-residents/结构化JSON/series_v001.json)，仅按原记录复现。
+**版本提示**　故事库的 V7.1 文稿含新开场与故事寄语。本目录已交付的影片、配音及工程仍对应[历史正文](../../docs/story-development/forest-residents/结构化JSON/series_v001.json)，仅按原记录复现。
 
 [全 20 集成片、封面与文案](../../剪辑素材库/森林居民/README.md) · [故事库](../../故事库/森林居民/README.md) · [系列工具](tools/)
 

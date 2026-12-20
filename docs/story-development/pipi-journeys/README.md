@@ -1,6 +1,6 @@
 # 皮皮的奇妙旅行
 
-**V7 故事稿**　新版待审。story_direction 记录首帧、开场方式、倒叙回接点和皮皮妈妈的最后一句。晚安寄语计入配音正文。保留[上一版稿源](结构化JSON/series_v001.json)供追溯。本次未录音或重剪。
+**V7.1 故事稿**　新版待审。story_direction 记录首帧、开场方式、倒叙回接点和皮皮妈妈的故事寄语。寄语为画外旁白，计入配音正文。保留[上一版稿源](结构化JSON/series_v001.json)供追溯。本次未录音或重剪。
 
 [全 12 篇阅读和分镜](../../../故事库/皮皮的奇妙旅行/README.md) · [可编辑稿源](结构化JSON/series_v002.json) · [原作](https://zh.wikisource.org/wiki/鏡花緣) · [交接与检查](../../../StorybookMotion/README.md)
 
